@@ -107,6 +107,10 @@ DPF_MAP = {"hombre/camisas": "hombre/camiseta", "hombre/polos": "hombre/camiseta
            "mujer/bodies": "mujer/camisetas-blusas-tops", "mujer/trajes-bano": "mujer/camisetas-blusas-tops",
            "mujer/batas-pijamas": "mujer/conjuntos", "hombre/gorro-bufanda": "hombre/gorro-bufanda"}
 _VALID = None
+DPF_MEN = {"chaqueta-sudadera-sueter": "hombre/chandal-sudaderas", "camisetas-deportivas": "hombre/camiseta", "camisetas-blusas-tops": "hombre/camiseta",
+           "leggings": "hombre/mallas-leggings", "pantalones": "hombre/pantalones", "pantalones-cortos": "hombre/pantalones-cortos", "gorros-bufandas": "hombre/gorro-bufanda"}
+DPF_WOMEN = {"chandal-sudaderas": "mujer/chaqueta-sudadera-sueter", "camiseta": "mujer/camisetas-deportivas", "mallas-leggings": "mujer/leggings",
+             "pantalones": "mujer/pantalones", "pantalones-cortos": "mujer/pantalones-cortos", "gorro-bufanda": "mujer/gorros-bufandas"}
 
 
 DPF_FOOT_MENU = {"id": "calzado", "es": "Calzado deportivo", "en": "Training Shoes", "groups": [
@@ -170,6 +174,11 @@ def target_cats(p):
     if not DPF or not out or out == ["decor"]:
         return out
     ok = valid_sections()
+    nm = f"{base_name(p)} | {p.get('ai_type') or ''}"
+    if re.search(r"immortal|warrior|beast", nm, re.I) and not re.search(r"tough|bitch|girl|queen", nm, re.I):
+        out = [c for c in out if not c.startswith("mujer")] or [DPF_MEN.get(out[0].split("/")[-1], "hombre/chandal-sudaderas")]
+    elif re.search(r"tough|bitch|lift like a girl|queen", nm, re.I):
+        out = [c for c in out if not c.startswith("hombre")] or [DPF_WOMEN.get(out[0].split("/")[-1], "mujer/chaqueta-sudadera-sueter")]
     fixed = []
     for c in out:
         c = c if c in ok else DPF_MAP.get(c, "")
@@ -403,6 +412,35 @@ def design_gender(path, cache, budget):
         return None
 
 
+def has_print(path, cache, budget):
+    """¿La prenda lleva diseño, logo o texto visible? (IA con la foto, guardado). Prendas lisas sin marca no se venden."""
+    st = cache.setdefault("con_diseno", {})
+    if path in st:
+        return st[path]
+    if budget[0] <= 0:
+        return None
+    try:
+        import base64
+        import ai_vision
+        f = path if os.path.isabs(path) else os.path.join(ROOT, path.lstrip("/"))
+        if not os.path.exists(f):
+            return None
+        small = ai_vision._shrink(f) if hasattr(ai_vision, "_shrink") else f
+        with open(small, "rb") as fh:
+            data = base64.b64encode(fh.read()).decode()
+        budget[0] -= 1
+        out = ai_vision.generate_json({"contents": [{"role": "user", "parts": [
+            {"text": '¿Esta prenda/producto lleva un diseño, logo, texto o estampado visible? Responde SOLO JSON: {"diseno":true|false}'},
+            {"inline_data": {"mime_type": "image/jpeg", "data": data}}]}],
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0}})
+        v = (out or {}).get("diseno")
+        st[path] = bool(v) if isinstance(v, bool) else None
+        return st[path]
+    except Exception as e:
+        log(f"con diseño: {str(e)[:80]}")
+        return None
+
+
 def dist(a, b):
     return sum(x != y for x, y in zip(a, b)) if a and b else 999
 
@@ -504,6 +542,11 @@ def main():
                 n_name += 1
         # 5. collages al fondo
         imgs = p.get("display_images") or []
+        if DPF and imgs and not str(p.get("id", "")).startswith("productifi") and "decor" not in (p.get("categories") or []):
+            if all(has_print(i, cache, budget) is False for i in imgs[:3]):
+                p["hidden"], p["hidden_reason"] = True, "prenda lisa sin diseño DPF"
+                n_col += 1
+                continue
         bad = lambda i: is_collage(i, cache) or is_flat(i, cache)  # collages y dibujos digitales: nunca de portada
         if imgs and bad(imgs[0]):
             good = [i for i in imgs if not bad(i)]
