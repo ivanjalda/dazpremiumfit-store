@@ -259,6 +259,28 @@
     "w": 0.5,
     "top": "center"
    }
+  },
+  "shorts-mujer": {
+   "buscar": "Women's Shorts (AOP)",
+   "color": "",
+   "tipo": "women's shorts",
+   "para": "women",
+   "nombre_en": "Women's Training Shorts",
+   "logo": {
+    "w": 0.35,
+    "top": 0.15
+   }
+  },
+  "shorts-hombre-aop": {
+   "buscar": "Men's Sports Shorts (AOP)",
+   "color": "",
+   "tipo": "shorts",
+   "para": "men",
+   "nombre_en": "Men's Training Shorts",
+   "logo": {
+    "w": 0.35,
+    "top": 0.15
+   }
   }
  },
  "nota_basicos": "'basicos' = línea DPF Essential: cada plantilla se crea UNA sola vez con el emblema DPF pequeño (no por cada diseño).",
