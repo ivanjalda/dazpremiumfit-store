@@ -239,7 +239,53 @@ def main():
             except Exception:
                 pass
     log(f"Pedidos nuevos gestionados: {done} · con incidencia: {errors}")
+    try:
+        subscriptions(products, since)
+    except Exception as e:
+        log(f"Suscripciones: no se pudieron revisar ahora: {str(e)[:200]}")
     return 0
+
+
+def subscriptions(products, since):
+    """Suscripciones mensuales de suplementos: el primer cobro y cada renovación mensual llegan como factura
+    pagada. Cada una se convierte en un pedido a wish4 (aviso por Telegram) y se marca para no repetirla."""
+    data = stripe(f"/invoices?status=paid&limit=100&created[gte]={since}")
+    n = 0
+    for inv in data.get("data", []):
+        sub = inv.get("subscription") or (((inv.get("parent") or {}).get("subscription_details") or {}).get("subscription"))
+        if not sub or (inv.get("metadata") or {}).get(FLAG):
+            continue
+        sub_id = sub if isinstance(sub, str) else sub.get("id")
+        meta = (((inv.get("parent") or {}).get("subscription_details") or {}).get("metadata")) or {}
+        pid = meta.get("dpf_id")
+        if not pid:
+            pid = ((stripe(f"/subscriptions/{sub_id}").get("metadata")) or {}).get("dpf_id")
+        p = products.get(pid)
+        # dirección: la de la compra inicial (Checkout); si no, la guardada en el cliente
+        a = None
+        ss = stripe(f"/checkout/sessions?subscription={sub_id}&limit=1").get("data") or []
+        if ss:
+            a = shipping_of(ss[0])
+        if not a or not a.get("line1"):
+            cust = stripe(f"/customers/{inv['customer']}") if inv.get("customer") else {}
+            sh = cust.get("shipping") or {}
+            a = shipping_of({"shipping_details": sh, "customer_details": {"email": cust.get("email"), "phone": cust.get("phone"),
+                                                                          "name": cust.get("name"), "address": cust.get("address")}})
+        first = inv.get("billing_reason") == "subscription_create"
+        amount = (inv.get("amount_paid") or 0) / 100
+        name = (p or {}).get("name_es", pid or "¿?")
+        head = (f"🔁 {'NUEVA SUSCRIPCIÓN' if first else 'RENOVACIÓN MENSUAL'} · {amount:.2f} "
+                f"{str(inv.get('currency', 'usd')).upper()}\n{name} · Cantidad: 1")
+        try:
+            if not p:
+                raise RuntimeError("no encuentro el producto en el catálogo")
+            result = manual(p, head, None, 1, a, inv["id"])
+        except Exception as e:
+            notify(f"{head}\n⚠️ Revísalo en Stripe: {str(e)[:200]} (referencia {inv['id'][-12:]})")
+            result = "error-revisar"
+        stripe(f"/invoices/{inv['id']}", {f"metadata[{FLAG}]": result})
+        n += 1
+    log(f"Suscripciones: {n} envíos mensuales gestionados")
 
 
 if __name__ == "__main__":
