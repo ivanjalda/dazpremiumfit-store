@@ -1,27 +1,28 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-11-29 18:16 UTC",
+  "updated": "2026-11-29 22:38 UTC",
   "totals": {
-    "catalogo": 375,
-    "a_la_vista": 344,
-    "disenos_a_la_vista": 314,
-    "ocultos": 31,
-    "ia_revisados": 375,
-    "ia_pendientes": 0,
-    "con_boton_de_pago": 344,
+    "catalogo": 573,
+    "a_la_vista": 493,
+    "disenos_a_la_vista": 436,
+    "ocultos": 80,
+    "ia_revisados": 522,
+    "ia_pendientes": 51,
+    "con_boton_de_pago": 493,
     "sin_boton_de_pago": 0,
-    "seccion_dudosa": 54,
+    "seccion_dudosa": 53,
     "ventas_30_dias": 0,
     "visitas_30_dias": 0,
     "fotos_de_campana": 0
   },
   "reasons": {
+    "Vigilante": 49,
     "Ya no está en el proveedor": 31
   },
   "suppliers": {
     "Printify": {
-      "visibles": 67,
+      "visibles": 214,
       "ocultos": 31
     },
     "Productifi": {
@@ -29,8 +30,8 @@
       "ocultos": 0
     },
     "Printful": {
-      "visibles": 18,
-      "ocultos": 0
+      "visibles": 20,
+      "ocultos": 49
     },
     "InterestPrint": {
       "visibles": 63,
@@ -77,24 +78,68 @@
     },
     {
       "date": "2026-11-29",
-      "n": 2,
+      "n": 54,
       "fixes": [
         "The Blueprint Series Nutritional Foundation: inspección IA: era t-shirt (women) → mujer/camisetas-blusas-tops",
-        "The Prestige Protocol Biometric Mastery: inspección IA: era jacket (men) → hombre/abrigo-chaqueta-sueter"
+        "The Prestige Protocol Biometric Mastery: inspección IA: era jacket (men) → hombre/abrigo-chaqueta-sueter",
+        "Pantalón Corto Deportivo Omni-Sport: oculto: no tiene ninguna foto",
+        "Camiseta Rash Guard Shield Elite: oculto: no tiene ninguna foto",
+        "Calcetines Crew Step into Art: oculto: no tiene ninguna foto",
+        "Calcetines Performance Lady Art: oculto: no tiene ninguna foto",
+        "Calcetines Polka Emerald: oculto: no tiene ninguna foto",
+        "Calcetines Celestial Equine: oculto: no tiene ninguna foto",
+        "Calcetines Mosaic Masterpiece: oculto: no tiene ninguna foto",
+        "Calcetines Crimson Heritage Art: oculto: no tiene ninguna foto",
+        "Calcetines Zesty Lemon Art Premium: oculto: no tiene ninguna foto",
+        "Calcetines Emerald Lights: oculto: no tiene ninguna foto",
+        "Calcetines Chocolate Bar Art: oculto: no tiene ninguna foto",
+        "Mallas Capri Crimson Plaid: oculto: no tiene ninguna foto",
+        "Mallas Capri Prism Zen: oculto: no tiene ninguna foto",
+        "Mallas Capri Geometric Sunrise: oculto: no tiene ninguna foto",
+        "Leggings Capri Bohemian Tapestry: oculto: no tiene ninguna foto",
+        "Leggings Acampanados Retro Groove: oculto: no tiene ninguna foto",
+        "Leggings de corte acampanado Infinite Love: oculto: no tiene ninguna foto",
+        "Leggings de corte acampanado Amethyst Bloom: oculto: no tiene ninguna foto",
+        "Sostén Deportivo Abstract Motion: oculto: no tiene ninguna foto",
+        "Sujetador Deportivo Equine: oculto: no tiene ninguna foto",
+        "Sujetador Deportivo Celestial Gold: oculto: no tiene ninguna foto",
+        "Sujetador Deportivo Camouflage Art: oculto: no tiene ninguna foto",
+        "Sujetador Deportivo Girls Rule: oculto: no tiene ninguna foto",
+        "Sostén Deportivo Aeterna Flow Sovereign: oculto: no tiene ninguna foto",
+        "Shorts Deportivos Solar Gold: oculto: no tiene ninguna foto",
+        "Shorts deportivos Camo Emerald: oculto: no tiene ninguna foto",
+        "Shorts deportivos Night Camo: oculto: no tiene ninguna foto",
+        "Shorts Deportivos Golden Grain: oculto: no tiene ninguna foto",
+        "Jersey Apex Vanguard: oculto: no tiene ninguna foto",
+        "Camiseta de Baloncesto Neon Velocity: oculto: no tiene ninguna foto",
+        "Camiseta de baloncesto Monochrome Dynasty: oculto: no tiene ninguna foto",
+        "Leggings Crimson Prestige para Hombre: oculto: no tiene ninguna foto",
+        "Mallas Shadow Eclipse: oculto: no tiene ninguna foto",
+        "Mallas Olive Vanguard: oculto: no tiene ninguna foto",
+        "Mallas Cobalt Pulse: oculto: no tiene ninguna foto",
+        "Leggings Emerald Tartan: oculto: no tiene ninguna foto",
+        "Mallas Monochrome Splatter: oculto: no tiene ninguna foto",
+        "Mallas Terracotta Ember: oculto: no tiene ninguna foto",
+        "Leggings Jungle Camo: oculto: no tiene ninguna foto",
+        "Mallas Amber Swirl: oculto: no tiene ninguna foto",
+        "Mallas Scripture Calligraphy: oculto: no tiene ninguna foto",
+        "Jersey de Punto Clásico: oculto: no tiene ninguna foto",
+        "Mallas Estampadas DAZ Luxury: oculto: no tiene ninguna foto",
+        "Leggings All-Over Print DAZ: oculto: no tiene ninguna foto",
+        "Leggings Capri Estampados DAZ: oculto: no tiene ninguna foto",
+        "Leggings All-Over Print: oculto: no tiene ninguna foto",
+        "Jersey de Punto Recto DAZ Luxury: oculto: no tiene ninguna foto",
+        "Jersey de Punto Cuello Redondo: oculto: no tiene ninguna foto",
+        "Camiseta de Fútbol Boxy: oculto: no tiene ninguna foto",
+        "Camiseta sin mangas Beast Mode: inspección IA: era tank top (men) → hombre/camiseta",
+        "Camiseta sin mangas Beast Mode: inspección IA: era tank top (men) → hombre/camiseta",
+        "Camiseta sin mangas Beast Mode: inspección IA: era tank top (men) → hombre/camiseta"
       ]
     }
   ],
   "top_sales": [],
   "top_views": [],
   "review": [
-    {
-      "id": "printful-359535579",
-      "n": "Esterilla de Yoga White",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/8ce/8ced79023d30496c30e2e80d171ba19b_preview.png",
-      "c": "hombre/camiseta",
-      "pr": 84.99
-    },
     {
       "id": "productifi-hyaluronic-acid-serum",
       "n": "Suero de Ácido Hialurónico",
@@ -522,6 +567,447 @@
   ],
   "hidden": [
     {
+      "id": "dz-printful-346231972",
+      "n": "Pantalón Corto Deportivo Omni-Sport",
+      "s": "Printful",
+      "img": "",
+      "c": "hombre/pantalones-cortos",
+      "pr": 64.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-346233020",
+      "n": "Camiseta Rash Guard Shield Elite",
+      "s": "Printful",
+      "img": "",
+      "c": "hombre/camiseta",
+      "pr": 61.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350684556",
+      "n": "Calcetines Crew Step into Art",
+      "s": "Printful",
+      "img": "",
+      "c": "decor",
+      "pr": 23.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350684703",
+      "n": "Calcetines Performance Lady Art",
+      "s": "Printful",
+      "img": "",
+      "c": "decor",
+      "pr": 23.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350684788",
+      "n": "Calcetines Polka Emerald",
+      "s": "Printful",
+      "img": "",
+      "c": "decor",
+      "pr": 23.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350685348",
+      "n": "Calcetines Celestial Equine",
+      "s": "Printful",
+      "img": "",
+      "c": "decor",
+      "pr": 23.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350685519",
+      "n": "Calcetines Mosaic Masterpiece",
+      "s": "Printful",
+      "img": "",
+      "c": "decor",
+      "pr": 23.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350685608",
+      "n": "Calcetines Crimson Heritage Art",
+      "s": "Printful",
+      "img": "",
+      "c": "decor",
+      "pr": 23.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350685758",
+      "n": "Calcetines Zesty Lemon Art Premium",
+      "s": "Printful",
+      "img": "",
+      "c": "decor",
+      "pr": 23.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350686245",
+      "n": "Calcetines Emerald Lights",
+      "s": "Printful",
+      "img": "",
+      "c": "decor",
+      "pr": 23.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350693301",
+      "n": "Calcetines Chocolate Bar Art",
+      "s": "Printful",
+      "img": "",
+      "c": "decor",
+      "pr": 23.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350921166",
+      "n": "Mallas Capri Crimson Plaid",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/leggings",
+      "pr": 39.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350921824",
+      "n": "Mallas Capri Prism Zen",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/leggings",
+      "pr": 48.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350922835",
+      "n": "Mallas Capri Geometric Sunrise",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/leggings",
+      "pr": 48.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350925543",
+      "n": "Leggings Capri Bohemian Tapestry",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/leggings",
+      "pr": 48.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350934118",
+      "n": "Leggings Acampanados Retro Groove",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/leggings",
+      "pr": 62.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350935068",
+      "n": "Leggings de corte acampanado Infinite Love",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/leggings",
+      "pr": 62.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350935783",
+      "n": "Leggings de corte acampanado Amethyst Bloom",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/leggings",
+      "pr": 62.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350938353",
+      "n": "Sostén Deportivo Abstract Motion",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 50.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350938936",
+      "n": "Sujetador Deportivo Equine",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 50.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350939577",
+      "n": "Sujetador Deportivo Celestial Gold",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 50.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350940188",
+      "n": "Sujetador Deportivo Camouflage Art",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 50.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350941809",
+      "n": "Sujetador Deportivo Girls Rule",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 50.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-350950976",
+      "n": "Sostén Deportivo Aeterna Flow Sovereign",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 50.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-351334398",
+      "n": "Shorts Deportivos Solar Gold",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/pantalones-cortos",
+      "pr": 54.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-351334683",
+      "n": "Shorts deportivos Camo Emerald",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/pantalones-cortos",
+      "pr": 54.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-351335038",
+      "n": "Shorts deportivos Night Camo",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/pantalones-cortos",
+      "pr": 54.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-351335271",
+      "n": "Shorts Deportivos Golden Grain",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/pantalones-cortos",
+      "pr": 54.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-351969651",
+      "n": "Jersey Apex Vanguard",
+      "s": "Printful",
+      "img": "",
+      "c": "hombre/camiseta",
+      "pr": 66.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-351973802",
+      "n": "Camiseta de Baloncesto Neon Velocity",
+      "s": "Printful",
+      "img": "",
+      "c": "hombre/camiseta",
+      "pr": 51.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-351974298",
+      "n": "Camiseta de baloncesto Monochrome Dynasty",
+      "s": "Printful",
+      "img": "",
+      "c": "hombre/camiseta",
+      "pr": 51.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-351993139",
+      "n": "Leggings Crimson Prestige para Hombre",
+      "s": "Printful",
+      "img": "",
+      "c": "hombre/pantalones",
+      "pr": 56.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-351993507",
+      "n": "Mallas Shadow Eclipse",
+      "s": "Printful",
+      "img": "",
+      "c": "hombre/pantalones",
+      "pr": 56.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-351994215",
+      "n": "Mallas Olive Vanguard",
+      "s": "Printful",
+      "img": "",
+      "c": "hombre/pantalones",
+      "pr": 56.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-351994757",
+      "n": "Mallas Cobalt Pulse",
+      "s": "Printful",
+      "img": "",
+      "c": "hombre/pantalones",
+      "pr": 56.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-351995957",
+      "n": "Leggings Emerald Tartan",
+      "s": "Printful",
+      "img": "",
+      "c": "hombre/pantalones",
+      "pr": 56.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-351997422",
+      "n": "Mallas Monochrome Splatter",
+      "s": "Printful",
+      "img": "",
+      "c": "hombre/pantalones",
+      "pr": 56.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-351997890",
+      "n": "Mallas Terracotta Ember",
+      "s": "Printful",
+      "img": "",
+      "c": "hombre/pantalones",
+      "pr": 56.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-351998454",
+      "n": "Leggings Jungle Camo",
+      "s": "Printful",
+      "img": "",
+      "c": "hombre/pantalones",
+      "pr": 56.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-352000081",
+      "n": "Mallas Amber Swirl",
+      "s": "Printful",
+      "img": "",
+      "c": "hombre/pantalones",
+      "pr": 56.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-352001765",
+      "n": "Mallas Scripture Calligraphy",
+      "s": "Printful",
+      "img": "",
+      "c": "hombre/pantalones",
+      "pr": 56.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-365295456",
+      "n": "Jersey de Punto Clásico",
+      "s": "Printful",
+      "img": "",
+      "c": "hombre/camiseta",
+      "pr": 75.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-379234884",
+      "n": "Mallas Estampadas DAZ Luxury",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/leggings",
+      "pr": 41.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-379236736",
+      "n": "Leggings All-Over Print DAZ",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/leggings",
+      "pr": 41.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-379325480",
+      "n": "Leggings Capri Estampados DAZ",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/leggings",
+      "pr": 48.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-379325836",
+      "n": "Leggings All-Over Print",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/leggings",
+      "pr": 49.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-383435466",
+      "n": "Jersey de Punto Recto DAZ Luxury",
+      "s": "Printful",
+      "img": "",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 81.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-383479506",
+      "n": "Jersey de Punto Cuello Redondo",
+      "s": "Printful",
+      "img": "",
+      "c": "hombre/camiseta",
+      "pr": 79.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
+      "id": "dz-printful-397250241",
+      "n": "Camiseta de Fútbol Boxy",
+      "s": "Printful",
+      "img": "",
+      "c": "hombre/camiseta",
+      "pr": 72.99,
+      "why": "Vigilante: no tiene ninguna foto"
+    },
+    {
       "id": "printify-tarro-de-cristal-con-diseno-de-diamante-y-pajita",
       "n": "Tarro de vidrio esmerilado",
       "s": "Printify",
@@ -802,21 +1288,64 @@
     }
   ],
   "log": [
-    "Dirección de la tienda: https://dazpremiumfit.com",
-    "CSV leído: shopify_productos.csv",
-    "CSV leído: wish4.csv",
-    "Printify: 67 piezas leídas",
-    "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 10 s",
-    "Productos en catálogo: 375 · a la vista: 344 · archivados: 31",
-    "⏱ catálogo, precios y limpieza: 0 s",
-    "Stripe: ventas leídas de 0 productos",
-    "⏱ ventas, visitas y cupones: 0 s",
-    "Campaña activa: black-week · 0 ofertas · 0 regalos",
-    "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 0 s",
-    "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: enlace normal listo para dz-printful-351973802",
+    "Stripe: enlace normal listo para dz-printful-351974298",
+    "Stripe: enlace normal listo para dz-printful-351993139",
+    "Stripe: enlace normal listo para dz-printful-351993507",
+    "Stripe: enlace normal listo para dz-printful-351994215",
+    "Stripe: enlace normal listo para dz-printful-351994757",
+    "Stripe: enlace normal listo para dz-printful-351995957",
+    "Stripe: enlace normal listo para dz-printful-351997422",
+    "Stripe: enlace normal listo para dz-printful-351997890",
+    "Stripe: enlace normal listo para dz-printful-351998454",
+    "Stripe: enlace normal listo para dz-printful-352000081",
+    "Stripe: enlace normal listo para dz-printful-352001765",
+    "Stripe: enlace normal listo para dz-printful-355649830-black",
+    "Stripe: enlace normal listo para dz-printful-365295456",
+    "Stripe: enlace normal listo para dz-printful-379234884",
+    "Stripe: enlace normal listo para dz-printful-379236736",
+    "Stripe: enlace normal listo para dz-printful-379325480",
+    "Stripe: enlace normal listo para dz-printful-379325836",
+    "Stripe: enlace normal listo para dz-printful-383435466",
+    "Stripe: enlace normal listo para dz-printful-383479506",
+    "Stripe: enlace normal listo para dz-printful-397250241",
+    "Stripe: enlace normal listo para printify-6b08e9fb185c69c666042851",
+    "Stripe: enlace normal listo para printify-6b08e9f6db66d9659e06dc37",
+    "Stripe: enlace normal listo para printify-6b08ea0108b8102972076713",
+    "Stripe: enlace normal listo para printify-6b08e9f16d0e8a542404257c",
+    "Stripe: enlace normal listo para printify-6b08e9feedc552ae3508c0cb",
+    "Stripe: enlace normal listo para printify-6b08923128a05af49e00a257",
+    "Stripe: enlace normal listo para printify-6b0892436a219864bc0f11dd",
+    "Stripe: enlace normal listo para printify-6b0892576d0e8a542403d39d",
+    "Stripe: enlace normal listo para printify-6b0899f96bfabea2f3021a8e",
+    "Stripe: enlace normal listo para printify-6b0894ffedc552ae350870fd",
+    "Stripe: enlace normal listo para printify-6b089504d4c50971c2032992",
+    "Stripe: enlace normal listo para printify-6b089514edc552ae3508711c",
+    "Stripe: enlace normal listo para printify-6b08951c155f8bb8d107fbe2",
+    "Stripe: enlace normal listo para printify-6b089a02867aed6ed008c517",
+    "Stripe: enlace normal listo para printify-6b089524155f8bb8d107fbee",
+    "Stripe: enlace normal listo para printify-6b0892336a219864bc0f11ce",
+    "Stripe: enlace normal listo para printify-6b08923b75d150be770301a3",
+    "Stripe: enlace normal listo para printify-6b08924655d595d88e09f9a9",
+    "Stripe: enlace normal listo para printify-6b08924a6d0e8a542403d393",
+    "Stripe: enlace normal listo para printify-6b0899fc6bfabea2f3021a91",
+    "Stripe: enlace normal listo para printify-6b089526d4c50971c20329b9",
+    "Stripe: enlace normal listo para printify-6b0894f655d595d88e09fb97",
+    "Stripe: enlace normal listo para printify-6b08950ad4c50971c2032998",
+    "Stripe: enlace normal listo para printify-6b089511a6afac34150de014",
+    "Stripe: enlace normal listo para printify-6b089a07db66d9659e068f9a",
+    "Stripe: enlace normal listo para printify-6b08922d75d150be77030196",
+    "Stripe: enlace normal listo para printify-6b08923855d595d88e09f999",
+    "Stripe: enlace normal listo para printify-6b089240c9d405a582022ee0",
+    "Stripe: enlace normal listo para printify-6b08924d75d150be770301be",
+    "Stripe: enlace normal listo para printify-6b089254ba427acd12096a99",
+    "Stripe: enlace normal listo para printify-6b0894fcba427acd12096c87",
+    "Stripe: enlace normal listo para printify-6b0899f655d595d88e0a00d7",
+    "Stripe: enlace normal listo para printify-6b0895076a219864bc0f1429",
+    "Stripe: enlace normal listo para printify-6b08951fedc552ae35087130",
+    "Stripe: enlace normal listo para printify-6b089a056a219864bc0f18e4",
+    "Stripe: 246 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 163 s",
     "Cambio actualizado: 1 USD = 0.9127 EUR",
     "Listo."
   ]

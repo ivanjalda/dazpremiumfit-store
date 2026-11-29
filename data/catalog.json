@@ -27,8 +27,8 @@
             },
             {
               "id": "pantalones",
-              "es": "Joggers",
-              "en": "Joggers"
+              "es": "Joggers y pantalones",
+              "en": "Joggers & Pants"
             },
             {
               "id": "gorro-bufanda",
@@ -49,6 +49,11 @@
           "es": "Mujer · Tough Bitch",
           "en": "Women · Tough Bitch",
           "items": [
+            {
+              "id": "camisetas-deportivas",
+              "es": "Camisetas deportivas",
+              "en": "Training Tees"
+            },
             {
               "id": "camisetas-blusas-tops",
               "es": "Tops y sujetadores deportivos",
@@ -99,6 +104,37 @@
       ]
     },
     {
+      "id": "calzado",
+      "es": "Calzado deportivo",
+      "en": "Training Shoes",
+      "groups": [
+        {
+          "id": "calzado-hombre",
+          "es": "Hombre",
+          "en": "Men",
+          "items": [
+            {
+              "id": "zapatillas-hombre",
+              "es": "Zapatillas de entreno",
+              "en": "Training Sneakers"
+            }
+          ]
+        },
+        {
+          "id": "calzado-mujer",
+          "es": "Mujer",
+          "en": "Women",
+          "items": [
+            {
+              "id": "zapatillas",
+              "es": "Zapatillas de entreno",
+              "en": "Training Sneakers"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "decor",
       "es": "Accesorios de entreno y suplementos",
       "en": "Training Gear & Supplements",
@@ -108,6 +144,7 @@
       "id": "identidad",
       "es": "La marca DPF",
       "en": "The DPF Brand",
+      "page": "identidad",
       "groups": []
     }
   ]

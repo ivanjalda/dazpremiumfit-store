@@ -723,5 +723,250 @@
       ]
     },
     "v": 2
+  },
+  "gorra-trucker": {
+    "blueprint_id": 1128,
+    "blueprint": "Trucker Caps",
+    "provider_id": 41,
+    "provider": "Duplium",
+    "variant_ids": [
+      84650
+    ],
+    "position": "front",
+    "positions": [
+      "front"
+    ],
+    "areas": {
+      "front": [
+        1650,
+        750
+      ]
+    },
+    "v": 2
+  },
+  "gorro": {
+    "blueprint_id": 5665,
+    "blueprint": "12\" Solid Cuffed Beanie",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      254054
+    ],
+    "position": "front_embroidery",
+    "positions": [
+      "front_embroidery"
+    ],
+    "areas": {
+      "front_embroidery": [
+        1200,
+        675
+      ]
+    },
+    "v": 2
+  },
+  "botella": {
+    "blueprint_id": 892,
+    "blueprint": "Stainless Steel Water Bottle",
+    "provider_id": 41,
+    "provider": "Duplium",
+    "variant_ids": [
+      77102
+    ],
+    "position": "front",
+    "positions": [
+      "front"
+    ],
+    "areas": {
+      "front": [
+        2700,
+        1688
+      ]
+    },
+    "v": 2
+  },
+  "mochila": {
+    "blueprint_id": 413,
+    "blueprint": "Backpack",
+    "provider_id": 10,
+    "provider": "MWW On Demand",
+    "variant_ids": [
+      61364
+    ],
+    "position": "front",
+    "positions": [
+      "front_pocket",
+      "front_pocket_flap",
+      "front",
+      "top_part_to_back",
+      "top_part_to_front",
+      "bottom"
+    ],
+    "areas": {
+      "front_pocket": [
+        1815,
+        1254
+      ],
+      "front_pocket_flap": [
+        1787,
+        398
+      ],
+      "front": [
+        1925,
+        2796
+      ],
+      "top_part_to_back": [
+        3938,
+        544
+      ],
+      "top_part_to_front": [
+        3937,
+        351
+      ],
+      "bottom": [
+        4282,
+        919
+      ]
+    },
+    "v": 2
+  },
+  "shorts-mujer": {
+    "blueprint_id": 1110,
+    "blueprint": "Women's Shorts (AOP)",
+    "provider_id": 99,
+    "provider": "Printify Choice",
+    "variant_ids": [
+      86201,
+      86202,
+      86203,
+      86204,
+      86205,
+      86206
+    ],
+    "position": "right_leg",
+    "positions": [
+      "right_leg",
+      "left_leg"
+    ],
+    "areas": {
+      "right_leg": [
+        3491,
+        2382
+      ],
+      "left_leg": [
+        3491,
+        2382
+      ]
+    },
+    "v": 2
+  },
+  "falda-deportiva": {
+    "blueprint_id": 3949,
+    "blueprint": "Women's Repeat Skort",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      215000,
+      215013,
+      215020,
+      215021,
+      215022,
+      215023,
+      215024,
+      215025,
+      215026,
+      215027,
+      215028,
+      215029,
+      215030,
+      215031,
+      215032,
+      215033,
+      215034,
+      215035,
+      215036,
+      215041,
+      215042,
+      215043,
+      215044,
+      215045,
+      215046,
+      215047,
+      215048,
+      252170,
+      252171,
+      252172,
+      252173
+    ],
+    "position": "left_hip_front",
+    "positions": [
+      "left_hip_front",
+      "right_hip_front",
+      "back_center",
+      "back",
+      "left_leg_front",
+      "right_leg_front"
+    ],
+    "areas": {
+      "left_hip_front": [
+        1193,
+        1039
+      ],
+      "right_hip_front": [
+        1193,
+        1039
+      ],
+      "back_center": [
+        2398,
+        449
+      ],
+      "back": [
+        3000,
+        1795
+      ],
+      "left_leg_front": [
+        1193,
+        1039
+      ],
+      "right_leg_front": [
+        1193,
+        1039
+      ]
+    },
+    "v": 2
+  },
+  "falda-deportiva-2": {
+    "blueprint_id": 286,
+    "blueprint": "Women's Skater Skirt (AOP)",
+    "provider_id": 10,
+    "provider": "MWW On Demand",
+    "variant_ids": [
+      43199,
+      43201,
+      43203,
+      43205,
+      43207,
+      43209
+    ],
+    "position": "front",
+    "positions": [
+      "front",
+      "back",
+      "waistband"
+    ],
+    "areas": {
+      "front": [
+        5804,
+        2893
+      ],
+      "back": [
+        5804,
+        2893
+      ],
+      "waistband": [
+        5723,
+        1353
+      ]
+    },
+    "v": 2
   }
 }
