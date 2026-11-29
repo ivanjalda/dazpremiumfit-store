@@ -1,7 +1,7 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-11-29 01:03 UTC",
+  "updated": "2026-11-29 01:37 UTC",
   "totals": {
     "catalogo": 375,
     "a_la_vista": 344,
@@ -11,7 +11,7 @@
     "ia_pendientes": 0,
     "con_boton_de_pago": 344,
     "sin_boton_de_pago": 0,
-    "seccion_dudosa": 56,
+    "seccion_dudosa": 54,
     "ventas_30_dias": 0,
     "visitas_30_dias": 0,
     "fotos_de_campana": 0
@@ -518,22 +518,6 @@
       "img": "assets/products/shop/bd093da871a3d62b258b.jpg",
       "c": "hombre/camiseta",
       "pr": 34.99
-    },
-    {
-      "id": "productifi-plan-basico-de-20-mes",
-      "n": "The Blueprint Series Nutritional Foundation",
-      "s": "Productifi",
-      "img": "assets/products/shop/5aa8df3f54a26e26e81b.jpg",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 95.0
-    },
-    {
-      "id": "productifi-plan-premium-de-50-mes",
-      "n": "The Prestige Protocol Biometric Mastery",
-      "s": "Productifi",
-      "img": "assets/products/shop/5261ee6f01aa707b7440.jpg",
-      "c": "hombre/abrigo-chaqueta-sueter",
-      "pr": 245.0
     }
   ],
   "hidden": [
@@ -822,32 +806,17 @@
     "CSV leído: shopify_productos.csv",
     "CSV leído: wish4.csv",
     "Printify: 67 piezas leídas",
-    "Printful: 18 piezas (10 actualizadas ahora)",
-    "⏱ lectura de proveedores: 18 s",
+    "Printful: 18 piezas (0 actualizadas ahora)",
+    "⏱ lectura de proveedores: 9 s",
     "Productos en catálogo: 375 · a la vista: 344 · archivados: 31",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
     "Campaña activa: black-week · 0 ofertas · 0 regalos",
-    "IA: 6 productos revisados (fotos, guía de tallas y textos) · quedan 0",
-    "⏱ revisión con IA: 70 s",
-    "Vigilante: 2 correcciones en esta hora",
-    "⏱ vigilante: 64 s",
-    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
-    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
+    "⏱ revisión con IA: 0 s",
+    "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: enlace normal listo para printify-6b0b79dd725699232002ce02",
-    "Stripe: enlace normal listo para printify-6b0b79e4dd73b80fc2039f3b",
-    "Stripe: enlace normal listo para printify-6b0b79d916081f4e520359e8",
-    "Stripe: enlace normal listo para printify-6b0b79df68f01f44170ffe46",
-    "Stripe: enlace normal listo para printify-6b0b79e9dd73b80fc2039f44",
-    "Stripe: enlace normal listo para printify-6b0b79e726d807955508929a",
-    "Stripe: suscripción mensual lista para productifi-wish4-2562 (23.39 $/mes)",
-    "Stripe: suscripción mensual lista para productifi-wish4-2564 (21.59 $/mes)",
-    "Stripe: suscripción mensual lista para productifi-wish4-2563 (44.09 $/mes)",
-    "Stripe: suscripción mensual lista para productifi-advanced-whey-protein-chocolate (44.1 $/mes)",
-    "Stripe: 6 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 8 s",
+    "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9127 EUR",
     "Listo."
   ]
