@@ -206,11 +206,21 @@ def _target_cats(p):
         line_w = re.search(r"tough|bitch|lift like a girl|queen|girl", nmd, re.I)
         if re.search(r"jogger|ch[aá]ndal|sweatpants|track ?pants", nmd, re.I):
             return ["mujer/pantalones"] if (line_w or gender_of(p, nmd) == "women") else ["hombre/pantalones"]
-        if re.search(r"t-?shirt|\btee\b|camiseta|tank|tirantes|racerback", nmd, re.I) and not re.search(r"sports? bra|sujetador|crop", nmd, re.I):
+        # sudaderas (también las cortas/crop) SIEMPRE en sudaderas, nunca en camisetas ni en tops
+        # (antes "sweatshirt" contenía "tshirt" y una sudadera acababa en Camisetas)
+        if re.search(r"hoodie|sweatshirt|sudadera|crewneck|quarter[- ]zip|cortavientos|windbreaker|\bjacket\b|chaqueta|\bzip\b", nmd, re.I):
+            g = gender_of(p, nmd)
+            if line_w or (g == "women" and not line_m):
+                return ["mujer/chaqueta-sudadera-sueter"]
+            if line_m or g == "men":
+                return ["hombre/chandal-sudaderas"]
+            return ["hombre/chandal-sudaderas", "mujer/chaqueta-sudadera-sueter"]
+        if re.search(r"\bt-?shirt|\btee\b|camiseta|\btank|tirantes|racerback", nmd, re.I) and not re.search(r"sports? bra|sujetador|crop", nmd, re.I):
             if line_m and not line_w:
                 return ["hombre/camiseta"]  # línea Immortal Warrior = hombre
             if line_w or gender_of(p, nmd) == "women" or (cats_w and not any(c.startswith("hombre") for c in cats)):
                 return ["mujer/camisetas-deportivas"]  # línea Tough Bitch = mujer
+            return ["hombre/camiseta", "mujer/camisetas-deportivas"]  # camiseta DPF unisex: en las dos
         if re.search(r"sports? bra|sujetador deportivo|top deportivo|crop", nmd, re.I):
             return ["mujer/camisetas-blusas-tops"]
     if re.search(r"\btaza|\bmug\b|coj[ií]n|cushion|journal|cuaderno|libreta|p[oó]ster|poster|\bvela\b|candle|blanket|manta|toalla|towel",
@@ -287,11 +297,47 @@ def ensure_foot_menu():
 
 
 # ---------- 4/5. huella de la foto y collages ----------
+_DL = os.path.join("/tmp", "curador_fotos")
+
+
+def _local(path):
+    """Ruta local de la foto. Las fotos de Printify/Printful están en internet: se descargan (y se pasan a JPG)
+    para poder revisarlas igual que las propias (antes se saltaban y por eso se colaban prendas lisas)."""
+    if not path:
+        return None
+    if not str(path).startswith("http"):
+        f = path if os.path.isabs(path) else os.path.join(ROOT, path.lstrip("/"))
+        return f if os.path.exists(f) else None
+    import hashlib
+    import urllib.request
+    os.makedirs(_DL, exist_ok=True)
+    out = os.path.join(_DL, hashlib.md5(path.encode()).hexdigest() + ".jpg")
+    if os.path.exists(out):
+        return out
+    try:
+        req = urllib.request.Request(path, headers={"User-Agent": "Mozilla/5.0 (DPF curador)"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            raw = r.read()
+        from io import BytesIO
+        from PIL import Image
+        im = Image.open(BytesIO(raw))
+        if im.mode in ("RGBA", "LA", "P"):
+            im = im.convert("RGBA")
+            bg = Image.new("RGB", im.size, (255, 255, 255))
+            bg.paste(im, mask=im.split()[-1])
+            im = bg
+        im.convert("RGB").save(out, "JPEG", quality=88)
+        return out
+    except Exception as e:
+        log(f"no se pudo bajar la foto {path[:70]}: {str(e)[:60]}")
+        return None
+
+
 def _img(path):
     try:
         from PIL import Image
-        f = path if os.path.isabs(path) else os.path.join(ROOT, path.lstrip("/"))
-        if not os.path.exists(f):
+        f = _local(path)
+        if not f:
             return None
         return Image.open(f).convert("L")
     except Exception:
@@ -299,7 +345,7 @@ def _img(path):
 
 
 def ahash(path, cache):
-    if path in cache.get("hash", {}):
+    if cache.get("hash", {}).get(path):
         return cache["hash"][path]
     im = _img(path)
     h = None
@@ -362,8 +408,8 @@ def model_gender(path, cache, budget):
     try:
         import base64
         import ai_vision
-        f = path if os.path.isabs(path) else os.path.join(ROOT, path.lstrip("/"))
-        if not os.path.exists(f):
+        f = _local(path)
+        if not f:
             return None
         small = ai_vision._shrink(f) if hasattr(ai_vision, "_shrink") else f
         with open(small, "rb") as fh:
@@ -392,8 +438,8 @@ def design_gender(path, cache, budget):
     try:
         import base64
         import ai_vision
-        f = path if os.path.isabs(path) else os.path.join(ROOT, path.lstrip("/"))
-        if not os.path.exists(f):
+        f = _local(path)
+        if not f:
             return None
         small = ai_vision._shrink(f) if hasattr(ai_vision, "_shrink") else f
         with open(small, "rb") as fh:
@@ -415,8 +461,9 @@ def design_gender(path, cache, budget):
 
 
 def has_print(path, cache, budget):
-    """¿La prenda lleva diseño, logo o texto visible? (IA con la foto, guardado). Prendas lisas sin marca no se venden."""
-    st = cache.setdefault("con_diseno", {})
+    """¿En ESTA foto se ve un diseño DPF GRANDE (logo, texto o estampado bien visible)? (IA con la foto, guardado).
+    Prendas lisas o con un logo diminuto no se venden: las marcas grandes ponen el logo grande y llamativo."""
+    st = cache.setdefault("diseno_grande", {})
     if path in st:
         return st[path]
     if budget[0] <= 0:
@@ -424,23 +471,32 @@ def has_print(path, cache, budget):
     try:
         import base64
         import ai_vision
-        f = path if os.path.isabs(path) else os.path.join(ROOT, path.lstrip("/"))
-        if not os.path.exists(f):
+        f = _local(path)
+        if not f:
             return None
         small = ai_vision._shrink(f) if hasattr(ai_vision, "_shrink") else f
         with open(small, "rb") as fh:
             data = base64.b64encode(fh.read()).decode()
         budget[0] -= 1
         out = ai_vision.generate_json({"contents": [{"role": "user", "parts": [
-            {"text": '¿Esta prenda/producto lleva un diseño, logo, texto o estampado visible? Responde SOLO JSON: {"diseno":true|false}'},
+            {"text": 'Eres el director de arte de una marca deportiva como Nike o Gymshark. Mira SOLO esta foto. '
+                     '¿Se ve en la prenda/producto un diseño GRANDE y llamativo: logo grande, frase grande, ilustración '
+                     '(tigre, coneja) o estampado por toda la prenda? Un logo pequeñito del tamaño de una moneda, '
+                     'una etiqueta o una prenda lisa NO cuentan. Responde SOLO JSON: {"diseno_grande":true|false}'},
             {"inline_data": {"mime_type": "image/jpeg", "data": data}}]}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0}})
-        v = (out or {}).get("diseno")
+        v = (out or {}).get("diseno_grande")
         st[path] = bool(v) if isinstance(v, bool) else None
         return st[path]
     except Exception as e:
         log(f"con diseño: {str(e)[:80]}")
         return None
+
+
+def owner_hidden():
+    """data/ocultar_dpf.json: productos que el dueño (o la revisión en vivo) ha quitado de la web.
+    Quitar un id de la lista lo vuelve a mostrar."""
+    return {x["id"]: x.get("motivo", "quitado en la revisión") for x in load_json("ocultar_dpf.json", {"productos": []}).get("productos", [])}
 
 
 def dist(a, b):
@@ -451,6 +507,12 @@ def main():
     data = load_json("products.json", {"products": []})
     products = data.get("products", [])
     cache = load_json("curador_cache.json", {})
+    if not cache.get("v2_fotos_online"):
+        # antes las fotos de internet no se podían mirar y se guardó «no es plano / no es collage» sin verlas:
+        # se borran esos resultados para revisarlas de verdad (una sola vez)
+        for k in ("hash", "plano", "collage"):
+            cache[k] = {u: v for u, v in (cache.get(k) or {}).items() if not str(u).startswith("http")}
+        cache["v2_fotos_online"] = True
     st = load_json("curador.json", {"days": {}})
     today = st["days"].setdefault(TODAY, {"secciones": 0, "deporte_a_dpf": 0, "duplicados": 0, "collages": 0,
                                           "nombres": 0, "ejemplos": []})
@@ -461,19 +523,26 @@ def main():
     except Exception:
         pass
 
-    for p in products:  # los duplicados se recalculan en cada pasada (nada se pierde por un error anterior)
-        if p.get("hidden_reason") == "duplicado" and not p.get("owner_lock"):
-            p["hidden"] = False
-            p.pop("hidden_reason", None)
     for p in products:  # reparación: «fixed_cats» siempre es la lista de secciones fijadas (el motor la usa así)
         if not isinstance(p.get("categories"), list):
             p["categories"] = list(p["fixed_cats"]) if isinstance(p.get("fixed_cats"), list) else []
         if p.get("fixed_cats") is True or (p.get("fixed_cats") is not None and not isinstance(p.get("fixed_cats"), list)):
             p["fixed_cats"] = list(p["categories"])
+    for p in products:  # los duplicados se recalculan en cada pasada (nada se pierde por un error anterior)
+        if not p.get("owner_lock") and (p.get("hidden_reason") == "duplicado" or str(p.get("hidden_reason") or "").startswith(("prenda lisa", "solo fotos digitales"))):
+            if str(p.get("hidden_reason") or "").startswith(("prenda lisa", "solo fotos digitales")):
+                p["available"] = True  # se vuelve a revisar (si el diseño ya es grande, vuelve a la web)
+            p["hidden"] = False
+            p.pop("hidden_reason", None)
     if DPF:  # en DAZ Premium Fit NUNCA ropa con marca DAZMOND: solo productos propios DPF
+        quitar = owner_hidden()
         for p in products:
-            if (str(p.get("id", "")).startswith("dz-") or p.get("origen") == "dazmond") and not p.get("hidden"):
+            txt = " ".join(str(p.get(k) or "") for k in ("name_es", "name_en", "source_title", "supplier_id"))
+            if (str(p.get("id", "")).startswith("dz-") or p.get("origen") == "dazmond" or re.search(r"dazmond", txt, re.I)) \
+                    and not p.get("hidden"):
                 p["hidden"], p["hidden_reason"] = True, "marca DAZMOND (no es de DPF)"
+            if p["id"] in quitar:
+                p["hidden"], p["hidden_reason"], p["available"] = True, quitar[p["id"]], False
     moved, n_sec, n_dup, n_col, n_name = [], 0, 0, 0, 0
     budget = [int(os.environ.get("CURADOR_FOTOS", "250"))]  # fotos revisadas con IA por pasada (se guardan)
     vis = [p for p in products if not p.get("hidden") and p.get("available") is not False and not p.get("owner_lock")]
@@ -524,7 +593,7 @@ def main():
             mg = model_gender(p["display_images"][0], cache, budget)
             if mg == "mujer":
                 t = [c for c in t if c.startswith("mujer/")] or t
-            elif mg is not None:
+            elif mg is not None and not (DPF and mg == "ninguno"):  # DPF: prenda unisex sin modelo → en las dos
                 # sale un hombre o no sale nadie: prenda unisex de corte masculino → solo en HOMBRE
                 # (en MUJER solo prendas de mujer o fotos con modelo mujer, como piden las marcas de lujo)
                 t = [c for c in t if c.startswith("hombre/")] or t
@@ -555,11 +624,18 @@ def main():
                 n_name += 1
         # 5. collages al fondo
         imgs = p.get("display_images") or []
-        if DPF and imgs and not str(p.get("id", "")).startswith("productifi") and "decor" not in (p.get("categories") or []):
-            if all(has_print(i, cache, budget) is False for i in imgs[:3]):
-                p["hidden"], p["hidden_reason"] = True, "prenda lisa sin diseño DPF"
+        if DPF and imgs and not str(p.get("id", "")).startswith("productifi"):
+            checks = [(i, has_print(i, cache, budget)) for i in imgs[:4]]
+            grandes = [i for i, v in checks if v]
+            if checks and all(v is False for _, v in checks):
+                p["hidden"], p["hidden_reason"] = True, "prenda lisa o con logo diminuto (sin diseño DPF grande)"
                 n_col += 1
                 continue
+            if grandes and imgs[0] not in grandes:
+                # la portada tiene que enseñar el diseño (p. ej. sudaderas con el diseño detrás: primero la espalda)
+                p["display_images"] = grandes + [i for i in imgs if i not in grandes]
+                imgs = p["display_images"]
+                n_col += 1
         bad = lambda i: is_collage(i, cache) or is_flat(i, cache)  # collages y dibujos digitales: nunca de portada
         if imgs and bad(imgs[0]):
             good = [i for i in imgs if not bad(i)]

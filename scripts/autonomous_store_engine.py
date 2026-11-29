@@ -1803,13 +1803,18 @@ def main():
         if has_stripe:
             s.update(sales.get(p["id"], {"sales_30d": 0, "sales_today": 0, "revenue_30d": 0.0}))
 
-    # Puntuación
+    # Puntuación (un producto sin fecha de alta, o con una fecha mal escrita, toma la de hoy: nunca para el motor)
+    for p in plist:
+        try:
+            datetime.strptime(str(p.get("created") or ""), "%Y-%m-%d")
+        except ValueError:
+            p["created"] = NOW.strftime("%Y-%m-%d")
     for p in plist:
         s = stats[p["id"]]
         days = (NOW.date() - datetime.strptime(p["created"], "%Y-%m-%d").date()).days
         p["score"] = round(s["sales_30d"] * 12 + s["sales_today"] * 20 + s["clicks"] * 0.6 + s["views"] * 0.05
                            + (p.get("margin_pct") or 0) * 0.1 + max(0, 14 - days) * 1.5
-                           + (3 if p["visual_verified"] else 0), 2)
+                           + (3 if p.get("visual_verified") else 0), 2)
 
     # Ajuste suave de lo que peor rinde (solo si activas "auto_price_adjust": true en config)
     if cfg.get("pricing", {}).get("auto_price_adjust"):
