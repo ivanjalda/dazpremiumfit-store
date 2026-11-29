@@ -57,17 +57,19 @@ def url_ok(u, site):
 
 
 # ---------------------------------------------------------------- reglas de tienda deportiva (DPF)
-SPORT_MENUS = {
+SPORT_MENUS = {  # las secciones que quiere el dueño (orden = orden del menú; las vacías no se enseñan)
     "hombre": ("Hombre · Immortal Warrior", "Men · Immortal Warrior", [
         ("camiseta", "Camisetas y tirantes", "T-Shirts & Tanks"),
         ("chandal-sudaderas", "Sudaderas y chándal", "Hoodies & Tracksuits"),
-        ("abrigo-chaqueta-sueter", "Chaquetas", "Jackets"),
         ("pantalones-cortos", "Shorts", "Shorts"),
-        ("pantalones", "Joggers", "Joggers"),
+        ("mallas-leggings", "Mallas y leggings", "Compression & Leggings"),
+        ("pantalones", "Joggers y pantalones", "Joggers & Pants"),
+        ("gorro-bufanda", "Gorras y gorros", "Caps & Beanies"),
+        ("abrigo-chaqueta-sueter", "Chaquetas", "Jackets"),
         ("mallas", "Mallas", "Tights"),
-        ("conjuntos", "Conjuntos", "Sets"),
-        ("gorro-bufanda", "Gorras y gorros", "Caps & Beanies")]),
+        ("conjuntos", "Conjuntos", "Sets")]),
     "mujer": ("Mujer · Tough Bitch", "Women · Tough Bitch", [
+        ("camisetas-deportivas", "Camisetas deportivas", "Training Tees"),
         ("camisetas-blusas-tops", "Tops y sujetadores deportivos", "Tops & Sports Bras"),
         ("leggings", "Leggings", "Leggings"),
         ("pantalones-cortos", "Shorts", "Shorts"),
@@ -77,10 +79,10 @@ SPORT_MENUS = {
         ("falda", "Faldas deportivas", "Sport Skirts"),
         ("pantalones", "Joggers", "Joggers"),
         ("gorros-bufandas", "Gorras y gorros", "Caps & Beanies")]),
-    "calzado": ("Calzado", "Footwear", None),
+    "calzado": ("Calzado deportivo", "Training Shoes", None),
 }
-SPORT_SHOES = {"calzado-hombre": ("Hombre", "Men", [("zapatillas-hombre", "Zapatillas", "Sneakers")]),
-               "calzado-mujer": ("Mujer", "Women", [("zapatillas", "Zapatillas", "Sneakers")])}
+SPORT_SHOES = {"calzado-hombre": ("Hombre", "Men", [("zapatillas-hombre", "Zapatillas de entreno", "Training Sneakers")]),
+               "calzado-mujer": ("Mujer", "Women", [("zapatillas", "Zapatillas de entreno", "Training Sneakers")])}
 NOT_SPORT = (r"\bpolos?\b|pijama|pyjama|pajama|albornoz|\bbatas?\b|\brobe\b|blazer|americana|corbata|\bties?\b|"
              r"camisa\b|\bshirt dress|vestido de fiesta|\btazas?\b|\bmugs?\b|pocillo|\bvasos?\b|tumbler|"
              r"\bcaf[eé]\b|coffee|\bperros?\b|\bdogs?\b|mascota|\bpet\b|s[eé]rum|suero|\bcrema\b|t[oó]nico|bálsamo|"
@@ -174,7 +176,7 @@ def sport_catalog(products):
             menus.append({"id": mid, "es": es, "en": en, "groups": [{"id": mid, "es": es, "en": en, "items": its}]})
     if count.get("decor"):
         menus.append({"id": "decor", "es": "Accesorios de entreno y suplementos", "en": "Training Gear & Supplements", "groups": []})
-    menus.append({"id": "identidad", "es": "La marca DPF", "en": "The DPF Brand", "groups": []})
+    menus.append({"id": "identidad", "es": "La marca DPF", "en": "The DPF Brand", "page": "identidad", "groups": []})
     return {"menus": menus}
 
 
@@ -199,6 +201,20 @@ def main():
             p["hidden"] = True
             fixes.append(f"oculto «{p.get('name_es') or p['id']}»: {why}")
         st["hidden"][p["id"]] = why
+
+    # 0) Secciones que antes no existían en el menú (Camisetas deportivas de mujer, Mallas de hombre, calzado):
+    #    lo que se ocultó por estar en ellas vuelve a la web (si sigue en una sección buena)
+    ok_now = {f"{m}/{s_}" for m, (_, _, items) in SPORT_MENUS.items() if items for s_, _, _ in items}
+    ok_now |= {f"{m}/{s_}" for m, (_, _, items) in SPORT_SHOES.items() for s_, _, _ in items}
+    by_id = {p["id"]: p for p in products}
+    for pid, why in list(st["hidden"].items()):
+        m = re.match(r"sección que no es deportiva \((.+)\)", str(why))
+        if m and m.group(1) in ok_now:
+            st["hidden"].pop(pid, None)
+            p = by_id.get(pid)
+            if p and p.get("hidden") and not p.get("hidden_reason"):
+                p["hidden"], p["available"] = False, True
+                fixes.append(f"vuelve a la web «{p.get('name_es') or pid}» ({m.group(1)})")
 
     # 1) Vuelve a aplicar lo que ya se ocultó antes (el motor regenera el catálogo cada hora)
     for p in products:
