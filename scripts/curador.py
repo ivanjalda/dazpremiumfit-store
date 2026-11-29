@@ -669,8 +669,11 @@ def main():
             same = False
             for k in kept:
                 same_name = base_name(p).lower() == base_name(k[0]).lower()
-                # duplicado = misma foto exacta (huella idéntica) o mismo nombre con foto casi igual
-                if (h and dist(h, k[1]) == 0) or (same_name and h and dist(h, k[1]) <= 12):
+                # duplicado = la MISMA foto (misma dirección) o el mismo nombre con foto casi igual.
+                # (Antes bastaba con una huella igual, y camisetas negras distintas con el diseño en el pecho
+                #  salían «iguales» al verlas en miniatura: se ocultaban diseños buenos.)
+                same_photo = (p.get("display_images") or [""])[0] == (k[0].get("display_images") or [None])[0]
+                if same_photo or (same_name and h and dist(h, k[1]) <= 12):
                     same = True
                     break
             if same:
