@@ -72,7 +72,7 @@ def resolve_template(key, tpl, cache, catalog):
 # Delante: logo DPF pequeño en el pecho (~9 cm). Detrás: el diseño grande, siempre dentro del área.
 CHEST = {"light": os.path.join(ROOT, "assets", "brand", "dpf-chest-light.png"),
          "dark": os.path.join(ROOT, "assets", "brand", "dpf-chest-dark.png")}
-LAYOUT_V = 2
+LAYOUT_V = 3
 
 
 def aspect_of(path, default=0.85):
@@ -113,7 +113,7 @@ def brand_print_areas(r, tpl, design_id, design_aspect, registry, variant_ids):
     positions = r.get("positions") or [r.get("position", "front")]
     front = "front" if "front" in positions else positions[0]
     holders = []
-    if "back" in positions:
+    if False and "back" in positions:  # v3: diseño GRANDE delante (lo que se ve en la foto)
         k = tone(tpl)
         holders.append({"position": front, "images": [dict(id=chest_image(registry, k),
                         **place(aspect_of(CHEST[k], 1.33), areas.get(front), 0.26, 0.18, 0.06))]})
@@ -121,7 +121,7 @@ def brand_print_areas(r, tpl, design_id, design_aspect, registry, variant_ids):
                         **place(design_aspect, areas.get("back"), 0.80, 0.78, 0.07))]})
     else:
         holders.append({"position": front, "images": [dict(id=design_id,
-                        **place(design_aspect, areas.get(front), 0.45, 0.38, 0.08))]})
+                        **place(design_aspect, areas.get(front), 0.80, 0.74, 0.06))]})
     return [{"variant_ids": variant_ids, "placeholders": holders}]
 
 
