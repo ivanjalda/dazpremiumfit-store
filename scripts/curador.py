@@ -528,6 +528,12 @@ def main():
             n_sec += 1
         # 6. nombres (sin palabras repetidas: "Zapatos Zapatos Acuáticos" → "Zapatos Acuáticos")
         nm0 = p.get("name_es") or ""
+        if re.search(r"^conjunto deportivo con vestido|^conjunto.*\bvestido\b", nm0, re.I):  # un vestido no es un conjunto
+            nm0 = re.sub(r"^conjunto( deportivo)? con vestido", "Vestido deportivo", nm0, flags=re.I)
+            p["name_es"] = nm0
+            if DPF:
+                p["categories"] = ["mujer/vestidos-monos-petos"]
+            n_name += 1
         ws = nm0.split()
         nm1 = " ".join([ws[0]] + ws[2:]) if len(ws) > 2 and ws[0].lower().rstrip("s") == ws[1].lower().rstrip("s") else nm0
         if nm1 != nm0 and len(nm1) > 4:
