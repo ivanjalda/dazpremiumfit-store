@@ -29,6 +29,9 @@ jobs:
           python-version: "3.12"
       - run: pip install -q pillow
 
+      - name: 0. Recoger la ropa deportiva que sale de DAZMOND
+        run: python scripts/importar_dazmond.py
+
       - name: 1. Médico de la tienda (busca errores y los arregla solo)
         run: python scripts/doctor.py
 
@@ -40,6 +43,9 @@ jobs:
 
       - name: 2b. Reunión semanal de dirección (comité de IA, se compara con las marcas de referencia)
         run: python scripts/reunion.py
+
+      - name: 2c. Informe diario por Telegram (a partir de las 21:00)
+        run: python scripts/informe_diario.py
 
       - name: 3. Guardar cambios
         id: guardar
