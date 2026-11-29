@@ -1,16 +1,20 @@
 {
   "days": {
     "2026-11-29": {
-      "secciones": 4,
+      "secciones": 54,
       "deporte_a_dpf": 0,
       "duplicados": 1,
       "collages": 0,
-      "nombres": 0,
+      "nombres": 1,
       "ejemplos": [
         "Esterilla de Yoga White: hombre/camiseta → decor",
         "Pantalón Jogger Essential Negro: hombre/pantalones → hombre/chandal-sudaderas",
         "Pantalón de Chándal DPF Élan: hombre/pantalones, mujer/pantalones → hombre/chandal-sudaderas, mujer/pantalones",
-        "Conjunto Deportivo con Vestido: mujer/vestidos-monos-petos → mujer/conjuntos"
+        "Conjunto Deportivo con Vestido: mujer/vestidos-monos-petos → mujer/conjuntos",
+        "Camiseta sin mangas Immortal Warrior: hombre/camiseta, mujer/camisetas-blusas-tops → hombre/camiseta",
+        "Camiseta de tirantes Lift Like A Girl: mujer/camisetas-blusas-tops → mujer/camisetas-deportivas",
+        "Camiseta Immortal Warrior Built Not Born: hombre/camiseta, mujer/camisetas-blusas-tops → hombre/camiseta",
+        "Sudadera Immortal Warrior Negro: hombre/chandal-sudaderas, mujer/chaqueta-sudadera-sueter → hombre/chandal-sudaderas"
       ]
     }
   }

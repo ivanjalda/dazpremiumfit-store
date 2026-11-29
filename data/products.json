@@ -7,8 +7,7 @@
       "supplier_id": "6b0b79dd725699232002ce02",
       "source_title": "Immortal Warrior Built Not Born Tank Top",
       "categories": [
-        "hombre/camiseta",
-        "mujer/camisetas-blusas-tops"
+        "hombre/camiseta"
       ],
       "cost_usd": 22.73,
       "sizes": [
@@ -198,7 +197,9 @@
       "stripe_price_cents": 4099,
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
-      "gender": "unisex"
+      "gender": "unisex",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b0b79e4dd73b80fc2039f3b",
@@ -206,7 +207,7 @@
       "supplier_id": "6b0b79e4dd73b80fc2039f3b",
       "source_title": "Tough Bitch Lift Like A Girl Racerback Tank",
       "categories": [
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 25.82,
       "sizes": [
@@ -266,11 +267,11 @@
         "https://images.printify.com/mockup/6b0b79e4dd73b80fc2039f3b/251657/126156/tough-bitch-lift-like-a-girl-racerback-tank.jpg?camera_label=front",
         "https://images.printify.com/mockup/6b0b79e4dd73b80fc2039f3b/251657/126157/tough-bitch-lift-like-a-girl-racerback-tank.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-29": 43.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.39,
       "rank": 109,
       "badge": "new",
@@ -327,7 +328,9 @@
       "stripe_price_cents": 4399,
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
-      "gender": "women"
+      "gender": "women",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b0b79d916081f4e520359e8",
@@ -335,8 +338,7 @@
       "supplier_id": "6b0b79d916081f4e520359e8",
       "source_title": "Immortal Warrior Built Not Born Tee",
       "categories": [
-        "hombre/camiseta",
-        "mujer/camisetas-blusas-tops"
+        "hombre/camiseta"
       ],
       "cost_usd": 19.68,
       "sizes": [
@@ -548,7 +550,9 @@
       "stripe_price_cents": 3799,
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
-      "gender": "unisex"
+      "gender": "unisex",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b0b79df68f01f44170ffe46",
@@ -556,8 +560,7 @@
       "supplier_id": "6b0b79df68f01f44170ffe46",
       "source_title": "Immortal Warrior Built Not Born Hoodie",
       "categories": [
-        "hombre/chandal-sudaderas",
-        "mujer/chaqueta-sudadera-sueter"
+        "hombre/chandal-sudaderas"
       ],
       "cost_usd": 32.13,
       "sizes": [
@@ -814,7 +817,9 @@
       "stripe_price_cents": 5499,
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
-      "gender": "unisex"
+      "gender": "unisex",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b0b79e9dd73b80fc2039f44",
@@ -822,7 +827,7 @@
       "supplier_id": "6b0b79e9dd73b80fc2039f44",
       "source_title": "Tough Bitch Lift Like A Girl Cropped Hoodie",
       "categories": [
-        "mujer/chaqueta-sudadera-sueter"
+        "mujer/camisetas-blusas-tops"
       ],
       "cost_usd": 45.12,
       "sizes": [
@@ -952,7 +957,9 @@
       "stripe_price_cents": 7199,
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
-      "gender": "women"
+      "gender": "women",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b0b79e726d807955508929a",
@@ -960,7 +967,7 @@
       "supplier_id": "6b0b79e726d807955508929a",
       "source_title": "Tough Bitch Lift Like A Girl Women's Tee",
       "categories": [
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 17.21,
       "sizes": [
@@ -1115,11 +1122,11 @@
         "https://images.printify.com/mockup/6b0b79e726d807955508929a/33869/137313/tough-bitch-lift-like-a-girl-womens-tee.jpg?camera_label=left-sleeve",
         "https://images.printify.com/mockup/6b0b79e726d807955508929a/33869/137314/tough-bitch-lift-like-a-girl-womens-tee.jpg?camera_label=right-sleeve"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-29": 54.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.0,
       "rank": 90,
       "badge": "new",
@@ -1187,7 +1194,9 @@
       "stripe_price_cents": 5499,
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
-      "gender": "women"
+      "gender": "women",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b0a430731ff33aac6043771",
@@ -1567,7 +1576,7 @@
         "2026-11-28": 23.99,
         "2026-11-29": 23.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 22.05,
       "rank": 9,
       "badge": "new",
@@ -1611,8 +1620,7 @@
       "stripe_sub_link": "https://buy.stripe.com/4gM28s1IM12cduS36e1gZ2G",
       "stripe_sub_link_id": "plink_1UgwZNLJVU4oTPuX8fM9NGqw",
       "stripe_sub_cents": 2159,
-      "sub_price_usd": 21.59,
-      "hidden_reason": "duplicado"
+      "sub_price_usd": 21.59
     },
     {
       "id": "printify-6b0a430ecefbb1b2e907a6f6",
@@ -1620,7 +1628,7 @@
       "supplier_id": "6b0a430ecefbb1b2e907a6f6",
       "source_title": "Tough Bitch Sweat Slay Repeat Racerback Tank",
       "categories": [
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 25.82,
       "sizes": [
@@ -1680,12 +1688,12 @@
         "https://images.printify.com/mockup/6b0a430ecefbb1b2e907a6f6/251657/126156/tough-bitch-sweat-slay-repeat-racerback-tank.jpg?camera_label=front",
         "https://images.printify.com/mockup/6b0a430ecefbb1b2e907a6f6/251657/126157/tough-bitch-sweat-slay-repeat-racerback-tank.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-28": 43.99,
         "2026-11-29": 43.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 21.89,
       "rank": 110,
       "badge": "new",
@@ -1742,7 +1750,9 @@
       "stripe_price_cents": 4399,
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
-      "gender": "women"
+      "gender": "women",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b0a430451bee69afc0a2c85",
@@ -1750,8 +1760,7 @@
       "supplier_id": "6b0a430451bee69afc0a2c85",
       "source_title": "Immortal Warrior Train Insane Tee",
       "categories": [
-        "hombre/camiseta",
-        "mujer/camisetas-blusas-tops"
+        "hombre/camiseta"
       ],
       "cost_usd": 19.68,
       "sizes": [
@@ -1969,7 +1978,9 @@
       "stripe_price_cents": 3799,
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
-      "gender": "unisex"
+      "gender": "unisex",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "productifi-wish4-2563",
@@ -2186,8 +2197,7 @@
       "supplier_id": "6b0a430acc80e1f59c06855c",
       "source_title": "Immortal Warrior Train Insane Hoodie",
       "categories": [
-        "hombre/chandal-sudaderas",
-        "mujer/chaqueta-sudadera-sueter"
+        "hombre/chandal-sudaderas"
       ],
       "cost_usd": 32.13,
       "sizes": [
@@ -2406,7 +2416,9 @@
       "stripe_price_cents": 5499,
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
-      "gender": "unisex"
+      "gender": "unisex",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b0a4313cefbb1b2e907a6fb",
@@ -2414,7 +2426,7 @@
       "supplier_id": "6b0a4313cefbb1b2e907a6fb",
       "source_title": "Tough Bitch Sweat Slay Repeat Cropped Hoodie",
       "categories": [
-        "mujer/chaqueta-sudadera-sueter"
+        "mujer/camisetas-blusas-tops"
       ],
       "cost_usd": 45.12,
       "sizes": [
@@ -2545,7 +2557,9 @@
       "stripe_price_cents": 7199,
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
-      "gender": "women"
+      "gender": "women",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b0a4311cc80e1f59c068564",
@@ -2553,7 +2567,7 @@
       "supplier_id": "6b0a4311cc80e1f59c068564",
       "source_title": "Tough Bitch Sweat Slay Repeat Women's Tee",
       "categories": [
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 17.21,
       "sizes": [
@@ -2684,12 +2698,12 @@
         "https://images.printify.com/mockup/6b0a4311cc80e1f59c068564/33869/101402/tough-bitch-sweat-slay-repeat-womens-tee.jpg?camera_label=front",
         "https://images.printify.com/mockup/6b0a4311cc80e1f59c068564/33869/101403/tough-bitch-sweat-slay-repeat-womens-tee.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-28": 54.99,
         "2026-11-29": 54.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 21.5,
       "rank": 80,
       "badge": "new",
@@ -2757,7 +2771,9 @@
       "stripe_price_cents": 5499,
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
-      "gender": "women"
+      "gender": "women",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b090892c87e8df47b098639",
@@ -3888,7 +3904,7 @@
       "supplier_id": "aesthetic-icon-womens-racerback-tank-top-model-t60",
       "source_title": "aesthetic icon Women's Racerback Tank Top (Model T60)",
       "categories": [
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 6.89,
       "sizes": [
@@ -3942,7 +3958,7 @@
         "assets/products/shop/377cdd57c7257ac13050.jpg",
         "assets/products/shop/c51b9ba961dd4473564c.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 22.99,
         "2026-11-26": 22.99,
@@ -3950,7 +3966,7 @@
         "2026-11-28": 22.99,
         "2026-11-29": 22.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 20.94,
       "rank": 112,
       "badge": "new",
@@ -4008,7 +4024,9 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "women",
-      "audited": "2026-11-26"
+      "audited": "2026-11-26",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "interestprint-design-womens-cropped-crew-neck-sun-protection-shirt",
@@ -4016,7 +4034,7 @@
       "supplier_id": "design-womens-cropped-crew-neck-sun-protection-shirt",
       "source_title": "Sudadera corta de mujer DPF Monogram de cuello redondo",
       "categories": [
-        "mujer/chaqueta-sudadera-sueter"
+        "mujer/camisetas-blusas-tops"
       ],
       "cost_usd": 5.58,
       "sizes": [
@@ -4250,7 +4268,9 @@
       "stripe_link_id": "plink_1Ufq10LJVU4oTPuXKK9zzVWy",
       "stripe_price_cents": 2099,
       "stripe_site": "https://dazpremiumfit.com",
-      "gender": "women"
+      "gender": "women",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "interestprint-design-custom-womens-high-waist-legging",
@@ -5047,7 +5067,7 @@
       "supplier_id": "a-picture-from-kefir_-https___kefirapp_com_w_2201121-racerback-active-tank-tops",
       "source_title": "A picture from Kefir_ https___kefirapp_com_w_2201121 Racerback Active Tank Tops",
       "categories": [
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 6.96,
       "sizes": [
@@ -5176,7 +5196,7 @@
         "assets/products/shop/1e84132b365ef1c30e0c.jpg",
         "assets/products/shop/857fd2916af6ba20b49b.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 22.99,
         "2026-11-26": 22.99,
@@ -5184,7 +5204,7 @@
         "2026-11-28": 22.99,
         "2026-11-29": 22.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 20.91,
       "rank": 91,
       "badge": "new",
@@ -5263,7 +5283,9 @@
       "stripe_link_id": "plink_1Ufq14LJVU4oTPuX5hVHVb6O",
       "stripe_price_cents": 2299,
       "stripe_site": "https://dazpremiumfit.com",
-      "gender": "women"
+      "gender": "women",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "interestprint-design-womens-v-neck-long-sleeve-sun-protection-top",
@@ -8769,8 +8791,7 @@
       "supplier_id": "6b08e9f3f7ed4c973b05affe",
       "source_title": "Dpf Emblem Beast Mode Tank Top",
       "categories": [
-        "hombre/camiseta",
-        "mujer/camisetas-blusas-tops"
+        "hombre/camiseta"
       ],
       "cost_usd": 22.73,
       "sizes": [
@@ -8998,7 +9019,9 @@
       "stripe_price_cents": 4099,
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
-      "gender": "unisex"
+      "gender": "unisex",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "productifi-gotas-de-azul-de-metileno-daz-premium-fit",
@@ -10816,7 +10839,7 @@
       "supplier_id": "design-yoga-top-xg005kn07",
       "source_title": "Design Yoga Top (XG005KN07)",
       "categories": [
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 7.57,
       "sizes": [
@@ -10930,7 +10953,7 @@
         "assets/products/shop/72c417f9b5738f6a2476.jpg",
         "assets/products/shop/562f2dc4947e0c0cee3d.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 22.99,
         "2026-11-26": 22.99,
@@ -10938,7 +10961,7 @@
         "2026-11-28": 22.99,
         "2026-11-29": 22.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 20.65,
       "rank": 84,
       "badge": "new",
@@ -11013,7 +11036,9 @@
       "stripe_price_cents": 2299,
       "stripe_site": "https://dazpremiumfit.com",
       "gender": "women",
-      "audited": "2026-11-25"
+      "audited": "2026-11-25",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "productifi-aceite-facial-gua-sha-daz-premium-fit",
@@ -18480,7 +18505,7 @@
       "supplier_id": "ivan21-backless-split-knotted-yoga-active-tank-tops",
       "source_title": "ivan21 Backless Split Knotted Yoga Active Tank Tops",
       "categories": [
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 10.81,
       "sizes": [
@@ -18601,7 +18626,7 @@
         "assets/products/shop/4e7d99a03ee999877fab.jpg",
         "assets/products/shop/574d0dcd3215bbdb3c49.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 26.99,
         "2026-11-26": 26.99,
@@ -18609,7 +18634,7 @@
         "2026-11-28": 26.99,
         "2026-11-29": 26.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 20.47,
       "rank": 52,
       "badge": "new",
@@ -18681,7 +18706,9 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "women",
-      "audited": "2026-11-26"
+      "audited": "2026-11-26",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "productifi-aceite-capilar-para-la-salud-del-cuero-cabelludo-y-el-crecimiento-del-cabello-daz-premium-fit",
@@ -23804,7 +23831,7 @@
       "supplier_id": "6b08e9fb185c69c666042851",
       "source_title": "Dpf Emblem Built Different Racerback Tank",
       "categories": [
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 25.82,
       "sizes": [
@@ -23864,13 +23891,13 @@
         "https://images.printify.com/mockup/6b08e9fb185c69c666042851/251657/126156/dpf-emblem-built-different-racerback-tank.jpg?camera_label=front",
         "https://images.printify.com/mockup/6b08e9fb185c69c666042851/251657/126157/dpf-emblem-built-different-racerback-tank.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-27": 43.99,
         "2026-11-28": 43.99,
         "2026-11-29": 43.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 20.39,
       "rank": 92,
       "badge": "new",
@@ -23927,7 +23954,9 @@
       "stripe_price_cents": 4399,
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
-      "gender": "women"
+      "gender": "women",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "productifi-apoyo-a-la-prostata-daz-premium-fit",
@@ -29838,7 +29867,7 @@
       "supplier_id": "6b09087c1d99e97edf0dc88a",
       "source_title": "DPF Essential Men's Joggers",
       "categories": [
-        "hombre/chandal-sudaderas"
+        "hombre/pantalones"
       ],
       "cost_usd": 34.08,
       "sizes": [
@@ -32492,8 +32521,7 @@
       "supplier_id": "6b08e9f16d0e8a542404257c",
       "source_title": "Dpf Emblem Beast Mode Tee",
       "categories": [
-        "hombre/camiseta",
-        "mujer/camisetas-blusas-tops"
+        "hombre/camiseta"
       ],
       "cost_usd": 19.68,
       "sizes": [
@@ -32737,7 +32765,9 @@
       "stripe_price_cents": 3799,
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
-      "gender": "unisex"
+      "gender": "unisex",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b090882c87e8df47b09862a",
@@ -33921,8 +33951,7 @@
       "supplier_id": "484195395-black",
       "source_title": "Sudadera de cuello redondo DPF Immortal Warrior",
       "categories": [
-        "hombre/chandal-sudaderas",
-        "mujer/chaqueta-sudadera-sueter"
+        "hombre/camiseta"
       ],
       "cost_usd": 20.72,
       "sizes": [
@@ -34051,7 +34080,9 @@
         "assets/products/shop/769a5dabb946b2901b1e.jpg",
         "assets/products/shop/6d92dd6b715799c56466.jpg"
       ],
-      "audited": "2026-11-26"
+      "audited": "2026-11-26",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printful-484195395-white",
@@ -34059,8 +34090,7 @@
       "supplier_id": "484195395-white",
       "source_title": "Sudadera de cuello redondo DPF Immortal Warrior",
       "categories": [
-        "hombre/chandal-sudaderas",
-        "mujer/chaqueta-sudadera-sueter"
+        "hombre/camiseta"
       ],
       "cost_usd": 20.72,
       "sizes": [
@@ -34189,7 +34219,9 @@
         "assets/products/shop/769a5dabb946b2901b1e.jpg",
         "assets/products/shop/6d92dd6b715799c56466.jpg"
       ],
-      "audited": "2026-11-26"
+      "audited": "2026-11-26",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "productifi-mezcla-de-cafe-de-canamo-daz-premium-fit-tostado-medio-16oz",
@@ -35877,7 +35909,7 @@
       "supplier_id": "484199287-military-green",
       "source_title": "Sudadera corta de mujer DPF Tough Bitch con capucha",
       "categories": [
-        "mujer/chaqueta-sudadera-sueter"
+        "mujer/camisetas-blusas-tops"
       ],
       "cost_usd": 35.81,
       "sizes": [
@@ -36004,7 +36036,9 @@
         "assets/products/shop/170693576056c560a491.jpg",
         "assets/products/shop/f194ed342badecc61467.jpg"
       ],
-      "audited": "2026-11-27"
+      "audited": "2026-11-27",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "productifi-focus-powder-daz-premium-fitcaramelos-acidos",
@@ -36985,7 +37019,7 @@
       "supplier_id": "484201718-white",
       "source_title": "Sudadera de mujer DPF Tough Bitch con cremallera corta",
       "categories": [
-        "mujer/chaqueta-sudadera-sueter"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 30.63,
       "sizes": [
@@ -37049,7 +37083,7 @@
       "display_images": [
         "https://files.cdn.printful.com/files/f60/f60c858b2b3b517cb224d5081294de6a_preview.png"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 50.99,
         "2026-11-26": 50.99,
@@ -37057,7 +37091,7 @@
         "2026-11-28": 50.99,
         "2026-11-29": 50.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 20.11,
       "rank": 97,
       "badge": "new",
@@ -37127,7 +37161,9 @@
         "assets/products/shop/51c014e21885a7cd91ed.jpg",
         "assets/products/shop/3f8f39f05ebc06bbb080.jpg"
       ],
-      "audited": "2026-11-27"
+      "audited": "2026-11-27",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "productifi-coq10-ubiquinone-daz-premium-fit",
@@ -40898,8 +40934,7 @@
       "supplier_id": "480571842",
       "source_title": "Pantalón de chándal DPF Élan",
       "categories": [
-        "hombre/chandal-sudaderas",
-        "mujer/pantalones"
+        "hombre/pantalones"
       ],
       "cost_usd": 34.6,
       "sizes": [
@@ -41040,8 +41075,7 @@
       "supplier_id": "484192500",
       "source_title": "Sudadera con capucha DPF & Under Armour Immortal Warrior 144",
       "categories": [
-        "hombre/chandal-sudaderas",
-        "mujer/chaqueta-sudadera-sueter"
+        "hombre/chandal-sudaderas"
       ],
       "cost_usd": 59.25,
       "sizes": [
@@ -41153,7 +41187,9 @@
         "assets/products/shop/d869ec9eaaa8c6006874.jpg",
         "assets/products/shop/a91c7456da85edc0f6d0.jpg"
       ],
-      "audited": "2026-11-27"
+      "audited": "2026-11-27",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "productifi-mezcla-de-champinones-fermentados-daz-premium-fit",
@@ -42797,8 +42833,7 @@
       "supplier_id": "6b08e9f6db66d9659e06dc37",
       "source_title": "Dpf Emblem Beast Mode Hoodie",
       "categories": [
-        "hombre/chandal-sudaderas",
-        "mujer/chaqueta-sudadera-sueter"
+        "hombre/chandal-sudaderas"
       ],
       "cost_usd": 32.13,
       "sizes": [
@@ -43057,7 +43092,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "unisex",
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "productifi-crema-recuperadora-daz-premium-fit",
@@ -43189,7 +43226,7 @@
       "supplier_id": "abstract-organic-pattern-design-background-_-free-vector-front-zip-racer-back-sports-skirt-shorts-set",
       "source_title": "Abstract organic pattern design background _ Free Vector Front Zip Racer Back Sports Skirt & Shorts Set",
       "categories": [
-        "mujer/conjuntos"
+        "mujer/vestidos-monos-petos"
       ],
       "cost_usd": 21.75,
       "sizes": [
@@ -43309,7 +43346,7 @@
       },
       "details_src": ".title { font-size: 18px; }\n.title1 { font-size: 14px; }\n.list { background-position: left 10px; }\n InterestPrint® Front Zip Racer Back Sports Skirt & Shorts Set \r\n Type: 80% Polyester + 20% Spandex, for Women, All Over Printing \r\n Made from 80% polyester and 20% spandex, durable and comfortable.\r\n This sporty set features a front-zip top with a secure racerback design and a matching skirt with built-in shorts for coverage and freedom of movement, all crafted from breathable, moisture-wicking fabric for ultimate comfort and flexibility during activity.\r\n Perfect For Yoga, tennis, running, gym sessions, hiking, or casual weekend wear.\r\n Size: S, M, L, XL, 2XL, 3XL, 4XL, 5XL. Calculate your size from the measurement chart below please.\r\n The zipper is available in white or black.\r\n Care Instructions: Hand or machine washable. Avoid prolonged soaking. Do not bleach. Wash at temperatures ≤45ºC.\r\n Designer tip: To ensure the highest quality print, please note that this product's recommended uploaded image size in pixels (W x H):\nFront left: 1121 x 2342 or Higher / 150 dpi;\nFront right: 1121 x 2342 or Higher / 150 dpi;\nLeft: 831 x 1169 or Higher / 150 dpi;\nRight: 831 x 1169 or Higher / 150 dpi;\nBack top: 2500 x 2392 or Higher / 150 dpi;\nFront bottom center: 2487 x 2621 or Higher / 150 dpi;\nBack skirt: 6652 x 3617 or Higher / 150 dpi;\nBack waist: 2535 x 615 or Higher / 150 dpi;\nLeft pants: 3304 x 2290 or Higher / 150 dpi;\nRight pants: 3304 x 2290 or Higher / 150 dpi;\nEdge: 8275 x 24",
       "source_text": "Abstract organic pattern design background _ Free Vector Front Zip Racer Back Sports Skirt & Shorts Set Activedress dress White 80% Polyester, 20% Spandex .title { font-size: 18px; }\n.title1 { font-size: 14px; }\n.list { background-position: left 10px; }\n InterestPrint® Front Zip Racer Back Sports Skirt & Shorts Set \r\n Type: 80% Polyester + 20% Spandex, for Women, All Over Printing \r\n Made from 80% polyester and 20% spandex, durable and comfortable.\r\n This sporty set features a front-zip top with a secure racerback design and a matching skirt with built-in shorts for coverage and freedom of movement, all crafted from breathable, moisture-wicking fabric for ultimate comfort and flexibility during activity.\r\n Perfect For Yoga, tennis, running, gym sessions, hiking, or casual weekend wear.\r\n Size: S, M, L, XL, 2XL, 3XL, 4XL, 5XL. Calculate your size from the measurement chart below please.\r\n The zipper is available in white or black.\r\n Care Instructions: Hand or machine washable. Avoid prolonged soaking. Do not bleach. Wash at temperatures ≤45ºC.\r\n Designer tip: To ensure the highest quality print, please note that this product's recommended uploaded image size in pixels (W x H):\nFront left: 1121 x 2342 or Higher / 150 dpi;\nFront right: 1121 x 2342 or Higher / 150 dpi;\nLeft: 831 x 1169 or Higher / 150 dpi;\nRight: 831 x 1169 or Higher / 150 dpi;\nBack top: 2500 x 2392 or Higher / 150 dpi;\nFront bottom center: 2487 x 2621 or Higher / 150 dpi;\nBack skirt: 6652 x 3617 or Higher / 150 dpi;\nBack waist: 2535 x 615 or Higher / 150 dpi;\nLeft pants: 3304 x 2290 or Higher / 150 dpi;\nRight pants: 3304 x 2290 or Higher / 150 dpi;\nEdge: 8275 x 24",
-      "name_es": "Conjunto Deportivo con Vestido",
+      "name_es": "Vestido deportivo",
       "name_en": "Athletic Skirt and Shorts Set",
       "desc_es": "Diseñado para el movimiento continuo. Este conjunto deportivo combina un vestido con cremallera frontal y diseño cruzado en la espalda con unos shorts integrados que aseguran cobertura y libertad. Confeccionado en un tejido transpirable que absorbe la humedad, ofrece comodidad y flexibilidad durante la actividad física. Cada pieza se confecciona bajo pedido con envíos a todo el mundo.",
       "desc_en": "Engineered for continuous movement. This sporty set combines a front-zip top with a secure racerback design and a matching skirt with built-in shorts for coverage and freedom of movement. Crafted from breathable, moisture-blocking fabric, it provides comfort and flexibility during activity. Each piece is made to order with worldwide shipping.",
@@ -45464,8 +45501,7 @@
       "supplier_id": "484188638-black-camo",
       "source_title": "Sudadera con capucha DPF Immortal Warrior de camuflaje",
       "categories": [
-        "hombre/chandal-sudaderas",
-        "mujer/chaqueta-sudadera-sueter"
+        "hombre/chandal-sudaderas"
       ],
       "cost_usd": 34.2,
       "sizes": [
@@ -45598,7 +45634,9 @@
         "assets/products/shop/a97f65d71bcc19aaa23c.jpg",
         "assets/products/shop/59370f847051f036fc95.jpg"
       ],
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printful-484188638-forest-camo",
@@ -45606,8 +45644,7 @@
       "supplier_id": "484188638-forest-camo",
       "source_title": "Sudadera con capucha DPF Immortal Warrior de camuflaje",
       "categories": [
-        "hombre/chandal-sudaderas",
-        "mujer/chaqueta-sudadera-sueter"
+        "hombre/chandal-sudaderas"
       ],
       "cost_usd": 34.2,
       "sizes": [
@@ -45740,7 +45777,9 @@
         "assets/products/shop/a97f65d71bcc19aaa23c.jpg",
         "assets/products/shop/d5c966bc37530dd018e5.jpg"
       ],
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b08e9feedc552ae3508c0cb",
@@ -45748,7 +45787,7 @@
       "supplier_id": "6b08e9feedc552ae3508c0cb",
       "source_title": "Dpf Emblem Built Different Women's Tee",
       "categories": [
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 17.21,
       "sizes": [
@@ -45905,13 +45944,13 @@
         "https://images.printify.com/mockup/6b08e9feedc552ae3508c0cb/33869/101402/dpf-emblem-built-different-womens-tee.jpg?camera_label=front",
         "https://images.printify.com/mockup/6b08e9feedc552ae3508c0cb/33869/101403/dpf-emblem-built-different-womens-tee.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-27": 54.99,
         "2026-11-28": 54.99,
         "2026-11-29": 54.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 20.0,
       "rank": 107,
       "badge": "new",
@@ -45979,7 +46018,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "women",
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "productifi-polvo-de-pan-de-abeja-daz-premium-fit",
@@ -47162,8 +47203,7 @@
       "supplier_id": "6b0894ffedc552ae350870fd",
       "source_title": "Immortal Warrior White Edition White Tank Top",
       "categories": [
-        "hombre/camiseta",
-        "mujer/camisetas-blusas-tops"
+        "hombre/camiseta"
       ],
       "cost_usd": 25.98,
       "sizes": [
@@ -47348,7 +47388,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "unisex",
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b089504d4c50971c2032992",
@@ -47356,7 +47398,7 @@
       "supplier_id": "6b089504d4c50971c2032992",
       "source_title": "Tough Bitch Classic Racerback Tank",
       "categories": [
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 25.82,
       "sizes": [
@@ -47416,14 +47458,14 @@
         "https://images.printify.com/mockup/6b089504d4c50971c2032992/251657/126156/tough-bitch-classic-racerback-tank.jpg?camera_label=front",
         "https://images.printify.com/mockup/6b089504d4c50971c2032992/251657/126157/tough-bitch-classic-racerback-tank.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-26": 34.99,
         "2026-11-27": 43.99,
         "2026-11-28": 43.99,
         "2026-11-29": 43.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 18.89,
       "rank": 119,
       "badge": "new",
@@ -47480,7 +47522,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "women",
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b089514edc552ae3508711c",
@@ -47488,7 +47532,7 @@
       "supplier_id": "6b089514edc552ae3508711c",
       "source_title": "Tough Bitch Elite Racerback Tank",
       "categories": [
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 25.82,
       "sizes": [
@@ -47548,14 +47592,14 @@
         "https://images.printify.com/mockup/6b089514edc552ae3508711c/251657/126156/tough-bitch-elite-racerback-tank.jpg?camera_label=front",
         "https://images.printify.com/mockup/6b089514edc552ae3508711c/251657/126157/tough-bitch-elite-racerback-tank.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-26": 34.99,
         "2026-11-27": 43.99,
         "2026-11-28": 43.99,
         "2026-11-29": 43.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 18.89,
       "rank": 120,
       "badge": "new",
@@ -47612,7 +47656,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "women",
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b08951c155f8bb8d107fbe2",
@@ -47620,7 +47666,7 @@
       "supplier_id": "6b08951c155f8bb8d107fbe2",
       "source_title": "Tough Bitch Gold Racerback Tank",
       "categories": [
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 25.82,
       "sizes": [
@@ -47680,14 +47726,14 @@
         "https://images.printify.com/mockup/6b08951c155f8bb8d107fbe2/251657/126156/tough-bitch-gold-racerback-tank.jpg?camera_label=front",
         "https://images.printify.com/mockup/6b08951c155f8bb8d107fbe2/251657/126157/tough-bitch-gold-racerback-tank.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-26": 34.99,
         "2026-11-27": 43.99,
         "2026-11-28": 43.99,
         "2026-11-29": 43.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 18.89,
       "rank": 121,
       "badge": "new",
@@ -47744,7 +47790,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "women",
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b089a02867aed6ed008c517",
@@ -47752,7 +47800,7 @@
       "supplier_id": "6b089a02867aed6ed008c517",
       "source_title": "Tough Bitch Queen Of Iron Racerback Tank",
       "categories": [
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 25.82,
       "sizes": [
@@ -47812,14 +47860,14 @@
         "https://images.printify.com/mockup/6b089a02867aed6ed008c517/251657/126156/tough-bitch-queen-of-iron-racerback-tank.jpg?camera_label=front",
         "https://images.printify.com/mockup/6b089a02867aed6ed008c517/251657/126157/tough-bitch-queen-of-iron-racerback-tank.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-26": 34.99,
         "2026-11-27": 43.99,
         "2026-11-28": 43.99,
         "2026-11-29": 43.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 18.89,
       "rank": 122,
       "badge": "new",
@@ -47876,7 +47924,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "women",
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b089524155f8bb8d107fbee",
@@ -47884,7 +47934,7 @@
       "supplier_id": "6b089524155f8bb8d107fbee",
       "source_title": "Tough Bitch White Edition White Racerback Tank",
       "categories": [
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 29.11,
       "sizes": [
@@ -47947,14 +47997,14 @@
         "https://images.printify.com/mockup/6b089524155f8bb8d107fbee/251729/126156/tough-bitch-white-edition-white-racerback-tank.jpg?camera_label=front",
         "https://images.printify.com/mockup/6b089524155f8bb8d107fbee/251729/126157/tough-bitch-white-edition-white-racerback-tank.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-26": 38.99,
         "2026-11-27": 47.99,
         "2026-11-28": 47.99,
         "2026-11-29": 47.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 18.8,
       "rank": 123,
       "badge": "new",
@@ -48012,7 +48062,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "women",
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b08922d75d150be77030196",
@@ -48528,8 +48580,7 @@
       "supplier_id": "6b089240c9d405a582022ee0",
       "source_title": "Immortal Warrior Classic Tee",
       "categories": [
-        "hombre/camiseta",
-        "mujer/camisetas-blusas-tops"
+        "hombre/camiseta"
       ],
       "cost_usd": 19.68,
       "sizes": [
@@ -48783,7 +48834,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "unisex",
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b08924d75d150be770301be",
@@ -48791,8 +48844,7 @@
       "supplier_id": "6b08924d75d150be770301be",
       "source_title": "Immortal Warrior Elite Tee",
       "categories": [
-        "hombre/camiseta",
-        "mujer/camisetas-blusas-tops"
+        "hombre/camiseta"
       ],
       "cost_usd": 19.68,
       "sizes": [
@@ -49007,7 +49059,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "unisex",
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b089254ba427acd12096a99",
@@ -49015,8 +49069,7 @@
       "supplier_id": "6b089254ba427acd12096a99",
       "source_title": "Immortal Warrior Gold Tee",
       "categories": [
-        "hombre/camiseta",
-        "mujer/camisetas-blusas-tops"
+        "hombre/camiseta"
       ],
       "cost_usd": 19.68,
       "sizes": [
@@ -49236,7 +49289,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "unisex",
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b0894fcba427acd12096c87",
@@ -49244,8 +49299,7 @@
       "supplier_id": "6b0894fcba427acd12096c87",
       "source_title": "Immortal Warrior White Edition White Tee",
       "categories": [
-        "hombre/camiseta",
-        "mujer/camisetas-blusas-tops"
+        "hombre/camiseta"
       ],
       "cost_usd": 19.68,
       "sizes": [
@@ -49504,7 +49558,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "unisex",
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b0899f655d595d88e0a00d7",
@@ -49512,8 +49568,7 @@
       "supplier_id": "6b0899f655d595d88e0a00d7",
       "source_title": "Immortal Warrior No Days Off Tee",
       "categories": [
-        "hombre/camiseta",
-        "mujer/camisetas-blusas-tops"
+        "hombre/camiseta"
       ],
       "cost_usd": 19.68,
       "sizes": [
@@ -49778,7 +49833,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "unisex",
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b089526d4c50971c20329b9",
@@ -49786,7 +49843,7 @@
       "supplier_id": "6b089526d4c50971c20329b9",
       "source_title": "Tough Bitch White Edition Women's White Tee",
       "categories": [
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 16.09,
       "sizes": [
@@ -49958,14 +50015,14 @@
         "https://images.printify.com/mockup/6b089526d4c50971c20329b9/33867/101402/tough-bitch-white-edition-womens-white-tee.jpg?camera_label=front",
         "https://images.printify.com/mockup/6b089526d4c50971c20329b9/33867/101403/tough-bitch-white-edition-womens-white-tee.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-26": 45.99,
         "2026-11-27": 53.99,
         "2026-11-28": 53.99,
         "2026-11-29": 53.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 18.57,
       "rank": 76,
       "badge": "new",
@@ -50033,7 +50090,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "women",
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b0892336a219864bc0f11ce",
@@ -50540,8 +50599,7 @@
       "supplier_id": "6b08924655d595d88e09f9a9",
       "source_title": "Immortal Warrior Classic Hoodie",
       "categories": [
-        "hombre/chandal-sudaderas",
-        "mujer/chaqueta-sudadera-sueter"
+        "hombre/chandal-sudaderas"
       ],
       "cost_usd": 32.13,
       "sizes": [
@@ -50822,7 +50880,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "unisex",
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b08924a6d0e8a542403d393",
@@ -50830,8 +50890,7 @@
       "supplier_id": "6b08924a6d0e8a542403d393",
       "source_title": "Immortal Warrior Elite Hoodie",
       "categories": [
-        "hombre/chandal-sudaderas",
-        "mujer/chaqueta-sudadera-sueter"
+        "hombre/chandal-sudaderas"
       ],
       "cost_usd": 32.13,
       "sizes": [
@@ -51091,7 +51150,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "unisex",
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b0899fc6bfabea2f3021a91",
@@ -51099,8 +51160,7 @@
       "supplier_id": "6b0899fc6bfabea2f3021a91",
       "source_title": "Immortal Warrior No Days Off Hoodie",
       "categories": [
-        "hombre/chandal-sudaderas",
-        "mujer/chaqueta-sudadera-sueter"
+        "hombre/chandal-sudaderas"
       ],
       "cost_usd": 32.13,
       "sizes": [
@@ -51321,7 +51381,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "unisex",
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b0894f655d595d88e09fb97",
@@ -51329,8 +51391,7 @@
       "supplier_id": "6b0894f655d595d88e09fb97",
       "source_title": "Immortal Warrior Gold Crewneck",
       "categories": [
-        "hombre/chandal-sudaderas",
-        "mujer/chaqueta-sudadera-sueter"
+        "hombre/chandal-sudaderas"
       ],
       "cost_usd": 31.53,
       "sizes": [
@@ -51541,7 +51602,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "unisex",
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b08950ad4c50971c2032998",
@@ -51549,7 +51612,7 @@
       "supplier_id": "6b08950ad4c50971c2032998",
       "source_title": "Tough Bitch Classic Cropped Hoodie",
       "categories": [
-        "mujer/chaqueta-sudadera-sueter"
+        "mujer/camisetas-blusas-tops"
       ],
       "cost_usd": 45.12,
       "sizes": [
@@ -51682,7 +51745,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "women",
-      "audited": "2026-11-29"
+      "audited": "2026-11-29",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b089511a6afac34150de014",
@@ -51972,7 +52037,7 @@
       "supplier_id": "6b0895076a219864bc0f1429",
       "source_title": "Tough Bitch Classic Women's Tee",
       "categories": [
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 17.21,
       "sizes": [
@@ -52105,14 +52170,14 @@
         "https://images.printify.com/mockup/6b0895076a219864bc0f1429/33869/101402/tough-bitch-classic-womens-tee.jpg?camera_label=front",
         "https://images.printify.com/mockup/6b0895076a219864bc0f1429/33869/101403/tough-bitch-classic-womens-tee.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-26": 46.99,
         "2026-11-27": 54.99,
         "2026-11-28": 54.99,
         "2026-11-29": 54.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 18.5,
       "rank": 88,
       "badge": "new",
@@ -52180,7 +52245,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "women",
-      "audited": "2026-11-29"
+      "audited": "2026-11-29",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b08951fedc552ae35087130",
@@ -52188,7 +52255,7 @@
       "supplier_id": "6b08951fedc552ae35087130",
       "source_title": "Tough Bitch Gold Women's Tee",
       "categories": [
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 17.21,
       "sizes": [
@@ -52319,14 +52386,14 @@
         "https://images.printify.com/mockup/6b08951fedc552ae35087130/33869/137313/tough-bitch-gold-womens-tee.jpg?camera_label=left-sleeve",
         "https://images.printify.com/mockup/6b08951fedc552ae35087130/33869/137314/tough-bitch-gold-womens-tee.jpg?camera_label=right-sleeve"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-26": 46.99,
         "2026-11-27": 54.99,
         "2026-11-28": 54.99,
         "2026-11-29": 54.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 18.5,
       "rank": 95,
       "badge": "new",
@@ -52394,7 +52461,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "women",
-      "audited": "2026-11-29"
+      "audited": "2026-11-29",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b089a056a219864bc0f18e4",
@@ -52402,7 +52471,7 @@
       "supplier_id": "6b089a056a219864bc0f18e4",
       "source_title": "Tough Bitch Queen Of Iron Women's Tee",
       "categories": [
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 17.21,
       "sizes": [
@@ -52571,14 +52640,14 @@
         "https://images.printify.com/mockup/6b089a056a219864bc0f18e4/33869/101402/tough-bitch-queen-of-iron-womens-tee.jpg?camera_label=front",
         "https://images.printify.com/mockup/6b089a056a219864bc0f18e4/33869/101403/tough-bitch-queen-of-iron-womens-tee.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-26": 46.99,
         "2026-11-27": 54.99,
         "2026-11-28": 54.99,
         "2026-11-29": 54.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 18.5,
       "rank": 50,
       "badge": "new",
@@ -52646,7 +52715,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "women",
-      "audited": "2026-11-29"
+      "audited": "2026-11-29",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "productifi-advanced-whey-protein-chocolate",
