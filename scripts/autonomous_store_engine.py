@@ -762,6 +762,44 @@ def _create_link(p, cents, tag):
     return link["url"], link["id"]
 
 
+# Suscripción mensual de suplementos (aprobada por el dueño el 29/11/2026): 10 % de descuento, cancelable cuando quiera
+SUB_IDS = {"productifi-advanced-whey-protein-chocolate", "productifi-wish4-2562", "productifi-wish4-2563", "productifi-wish4-2564"}
+SUB_DISCOUNT = 0.10
+
+
+def ensure_sub_link(p):
+    if p.get("id") not in SUB_IDS or p.get("hidden") or not os.environ.get("STRIPE_SECRET_KEY"):
+        return
+    try:
+        cents = int(round(p["price_usd"] * (1 - SUB_DISCOUNT) * 100))
+        if p.get("stripe_sub_link") and p.get("stripe_sub_cents") == cents:
+            return
+        if not p.get("stripe_product_id"):
+            prod = stripe_call("/products", {"name": p["name_en"][:250], "metadata[dpf_id]": p["id"],
+                                             "images[]": p.get("display_images", [])[:1]})
+            p["stripe_product_id"] = prod["id"]
+        price = stripe_call("/prices", {"product": p["stripe_product_id"], "unit_amount": cents, "currency": "usd",
+                                        "recurring[interval]": "month",
+                                        "nickname": "Suscripcion mensual -10%"})
+        link = stripe_call("/payment_links", {
+            "line_items[0][price]": price["id"],
+            "line_items[0][quantity]": 1,
+            "metadata[dpf_id]": p["id"],
+            "metadata[tipo]": "suscripcion",
+            "subscription_data[metadata][dpf_id]": p["id"],
+            "shipping_address_collection[allowed_countries][]": COUNTRIES,
+            "phone_number_collection[enabled]": "true",
+            "after_completion[type]": "redirect",
+            "after_completion[redirect][url]": f"{SITE}/#/gracias",
+        })
+        _deactivate(p.get("stripe_sub_link_id"))
+        p["stripe_sub_link"], p["stripe_sub_link_id"], p["stripe_sub_cents"] = link["url"], link["id"], cents
+        p["sub_price_usd"] = round(cents / 100, 2)
+        log(f"Stripe: suscripción mensual lista para {p['id']} ({cents / 100} $/mes)")
+    except Exception as e:
+        log(f"Stripe: no se pudo preparar la suscripción de {p['id']}: {e}")
+
+
 def _deactivate(link_id):
     if link_id:
         try:
@@ -1846,6 +1884,7 @@ def main():
             break
         before = (p.get("stripe_payment_link"), p.get("stripe_offer_link"))
         ensure_payment_link(p)
+        ensure_sub_link(p)
         if (p.get("stripe_payment_link"), p.get("stripe_offer_link")) != before:
             made += 1
     if made:
