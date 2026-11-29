@@ -306,9 +306,15 @@ def style_marca(rng, slogan, pal):
 COLLECTIONS = {"men": "Immortal Warrior", "women": "Tough Bitch", "emblem": "DPF Emblem"}
 
 
+WEEK = {}  # frases decididas en la reunión semanal (config.json → design_studio.slogans_semana)
+
+
 def make(rng, n, used):
     gender = "women" if n % 2 else "men"
     pool = WOMEN if gender == "women" else MEN
+    fresh = [s for s in WEEK.get(gender, []) if s and s not in used]
+    if fresh:
+        pool = fresh
     free = [s for s in pool if s not in used] or pool
     slogan = rng.choice(free)
     style = STYLES[(n // 2) % len(STYLES)]
@@ -334,6 +340,7 @@ def main():
     if conf.get("enabled", True) is False:
         print("[estudio] Desactivado en config.json")
         return 0
+    WEEK.update(conf.get("slogans_semana") or {})
     per_day = int(conf.get("designs_per_day", 2))
     if per_day <= 0:
         print("[estudio] designs_per_day = 0: hoy no se crean diseños.")
