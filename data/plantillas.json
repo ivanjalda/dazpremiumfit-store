@@ -1,198 +1,280 @@
 {
-  "nota": "Plantillas deportivas DPF. Cada diseño de la carpeta disenos/ se convierte en estos productos de Printify. 'buscar' es parte del nombre del producto en el catálogo de Printify; 'color' es el color de la prenda.",
-  "por_defecto": [
-    "camiseta",
-    "tirantes-hombre",
-    "sudadera-capucha"
-  ],
-  "plantillas": {
-    "camiseta": {
-      "buscar": "Unisex Heavy Cotton Tee",
-      "color": "Black",
-      "tipo": "t-shirt",
-      "para": "men",
-      "nombre_en": "Tee"
-    },
-    "camiseta-blanca": {
-      "buscar": "Unisex Heavy Cotton Tee",
-      "color": "White",
-      "tipo": "t-shirt",
-      "para": "men",
-      "nombre_en": "White Tee"
-    },
-    "tirantes-hombre": {
-      "buscar": "Unisex Jersey Tank",
-      "color": "Black",
-      "tipo": "tank top",
-      "para": "men",
-      "nombre_en": "Tank Top"
-    },
-    "tirantes-hombre-blanca": {
-      "buscar": "Unisex Jersey Tank",
-      "color": "White",
-      "tipo": "tank top",
-      "para": "men",
-      "nombre_en": "White Tank Top"
-    },
-    "sudadera-capucha": {
-      "buscar": "Unisex Heavy Blend™ Hooded Sweatshirt",
-      "color": "Black",
-      "tipo": "hoodie",
-      "para": "unisex",
-      "nombre_en": "Hoodie"
-    },
-    "sudadera": {
-      "buscar": "Unisex Heavy Blend™ Crewneck Sweatshirt",
-      "color": "Black",
-      "tipo": "sweatshirt",
-      "para": "men",
-      "nombre_en": "Crewneck"
-    },
-    "tirantes-mujer": {
-      "buscar": "Racerback Tank",
-      "color": "Black",
-      "tipo": "women's racerback tank top",
-      "para": "women",
-      "nombre_en": "Racerback Tank"
-    },
-    "tirantes-mujer-blanca": {
-      "buscar": "Racerback Tank",
-      "color": "White",
-      "tipo": "women's racerback tank top",
-      "para": "women",
-      "nombre_en": "White Racerback Tank"
-    },
-    "camiseta-mujer": {
-      "buscar": "Women's Softstyle Tee",
-      "color": "Black",
-      "tipo": "women's t-shirt",
-      "para": "women",
-      "nombre_en": "Women's Tee"
-    },
-    "camiseta-mujer-blanca": {
-      "buscar": "Women's Softstyle Tee",
-      "color": "White",
-      "tipo": "women's t-shirt",
-      "para": "women",
-      "nombre_en": "Women's White Tee"
-    },
-    "sudadera-mujer": {
-      "buscar": "Cropped Hooded Sweatshirt",
-      "color": "Black",
-      "tipo": "women's cropped hoodie",
-      "para": "women",
-      "nombre_en": "Cropped Hoodie"
-    },
-    "joggers-hombre": {
-      "buscar": "Unisex Sweatpants",
-      "color": "Black",
-      "tipo": "joggers",
-      "para": "men",
-      "nombre_en": "Men's Joggers",
-      "logo": {
-        "w": 0.32,
-        "top": 0.1
-      }
-    },
-    "shorts-hombre": {
-      "buscar": "Unisex Garment-Dyed Lightweight Fleece Sweat Shorts",
-      "color": "Black",
-      "tipo": "shorts",
-      "para": "men",
-      "nombre_en": "Men's Sweat Shorts",
-      "logo": {
-        "w": 0.32,
-        "top": 0.12
-      }
-    },
-    "gorra": {
-      "buscar": "Performance Cap by Yupoong",
-      "color": "Black",
-      "tipo": "cap",
-      "para": "unisex",
-      "nombre_en": "Performance Cap",
-      "logo": {
-        "w": 0.55,
-        "top": "center"
-      }
-    },
-    "sujetador-deportivo": {
-      "buscar": "Women's Medium Impact Sports Bra",
-      "color": "Black",
-      "tipo": "women's sports bra",
-      "para": "women",
-      "nombre_en": "Women's Sports Bra",
-      "logo": {
-        "w": 0.28,
-        "top": 0.18
-      }
-    },
-    "leggings-mujer": {
-      "buscar": "Women's Ankle-Crop Leggings",
-      "color": "Black",
-      "tipo": "women's leggings",
-      "para": "women",
-      "nombre_en": "Women's Leggings",
-      "logo": {
-        "w": 0.3,
-        "top": 0.1
-      }
-    },
-    "joggers-mujer": {
-      "buscar": "Women's Perfect Tri Fleece Jogger",
-      "color": "Black",
-      "tipo": "women's joggers",
-      "para": "women",
-      "nombre_en": "Women's Joggers",
-      "logo": {
-        "w": 0.32,
-        "top": 0.1
-      }
-    },
-    "bolsa-gimnasio": {
-      "buscar": "Gym Bag",
-      "color": "Black",
-      "tipo": "gym bag",
-      "para": "unisex",
-      "nombre_en": "Gym Bag",
-      "logo": {
-        "w": 0.45,
-        "top": "center"
-      }
-    },
-    "calcetines": {
-      "buscar": "Cushioned Crew Socks",
-      "color": "",
-      "tipo": "socks",
-      "para": "unisex",
-      "nombre_en": "Training Socks",
-      "logo": {
-        "w": 0.45,
-        "top": 0.15
-      }
-    },
-    "toalla-gimnasio": {
-      "buscar": "Sport Towel",
-      "color": "Black",
-      "tipo": "gym towel",
-      "para": "unisex",
-      "nombre_en": "Gym Towel",
-      "logo": {
-        "w": 0.4,
-        "top": "center"
-      }
-    }
+ "nota": "Plantillas deportivas DPF. Cada diseño de la carpeta disenos/ se convierte en estos productos de Printify. 'buscar' es parte del nombre del producto en el catálogo de Printify; 'color' es el color de la prenda.",
+ "por_defecto": [
+  "camiseta",
+  "tirantes-hombre",
+  "sudadera-capucha",
+  "shorts-hombre"
+ ],
+ "plantillas": {
+  "camiseta": {
+   "buscar": "Unisex Heavy Cotton Tee",
+   "color": "Black",
+   "tipo": "t-shirt",
+   "para": "men",
+   "nombre_en": "Tee"
   },
-  "nota_basicos": "'basicos' = línea DPF Essential: cada plantilla se crea UNA sola vez con el emblema DPF pequeño (no por cada diseño).",
-  "basicos": [
-    "joggers-hombre",
-    "shorts-hombre",
-    "gorra",
-    "sujetador-deportivo",
-    "leggings-mujer",
-    "joggers-mujer",
-    "bolsa-gimnasio",
-    "calcetines",
-    "toalla-gimnasio"
-  ]
+  "camiseta-blanca": {
+   "buscar": "Unisex Heavy Cotton Tee",
+   "color": "White",
+   "tipo": "t-shirt",
+   "para": "men",
+   "nombre_en": "White Tee"
+  },
+  "tirantes-hombre": {
+   "buscar": "Unisex Jersey Tank",
+   "color": "Black",
+   "tipo": "tank top",
+   "para": "men",
+   "nombre_en": "Tank Top"
+  },
+  "tirantes-hombre-blanca": {
+   "buscar": "Unisex Jersey Tank",
+   "color": "White",
+   "tipo": "tank top",
+   "para": "men",
+   "nombre_en": "White Tank Top"
+  },
+  "sudadera-capucha": {
+   "buscar": "Unisex Heavy Blend™ Hooded Sweatshirt",
+   "color": "Black",
+   "tipo": "hoodie",
+   "para": "unisex",
+   "nombre_en": "Hoodie"
+  },
+  "sudadera": {
+   "buscar": "Unisex Heavy Blend™ Crewneck Sweatshirt",
+   "color": "Black",
+   "tipo": "sweatshirt",
+   "para": "men",
+   "nombre_en": "Crewneck"
+  },
+  "tirantes-mujer": {
+   "buscar": "Racerback Tank",
+   "color": "Black",
+   "tipo": "women's racerback tank top",
+   "para": "women",
+   "nombre_en": "Racerback Tank"
+  },
+  "tirantes-mujer-blanca": {
+   "buscar": "Racerback Tank",
+   "color": "White",
+   "tipo": "women's racerback tank top",
+   "para": "women",
+   "nombre_en": "White Racerback Tank"
+  },
+  "camiseta-mujer": {
+   "buscar": "Women's Softstyle Tee",
+   "color": "Black",
+   "tipo": "women's t-shirt",
+   "para": "women",
+   "nombre_en": "Women's Tee"
+  },
+  "camiseta-mujer-blanca": {
+   "buscar": "Women's Softstyle Tee",
+   "color": "White",
+   "tipo": "women's t-shirt",
+   "para": "women",
+   "nombre_en": "Women's White Tee"
+  },
+  "sudadera-mujer": {
+   "buscar": "Cropped Hooded Sweatshirt",
+   "color": "Black",
+   "tipo": "women's cropped hoodie",
+   "para": "women",
+   "nombre_en": "Cropped Hoodie"
+  },
+  "joggers-hombre": {
+   "buscar": "Unisex Sweatpants",
+   "color": "Black",
+   "tipo": "joggers",
+   "para": "men",
+   "nombre_en": "Men's Joggers",
+   "logo": {
+    "w": 0.32,
+    "top": 0.1
+   }
+  },
+  "shorts-hombre": {
+   "buscar": "Unisex Garment-Dyed Lightweight Fleece Sweat Shorts",
+   "color": "Black",
+   "tipo": "shorts",
+   "para": "men",
+   "nombre_en": "Men's Sweat Shorts",
+   "logo": {
+    "w": 0.32,
+    "top": 0.12
+   }
+  },
+  "gorra": {
+   "buscar": "Performance Cap by Yupoong",
+   "color": "Black",
+   "tipo": "cap",
+   "para": "unisex",
+   "nombre_en": "Performance Cap",
+   "logo": {
+    "w": 0.55,
+    "top": "center"
+   }
+  },
+  "sujetador-deportivo": {
+   "buscar": "Women's Medium Impact Sports Bra",
+   "color": "Black",
+   "tipo": "women's sports bra",
+   "para": "women",
+   "nombre_en": "Women's Sports Bra",
+   "logo": {
+    "w": 0.28,
+    "top": 0.18
+   }
+  },
+  "leggings-mujer": {
+   "buscar": "Women's Ankle-Crop Leggings",
+   "color": "Black",
+   "tipo": "women's leggings",
+   "para": "women",
+   "nombre_en": "Women's Leggings",
+   "logo": {
+    "w": 0.3,
+    "top": 0.1
+   }
+  },
+  "joggers-mujer": {
+   "buscar": "Women's Perfect Tri Fleece Jogger",
+   "color": "Black",
+   "tipo": "women's joggers",
+   "para": "women",
+   "nombre_en": "Women's Joggers",
+   "logo": {
+    "w": 0.32,
+    "top": 0.1
+   }
+  },
+  "bolsa-gimnasio": {
+   "buscar": "Gym Bag",
+   "color": "Black",
+   "tipo": "gym bag",
+   "para": "unisex",
+   "nombre_en": "Gym Bag",
+   "logo": {
+    "w": 0.45,
+    "top": "center"
+   }
+  },
+  "calcetines": {
+   "buscar": "Cushioned Crew Socks",
+   "color": "",
+   "tipo": "socks",
+   "para": "unisex",
+   "nombre_en": "Training Socks",
+   "logo": {
+    "w": 0.45,
+    "top": 0.15
+   }
+  },
+  "toalla-gimnasio": {
+   "buscar": "Sport Towel",
+   "color": "Black",
+   "tipo": "gym towel",
+   "para": "unisex",
+   "nombre_en": "Gym Towel",
+   "logo": {
+    "w": 0.4,
+    "top": "center"
+   }
+  },
+  "gorra-trucker": {
+   "buscar": "Trucker Caps",
+   "color": "Black",
+   "tipo": "cap",
+   "para": "unisex",
+   "nombre_en": "Trucker Cap",
+   "logo": {
+    "w": 0.6,
+    "top": "center"
+   }
+  },
+  "gorro": {
+   "buscar": "Cuffed Beanie",
+   "color": "Black",
+   "tipo": "beanie",
+   "para": "unisex",
+   "nombre_en": "Beanie",
+   "logo": {
+    "w": 0.6,
+    "top": "center"
+   }
+  },
+  "gorra-snapback": {
+   "buscar": "Snapback",
+   "color": "Black",
+   "tipo": "cap",
+   "para": "unisex",
+   "nombre_en": "Snapback",
+   "logo": {
+    "w": 0.6,
+    "top": "center"
+   }
+  },
+  "zapatillas-hombre": {
+   "buscar": "Men's Low-Top Leather Sneakers",
+   "color": "",
+   "tipo": "sneakers",
+   "para": "men",
+   "nombre_en": "Training Sneakers",
+   "logo": {
+    "w": 0.5,
+    "top": "center"
+   }
+  },
+  "zapatillas-mujer": {
+   "buscar": "Women's Mesh Sneakers",
+   "color": "",
+   "tipo": "sneakers",
+   "para": "women",
+   "nombre_en": "Women's Training Sneakers",
+   "logo": {
+    "w": 0.5,
+    "top": "center"
+   }
+  },
+  "botella": {
+   "buscar": "Stainless Steel Water Bottle",
+   "color": "",
+   "tipo": "water bottle",
+   "para": "unisex",
+   "nombre_en": "Water Bottle",
+   "logo": {
+    "w": 0.6,
+    "top": "center"
+   }
+  },
+  "mochila": {
+   "buscar": "Backpack",
+   "color": "",
+   "tipo": "backpack",
+   "para": "unisex",
+   "nombre_en": "Training Backpack",
+   "logo": {
+    "w": 0.5,
+    "top": "center"
+   }
+  }
+ },
+ "nota_basicos": "'basicos' = línea DPF Essential: cada plantilla se crea UNA sola vez con el emblema DPF pequeño (no por cada diseño).",
+ "basicos": [
+  "joggers-hombre",
+  "shorts-hombre",
+  "gorra",
+  "sujetador-deportivo",
+  "leggings-mujer",
+  "joggers-mujer",
+  "bolsa-gimnasio",
+  "calcetines",
+  "toalla-gimnasio",
+  "gorra-trucker",
+  "gorro",
+  "botella",
+  "mochila"
+ ]
 }
