@@ -932,6 +932,8 @@ def quality_guard(plist, cfg):
         if p.get("archived") or str(p.get("supplier_id", "")).upper().startswith("DEMO-"):
             continue
         title = ((p.get("source_title") or "") + " " + re.sub(r"[-_]+", " ", str(p.get("supplier_id", "")))).lower()
+        if not isinstance(p.get("categories"), list):
+            p["categories"] = []
         groups = {_group_of(c) for c in p.get("categories", [])}
         # 1. el nombre dice "hombre" o "mujer" y la sección no cuadra → se recoloca UNA vez y se queda fijo
         if not p.get("locked_category") and not p.get("fixed_cats"):
@@ -1647,7 +1649,9 @@ def main():
         if prev.get("locked_category"):
             cats = prev["categories"]
         elif prev.get("fixed_cats"):
-            cats, review = prev["fixed_cats"], False
+            # secciones fijadas por el curador: la lista (o, si quedó como «True» de antes, las secciones que tenía)
+            fc = prev["fixed_cats"] if isinstance(prev["fixed_cats"], list) else prev.get("categories")
+            cats, review = (list(fc) if isinstance(fc, list) and fc else cats), False
         elif prev.get("ai_cats"):
             cats, review = prev["ai_cats"], False
         pr = cfg.get("pricing", {})
