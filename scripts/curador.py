@@ -115,9 +115,25 @@ DPF_FOOT_MENU = {"id": "calzado", "es": "Calzado deportivo", "en": "Training Sho
 
 
 def ensure_dpf_menu():
-    """DPF: el menú de Calzado deportivo existe siempre (el médico lo oculta solo si se queda vacío)."""
+    """DPF: Calzado deportivo y «Mallas y leggings» de hombre existen siempre (el médico oculta lo vacío)."""
     cat = load_json("catalog.json", None)
-    if not cat or any(m.get("id") == "calzado" for m in cat.get("menus", [])):
+    if not cat:
+        return
+    changed = False
+    for m in cat.get("menus", []):
+        for g in m.get("groups") or []:
+            if g.get("id") == "hombre" and not any(i.get("id") == "mallas-leggings" for i in g.get("items", [])):
+                items = g.setdefault("items", [])
+                pos = next((k for k, i in enumerate(items) if i.get("id") == "pantalones"), len(items))
+                items.insert(pos, {"id": "mallas-leggings", "es": "Mallas y leggings", "en": "Compression & Leggings"})
+                changed = True
+            if g.get("id") == "hombre":
+                for i in g.get("items", []):
+                    if i.get("id") == "pantalones" and i.get("es") != "Joggers y pantalones":
+                        i["es"], i["en"], changed = "Joggers y pantalones", "Joggers & Pants", True
+    if changed:
+        save_json("catalog.json", cat)
+    if any(m.get("id") == "calzado" for m in cat.get("menus", [])):
         return
     menus = cat.get("menus", [])
     pos = next((i for i, m in enumerate(menus) if m.get("id") == "decor"), len(menus))
@@ -158,7 +174,9 @@ def _target_cats(p):
         if DPF_GEAR.search(nmd):
             return ["decor"]  # accesorios de entreno: van a «Accesorios y suplementos»
         if re.search(r"legging|mallas|tights", nmd, re.I):
-            return ["mujer/leggings"] if gender_of(p, nmd) != "men" else ["hombre/pantalones"]
+            gl = gender_of(p, nmd)
+            men = gl == "men" or (gl == "unisex" and any(c.startswith("hombre") for c in cats))
+            return ["hombre/mallas-leggings"] if men else ["mujer/leggings"]
         if re.search(r"sneaker|zapatilla|\bshoes?\b|trainer|calzado", nmd, re.I):
             return ["calzado-mujer/zapatillas"] if gender_of(p, nmd) == "women" else ["calzado-hombre/zapatillas-hombre"]
         if re.search(r"sports? bra|sujetador deportivo|top deportivo", nmd, re.I):
