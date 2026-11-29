@@ -127,6 +127,17 @@ def ensure_dpf_menu():
                 pos = next((k for k, i in enumerate(items) if i.get("id") == "pantalones"), len(items))
                 items.insert(pos, {"id": "mallas-leggings", "es": "Mallas y leggings", "en": "Compression & Leggings"})
                 changed = True
+            need = {"hombre": [("pantalones", "Joggers y pantalones", "Joggers & Pants"), ("camiseta", "Camisetas y tirantes", "T-Shirts & Tanks"),
+                               ("pantalones-cortos", "Shorts", "Shorts"), ("gorro-bufanda", "Gorras y gorros", "Caps & Beanies")],
+                    "mujer": [("pantalones", "Joggers", "Joggers"), ("leggings", "Leggings", "Leggings"),
+                              ("pantalones-cortos", "Shorts", "Shorts"), ("gorros-bufandas", "Gorras y gorros", "Caps & Beanies")]}
+            for sid, es, en in need.get(g.get("id"), []):
+                if not any(i.get("id") == sid for i in g.get("items", [])):
+                    g.setdefault("items", []).append({"id": sid, "es": es, "en": en})
+                    changed = True
+            if g.get("id") == "mujer" and not any(i.get("id") == "camisetas-deportivas" for i in g.get("items", [])):
+                g.setdefault("items", []).insert(0, {"id": "camisetas-deportivas", "es": "Camisetas deportivas", "en": "Training Tees"})
+                changed = True
             if g.get("id") == "hombre":
                 for i in g.get("items", []):
                     if i.get("id") == "pantalones" and i.get("es") != "Joggers y pantalones":
@@ -179,7 +190,17 @@ def _target_cats(p):
             return ["hombre/mallas-leggings"] if men else ["mujer/leggings"]
         if re.search(r"sneaker|zapatilla|\bshoes?\b|trainer|calzado", nmd, re.I):
             return ["calzado-mujer/zapatillas"] if gender_of(p, nmd) == "women" else ["calzado-hombre/zapatillas-hombre"]
-        if re.search(r"sports? bra|sujetador deportivo|top deportivo", nmd, re.I):
+        cats_w = any(c.startswith("mujer") for c in cats)
+        line_m = re.search(r"immortal|warrior|beast", nmd, re.I)
+        line_w = re.search(r"tough|bitch|lift like a girl|queen|girl", nmd, re.I)
+        if re.search(r"jogger|ch[aá]ndal|sweatpants|track ?pants", nmd, re.I):
+            return ["mujer/pantalones"] if (line_w or gender_of(p, nmd) == "women") else ["hombre/pantalones"]
+        if re.search(r"t-?shirt|\btee\b|camiseta|tank|tirantes|racerback", nmd, re.I) and not re.search(r"sports? bra|sujetador|crop", nmd, re.I):
+            if line_m and not line_w:
+                return ["hombre/camiseta"]  # línea Immortal Warrior = hombre
+            if line_w or gender_of(p, nmd) == "women" or (cats_w and not any(c.startswith("hombre") for c in cats)):
+                return ["mujer/camisetas-deportivas"]  # línea Tough Bitch = mujer
+        if re.search(r"sports? bra|sujetador deportivo|top deportivo|crop", nmd, re.I):
             return ["mujer/camisetas-blusas-tops"]
     if re.search(r"\btaza|\bmug\b|coj[ií]n|cushion|journal|cuaderno|libreta|p[oó]ster|poster|\bvela\b|candle|blanket|manta|toalla|towel",
                  f"{base_name(p)} {p.get('ai_type') or ''}", re.I):
@@ -278,6 +299,24 @@ def ahash(path, cache):
         h = "".join("1" if v > avg else "0" for v in px)
     cache.setdefault("hash", {})[path] = h
     return h
+
+
+def is_flat(path, cache):
+    """Dibujo plano/digital (sin foto real): muy pocos tonos de gris y grandes zonas lisas."""
+    fc = cache.setdefault("plano", {})
+    if path in fc:
+        return fc[path]
+    im = _img(path)
+    res = False
+    if im is not None:
+        from PIL import Image
+        s = im.resize((160, 160), Image.NEAREST)
+        hist = s.histogram()
+        levels = sum(1 for v in hist if v > 3)
+        top2 = sum(sorted(hist, reverse=True)[:2]) / (160 * 160)
+        res = levels < 16 and top2 > 0.85
+    fc[path] = res
+    return res
 
 
 def is_collage(path, cache):
@@ -465,12 +504,13 @@ def main():
                 n_name += 1
         # 5. collages al fondo
         imgs = p.get("display_images") or []
-        if imgs and is_collage(imgs[0], cache):
-            good = [i for i in imgs if not is_collage(i, cache)]
+        bad = lambda i: is_collage(i, cache) or is_flat(i, cache)  # collages y dibujos digitales: nunca de portada
+        if imgs and bad(imgs[0]):
+            good = [i for i in imgs if not bad(i)]
             if good:
                 p["display_images"] = good + [i for i in imgs if i not in good]
             else:
-                p["hidden"], p["hidden_reason"] = True, "solo fotos collage"
+                p["hidden"], p["hidden_reason"] = True, "solo fotos digitales o collage"
             n_col += 1
 
     # 4. duplicados por sección (misma foto principal o mismo nombre base)
