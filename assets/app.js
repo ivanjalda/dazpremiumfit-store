@@ -988,3 +988,5 @@
 
 /* Mejora diaria de la web (motor aparte): data/web_tuning.json */
 (function () { try { var s = document.createElement("script"); s.src = "/assets/mejora-web.js"; s.defer = true; document.head.appendChild(s); } catch (e) {} })();
+
+(function(){var s=document.createElement('script');s.src='/assets/marca-dpf.js?v=1';s.defer=true;document.head.appendChild(s);})();
