@@ -141,7 +141,7 @@
       },
       "hidden": false,
       "score": 23.72,
-      "rank": 1,
+      "rank": 79,
       "badge": "new",
       "art_score": 5,
       "art_note": "Clean digital product flatlays with sharp graphics, but lacks model imagery and dynamic studio lighting.",
@@ -272,7 +272,7 @@
       },
       "hidden": false,
       "score": 23.39,
-      "rank": 2,
+      "rank": 109,
       "badge": "new",
       "art_score": 3,
       "art_note": "Flat vector mockup renders lacking dimensional depth and high-end studio lighting.",
@@ -483,7 +483,7 @@
       },
       "hidden": false,
       "score": 23.19,
-      "rank": 3,
+      "rank": 51,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio product shots, straightforward presentation without lifestyle context.",
@@ -744,7 +744,7 @@
       },
       "hidden": false,
       "score": 23.05,
-      "rank": 4,
+      "rank": 44,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio product photography against a plain background, standard e-commerce presentation.",
@@ -892,7 +892,7 @@
       },
       "hidden": false,
       "score": 23.02,
-      "rank": 5,
+      "rank": 13,
       "badge": "new",
       "art_score": 4,
       "art_note": "Flat mockup style lacks high-end campaign aesthetic.",
@@ -1121,7 +1121,7 @@
       },
       "hidden": false,
       "score": 23.0,
-      "rank": 6,
+      "rank": 90,
       "badge": "new",
       "art_score": 4,
       "art_note": "Flat mockup style with pasted graphics limits visual depth and campaign appeal.",
@@ -1475,7 +1475,7 @@
       },
       "hidden": false,
       "score": 22.11,
-      "rank": 8,
+      "rank": 66,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean product render on dark background, but lacks high-end campaign lighting and depth.",
@@ -1560,14 +1560,14 @@
       "display_images": [
         "assets/verified/wish4/electrolyte.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-26": 23.99,
         "2026-11-27": 23.99,
         "2026-11-28": 23.99,
         "2026-11-29": 23.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 22.05,
       "rank": 9,
       "badge": "new",
@@ -1611,7 +1611,8 @@
       "stripe_sub_link": "https://buy.stripe.com/4gM28s1IM12cduS36e1gZ2G",
       "stripe_sub_link_id": "plink_1UgwZNLJVU4oTPuX8fM9NGqw",
       "stripe_sub_cents": 2159,
-      "sub_price_usd": 21.59
+      "sub_price_usd": 21.59,
+      "hidden_reason": "duplicado"
     },
     {
       "id": "printify-6b0a430ecefbb1b2e907a6f6",
@@ -1686,7 +1687,7 @@
       },
       "hidden": false,
       "score": 21.89,
-      "rank": 10,
+      "rank": 110,
       "badge": "new",
       "art_score": 3,
       "art_note": "Flat supplier mockup with digital print overlay lacks high-end e-commerce standards.",
@@ -1898,7 +1899,7 @@
       },
       "hidden": false,
       "score": 21.69,
-      "rank": 11,
+      "rank": 40,
       "badge": "new",
       "art_score": 7,
       "art_note": "Clean studio presentation with consistent lighting, though flat-lay style keeps it from top campaign tier.",
@@ -2020,7 +2021,7 @@
       },
       "hidden": false,
       "score": 21.64,
-      "rank": 12,
+      "rank": 67,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio product shot on a dark background, simple vector-style rendering.",
@@ -2070,7 +2071,7 @@
       "supplier_id": "359535579",
       "source_title": "Esterilla de yoga DAZ Premium Fit",
       "categories": [
-        "hombre/camiseta"
+        "decor"
       ],
       "cost_usd": 43.18,
       "sizes": [
@@ -2123,7 +2124,7 @@
       },
       "hidden": false,
       "score": 21.61,
-      "rank": 13,
+      "rank": 81,
       "badge": "new",
       "art_score": 5,
       "art_note": "Clean product presentation showing the top surface design, but lacks lifestyle context and professional lighting.",
@@ -2175,7 +2176,9 @@
         "assets/products/shop/a5b3ddac87ee6370bc68.jpg",
         "assets/products/shop/83059cea0c7c8d1350fa.jpg"
       ],
-      "audited": "2026-11-25"
+      "audited": "2026-11-25",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printify-6b0a430acc80e1f59c06855c",
@@ -2333,7 +2336,7 @@
       },
       "hidden": false,
       "score": 21.55,
-      "rank": 14,
+      "rank": 45,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio product photography against a plain background, standard e-commerce presentation.",
@@ -2482,7 +2485,7 @@
       },
       "hidden": false,
       "score": 21.52,
-      "rank": 15,
+      "rank": 7,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio and model shots, but basic mockups lack high-end campaign atmosphere.",
@@ -2688,7 +2691,7 @@
       },
       "hidden": false,
       "score": 21.5,
-      "rank": 16,
+      "rank": 80,
       "badge": "new",
       "art_score": 5,
       "art_note": "Flat mockup style lacks real campaign depth and premium lighting.",
@@ -2819,7 +2822,7 @@
       },
       "hidden": false,
       "score": 21.37,
-      "rank": 17,
+      "rank": 111,
       "badge": "new",
       "art_score": 3,
       "art_note": "Mockup-style presentation lacks high-end campaign aesthetic.",
@@ -3050,7 +3053,7 @@
       },
       "hidden": false,
       "score": 20.96,
-      "rank": 18,
+      "rank": 86,
       "badge": "new",
       "img_checked": "2026-11-25",
       "fam": "women-s-crop",
@@ -3949,7 +3952,7 @@
       },
       "hidden": false,
       "score": 20.94,
-      "rank": 22,
+      "rank": 112,
       "badge": "new",
       "img_checked": "2026-11-25",
       "fam": "aesthetic-icon-women",
@@ -4173,7 +4176,7 @@
       },
       "hidden": false,
       "score": 20.94,
-      "rank": 23,
+      "rank": 15,
       "badge": "new",
       "ai_fail": 1,
       "fam": "sudadera-corta-mujer",
@@ -4370,7 +4373,7 @@
       },
       "hidden": false,
       "score": 20.93,
-      "rank": 24,
+      "rank": 31,
       "badge": "new",
       "ai_fail": 1,
       "fam": "leggings-cintura-alta",
@@ -4562,7 +4565,7 @@
       },
       "hidden": false,
       "score": 20.93,
-      "rank": 25,
+      "rank": 103,
       "badge": "new",
       "ai_fail": 1,
       "fam": "citron-leggings-cintura",
@@ -4759,7 +4762,7 @@
       },
       "hidden": false,
       "score": 20.93,
-      "rank": 26,
+      "rank": 16,
       "badge": "new",
       "ai_fail": 2,
       "ai_priority": true,
@@ -4962,7 +4965,7 @@
       },
       "hidden": false,
       "score": 20.92,
-      "rank": 27,
+      "rank": 83,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-11-25",
@@ -5183,7 +5186,7 @@
       },
       "hidden": false,
       "score": 20.91,
-      "rank": 28,
+      "rank": 91,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-11-25",
@@ -5435,7 +5438,7 @@
       },
       "hidden": false,
       "score": 20.91,
-      "rank": 29,
+      "rank": 96,
       "badge": "new",
       "img_checked": "2026-11-25",
       "fam": "women-s-v",
@@ -5643,7 +5646,7 @@
       },
       "hidden": false,
       "score": 20.9,
-      "rank": 30,
+      "rank": 108,
       "badge": "new",
       "ai_fail": 1,
       "fam": "premium-fit-immortal",
@@ -5829,7 +5832,7 @@
       },
       "hidden": false,
       "score": 20.9,
-      "rank": 31,
+      "rank": 23,
       "badge": "new",
       "ai_fail": 1,
       "fam": "premium-fit-camiseta",
@@ -5956,7 +5959,7 @@
       },
       "hidden": false,
       "score": 20.9,
-      "rank": 32,
+      "rank": 75,
       "badge": "new",
       "art_score": 5,
       "art_note": "Clean studio presentation, but lacks dynamic lifestyle imagery to reach true high-end campaign standards.",
@@ -6144,7 +6147,7 @@
       },
       "hidden": false,
       "score": 20.87,
-      "rank": 33,
+      "rank": 32,
       "badge": "new",
       "img_checked": "2026-11-25",
       "fam": "premium-fit-plume",
@@ -6340,7 +6343,7 @@
       },
       "hidden": false,
       "score": 20.82,
-      "rank": 34,
+      "rank": 27,
       "badge": "new",
       "fam": "premium-fit-immortal",
       "cg": "t-daz-premium-fit-immortal-warrior-camiseta-de-tirantes-de-hombre",
@@ -6537,7 +6540,7 @@
       },
       "hidden": false,
       "score": 20.82,
-      "rank": 35,
+      "rank": 28,
       "badge": "new",
       "fam": "premium-fit-immortal",
       "cg": "t-daz-premium-fit-immortal-warrior-camiseta-de-tirantes-de-hombre",
@@ -7255,7 +7258,7 @@
       },
       "hidden": false,
       "score": 20.77,
-      "rank": 39,
+      "rank": 20,
       "badge": "new",
       "fam": "ink-leggings-yoga",
       "cg": "t-dpf-ink-leggings-de-yoga",
@@ -7653,7 +7656,7 @@
       },
       "hidden": false,
       "score": 20.77,
-      "rank": 41,
+      "rank": 42,
       "badge": "new",
       "fam": "premium-fit-immortal",
       "cg": "t-daz-premium-fit-immortal-warrior-camiseta-de-tirantes-de-hombre",
@@ -8125,7 +8128,7 @@
       },
       "hidden": false,
       "score": 20.74,
-      "rank": 45,
+      "rank": 60,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio product shots on a neutral background, standard e-commerce presentation.",
@@ -8346,7 +8349,7 @@
       },
       "hidden": false,
       "score": 20.74,
-      "rank": 47,
+      "rank": 41,
       "badge": "new",
       "art_score": 7,
       "art_note": "Clean studio product photography against a neutral background, highlighting the bag structure and branding.",
@@ -8454,7 +8457,7 @@
       },
       "hidden": false,
       "score": 20.74,
-      "rank": 48,
+      "rank": 61,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio product photography against a plain white background, standard e-commerce presentation without lifestyle context.",
@@ -8938,7 +8941,7 @@
       },
       "hidden": false,
       "score": 20.72,
-      "rank": 51,
+      "rank": 62,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio product shots with accurate lighting, but lacks lifestyle or dynamic model imagery.",
@@ -9477,7 +9480,7 @@
       },
       "hidden": false,
       "score": 20.68,
-      "rank": 55,
+      "rank": 43,
       "badge": "new",
       "fam": "descarga-sleeveless-yoga",
       "cg": "t-descarga-sleeveless-yoga-crop-active-tank-tops",
@@ -10937,7 +10940,7 @@
       },
       "hidden": false,
       "score": 20.65,
-      "rank": 64,
+      "rank": 84,
       "badge": "new",
       "ai_priority": true,
       "fam": "yoga-top-xg005kn07",
@@ -13085,7 +13088,7 @@
       },
       "hidden": false,
       "score": 20.59,
-      "rank": 79,
+      "rank": 89,
       "badge": "new",
       "fam": "conjunto-blanco-yoga",
       "cg": "t-conjunto-de-yoga-dpf-tough-bitch",
@@ -13303,7 +13306,7 @@
       },
       "hidden": false,
       "score": 20.59,
-      "rank": 80,
+      "rank": 104,
       "badge": "new",
       "fam": "conjunto-tough-bitch",
       "cg": "t-conjunto-tough-bitch-women-s-short-yoga-set-modelsets",
@@ -13526,7 +13529,7 @@
       },
       "hidden": false,
       "score": 20.59,
-      "rank": 81,
+      "rank": 33,
       "badge": "new",
       "fam": "conjunto-violeta-camiseta",
       "cg": "t-conjunto-violeta-de-camiseta-y-shorts-dpf-tough-bitch",
@@ -14043,7 +14046,7 @@
       },
       "hidden": false,
       "score": 20.58,
-      "rank": 84,
+      "rank": 38,
       "badge": "new",
       "fam": "monochrome-star-leggings",
       "cg": "t-dpf-monochrome-star-leggings-de-cintura-alta",
@@ -14233,7 +14236,7 @@
       },
       "hidden": false,
       "score": 20.58,
-      "rank": 85,
+      "rank": 29,
       "badge": "new",
       "fam": "amethyst-leggings-yoga",
       "cg": "t-dpf-amethyst-leggings-de-yoga-de-cintura-alta",
@@ -14442,7 +14445,7 @@
       },
       "hidden": false,
       "score": 20.58,
-      "rank": 86,
+      "rank": 25,
       "badge": "new",
       "fam": "kaleido-leggings-yoga",
       "cg": "t-dpf-kaleido-leggings-de-yoga-de-cintura-alta",
@@ -15971,7 +15974,7 @@
       },
       "hidden": false,
       "score": 20.54,
-      "rank": 98,
+      "rank": 17,
       "badge": "new",
       "fam": "rebel-hearts-leggings",
       "cg": "t-dpf-rebel-hearts-leggings-con-bolsillos",
@@ -16201,7 +16204,7 @@
       },
       "hidden": false,
       "score": 20.54,
-      "rank": 99,
+      "rank": 18,
       "badge": "new",
       "fam": "star-pocket-leggings",
       "cg": "t-dpf-star-pocket-leggings-con-bolsillos",
@@ -18608,7 +18611,7 @@
       },
       "hidden": false,
       "score": 20.47,
-      "rank": 116,
+      "rank": 52,
       "badge": "new",
       "fam": "ivan21-backless-split",
       "cg": "t-ivan21-backless-split-knotted-yoga-active-tank-tops",
@@ -21574,7 +21577,7 @@
       },
       "hidden": false,
       "score": 20.44,
-      "rank": 135,
+      "rank": 105,
       "badge": "new",
       "ai_priority": true,
       "fam": "top",
@@ -23869,7 +23872,7 @@
       },
       "hidden": false,
       "score": 20.39,
-      "rank": 153,
+      "rank": 92,
       "badge": "new",
       "art_score": 4,
       "art_note": "Flat vector product mockups lacking realistic photography standards.",
@@ -24172,7 +24175,7 @@
       },
       "hidden": false,
       "score": 20.38,
-      "rank": 155,
+      "rank": 34,
       "badge": "new",
       "fam": "descarga-deep-v",
       "cg": "t-descarga-deep-v-neck-racerback-cutout-active-crop-tops",
@@ -29835,7 +29838,7 @@
       "supplier_id": "6b09087c1d99e97edf0dc88a",
       "source_title": "DPF Essential Men's Joggers",
       "categories": [
-        "hombre/pantalones"
+        "hombre/chandal-sudaderas"
       ],
       "cost_usd": 34.08,
       "sizes": [
@@ -29910,7 +29913,7 @@
       },
       "hidden": false,
       "score": 20.23,
-      "rank": 199,
+      "rank": 8,
       "badge": "new",
       "art_score": 5,
       "art_note": "Clean studio product shots are adequate, but model shots look like digital mockups.",
@@ -29975,7 +29978,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
       "gender": "men",
-      "audited": "2026-11-27"
+      "audited": "2026-11-27",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "productifi-crema-de-hidratacion-de-la-piel-daz-premium-fit",
@@ -30891,7 +30896,7 @@
       },
       "hidden": false,
       "score": 20.21,
-      "rank": 205,
+      "rank": 35,
       "badge": "new",
       "img_checked": "2026-11-25",
       "fam": "premium-fit-immortal",
@@ -31087,7 +31092,7 @@
       },
       "hidden": false,
       "score": 20.21,
-      "rank": 206,
+      "rank": 63,
       "badge": "new",
       "img_checked": "2026-11-25",
       "fam": "premium-fit-immortal",
@@ -31562,7 +31567,7 @@
       },
       "hidden": false,
       "score": 20.2,
-      "rank": 209,
+      "rank": 1,
       "badge": "new",
       "art_score": 8,
       "art_note": "High-end studio photography featuring refined shadow play and authentic editorial lifestyle composition.",
@@ -31706,7 +31711,7 @@
       },
       "hidden": false,
       "score": 20.2,
-      "rank": 210,
+      "rank": 2,
       "badge": "new",
       "img_checked": "2026-11-27",
       "fam": "essential-men-s",
@@ -31850,7 +31855,7 @@
       },
       "hidden": false,
       "score": 20.2,
-      "rank": 211,
+      "rank": 3,
       "badge": "new",
       "img_checked": "2026-11-27",
       "fam": "essential-men-s",
@@ -31994,7 +31999,7 @@
       },
       "hidden": false,
       "score": 20.2,
-      "rank": 212,
+      "rank": 4,
       "badge": "new",
       "img_checked": "2026-11-27",
       "fam": "essential-men-s",
@@ -32135,7 +32140,7 @@
       },
       "hidden": false,
       "score": 20.2,
-      "rank": 213,
+      "rank": 5,
       "badge": "new",
       "img_checked": "2026-11-27",
       "fam": "essential-men-s",
@@ -32278,7 +32283,7 @@
       },
       "hidden": false,
       "score": 20.2,
-      "rank": 214,
+      "rank": 6,
       "badge": "new",
       "img_checked": "2026-11-27",
       "fam": "essential-men-s",
@@ -32672,7 +32677,7 @@
       },
       "hidden": false,
       "score": 20.19,
-      "rank": 216,
+      "rank": 64,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio product shots, but layout style leans slightly generic marketplace.",
@@ -32797,7 +32802,7 @@
       },
       "hidden": false,
       "score": 20.19,
-      "rank": 217,
+      "rank": 118,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-11-27",
@@ -33982,7 +33987,7 @@
       },
       "hidden": false,
       "score": 20.17,
-      "rank": 226,
+      "rank": 114,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-11-25",
@@ -34120,7 +34125,7 @@
       },
       "hidden": false,
       "score": 20.17,
-      "rank": 227,
+      "rank": 115,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-11-25",
@@ -34452,7 +34457,7 @@
       },
       "hidden": false,
       "score": 20.16,
-      "rank": 229,
+      "rank": 26,
       "badge": "new",
       "fam": "wire-leggings-cintura",
       "cg": "t-dpf-wire-leggings-de-cintura-alta",
@@ -35657,7 +35662,7 @@
       },
       "hidden": false,
       "score": 20.12,
-      "rank": 238,
+      "rank": 36,
       "badge": "new",
       "fam": "shorts-deportivos-mujer",
       "cg": "t-shorts-deportivos-de-mujer-dpf-tough-bitch-de-doble-capa",
@@ -35802,7 +35807,7 @@
       },
       "hidden": false,
       "score": 20.12,
-      "rank": 239,
+      "rank": 68,
       "badge": "new",
       "img_checked": "2026-11-25",
       "fam": "sudadera-corta-mujer",
@@ -35937,7 +35942,7 @@
       },
       "hidden": false,
       "score": 20.12,
-      "rank": 240,
+      "rank": 69,
       "badge": "new",
       "img_checked": "2026-11-25",
       "fam": "sudadera-corta-mujer",
@@ -36553,7 +36558,7 @@
       },
       "hidden": false,
       "score": 20.11,
-      "rank": 244,
+      "rank": 87,
       "badge": "new",
       "fam": "smoke-leggings-estampados",
       "cg": "t-dpf-smoke-leggings-estampados",
@@ -36756,7 +36761,7 @@
       },
       "hidden": false,
       "score": 20.11,
-      "rank": 245,
+      "rank": 21,
       "badge": "new",
       "fam": "essential-leggings-negros",
       "cg": "t-dpf-essential-leggings-negros",
@@ -36904,7 +36909,7 @@
       },
       "hidden": false,
       "score": 20.11,
-      "rank": 246,
+      "rank": 116,
       "badge": "new",
       "img_checked": "2026-11-25",
       "fam": "sudadera-mujer-tough",
@@ -37054,7 +37059,7 @@
       },
       "hidden": false,
       "score": 20.11,
-      "rank": 247,
+      "rank": 97,
       "badge": "new",
       "img_checked": "2026-11-25",
       "fam": "sudadera-mujer-tough",
@@ -38810,7 +38815,7 @@
       },
       "hidden": false,
       "score": 20.1,
-      "rank": 261,
+      "rank": 70,
       "badge": "new",
       "img_checked": "2026-11-25",
       "fam": "immortal-shorts-vellon",
@@ -38946,7 +38951,7 @@
       },
       "hidden": false,
       "score": 20.1,
-      "rank": 262,
+      "rank": 71,
       "badge": "new",
       "img_checked": "2026-11-25",
       "fam": "immortal-shorts-vellon",
@@ -39082,7 +39087,7 @@
       },
       "hidden": false,
       "score": 20.1,
-      "rank": 263,
+      "rank": 98,
       "badge": "new",
       "img_checked": "2026-11-25",
       "fam": "immortal-shorts-vellon",
@@ -39522,7 +39527,7 @@
       },
       "hidden": false,
       "score": 20.09,
-      "rank": 266,
+      "rank": 99,
       "badge": "new",
       "fam": "descarga-cross-back",
       "cg": "t-descarga-cross-back-pocket-sport-dress",
@@ -39949,7 +39954,7 @@
       },
       "hidden": false,
       "score": 20.09,
-      "rank": 268,
+      "rank": 12,
       "badge": "new",
       "img_checked": "2026-11-25",
       "fam": "premium-fit-tough",
@@ -40158,7 +40163,7 @@
       },
       "hidden": false,
       "score": 20.09,
-      "rank": 269,
+      "rank": 30,
       "badge": "new",
       "img_checked": "2026-11-25",
       "fam": "premium-fit-tough",
@@ -40601,7 +40606,7 @@
       },
       "hidden": false,
       "score": 20.07,
-      "rank": 272,
+      "rank": 24,
       "badge": "new",
       "fam": "mono-corto-deportivo",
       "cg": "t-mono-corto-deportivo-dpf-no-permission-con-espalda-abierta",
@@ -40812,7 +40817,7 @@
       },
       "hidden": false,
       "score": 20.07,
-      "rank": 273,
+      "rank": 19,
       "badge": "new",
       "fam": "mono-corto-deportivo",
       "cg": "t-mono-corto-deportivo-dpf-no-permission-con-espalda-abierta",
@@ -40893,7 +40898,7 @@
       "supplier_id": "480571842",
       "source_title": "Pantalón de chándal DPF Élan",
       "categories": [
-        "hombre/pantalones",
+        "hombre/chandal-sudaderas",
         "mujer/pantalones"
       ],
       "cost_usd": 34.6,
@@ -40965,7 +40970,7 @@
       },
       "hidden": false,
       "score": 20.07,
-      "rank": 274,
+      "rank": 82,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-11-25",
@@ -41025,7 +41030,9 @@
         "assets/products/shop/6fbbb215270ece78a4b7.jpg",
         "assets/products/shop/820f36a1508419b0c314.jpg"
       ],
-      "audited": "2026-11-27"
+      "audited": "2026-11-27",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "printful-484192500",
@@ -41090,7 +41097,7 @@
       },
       "hidden": false,
       "score": 20.07,
-      "rank": 275,
+      "rank": 72,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-11-25",
@@ -41381,7 +41388,7 @@
       },
       "hidden": false,
       "score": 20.06,
-      "rank": 277,
+      "rank": 124,
       "badge": "new",
       "img_checked": "2026-11-27",
       "fam": "essential-women-s",
@@ -42980,7 +42987,7 @@
       },
       "hidden": false,
       "score": 20.05,
-      "rank": 289,
+      "rank": 46,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio product shots on white background, standard e-commerce presentation.",
@@ -43182,7 +43189,7 @@
       "supplier_id": "abstract-organic-pattern-design-background-_-free-vector-front-zip-racer-back-sports-skirt-shorts-set",
       "source_title": "Abstract organic pattern design background _ Free Vector Front Zip Racer Back Sports Skirt & Shorts Set",
       "categories": [
-        "mujer/vestidos-monos-petos"
+        "mujer/conjuntos"
       ],
       "cost_usd": 21.75,
       "sizes": [
@@ -43337,7 +43344,7 @@
       },
       "hidden": false,
       "score": 20.04,
-      "rank": 291,
+      "rank": 85,
       "badge": "new",
       "fam": "abstract-organic-pattern",
       "cg": "t-abstract-organic-pattern-design-background-free-vector-front-zip-racer-back-sports",
@@ -43412,7 +43419,9 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "women",
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "cats_curador": "2026-11-29",
+      "fixed_cats": true
     },
     {
       "id": "interestprint-descarga-66-all-over-low-rise-leggings-model-l05",
@@ -43586,7 +43595,7 @@
       },
       "hidden": false,
       "score": 20.04,
-      "rank": 292,
+      "rank": 22,
       "badge": "new",
       "fam": "violet-star-leggings",
       "cg": "t-dpf-violet-star-leggings-de-tiro-bajo",
@@ -43866,7 +43875,7 @@
       },
       "hidden": false,
       "score": 20.03,
-      "rank": 294,
+      "rank": 106,
       "badge": "new",
       "img_checked": "2026-11-27",
       "fam": "essential-women-s",
@@ -44583,7 +44592,7 @@
       },
       "hidden": false,
       "score": 20.02,
-      "rank": 300,
+      "rank": 117,
       "badge": "new",
       "img_checked": "2026-11-25",
       "fam": "sudadera-capucha-mujer",
@@ -44712,7 +44721,7 @@
       },
       "hidden": false,
       "score": 20.02,
-      "rank": 301,
+      "rank": 100,
       "badge": "new",
       "img_checked": "2026-11-25",
       "fam": "sudadera-capucha-mujer",
@@ -44854,7 +44863,7 @@
       },
       "hidden": false,
       "score": 20.02,
-      "rank": 302,
+      "rank": 9,
       "badge": "new",
       "art_score": 5,
       "art_note": "Clean studio product shots, but the model image features a composited look typical of basic print-on-demand suppliers.",
@@ -45111,7 +45120,7 @@
       },
       "hidden": false,
       "score": 20.01,
-      "rank": 304,
+      "rank": 73,
       "badge": "new",
       "img_checked": "2026-11-25",
       "fam": "chaqueta-corta-mujer",
@@ -45246,7 +45255,7 @@
       },
       "hidden": false,
       "score": 20.01,
-      "rank": 305,
+      "rank": 74,
       "badge": "new",
       "img_checked": "2026-11-25",
       "fam": "chaqueta-corta-mujer",
@@ -45390,7 +45399,7 @@
       },
       "hidden": false,
       "score": 20.01,
-      "rank": 306,
+      "rank": 113,
       "badge": "new",
       "img_checked": "2026-11-27",
       "fam": "essential-women-s",
@@ -45521,7 +45530,7 @@
       },
       "hidden": false,
       "score": 20.0,
-      "rank": 307,
+      "rank": 39,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-11-25",
@@ -45663,7 +45672,7 @@
       },
       "hidden": false,
       "score": 20.0,
-      "rank": 308,
+      "rank": 101,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-11-25",
@@ -45904,7 +45913,7 @@
       },
       "hidden": false,
       "score": 20.0,
-      "rank": 309,
+      "rank": 107,
       "badge": "new",
       "art_score": 3,
       "art_note": "Flat mockup style renders and supplier size chart limit visual elevation.",
@@ -46412,7 +46421,7 @@
       },
       "hidden": false,
       "score": 19.22,
-      "rank": 312,
+      "rank": 93,
       "badge": "new",
       "art_score": 4,
       "art_note": "Mockup images reduce the perceived quality of the garment and brand identity.",
@@ -46649,7 +46658,7 @@
       },
       "hidden": false,
       "score": 19.22,
-      "rank": 313,
+      "rank": 65,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio flat-lay product shots with clear graphics, but lacks dynamic model presentation.",
@@ -47284,7 +47293,7 @@
       },
       "hidden": false,
       "score": 18.95,
-      "rank": 316,
+      "rank": 94,
       "badge": "new",
       "art_score": 4,
       "art_note": "Flat supplier mockup images lack lifestyle depth and professional lighting.",
@@ -47416,7 +47425,7 @@
       },
       "hidden": false,
       "score": 18.89,
-      "rank": 317,
+      "rank": 119,
       "badge": "new",
       "art_score": 2,
       "art_note": "Flat supplier mockup style lacking professional studio lighting and model photography.",
@@ -47548,7 +47557,7 @@
       },
       "hidden": false,
       "score": 18.89,
-      "rank": 318,
+      "rank": 120,
       "badge": "new",
       "art_score": 2,
       "art_note": "Flat vector mockup style graphics that lack realism and high-end studio photography standards.",
@@ -47680,7 +47689,7 @@
       },
       "hidden": false,
       "score": 18.89,
-      "rank": 319,
+      "rank": 121,
       "badge": "new",
       "art_score": 2,
       "art_note": "",
@@ -47812,7 +47821,7 @@
       },
       "hidden": false,
       "score": 18.89,
-      "rank": 320,
+      "rank": 122,
       "badge": "new",
       "art_score": 2,
       "art_note": "Flat vector mockups lacking real photography or professional depth.",
@@ -47947,7 +47956,7 @@
       },
       "hidden": false,
       "score": 18.8,
-      "rank": 321,
+      "rank": 123,
       "badge": "new",
       "art_score": 2,
       "art_note": "The images are flat supplier mockups rather than professional campaign or studio shots.",
@@ -48222,7 +48231,7 @@
       },
       "hidden": false,
       "score": 18.69,
-      "rank": 322,
+      "rank": 53,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio product shots with accurate color representation, though lacking dynamic model context.",
@@ -48446,7 +48455,7 @@
       },
       "hidden": false,
       "score": 18.69,
-      "rank": 323,
+      "rank": 54,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio flat-lays with consistent lighting, though standard e-commerce presentation lacks dynamic campaign storytelling.",
@@ -48709,7 +48718,7 @@
       },
       "hidden": false,
       "score": 18.69,
-      "rank": 324,
+      "rank": 55,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio product shots, but lacks model imagery and features marketplace-style flat lays.",
@@ -48933,7 +48942,7 @@
       },
       "hidden": false,
       "score": 18.69,
-      "rank": 325,
+      "rank": 37,
       "badge": "new",
       "art_score": 8,
       "art_note": "Clean studio styling and lifestyle flat lays elevate the visual presentation.",
@@ -49157,7 +49166,7 @@
       },
       "hidden": false,
       "score": 18.69,
-      "rank": 326,
+      "rank": 56,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio product shots with well-lit flat lays, maintaining a professional e-commerce standard.",
@@ -49425,7 +49434,7 @@
       },
       "hidden": false,
       "score": 18.69,
-      "rank": 327,
+      "rank": 57,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio product photography and styled flat-lay, maintaining a balanced presentation.",
@@ -49699,7 +49708,7 @@
       },
       "hidden": false,
       "score": 18.69,
-      "rank": 328,
+      "rank": 58,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio and lifestyle flats, though standard mockups prevent a top luxury feel.",
@@ -49958,7 +49967,7 @@
       },
       "hidden": false,
       "score": 18.57,
-      "rank": 329,
+      "rank": 76,
       "badge": "new",
       "art_score": 5,
       "art_note": "Clean studio product shots with flat graphic placement, standard e-commerce presentation.",
@@ -50223,7 +50232,7 @@
       },
       "hidden": false,
       "score": 18.55,
-      "rank": 330,
+      "rank": 77,
       "badge": "new",
       "art_score": 5,
       "art_note": "Clean studio flat-lay product shots with standard e-commerce presentation, lacking dynamic campaign models.",
@@ -50453,7 +50462,7 @@
       },
       "hidden": false,
       "score": 18.55,
-      "rank": 331,
+      "rank": 47,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean digital product renders on a flat background, professional composition but lacking human context.",
@@ -50743,7 +50752,7 @@
       },
       "hidden": false,
       "score": 18.55,
-      "rank": 332,
+      "rank": 48,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio product photography against a neutral background, but lacks model imagery and dynamic campaign lighting.",
@@ -51012,7 +51021,7 @@
       },
       "hidden": false,
       "score": 18.55,
-      "rank": 333,
+      "rank": 49,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio product photography with accurate lighting, lacking lifestyle presence.",
@@ -51242,7 +51251,7 @@
       },
       "hidden": false,
       "score": 18.55,
-      "rank": 334,
+      "rank": 78,
       "badge": "new",
       "art_score": 5,
       "art_note": "Clean digital product flatlays with standard mockup presentation.",
@@ -51471,7 +51480,7 @@
       },
       "hidden": false,
       "score": 18.53,
-      "rank": 335,
+      "rank": 59,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio product shots, but lacks model imagery and features flat mockup styling.",
@@ -51613,7 +51622,7 @@
       },
       "hidden": false,
       "score": 18.52,
-      "rank": 336,
+      "rank": 14,
       "badge": "new",
       "art_score": 4,
       "art_note": "Standard flat mockups and a basic composited model shot that lack high-end campaign atmosphere.",
@@ -51754,7 +51763,7 @@
       },
       "hidden": false,
       "score": 18.52,
-      "rank": 337,
+      "rank": 10,
       "badge": "new",
       "art_score": 5,
       "art_note": "Clean ghost mannequin product shots, but the model photo uses a low-quality digital mockup composite.",
@@ -51895,7 +51904,7 @@
       },
       "hidden": false,
       "score": 18.52,
-      "rank": 338,
+      "rank": 11,
       "badge": "new",
       "art_score": 5,
       "art_note": "Standard flat vector-style product photography paired with a basic digital model composite lacks high-end campaign presence.",
@@ -52105,7 +52114,7 @@
       },
       "hidden": false,
       "score": 18.5,
-      "rank": 339,
+      "rank": 88,
       "badge": "new",
       "art_score": 4,
       "art_note": "Flat mockup style standard presentation lacks lifestyle direction and real model imagery.",
@@ -52319,7 +52328,7 @@
       },
       "hidden": false,
       "score": 18.5,
-      "rank": 340,
+      "rank": 95,
       "badge": "new",
       "art_score": 4,
       "art_note": "Flat product mockups and basic detail crops lacking a real campaign aesthetic.",
@@ -52571,7 +52580,7 @@
       },
       "hidden": false,
       "score": 18.5,
-      "rank": 341,
+      "rank": 50,
       "badge": "new",
       "art_score": 6,
       "art_note": "Clean studio product shots with accurate garment representation, though standard flat lay display lacks dynamic model imagery.",
@@ -52699,7 +52708,7 @@
       },
       "hidden": false,
       "score": 18.0,
-      "rank": 342,
+      "rank": 102,
       "badge": "new",
       "fam": "advanced-whey-protein",
       "cg": "t-advanced-whey-protein-chocolate",
@@ -58546,7 +58555,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/7d0/7d0f8d25ad65cf2002014e9a0b1199b1_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350921824",
@@ -58593,7 +58605,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/6d2/6d24dc50ec1b5486580c5102d45f66bc_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350922835",
@@ -58640,7 +58655,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/cf9/cf9f76418094eefbf80ff6907a69e8ac_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350925543",
@@ -58687,7 +58705,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/4c5/4c5763e05dccf0a7f6cfa73a7c9acc28_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-355649830-black",
@@ -58734,7 +58755,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/46b/46b7498c28a370e1147b4ebf9d6ccfdc_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-379234884",
@@ -58781,7 +58805,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/582/5824e8420c071c13e57b2b8dfbed3fc1_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-379236736",
@@ -58828,7 +58855,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/a90/a90ad9f713c7b741cad752fc08cdb735_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-379325480",
@@ -58875,7 +58905,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/174/174b2071a06dda34bb93b71e396d36e4_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-346231972",
@@ -58940,7 +58973,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/dbb/dbb39dff67cd9d595dbb47e622294cbd_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-351993139",
@@ -58993,7 +59029,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/9b6/9b664ddaf0e061df79580f0d87730e19_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-351993507",
@@ -59046,7 +59085,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/aa7/aa7beaae76d522b715e65c13368f3d43_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-351994215",
@@ -59099,7 +59141,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/592/592d5e294a454fab4dd83dc933ec1a41_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-351994757",
@@ -59152,7 +59197,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/973/9731c15b648396cf371c2a26948b78f1_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-351995957",
@@ -59205,7 +59253,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/ed7/ed7126949acc62b8a692023a71f51e87_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-351997422",
@@ -59258,7 +59309,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/04d/04db424795f9bde96f516ab6fed6084f_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-351997890",
@@ -59311,7 +59365,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/256/256f6f6675e8115ea25f71303249ff95_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-351998454",
@@ -59364,7 +59421,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/728/7288e478fc80d64737dfad79779bfac7_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-352000081",
@@ -59417,7 +59477,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/492/49228606f8dc3c5d1bdc2168a33ee6f1_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-352001765",
@@ -59470,7 +59533,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/b48/b4878a77022d66f5635e50e53a2152a3_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350684556",
@@ -59511,7 +59577,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/fdd/fddf3c6600f23e807f4108cdb8167e56_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350684703",
@@ -59552,7 +59621,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/854/8548a941b384704e9923f9fcec23278b_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350684788",
@@ -59593,7 +59665,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/3d1/3d1e8134dc422f1d400d759f77b66405_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350685348",
@@ -59634,7 +59709,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/5ca/5ca6e2563e1bb3f0f6e1c6bbe4b437d8_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350685519",
@@ -59675,7 +59753,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/812/8127ee7fea625b99729954f6553540a6_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350685608",
@@ -59716,7 +59797,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/1c1/1c11d046efbed7f8578412a366818d43_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350685758",
@@ -59757,7 +59841,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/f75/f7569577f70ea702a8f783aba4573816_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350686245",
@@ -59798,7 +59885,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/e0d/e0d4002d45bc5f832ca50c788e9383e9_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350693301",
@@ -59839,7 +59929,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/def/defb8d75427243e36164fe56d8b1488e_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-383435466",
@@ -59912,7 +60005,10 @@
         "https://files.cdn.printful.com/files/8fb/8fb5ccd29b0b0641e2eac482063844f6_preview.png",
         "https://files.cdn.printful.com/files/add/add589605eb09120a2b40199544e4e58_preview.png",
         "https://files.cdn.printful.com/files/4f9/4f994b33754c74b249e02ddb35260f36_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-379325836",
@@ -59959,7 +60055,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/e73/e73d0abf9de6e8072170eb6fb5d6b244_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-351334398",
@@ -60012,7 +60111,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/a42/a427db8cfe51e58436680be2f340aa8c_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-351334683",
@@ -60065,7 +60167,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/5d9/5d91649e0e6dc5558a2940509a49daac_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-351335038",
@@ -60118,7 +60223,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/e3f/e3f624c92c0021b7d004147154b922a2_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-351335271",
@@ -60171,7 +60279,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/449/44944fc2af1f7c1ae146377065264d14_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-346233020",
@@ -60224,7 +60335,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/aa1/aa10004d5afebc29543db6414680d1db_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-351973802",
@@ -60289,7 +60403,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/192/192d68bf5f5c87ca8c4645c9a8960b44_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-351974298",
@@ -60354,7 +60471,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/a31/a31b9f97c51e671b37c41b1a78f332c8_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350934118",
@@ -60419,7 +60539,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/c31/c31b9ada0b0f23ddb7b053c070c4fc69_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350935068",
@@ -60484,7 +60607,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/829/82901f5f35b6f3c1d43980db7274bdd1_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350935783",
@@ -60549,7 +60675,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/9a6/9a62a0e37a499e0941468c45b7fdb7bf_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350938353",
@@ -60599,7 +60728,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/d61/d613a7aeea76fd278e47a9a4f9a9286b_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350938936",
@@ -60649,7 +60781,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/cd9/cd99f1f24cf65e03de7ea9507addd3ca_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350939577",
@@ -60699,7 +60834,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/ad4/ad47286799eef1789d1a9e1c6ce7b63d_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350940188",
@@ -60749,7 +60887,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/e23/e23c7d788754567d16c6a8648127fea4_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350941809",
@@ -60799,7 +60940,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/7e3/7e3a0fa33666c4a03ca2b8b409a669e6_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350950976",
@@ -60849,7 +60993,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/ddc/ddc2e2e494c6faa6d8c347e355465e5a_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-365295456",
@@ -60922,7 +61069,10 @@
         "https://files.cdn.printful.com/files/b17/b176e41e8f3ce84a698911b8684cda28_preview.png",
         "https://files.cdn.printful.com/files/77f/77f745ecb0a579fba9f407f8e02a201a_preview.png",
         "https://files.cdn.printful.com/files/791/7915d6f0241229d3ae0fd8453f59b893_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-383479506",
@@ -60995,7 +61145,10 @@
         "https://files.cdn.printful.com/files/778/7783aa2c3e4c993d5a4beb348e1dbcc8_preview.png",
         "https://files.cdn.printful.com/files/6ee/6ee361c8b33c257bd4cf5f50cd93516c_preview.png",
         "https://files.cdn.printful.com/files/b86/b86752d9e389dd65cf7e225f8b7f7283_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-350921166",
@@ -61042,7 +61195,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/888/888924655d3804fbc3fcf1d9ab4f7aef_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-351969651",
@@ -61107,7 +61263,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/86d/86db4e1d70dc121e9d594621082ddbd9_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-printful-397250241",
@@ -61172,7 +61331,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://files.cdn.printful.com/files/d96/d965a17a9839c33e8016637607473a51_preview.png"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-shopify-calcetines-de-tripulacion-daz-premium",
@@ -61228,7 +61390,10 @@
         "https://dazmond.com/assets/products/shop/ea4c9a18b2a8b25fd5f9.jpg",
         "https://dazmond.com/assets/products/shop/0b862cb00cc2c7a59564.jpg",
         "https://dazmond.com/assets/products/shop/999d7c038af021fc3821.jpg"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-shopify-calcetines-de-tripulacion-daz-premium-1",
@@ -61284,7 +61449,10 @@
         "https://dazmond.com/assets/products/shop/66a6191d5aa7b174e0e2.jpg",
         "https://dazmond.com/assets/products/shop/5b411b50e2d42a41a2db.jpg",
         "https://dazmond.com/assets/products/shop/dd8fb0ab7ec84589ab2c.jpg"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-shopify-calcetines-de-tripulacion-daz-premium-2",
@@ -61398,7 +61566,10 @@
         "https://dazmond.com/assets/products/shop/f143ee2de172a48e518d.jpg",
         "https://dazmond.com/assets/products/shop/060a608163ee02c51dbb.jpg",
         "https://dazmond.com/assets/products/shop/0c40c2c1f37c5cb40221.jpg"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-shopify-calcetines-de-tripulacion-daz-premium-4",
@@ -61570,7 +61741,10 @@
         "https://dazmond.com/assets/products/shop/bcdec03d12443ffed897.jpg",
         "https://dazmond.com/assets/products/shop/34068ba7296e3d7c2c41.jpg",
         "https://dazmond.com/assets/products/shop/c4e97938823778821d52.jpg"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-interestprint-design-yoga-pants",
@@ -61629,7 +61803,10 @@
         "https://dazmond.com/assets/products/shop/b199a1106822985000db.jpg",
         "https://dazmond.com/assets/products/shop/5f0bff779bde24568635.jpg",
         "https://dazmond.com/assets/products/shop/bdc99a0a5b69b57a2e4b.jpg"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-interestprint-design-yoga-pants-1",
@@ -61746,7 +61923,10 @@
         "https://dazmond.com/assets/products/shop/62f61cd091095db1592e.jpg",
         "https://dazmond.com/assets/products/shop/a1b5efe265d17e58a701.jpg",
         "https://dazmond.com/assets/products/shop/d6222267e9a097e053fb.jpg"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-interestprint-design-yoga-zipper-vest-1",
@@ -61991,7 +62171,10 @@
         "https://dazmond.com/assets/products/shop/ecd0d256533a98a23cab.jpg",
         "https://dazmond.com/assets/products/shop/fcbf41f0c4d147aabc3c.jpg",
         "https://dazmond.com/assets/products/shop/2e413ecc75855fb48382.jpg"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-shopify-zapatillas-de-baloncesto-daz-de-cuero-sintetico-para-hombre-white",
@@ -62062,7 +62245,10 @@
         "https://dazmond.com/assets/products/shop/fcbf41f0c4d147aabc3c.jpg",
         "https://dazmond.com/assets/products/shop/2e413ecc75855fb48382.jpg",
         "https://dazmond.com/assets/products/shop/8764e521781bf1d46c23.jpg"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-interestprint-design-men-s-long-sleeve-rash-guard-ships-from-usa-black",
@@ -62111,7 +62297,10 @@
       "images": [
         "https://dazmond.com/assets/products/shop/1f7a6f05e708d6b86d69.jpg",
         "https://dazmond.com/assets/products/shop/f825d887450b77dc0ad3.jpg"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-interestprint-design-men-s-long-sleeve-rash-guard-ships-from-usa-flower-grey",
@@ -62166,7 +62355,10 @@
         "https://dazmond.com/assets/products/shop/f8823b7965f90e95bcf1.jpg",
         "https://dazmond.com/assets/products/shop/d5499463f858f98b012a.jpg",
         "https://dazmond.com/assets/products/shop/f825d887450b77dc0ad3.jpg"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-interestprint-design-men-s-long-sleeve-rash-guard-ships-from-usa-sapphire-blue",
@@ -62229,7 +62421,10 @@
         "https://dazmond.com/assets/products/shop/585085e676ef0e51f396.jpg",
         "https://dazmond.com/assets/products/shop/d5499463f858f98b012a.jpg",
         "https://dazmond.com/assets/products/shop/f825d887450b77dc0ad3.jpg"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-shopify-mallas-meridian-de-daz-under-armour-para-mujer",
@@ -62279,7 +62474,10 @@
       "imported": "2026-11-29",
       "images": [
         "https://dazmond.com/assets/products/shop/078486f9226ea7a5c7fb.jpg"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-shopify-calcetines-daz-de-longitud-media",
@@ -62322,7 +62520,10 @@
         "https://dazmond.com/assets/products/shop/601d2a3b0300e0c748b9.jpg",
         "https://dazmond.com/assets/products/shop/26f36c01788d5a444483.jpg",
         "https://dazmond.com/assets/products/shop/02ac079a2d544c73c130.jpg"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     },
     {
       "id": "dz-shopify-zapatillas-daz-luxury-de-baloncesto",
@@ -62428,7 +62629,10 @@
         "https://dazmond.com/assets/products/shop/7483980c0ce49d459a18.jpg",
         "https://dazmond.com/assets/products/shop/966cb065b8da68545dff.jpg",
         "https://dazmond.com/assets/products/shop/37cdd5f51defb21e789f.jpg"
-      ]
+      ],
+      "hidden": true,
+      "hidden_reason": "marca DAZMOND (no es de DPF)",
+      "available": false
     }
   ]
 }
