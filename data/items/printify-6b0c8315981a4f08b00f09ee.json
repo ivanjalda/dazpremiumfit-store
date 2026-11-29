@@ -15,9 +15,9 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/camiseta",
-  "mujer/camisetas-blusas-tops"
+  "hombre/camiseta"
  ],
+ "cats_curador": "2026-11-29",
  "cg": "printify-6b0c8315981a4f08b00f09ee",
  "color": "Black",
  "created": "2026-11-29",
@@ -31,6 +31,9 @@
  ],
  "draft": false,
  "fam": "immortal-warrior-tiger",
+ "fixed_cats": [
+  "hombre/camiseta"
+ ],
  "hidden": false,
  "id": "printify-6b0c8315981a4f08b00f09ee",
  "img_checked": "2026-11-29",
@@ -45,8 +48,9 @@
  "name_es": "Camiseta de Tirantes Immortal Warrior Gold Tiger",
  "needs_review": false,
  "needs_studio": true,
+ "page": true,
  "price_usd": 33.99,
- "rank": 3,
+ "rank": 52,
  "shipping_usd": 4.95,
  "shipping_worst_usd": 13.49,
  "shop_category": "",

@@ -14,7 +14,7 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "mujer/camisetas-blusas-tops"
+  "mujer/chaqueta-sudadera-sueter"
  ],
  "cats_curador": "2026-11-29",
  "cg": "printify-6b0a4313cefbb1b2e907a6fb",
@@ -30,7 +30,9 @@
  ],
  "draft": false,
  "fam": "tough-bitch-sweat",
- "fixed_cats": true,
+ "fixed_cats": [
+  "mujer/chaqueta-sudadera-sueter"
+ ],
  "gender": "women",
  "hidden": false,
  "id": "printify-6b0a4313cefbb1b2e907a6fb",
@@ -48,7 +50,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 61.99,
- "rank": 161,
+ "rank": 7,
  "shipping_usd": 8.79,
  "shipping_worst_usd": 8.79,
  "shop_category": "",

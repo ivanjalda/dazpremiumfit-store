@@ -32,7 +32,9 @@
  ],
  "draft": false,
  "fam": "immortal-warrior-train",
- "fixed_cats": true,
+ "fixed_cats": [
+  "hombre/camiseta"
+ ],
  "gender": "unisex",
  "hidden": false,
  "id": "printify-6b0a430451bee69afc0a2c85",
@@ -50,7 +52,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 28.99,
- "rank": 162,
+ "rank": 39,
  "shipping_usd": 7.99,
  "shipping_worst_usd": 7.99,
  "shop_category": "",

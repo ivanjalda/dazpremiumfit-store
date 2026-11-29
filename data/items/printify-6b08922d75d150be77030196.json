@@ -16,8 +16,9 @@
  "badge": "new",
  "categories": [
   "hombre/camiseta",
-  "mujer/camisetas-blusas-tops"
+  "mujer/camisetas-deportivas"
  ],
+ "cats_curador": "2026-11-29",
  "cg": "printify-6b08922d75d150be77030196",
  "color": "Black",
  "created": "2026-11-26",
@@ -32,6 +33,10 @@
  ],
  "draft": false,
  "fam": "emblem-tee",
+ "fixed_cats": [
+  "hombre/camiseta",
+  "mujer/camisetas-deportivas"
+ ],
  "gender": "unisex",
  "hidden": false,
  "id": "printify-6b08922d75d150be77030196",
@@ -49,7 +54,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 28.99,
- "rank": 530,
+ "rank": 49,
  "shipping_usd": 7.99,
  "shipping_worst_usd": 7.99,
  "shop_category": "",

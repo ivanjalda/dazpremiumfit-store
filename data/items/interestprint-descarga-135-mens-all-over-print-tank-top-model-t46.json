@@ -15,8 +15,10 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/camiseta"
+  "hombre/camiseta",
+  "mujer/camisetas-deportivas"
  ],
+ "cats_curador": "2026-11-29",
  "cg": "t-daz-premium-fit-dpf-camiseta-de-tirantes",
  "color": "Black",
  "created": "2026-11-25",
@@ -31,6 +33,10 @@
  ],
  "draft": false,
  "fam": "premium-fit-camiseta",
+ "fixed_cats": [
+  "hombre/camiseta",
+  "mujer/camisetas-deportivas"
+ ],
  "gender": "men",
  "hidden": false,
  "id": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
@@ -47,7 +53,7 @@
  "needs_studio": false,
  "page": true,
  "price_usd": 22.99,
- "rank": 230,
+ "rank": 21,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa deportiva > Tops deportivos > Camisetas sin mangas",

@@ -14,9 +14,9 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "calzado-hombre/zapatillas-hombre",
-  "calzado-mujer/zapatillas"
+  "calzado-hombre/zapatillas-hombre"
  ],
+ "cats_curador": "2026-11-29",
  "cg": "printify-6b0c83e35593bee60b0baf88",
  "color": "White",
  "created": "2026-11-29",
@@ -32,6 +32,9 @@
  ],
  "draft": false,
  "fam": "tiger-training-sneakers",
+ "fixed_cats": [
+  "calzado-hombre/zapatillas-hombre"
+ ],
  "hidden": false,
  "id": "printify-6b0c83e35593bee60b0baf88-white",
  "look": [
@@ -45,8 +48,9 @@
  "name_es": "Zapatillas de Entrenamiento Tiger Gold · Blanco",
  "needs_review": false,
  "needs_studio": true,
+ "page": true,
  "price_usd": 51.99,
- "rank": 119,
+ "rank": 46,
  "shipping_usd": 18.79,
  "shipping_worst_usd": 18.79,
  "shop_category": "",

@@ -14,9 +14,9 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/chandal-sudaderas",
-  "mujer/chaqueta-sudadera-sueter"
+  "hombre/chandal-sudaderas"
  ],
+ "cats_curador": "2026-11-29",
  "cg": "printify-6b0c831d45fbfa325208e429",
  "color": "Black",
  "created": "2026-11-29",
@@ -31,6 +31,9 @@
  ],
  "draft": false,
  "fam": "immortal-warrior-crewneck",
+ "fixed_cats": [
+  "hombre/chandal-sudaderas"
+ ],
  "hidden": false,
  "id": "printify-6b0c831d45fbfa325208e429",
  "look": [
@@ -44,8 +47,9 @@
  "name_es": "Sudadera Immortal Warrior Roja",
  "needs_review": false,
  "needs_studio": true,
+ "page": true,
  "price_usd": 45.99,
- "rank": 120,
+ "rank": 38,
  "shipping_usd": 8.79,
  "shipping_worst_usd": 8.79,
  "shop_category": "",

@@ -13,8 +13,9 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "mujer/chaqueta-sudadera-sueter"
+  "hombre/chandal-sudaderas"
  ],
+ "cats_curador": "2026-11-29",
  "cg": "printify-6b0c85664d4072425d0c3dd7",
  "color": "Black",
  "created": "2026-11-29",
@@ -28,6 +29,9 @@
  ],
  "draft": false,
  "fam": "beast-mode-cropped",
+ "fixed_cats": [
+  "hombre/chandal-sudaderas"
+ ],
  "hidden": false,
  "id": "printify-6b0c85664d4072425d0c3dd7",
  "look": [
@@ -41,8 +45,9 @@
  "name_es": "Sudadera corta Beast Mode Black",
  "needs_review": false,
  "needs_studio": true,
+ "page": true,
  "price_usd": 61.99,
- "rank": 125,
+ "rank": 6,
  "shipping_usd": 8.79,
  "shipping_worst_usd": 8.79,
  "shop_category": "",

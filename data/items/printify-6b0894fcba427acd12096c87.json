@@ -32,7 +32,9 @@
  ],
  "draft": false,
  "fam": "immortal-warrior-edition",
- "fixed_cats": true,
+ "fixed_cats": [
+  "hombre/camiseta"
+ ],
  "gender": "unisex",
  "hidden": false,
  "id": "printify-6b0894fcba427acd12096c87",
@@ -50,7 +52,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 28.99,
- "rank": 535,
+ "rank": 51,
  "shipping_usd": 7.99,
  "shipping_worst_usd": 7.99,
  "shop_category": "",

@@ -14,9 +14,9 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/camiseta",
-  "mujer/camisetas-blusas-tops"
+  "hombre/camiseta"
  ],
+ "cats_curador": "2026-11-29",
  "cg": "printify-6b0c83096203dbabd50fc592",
  "color": "Black",
  "created": "2026-11-29",
@@ -30,6 +30,9 @@
  ],
  "draft": false,
  "fam": "beast-mode-racerback",
+ "fixed_cats": [
+  "hombre/camiseta"
+ ],
  "hidden": false,
  "id": "printify-6b0c83096203dbabd50fc592",
  "img_checked": "2026-11-29",
@@ -44,8 +47,9 @@
  "name_es": "Camiseta Deportiva Beast Mode Negro",
  "needs_review": false,
  "needs_studio": true,
+ "page": true,
  "price_usd": 34.99,
- "rank": 25,
+ "rank": 80,
  "shipping_usd": 5.39,
  "shipping_worst_usd": 13.49,
  "shop_category": "",
