@@ -1,0 +1,99 @@
+{
+  "resumen": "Hemos alcanzado 125 productos listos en la tienda con la web técnica funcionando sin errores. Sin embargo, cerramos los últimos siete días con cero ventas, por lo que urge activar la atracción de clientes sin coste.",
+  "que_hacen_los_referentes": [
+    "Gymshark muestra a personas reales entrenando con su ropa en vídeos cortos de móvil en lugar de fotos de estudio.",
+    "Lululemon y Alo Yoga enseñan cómo combinar prendas para vestir con estilo tanto en la calle como en el gimnasio.",
+    "Myprotein comparte ideas prácticas de uso de sus productos mediante rutinas y recetas sencillas sin prometer milagros de salud."
+  ],
+  "decisiones": [
+    "Diseño: Crear plantillas visuales con fondos negros y detalles en rojo y dorado para destacar las fotos de las prendas principales.",
+    "Estructura web: Reordenar la página de inicio para mostrar arriba del todo los 15 leggings de mujer y las 22 camisetas de hombre, que son nuestros productos más fuertes.",
+    "Ventas: Incluir en cada ficha de producto una recomendación manual de 'completa tu conjunto' combinando parte de arriba con parte de abajo.",
+    "Redes: Publicar 2 vídeos diarios tipo Reel y TikTok grabados con el móvil mostrando la caída de la tela y los detalles de las prendas.",
+    "Servicio al cliente: Responder todos los mensajes directos y dudas en menos de 15 minutos en horario comercial para no perder compradores indecisos."
+  ],
+  "frases_disenos": {
+    "hombre": [
+      "FORGED IN DISCIPLINE",
+      "RELENTLESS AMBITION",
+      "DAZ GOLD STANDARD",
+      "POWER NEVER RESTS"
+    ],
+    "mujer": [
+      "ELEGANCE IN MOTION",
+      "UNSTOPPABLE GRACE",
+      "GOLDEN ENERGY",
+      "STRENGTH MEETS BEAUTY"
+    ]
+  },
+  "temas_redes": [
+    "Lunes: Vídeo corto mostrando la camiseta negra de hombre combinada con pantalón corto rojo para empezar la semana con energía.",
+    "Martes: Demostración en vídeo de cómo no transparentan los leggings de mujer al agacharse y moverse.",
+    "Miércoles: Publicación de estilo explicando cómo lucir la sudadera premium tanto para entrenar como para salir.",
+    "Jueves: Preguntas y respuestas en historias aclarando dudas de tallas y medidas exactas de las prendas.",
+    "Viernes: Presentación del conjunto deportivo femenino en negro y dorado destacando los acabados de las costuras.",
+    "Sábado: Reto de fin de semana invitando a los seguidores a compartir su entrenamiento mencionando a la marca.",
+    "Domingo: Repaso semanal de los productos más vistos destacando las prendas disponibles de entrega inmediata."
+  ],
+  "servicio_cliente": [
+    "Crear una guía pública y clara de tallas en centímetros con fotos de ejemplo para que nadie dude al elegir su medida.",
+    "Activar respuestas rápidas guardadas en Instagram y WhatsApp con un saludo cercano y las respuestas a las 5 dudas más comunes."
+  ],
+  "tareas_dueno": [
+    "Hacer una compra de prueba de 1 euro en la web para verificar personalmente que Stripe y la pasarela de cobro funcionan sin problemas.",
+    "Vincular la cuenta de Instagram y TikTok con el catálogo de la tienda para que la gente pueda entrar a comprar directamente desde las publicaciones."
+  ],
+  "fecha": "2026-11-29",
+  "datos": {
+    "productos_visibles": 125,
+    "secciones": {
+      "mujer/camisetas-blusas-tops": 26,
+      "hombre/camiseta": 22,
+      "mujer/chaqueta-sudadera-sueter": 15,
+      "mujer/leggings": 15,
+      "hombre/chandal-sudaderas": 14,
+      "hombre/pantalones-cortos": 11,
+      "decor": 9,
+      "mujer/vestidos-monos-petos": 4,
+      "mujer/conjuntos": 3,
+      "hombre/pantalones": 2,
+      "mujer/falda": 1,
+      "hombre/gorro-bufanda": 1,
+      "mujer/pantalones-cortos": 1,
+      "mujer/pantalones": 1
+    },
+    "mas_vendidos": [],
+    "mejora_diaria": [
+      {
+        "day": "2026-11-29",
+        "visible": 125,
+        "new_week": 125,
+        "sold30": 0,
+        "sold_today": 0,
+        "rev30": 0,
+        "polished": 0
+      }
+    ],
+    "medico": [
+      {
+        "t": "2026-11-29 02:10",
+        "fixes": 0,
+        "problems": 0
+      },
+      {
+        "t": "2026-11-29 11:05",
+        "fixes": 0,
+        "problems": 0
+      },
+      {
+        "t": "2026-11-29 16:31",
+        "fixes": 0,
+        "problems": 0
+      }
+    ],
+    "ventas_stripe": {
+      "pedidos_7_dias": 0,
+      "importe_7_dias": 0.0
+    }
+  }
+}

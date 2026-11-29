@@ -270,7 +270,22 @@
   },
   "design_studio": {
     "designs_per_day": 2,
-    "enabled": true
+    "enabled": true,
+    "slogans_semana": {
+      "men": [
+        "FORGED IN DISCIPLINE",
+        "RELENTLESS AMBITION",
+        "DAZ GOLD STANDARD",
+        "POWER NEVER RESTS"
+      ],
+      "women": [
+        "ELEGANCE IN MOTION",
+        "UNSTOPPABLE GRACE",
+        "GOLDEN ENERGY",
+        "STRENGTH MEETS BEAUTY"
+      ],
+      "from": "2026-11-29"
+    }
   },
   "meta_publisher": {
     "enabled": false
@@ -295,5 +310,17 @@
     ],
     "nota": "Suplementos: SOLO los de Productifi (wish4.com). Supliful es de pago y no se usa."
   },
-  "dpf_settings_version": 3
+  "dpf_settings_version": 3,
+  "temas_redes_semana": {
+    "from": "2026-11-29",
+    "temas": [
+      "Lunes: Vídeo corto mostrando la camiseta negra de hombre combinada con pantalón corto rojo para empezar la semana con energía.",
+      "Martes: Demostración en vídeo de cómo no transparentan los leggings de mujer al agacharse y moverse.",
+      "Miércoles: Publicación de estilo explicando cómo lucir la sudadera premium tanto para entrenar como para salir.",
+      "Jueves: Preguntas y respuestas en historias aclarando dudas de tallas y medidas exactas de las prendas.",
+      "Viernes: Presentación del conjunto deportivo femenino en negro y dorado destacando los acabados de las costuras.",
+      "Sábado: Reto de fin de semana invitando a los seguidores a compartir su entrenamiento mencionando a la marca.",
+      "Domingo: Repaso semanal de los productos más vistos destacando las prendas disponibles de entrega inmediata."
+    ]
+  }
 }
