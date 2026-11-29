@@ -593,6 +593,10 @@
           ${p.sizes && p.sizes.length ? `<p class="eyebrow" style="margin-top:26px">${t('size')}</p>
             <div class="options" id="sizes">${p.sizes.map(s => `<button type="button" data-size="${esc(s)}">${esc(s)}</button>`).join('')}</div>` : '<div style="height:22px"></div>'}
           <div class="actions">
+            ${canBuy && p.stripe_sub_link && p.sub_price_usd ? `<div class="sub-box"><p class="sub-title">${S.lang === 'es' ? 'Suscríbete y ahorra 10 %' : 'Subscribe & save 10%'}</p>
+              <p class="sub-price">${money(p.sub_price_usd)} <span>${S.lang === 'es' ? '/ mes' : '/ month'}</span></p>
+              <p class="sub-note">${S.lang === 'es' ? 'Te llega cada mes a casa. Sin permanencia: cancelas cuando quieras.' : 'Delivered every month. No commitment: cancel anytime.'}</p>
+              <button class="btn btn-block sub-btn" id="subBtn">${S.lang === 'es' ? 'Suscribirme cada mes' : 'Subscribe monthly'}</button></div>` : ''}
             ${canBuy ? `<button class="btn btn-solid btn-block" id="buyBtn">${t('buy')}</button>
             <button class="btn btn-block" id="addBtn">${t('add')}</button>` : `<p class="muted">${t('soon')}</p>`}
             <button class="btn btn-block" data-fav="${p.id}" style="border-color:var(--line2)">${S.favs.includes(p.id) ? '♥' : '♡'} ${t('favs')}</button>
@@ -614,6 +618,13 @@
     $$('#sizes button').forEach(b => { b.onclick = () => { size = b.dataset.size; $$('#sizes button').forEach(x => x.classList.toggle('sel', x === b)); }; });
     const needSize = () => p.sizes && p.sizes.length && !size;
     if ($('#addBtn')) $('#addBtn').onclick = () => { if (needSize()) { toast(t('choose_size')); return; } addToCart(p.id, size); };
+    if ($('#subBtn')) $('#subBtn').onclick = () => {
+      track('clicks', p.id);
+      const url = new URL(p.stripe_sub_link);
+      url.searchParams.set('locale', S.lang);
+      if (S.user && S.user.email) url.searchParams.set('prefilled_email', S.user.email);
+      location.href = url.toString();
+    };
     if ($('#buyBtn')) $('#buyBtn').onclick = () => { if (needSize()) { toast(t('choose_size')); return; } pay(p); };
   }
 

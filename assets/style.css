@@ -391,3 +391,11 @@ h1,h2,h3,h4{color:#fff;text-transform:uppercase;letter-spacing:.01em;font-weight
 .partner h3{font-size:clamp(24px,3.4vw,34px)}
 .partner p{color:var(--pearl)}
 .partner .btn{align-self:flex-start;margin-top:8px}
+
+/* Suscripción mensual de suplementos (negro y dorado) */
+.sub-box{background:#0b0b0b;border:1px solid #C9A227;padding:18px 18px 16px;margin-bottom:12px;text-align:center}
+.sub-box .sub-title{color:#C9A227;font-family:Anton,Impact,sans-serif;letter-spacing:.06em;text-transform:uppercase;font-size:18px;margin:0 0 6px}
+.sub-box .sub-price{color:#fff;font-size:26px;font-weight:800;margin:0}
+.sub-box .sub-price span{font-size:14px;font-weight:500;color:#bbb}
+.sub-box .sub-note{color:#bbb;font-size:13px;margin:6px 0 12px}
+.sub-box .sub-btn{background:linear-gradient(90deg,#B8901F,#E6C55A,#B8901F);color:#0b0b0b;border:0;font-weight:800}
