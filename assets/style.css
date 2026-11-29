@@ -399,3 +399,9 @@ h1,h2,h3,h4{color:#fff;text-transform:uppercase;letter-spacing:.01em;font-weight
 .sub-box .sub-price span{font-size:14px;font-weight:500;color:#bbb}
 .sub-box .sub-note{color:#bbb;font-size:13px;margin:6px 0 12px}
 .sub-box .sub-btn{background:linear-gradient(90deg,#B8901F,#E6C55A,#B8901F);color:#0b0b0b;border:0;font-weight:800}
+
+/* Ancho completo: la tienda ocupa toda la pantalla a lo ancho (en pantallas grandes, más columnas) */
+.runway,.grid,.section{max-width:none!important}
+@media(min-width:1500px){.grid{grid-template-columns:repeat(5,1fr)}}
+@media(min-width:1900px){.runway,.grid{grid-template-columns:repeat(6,1fr)}}
+@media(min-width:2400px){.runway,.grid{grid-template-columns:repeat(7,1fr)}}
