@@ -281,6 +281,72 @@
     "w": 0.35,
     "top": 0.15
    }
+  },
+  "vestido-deportivo": {
+   "buscar": "Women's Skater Dress (AOP)",
+   "color": "",
+   "tipo": "women's sport dress",
+   "para": "women",
+   "nombre_en": "Sport Dress",
+   "logo": {
+    "w": 0.3,
+    "top": 0.15
+   }
+  },
+  "mono-deportivo": {
+   "buscar": "Jumpsuit",
+   "color": "",
+   "tipo": "women's jumpsuit",
+   "para": "women",
+   "nombre_en": "Sport Jumpsuit",
+   "logo": {
+    "w": 0.3,
+    "top": 0.15
+   }
+  },
+  "sujetador-aop": {
+   "buscar": "Sports Bra (AOP)",
+   "color": "",
+   "tipo": "women's sports bra",
+   "para": "women",
+   "nombre_en": "Sports Bra",
+   "logo": {
+    "w": 0.4,
+    "top": 0.2
+   }
+  },
+  "leggings-aop": {
+   "buscar": "Leggings (AOP)",
+   "color": "",
+   "tipo": "women's leggings",
+   "para": "women",
+   "nombre_en": "Leggings",
+   "logo": {
+    "w": 0.3,
+    "top": 0.1
+   }
+  },
+  "falda-deportiva": {
+   "buscar": "Skort",
+   "color": "",
+   "tipo": "women's sport skirt",
+   "para": "women",
+   "nombre_en": "Sport Skort",
+   "logo": {
+    "w": 0.3,
+    "top": 0.15
+   }
+  },
+  "falda-deportiva-2": {
+   "buscar": "Women's Skater Skirt (AOP)",
+   "color": "",
+   "tipo": "women's sport skirt",
+   "para": "women",
+   "nombre_en": "Sport Skirt",
+   "logo": {
+    "w": 0.3,
+    "top": 0.15
+   }
   }
  },
  "nota_basicos": "'basicos' = línea DPF Essential: cada plantilla se crea UNA sola vez con el emblema DPF pequeño (no por cada diseño).",
