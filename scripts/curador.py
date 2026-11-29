@@ -125,6 +125,8 @@ def ensure_dpf_menu():
         return
     changed = False
     for m in cat.get("menus", []):
+        if m.get("id") == "identidad" and m.get("page") != "identidad":
+            m["page"], changed = "identidad", True  # «La marca DPF» abre su página
         for g in m.get("groups") or []:
             if g.get("id") == "hombre" and not any(i.get("id") == "mallas-leggings" for i in g.get("items", [])):
                 items = g.setdefault("items", [])
