@@ -931,7 +931,7 @@ def quality_guard(plist, cfg):
     for p in sorted(plist, key=lambda x: x.get("rank", 9999)):
         if p.get("archived") or str(p.get("supplier_id", "")).upper().startswith("DEMO-"):
             continue
-        title = ((p.get("source_title") or "") + " " + re.sub(r"[-_]+", " ", str(p.get("supplier_id", "")))).lower()
+        title = ((p.get("source_title") or "") + " " + re.sub(r"[-_]+", " ", str(p.get("supplier_id", "")) )).lower()
         groups = {_group_of(c) for c in p.get("categories", [])}
         # 1. el nombre dice "hombre" o "mujer" y la sección no cuadra → se recoloca UNA vez y se queda fijo
         if not p.get("locked_category") and not p.get("fixed_cats"):
@@ -1112,7 +1112,12 @@ def cleanup(plist, cfg):
             p["archived"] = "proveedor"
             newly.append(p)
         nosale = cfg.get("cleanup", {}).get("archive_no_sales_days", 90)
-        age = (NOW.date() - datetime.strptime(p.get("created", TODAY), "%Y-%m-%d").date()).days
+        created_str = p.get("created", TODAY)
+        try:
+            created_date = datetime.strptime(created_str, "%Y-%m-%d").date()
+        except (ValueError, TypeError):
+            created_date = NOW.date()
+        age = (NOW.date() - created_date).days
         st = _STATS.get(p["id"], {})
         if (nosale and age >= nosale and not p.get("archived") and not st.get("sales_30d")
                 and not p.get("ever_sold") and not str(p.get("supplier_id", "")).upper().startswith("DEMO-")):
@@ -1380,7 +1385,7 @@ def sort_images(p, row_images, row_model_images):
     p["images_original"] = originals or p.get("images_original", [])
     p["images_model"] = models or p.get("images_model", [])
     ver = verified_photos(p["id"])
-    if p.get("shop_verified"):  # fotos elegidas por ti (Shopify o bot): ya están revisadas
+    if p.get("shop_verified"):  # fotos elegidas por ti (Shopify or bot): ya están revisadas
         p["visual_verified"] = True
         p["display_images"] = ver + [u for u in row_images + row_model_images if u not in ver] or ver + p["images_original"] + p["images_model"]
         return
@@ -1806,7 +1811,12 @@ def main():
     # Puntuación
     for p in plist:
         s = stats[p["id"]]
-        days = (NOW.date() - datetime.strptime(p["created"], "%Y-%m-%d").date()).days
+        created_str = p.get("created", TODAY)
+        try:
+            created_date = datetime.strptime(created_str, "%Y-%m-%d").date()
+        except (ValueError, TypeError):
+            created_date = NOW.date()
+        days = (NOW.date() - created_date).days
         p["score"] = round(s["sales_30d"] * 12 + s["sales_today"] * 20 + s["clicks"] * 0.6 + s["views"] * 0.05
                            + (p.get("margin_pct") or 0) * 0.1 + max(0, 14 - days) * 1.5
                            + (3 if p["visual_verified"] else 0), 2)
@@ -1828,13 +1838,18 @@ def main():
         p["rank"] = i + 1
         s = stats[p["id"]]
         badge = None
+        created_str = p.get("created", TODAY)
+        try:
+            created_date = datetime.strptime(created_str, "%Y-%m-%d").date()
+        except (ValueError, TypeError):
+            created_date = NOW.date()
         if p["id"] in top:
             badge = "top1" if top[p["id"]] == 0 else "bestseller"
         elif isinstance(p.get("stock"), int) and 0 < p["stock"] <= b.get("low_stock_threshold", 5):
             badge = "lowstock"
         elif s.get("views_today", 0) >= b.get("high_demand_views_today", 40) or s["sales_today"] >= 2:
             badge = "hot"
-        elif (NOW.date() - datetime.strptime(p["created"], "%Y-%m-%d").date()).days <= 14:
+        elif (NOW.date() - created_date).days <= 14:
             badge = "new"
         p["badge"] = badge
 
