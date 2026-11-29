@@ -493,6 +493,24 @@ def has_print(path, cache, budget):
         return None
 
 
+def cam_rank(u):
+    """Orden de las fotos de Printify: de frente primero, luego la espalda; las de la manga, de lado o de detalle al final
+    (antes muchas camisetas salían en la tienda con la foto de la manga y parecían lisas)."""
+    m = re.search(r"camera_label=([a-z0-9-]+)", str(u))
+    c = m.group(1) if m else ""
+    if not c:
+        return 3
+    if c in ("front", "person", "model") or c.startswith(("person", "model")):
+        return 0
+    if c.startswith("front") and not re.search(r"sleeve|side|leg", c):
+        return 1
+    if c == "back":
+        return 2
+    if re.search(r"sleeve|side|left|right|top|bottom|detail|folded|close|zoom|lifestyle|context", c):
+        return 4
+    return 3
+
+
 def owner_hidden():
     """data/ocultar_dpf.json: productos que el dueño (o la revisión en vivo) ha quitado de la web.
     Quitar un id de la lista lo vuelve a mostrar."""
@@ -624,6 +642,10 @@ def main():
                 n_name += 1
         # 5. collages al fondo
         imgs = p.get("display_images") or []
+        if DPF and imgs and any("camera_label=" in str(i) for i in imgs):
+            ordered = sorted(imgs, key=cam_rank)
+            if ordered != imgs:
+                p["display_images"] = imgs = ordered
         if DPF and imgs and not str(p.get("id", "")).startswith("productifi"):
             checks = [(i, has_print(i, cache, budget)) for i in imgs[:4]]
             grandes = [i for i, v in checks if v]
