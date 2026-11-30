@@ -10,7 +10,8 @@
  "ai_ver": 2,
  "art_note": "Clean studio product photography against a plain background, standard e-commerce presentation without lifestyle context.",
  "art_score": 6,
- "available": false,
+ "audited": "2026-11-30",
+ "available": true,
  "badge": "new",
  "categories": [
   "decor"
@@ -23,16 +24,17 @@
  "details_en": "· Made to order\n· Worldwide shipping",
  "details_es": "· Hecho a pedido\n· Envío a todo el mundo",
  "display_images": [
-  "https://images-api.printify.com/mockup/6b0cc74d00d0f805430645bb/149524/126538/bunny-pink-gear-gym-bag.jpg?camera_label=front",
-  "https://images-api.printify.com/mockup/6b0cc74d00d0f805430645bb/149524/126539/bunny-pink-gear-gym-bag.jpg?camera_label=back"
+  "https://images-api.printify.com/mockup/6b0cc74d00d0f805430645bb/149524/126539/bunny-pink-gear-gym-bag.jpg?camera_label=back",
+  "https://images-api.printify.com/mockup/6b0cc74d00d0f805430645bb/149524/126538/bunny-pink-gear-gym-bag.jpg?camera_label=front"
  ],
  "draft": false,
  "fam": "bunny-gear-gym",
+ "gender": "unisex",
  "hidden": false,
  "id": "printify-6b0cc74d00d0f805430645bb-navy",
  "img_checked": "2026-11-30",
  "look": [
-  "printify-6b0cc74b88fcad1099009255"
+  "printify-6b0da3d27d7e816e11029990"
  ],
  "material": "",
  "name_en": "Bunny Pink Gym Bag · Navy",
@@ -41,7 +43,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 62.99,
- "rank": 9,
+ "rank": 23,
  "shipping_usd": 12.19,
  "shipping_worst_usd": 25.49,
  "shop_category": "",
