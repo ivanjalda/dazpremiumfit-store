@@ -1512,5 +1512,745 @@
       ]
     },
     "v": 2
+  },
+  "gorra|Black": {
+    "blueprint_id": 10408,
+    "blueprint": "Performance Cap by Yupoong",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      391147
+    ],
+    "position": "front_left_dtf",
+    "positions": [
+      "front_left_dtf",
+      "front_right_dtf"
+    ],
+    "areas": {
+      "front_left_dtf": [
+        750,
+        705
+      ],
+      "front_right_dtf": [
+        750,
+        705
+      ]
+    },
+    "v": 2
+  },
+  "gorra-trucker|Black": {
+    "blueprint_id": 1128,
+    "blueprint": "Trucker Caps",
+    "provider_id": 41,
+    "provider": "Duplium",
+    "variant_ids": [
+      84650
+    ],
+    "position": "front",
+    "positions": [
+      "front"
+    ],
+    "areas": {
+      "front": [
+        1650,
+        750
+      ]
+    },
+    "v": 2
+  },
+  "gorro|Black": {
+    "blueprint_id": 5665,
+    "blueprint": "12\" Solid Cuffed Beanie",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      254054
+    ],
+    "position": "front_embroidery",
+    "positions": [
+      "front_embroidery"
+    ],
+    "areas": {
+      "front_embroidery": [
+        1200,
+        675
+      ]
+    },
+    "v": 2
+  },
+  "gorro|Navy": {
+    "blueprint_id": 5665,
+    "blueprint": "12\" Solid Cuffed Beanie",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      254072
+    ],
+    "position": "front_embroidery",
+    "positions": [
+      "front_embroidery"
+    ],
+    "areas": {
+      "front_embroidery": [
+        1200,
+        675
+      ]
+    },
+    "v": 2
+  },
+  "gorra-snapback|Black": {
+    "blueprint_id": 5177,
+    "blueprint": "Snapback Cap",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      242758
+    ],
+    "position": "front_left_dtf",
+    "positions": [
+      "front_left_dtf",
+      "front_right_dtf"
+    ],
+    "areas": {
+      "front_left_dtf": [
+        750,
+        705
+      ],
+      "front_right_dtf": [
+        750,
+        705
+      ]
+    },
+    "v": 2
+  },
+  "bolsa-gimnasio|Navy": {
+    "blueprint_id": 2765,
+    "blueprint": "Gym Bag",
+    "provider_id": 99,
+    "provider": "Printify Choice",
+    "variant_ids": [
+      149524
+    ],
+    "position": "back_embroidery",
+    "positions": [
+      "back_embroidery"
+    ],
+    "areas": {
+      "back_embroidery": [
+        1500,
+        1500
+      ]
+    },
+    "v": 2
+  },
+  "toalla-gimnasio|Black": {
+    "blueprint_id": 5589,
+    "blueprint": "Sport Towel",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      250949
+    ],
+    "position": "top_center_dtf",
+    "positions": [
+      "top_center_dtf",
+      "bottom_center_dtf"
+    ],
+    "areas": {
+      "top_center_dtf": [
+        4200,
+        1200
+      ],
+      "bottom_center_dtf": [
+        4200,
+        1200
+      ]
+    },
+    "v": 2
+  },
+  "camiseta|Black": {
+    "blueprint_id": 6,
+    "blueprint": "Unisex Heavy Cotton Tee",
+    "provider_id": 99,
+    "provider": "Printify Choice",
+    "variant_ids": [
+      12124,
+      12125,
+      12126,
+      12127,
+      12128,
+      12129,
+      24039,
+      24171
+    ],
+    "position": "front",
+    "positions": [
+      "back",
+      "neck",
+      "front",
+      "right_sleeve",
+      "left_sleeve"
+    ],
+    "areas": {
+      "back": [
+        3951,
+        4919
+      ],
+      "neck": [
+        750,
+        750
+      ],
+      "front": [
+        3951,
+        4919
+      ],
+      "right_sleeve": [
+        960,
+        960
+      ],
+      "left_sleeve": [
+        960,
+        960
+      ]
+    },
+    "v": 2
+  },
+  "sudadera-capucha|Black": {
+    "blueprint_id": 77,
+    "blueprint": "Unisex Heavy Blend™ Hooded Sweatshirt",
+    "provider_id": 99,
+    "provider": "Printify Choice",
+    "variant_ids": [
+      32918,
+      32919,
+      32920,
+      32921,
+      32922,
+      32923,
+      32924,
+      32925
+    ],
+    "position": "front",
+    "positions": [
+      "back",
+      "left_sleeve",
+      "right_sleeve",
+      "neck",
+      "front"
+    ],
+    "areas": {
+      "back": [
+        3033,
+        2528
+      ],
+      "left_sleeve": [
+        1181,
+        4423
+      ],
+      "right_sleeve": [
+        1181,
+        4423
+      ],
+      "neck": [
+        750,
+        750
+      ],
+      "front": [
+        2919,
+        1944
+      ]
+    },
+    "v": 2
+  },
+  "tirantes-hombre|Black": {
+    "blueprint_id": 39,
+    "blueprint": "Unisex Jersey Tank",
+    "provider_id": 30,
+    "provider": "OPT OnDemand",
+    "variant_ids": [
+      24641
+    ],
+    "position": "front",
+    "positions": [
+      "front",
+      "back"
+    ],
+    "areas": {
+      "front": [
+        3709,
+        4203
+      ],
+      "back": [
+        3709,
+        4203
+      ]
+    },
+    "v": 2
+  },
+  "camiseta|Navy": {
+    "blueprint_id": 6,
+    "blueprint": "Unisex Heavy Cotton Tee",
+    "provider_id": 99,
+    "provider": "Printify Choice",
+    "variant_ids": [
+      11986,
+      11987,
+      11988,
+      11989,
+      11990,
+      11991,
+      23993,
+      24126
+    ],
+    "position": "front",
+    "positions": [
+      "back",
+      "neck",
+      "front",
+      "right_sleeve",
+      "left_sleeve"
+    ],
+    "areas": {
+      "back": [
+        3951,
+        4919
+      ],
+      "neck": [
+        750,
+        750
+      ],
+      "front": [
+        3951,
+        4919
+      ],
+      "right_sleeve": [
+        960,
+        960
+      ],
+      "left_sleeve": [
+        960,
+        960
+      ]
+    },
+    "v": 2
+  },
+  "sudadera|Black": {
+    "blueprint_id": 49,
+    "blueprint": "Unisex Heavy Blend™ Crewneck Sweatshirt",
+    "provider_id": 99,
+    "provider": "Printify Choice",
+    "variant_ids": [
+      25397,
+      25428,
+      25459,
+      25490,
+      25521,
+      25552,
+      25583,
+      25614
+    ],
+    "position": "front",
+    "positions": [
+      "neck",
+      "right_sleeve",
+      "front",
+      "left_sleeve",
+      "back"
+    ],
+    "areas": {
+      "neck": [
+        756,
+        756
+      ],
+      "right_sleeve": [
+        1181,
+        4423
+      ],
+      "front": [
+        3185,
+        3636
+      ],
+      "left_sleeve": [
+        1181,
+        4423
+      ],
+      "back": [
+        3185,
+        3636
+      ]
+    },
+    "v": 2
+  },
+  "joggers-hombre|Black": {
+    "blueprint_id": 1398,
+    "blueprint": "Unisex Sweatpants",
+    "provider_id": 99,
+    "provider": "Printify Choice",
+    "variant_ids": [
+      103932,
+      103933,
+      103934,
+      103935,
+      103936,
+      103937
+    ],
+    "position": "left_leg_front",
+    "positions": [
+      "left_leg_front",
+      "left_leg_back",
+      "right_leg_front",
+      "right_leg_back"
+    ],
+    "areas": {
+      "left_leg_front": [
+        1200,
+        4800
+      ],
+      "left_leg_back": [
+        1200,
+        4800
+      ],
+      "right_leg_front": [
+        1200,
+        4800
+      ],
+      "right_leg_back": [
+        1200,
+        4800
+      ]
+    },
+    "v": 2
+  },
+  "camiseta|Maroon": {
+    "blueprint_id": 6,
+    "blueprint": "Unisex Heavy Cotton Tee",
+    "provider_id": 99,
+    "provider": "Printify Choice",
+    "variant_ids": [
+      11974,
+      11975,
+      11976,
+      11977,
+      11978,
+      11979,
+      23989,
+      24122
+    ],
+    "position": "front",
+    "positions": [
+      "back",
+      "neck",
+      "front",
+      "right_sleeve",
+      "left_sleeve"
+    ],
+    "areas": {
+      "back": [
+        3951,
+        4919
+      ],
+      "neck": [
+        750,
+        750
+      ],
+      "front": [
+        3951,
+        4919
+      ],
+      "right_sleeve": [
+        960,
+        960
+      ],
+      "left_sleeve": [
+        960,
+        960
+      ]
+    },
+    "v": 2
+  },
+  "sudadera-capucha|Navy": {
+    "blueprint_id": 77,
+    "blueprint": "Unisex Heavy Blend™ Hooded Sweatshirt",
+    "provider_id": 99,
+    "provider": "Printify Choice",
+    "variant_ids": [
+      32894,
+      32895,
+      32896,
+      32897,
+      32898,
+      32899,
+      32900,
+      32901
+    ],
+    "position": "front",
+    "positions": [
+      "back",
+      "left_sleeve",
+      "right_sleeve",
+      "neck",
+      "front"
+    ],
+    "areas": {
+      "back": [
+        3033,
+        2528
+      ],
+      "left_sleeve": [
+        1181,
+        4423
+      ],
+      "right_sleeve": [
+        1181,
+        4423
+      ],
+      "neck": [
+        750,
+        750
+      ],
+      "front": [
+        2919,
+        1944
+      ]
+    },
+    "v": 2
+  },
+  "tirantes-hombre|Navy": {
+    "blueprint_id": 39,
+    "blueprint": "Unisex Jersey Tank",
+    "provider_id": 30,
+    "provider": "OPT OnDemand",
+    "variant_ids": [
+      32414,
+      32415,
+      32416,
+      32418,
+      32419
+    ],
+    "position": "front",
+    "positions": [
+      "front",
+      "back"
+    ],
+    "areas": {
+      "front": [
+        3425,
+        3882
+      ],
+      "back": [
+        3425,
+        3882
+      ]
+    },
+    "v": 2
+  },
+  "toalla-gimnasio|Navy": {
+    "blueprint_id": 5589,
+    "blueprint": "Sport Towel",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      250950
+    ],
+    "position": "top_center_dtf",
+    "positions": [
+      "top_center_dtf",
+      "bottom_center_dtf"
+    ],
+    "areas": {
+      "top_center_dtf": [
+        4200,
+        1200
+      ],
+      "bottom_center_dtf": [
+        4200,
+        1200
+      ]
+    },
+    "v": 2
+  },
+  "bolsa-gimnasio|Maroon": {
+    "blueprint_id": 2765,
+    "blueprint": "Gym Bag",
+    "provider_id": 99,
+    "provider": "Printify Choice",
+    "variant_ids": [
+      149523
+    ],
+    "position": "back_embroidery",
+    "positions": [
+      "back_embroidery"
+    ],
+    "areas": {
+      "back_embroidery": [
+        1500,
+        1500
+      ]
+    },
+    "v": 2
+  },
+  "joggers-hombre|Navy": {
+    "blueprint_id": 1398,
+    "blueprint": "Unisex Sweatpants",
+    "provider_id": 99,
+    "provider": "Printify Choice",
+    "variant_ids": [
+      253662,
+      253663,
+      253664,
+      253665,
+      253666,
+      253667
+    ],
+    "position": "left_leg_front",
+    "positions": [
+      "left_leg_front",
+      "left_leg_back",
+      "right_leg_front",
+      "right_leg_back"
+    ],
+    "areas": {
+      "left_leg_front": [
+        1200,
+        4800
+      ],
+      "left_leg_back": [
+        1200,
+        4800
+      ],
+      "right_leg_front": [
+        1200,
+        4800
+      ],
+      "right_leg_back": [
+        1200,
+        4800
+      ]
+    },
+    "v": 2
+  },
+  "camiseta-mujer|Black": {
+    "blueprint_id": 88,
+    "blueprint": "Women's Softstyle Tee",
+    "provider_id": 410,
+    "provider": "Printful",
+    "variant_ids": [
+      33843,
+      33856,
+      33869,
+      33882,
+      33895
+    ],
+    "position": "front",
+    "positions": [
+      "front",
+      "back",
+      "left_sleeve",
+      "right_sleeve",
+      "front_dtf",
+      "back_dtf",
+      "left_sleeve_dtf",
+      "right_sleeve_dtf"
+    ],
+    "areas": {
+      "front": [
+        3224,
+        3650
+      ],
+      "back": [
+        3224,
+        3650
+      ],
+      "left_sleeve": [
+        1050,
+        1050
+      ],
+      "right_sleeve": [
+        1050,
+        1050
+      ],
+      "front_dtf": [
+        3600,
+        4800
+      ],
+      "back_dtf": [
+        3600,
+        4800
+      ],
+      "left_sleeve_dtf": [
+        1200,
+        1050
+      ],
+      "right_sleeve_dtf": [
+        1200,
+        1050
+      ]
+    },
+    "v": 2
+  },
+  "tirantes-mujer|Black": {
+    "blueprint_id": 1326,
+    "blueprint": "Women's Racerback Tank",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      251654,
+      251655,
+      251656,
+      251657,
+      251658,
+      251659
+    ],
+    "position": "front",
+    "positions": [
+      "front",
+      "back",
+      "upper_back"
+    ],
+    "areas": {
+      "front": [
+        3000,
+        3600
+      ],
+      "back": [
+        3000,
+        3600
+      ],
+      "upper_back": [
+        900,
+        900
+      ]
+    },
+    "v": 2
+  },
+  "sudadera-mujer|Black": {
+    "blueprint_id": 673,
+    "blueprint": "Women’s Cropped Hooded Sweatshirt",
+    "provider_id": 99,
+    "provider": "Printify Choice",
+    "variant_ids": [
+      72692,
+      72700,
+      72708,
+      72716,
+      72724,
+      72732
+    ],
+    "position": "front",
+    "positions": [
+      "front",
+      "back"
+    ],
+    "areas": {
+      "front": [
+        3307,
+        2835
+      ],
+      "back": [
+        3307,
+        2835
+      ]
+    },
+    "v": 2
   }
 }
