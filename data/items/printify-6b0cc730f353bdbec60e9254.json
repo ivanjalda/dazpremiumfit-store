@@ -14,9 +14,9 @@
  "available": true,
  "badge": "new",
  "categories": [
-  "hombre/camiseta",
-  "mujer/camisetas-blusas-tops"
+  "hombre/camiseta"
  ],
+ "cats_curador": "2026-11-30",
  "cg": "printify-6b0cc730f353bdbec60e9254",
  "color": "Black",
  "created": "2026-11-30",
@@ -30,6 +30,9 @@
  ],
  "draft": false,
  "fam": "immortal-warrior-standard",
+ "fixed_cats": [
+  "hombre/camiseta"
+ ],
  "hidden": false,
  "id": "printify-6b0cc730f353bdbec60e9254",
  "img_checked": "2026-11-30",
@@ -44,8 +47,9 @@
  "name_es": "Camisetas Sin Mangas Immortal Warrior",
  "needs_review": false,
  "needs_studio": true,
+ "page": true,
  "price_usd": 33.99,
- "rank": 1,
+ "rank": 101,
  "shipping_usd": 4.95,
  "shipping_worst_usd": 13.49,
  "shop_category": "",
