@@ -693,7 +693,7 @@
       "date": "2026-11-30"
     },
     "immortal-warrior-red__camiseta-sudadera-shorts-hombre-joggers-hombre.png": {
-      "status": "pendiente",
+      "status": "hecho",
       "products": {
         "camiseta": "6b0db8d5f8e9f21d2b0741c5",
         "sudadera": "6b0db8d8dbdcca7fb1074001",
@@ -701,10 +701,13 @@
       },
       "image_id": "6b0c8319d7a1e4c92283196a",
       "layout": 3,
-      "date": "2026-11-30"
+      "date": "2026-11-30",
+      "skipped": {
+        "shorts-hombre": "ya hay 2 de cada color: se usa otra prenda"
+      }
     },
     "immortal-warrior-tiger__camiseta-sudadera-capucha-tirantes-hombre-shorts-hombre.png": {
-      "status": "pendiente",
+      "status": "hecho",
       "products": {
         "camiseta": "6b0db8df2140564520012915",
         "sudadera-capucha": "6b0db8e27d7e816e1102b875",
@@ -712,7 +715,10 @@
       },
       "image_id": "6b0c832554651bb0d16b6281",
       "layout": 3,
-      "date": "2026-11-30"
+      "date": "2026-11-30",
+      "skipped": {
+        "shorts-hombre": "ya hay 2 de cada color: se usa otra prenda"
+      }
     },
     "tiger-gold-gear__toalla-gimnasio-bolsa-gimnasio-mochila-botella.png": {
       "status": "hecho",
@@ -742,16 +748,39 @@
       "skipped": {
         "shorts-hombre-aop": "no encuentro 'Men's Sports Shorts (AOP)' (ni sus alternativas) en el catálogo de Printify"
       },
-      "date": "2026-11-30"
+      "date": "2026-11-30",
+      "layout": 3
     },
     "tough-bitch-bunny-gold__camiseta-mujer-tirantes-mujer-sudadera-mujer-gorra.png": {
-      "status": "pendiente",
+      "status": "hecho",
       "products": {
         "camiseta-mujer": "6b0db8fedbdcca7fb107402b",
         "tirantes-mujer": "6b0db901dbdcca7fb1074032",
-        "sudadera-mujer": "6b0db904bf4144e0b4076165"
+        "sudadera-mujer": "6b0db904bf4144e0b4076165",
+        "gorra": "6b0dc6a5d3674341e90dea3c"
       },
       "image_id": "6b0c84a549dfada7cedf585f",
+      "layout": 3,
+      "date": "2026-11-30"
+    },
+    "tough-bitch-bunny-pink__camiseta-mujer-tirantes-mujer-shorts-mujer-gorro.png": {
+      "status": "pendiente",
+      "products": {
+        "camiseta-mujer": "6b0dc6a9f8e9f21d2b0757ef",
+        "shorts-mujer": "6b0dc6ad25fae169a10945cd",
+        "gorro": "6b0dc6b1bc236a6adb00a050"
+      },
+      "image_id": "6b0cc74361660e728b1fcc25",
+      "layout": 3,
+      "date": "2026-11-30"
+    },
+    "tough-bitch-bunny-purple__camiseta-mujer-tirantes-mujer-sudadera-mujer-shorts-mujer.png": {
+      "status": "pendiente",
+      "products": {
+        "tirantes-mujer": "6b0dc6b4bc236a6adb00a058",
+        "shorts-mujer": "6b0dc6b9dbdcca7fb107573a"
+      },
+      "image_id": "6b0d5132470a7f6270705601",
       "layout": 3,
       "date": "2026-11-30"
     }
@@ -853,18 +882,21 @@
     "tiger-gold-gear__toalla-gimnasio-bolsa-gimnasio-mochila-botella.png|3938x544|0|men": "6b0db8beff1c5e57c63f9134",
     "tiger-gold-gear__toalla-gimnasio-bolsa-gimnasio-mochila-botella.png|3937x351|1|men": "6b0db8f04485ce86282c7cf0",
     "tiger-gold-gear__toalla-gimnasio-bolsa-gimnasio-mochila-botella.png|4282x919|1|men": "6b0db8f248ebb0c6ba30d17f",
-    "tiger-gold-gear__toalla-gimnasio-bolsa-gimnasio-mochila-botella.png|2700x1688|1|men": "6b0db8f58b377d1c41bd7ddd"
+    "tiger-gold-gear__toalla-gimnasio-bolsa-gimnasio-mochila-botella.png|2700x1688|1|men": "6b0db8f58b377d1c41bd7ddd",
+    "tough-bitch-bunny-pink__camiseta-mujer-tirantes-mujer-shorts-mujer-gorro.png|3491x2382|1|women": "6b0dc6ad28246521365c37b5",
+    "tough-bitch-bunny-purple__camiseta-mujer-tirantes-mujer-sudadera-mujer-shorts-mujer.png|3491x2382|1|women": "6b0dc6b8bd392fc65ca50bfe"
   },
   "color_count": {
     "gorra": {
-      "Black": 1
+      "Black": 2
     },
     "gorra-trucker": {
       "Black": 1
     },
     "gorro": {
       "Black": 1,
-      "Navy": 1
+      "Navy": 1,
+      "Maroon": 1
     },
     "gorra-snapback": {
       "Black": 1
@@ -899,10 +931,12 @@
       "Navy": 1
     },
     "camiseta-mujer": {
-      "Black": 1
+      "Black": 1,
+      "Navy": 1
     },
     "tirantes-mujer": {
-      "Black": 1
+      "Black": 1,
+      "True Royal": 1
     },
     "sudadera-mujer": {
       "Black": 1
@@ -915,7 +949,14 @@
       "Military Green",
       "Dark Heather",
       "Charcoal",
-      "Forest Green"
+      "Forest Green",
+      "Dark Grey Heather",
+      "Dark Chocolate",
+      "True Royal",
+      "Purple",
+      "Team Purple",
+      "Heather Navy",
+      "Red"
     ],
     "gorra-trucker": [
       "Navy",
@@ -923,7 +964,13 @@
       "Military Green",
       "Dark Heather",
       "Charcoal",
-      "Forest Green"
+      "Forest Green",
+      "Dark Grey Heather",
+      "Dark Chocolate",
+      "True Royal",
+      "Purple",
+      "Team Purple",
+      "Heather Navy"
     ],
     "bolsa-gimnasio": [
       "Black"
@@ -940,7 +987,35 @@
       "Dark Chocolate",
       "True Royal",
       "Purple",
-      "Team Purple"
+      "Team Purple",
+      "Heather Navy",
+      "Red"
+    ],
+    "tirantes-mujer": [
+      "Navy",
+      "Maroon",
+      "Military Green",
+      "Dark Heather",
+      "Charcoal",
+      "Forest Green",
+      "Dark Grey Heather",
+      "Dark Chocolate"
+    ],
+    "camiseta-mujer": [
+      "Maroon",
+      "Military Green",
+      "Dark Heather",
+      "Charcoal",
+      "Forest Green",
+      "Dark Grey Heather"
+    ],
+    "sudadera-mujer": [
+      "Navy",
+      "Maroon",
+      "Military Green",
+      "Dark Heather",
+      "Charcoal",
+      "Forest Green"
     ]
   }
 }
