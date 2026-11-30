@@ -69,6 +69,12 @@ jobs:
         continue-on-error: true
         run: python scripts/vigilante.py
 
+      - name: 3a2. Curador y motor de calidad (antes de que nada salga a la web) + aprobación por Telegram
+        continue-on-error: true
+        run: |
+          python scripts/curador.py
+          python scripts/calidad.py
+
       - name: 3b. Páginas de producto y catálogos para Google, Bing, Pinterest, Meta y TikTok
         run: python scripts/feeds_and_pages.py
 
@@ -92,7 +98,9 @@ jobs:
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run medico-y-mejora.yml --ref main -R "$GITHUB_REPOSITORY" || true
+        run: |
+          gh workflow run medico-y-mejora.yml --ref main -R "$GITHUB_REPOSITORY" || true
+          gh workflow run publicar-redes.yml --ref main -R "$GITHUB_REPOSITORY" || true
 
   publicar:
     needs: tienda

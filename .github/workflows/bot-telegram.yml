@@ -1,0 +1,42 @@
+name: Bot de Telegram (siempre escuchando)
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/30 * * * *"   # repaso por si la cadena se para alguna vez
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: bot-telegram
+  cancel-in-progress: false
+
+jobs:
+  bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 58
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      BOT_SEGUNDOS: "3000"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Herramientas
+        run: pip install -q pillow
+      - name: Escuchar Telegram (unos 50 minutos)
+        run: |
+          git config user.name "dpf-bot"
+          git config user.email "dpf-bot@users.noreply.github.com"
+          python scripts/bot_loop.py
+      - name: Siguiente vuelta del bot (pase lo que pase)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run bot-telegram.yml --ref main -R "$GITHUB_REPOSITORY" || true
