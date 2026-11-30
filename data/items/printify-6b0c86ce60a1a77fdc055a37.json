@@ -27,19 +27,20 @@
  "details_es": "· Hecho a pedido",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0c86ce60a1a77fdc055a37/84650/110578/dpf-essential-trucker-cap.jpg?camera_label=front",
-  "https://images-api.printify.com/mockup/6b0c86ce60a1a77fdc055a37/84650/110580/dpf-essential-trucker-cap.jpg?camera_label=back",
-  "https://images-api.printify.com/mockup/6b0c86ce60a1a77fdc055a37/84650/110579/dpf-essential-trucker-cap.jpg?camera_label=side"
+  "https://images-api.printify.com/mockup/6b0c86ce60a1a77fdc055a37/84650/110579/dpf-essential-trucker-cap.jpg?camera_label=side",
+  "https://images-api.printify.com/mockup/6b0c86ce60a1a77fdc055a37/84650/110580/dpf-essential-trucker-cap.jpg?camera_label=back"
  ],
  "draft": false,
  "fam": "essential-trucker-cap",
+ "gender": "unisex",
  "hidden": false,
  "id": "printify-6b0c86ce60a1a77fdc055a37",
  "img_checked": "2026-11-29",
  "look": [
-  "printify-6b0b79dd725699232002ce02",
-  "printify-6b0c8322dbfd1f3d4f0a3ad9",
-  "printify-6b0c831f78a4245a520de9c3-blue-jean",
-  "printify-6b0b79df68f01f44170ffe46"
+  "printify-6b0cc730f353bdbec60e9254",
+  "printify-6b0cc7331f8ab9ae6d07fef5",
+  "printify-6b0cc750c50f9eb93904e4a2",
+  "printify-6b0c8322dbfd1f3d4f0a3ad9"
  ],
  "material": "",
  "name_en": "DPF Essential Trucker Cap",
@@ -48,7 +49,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 34.99,
- "rank": 8,
+ "rank": 36,
  "shipping_usd": 7.79,
  "shipping_worst_usd": 15.49,
  "shop_category": "",

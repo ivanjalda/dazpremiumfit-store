@@ -968,5 +968,45 @@
       ]
     },
     "v": 2
+  },
+  "vestido-deportivo": {
+    "blueprint_id": 1262,
+    "blueprint": "Women's Skater Dress (AOP)",
+    "provider_id": 47,
+    "provider": "Miami Sublimation",
+    "variant_ids": [
+      95203,
+      95204,
+      95205,
+      95206,
+      95207,
+      95208
+    ],
+    "position": "front_top",
+    "positions": [
+      "front_top",
+      "back_top",
+      "front_bottom",
+      "back_bottom"
+    ],
+    "areas": {
+      "front_top": [
+        2464,
+        2339
+      ],
+      "back_top": [
+        2464,
+        2340
+      ],
+      "front_bottom": [
+        7454,
+        3769
+      ],
+      "back_bottom": [
+        7454,
+        3769
+      ]
+    },
+    "v": 2
   }
 }
