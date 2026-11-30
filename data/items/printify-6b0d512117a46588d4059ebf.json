@@ -24,8 +24,8 @@
  "details_es": "· Hecho a pedido",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0d512117a46588d4059ebf/77102/27570/bunny-pink-gear-water-bottle.jpg?camera_label=front",
-  "https://images-api.printify.com/mockup/6b0d512117a46588d4059ebf/77102/27718/bunny-pink-gear-water-bottle.jpg?camera_label=left",
   "https://images-api.printify.com/mockup/6b0d512117a46588d4059ebf/77102/27719/bunny-pink-gear-water-bottle.jpg?camera_label=back",
+  "https://images-api.printify.com/mockup/6b0d512117a46588d4059ebf/77102/27718/bunny-pink-gear-water-bottle.jpg?camera_label=left",
   "https://images-api.printify.com/mockup/6b0d512117a46588d4059ebf/77102/27720/bunny-pink-gear-water-bottle.jpg?camera_label=right"
  ],
  "draft": false,
@@ -41,8 +41,9 @@
  "name_es": "Botella Bunny Pink Gear",
  "needs_review": false,
  "needs_studio": true,
+ "page": true,
  "price_usd": 41.99,
- "rank": 51,
+ "rank": 110,
  "shipping_usd": 20.79,
  "shipping_worst_usd": 20.79,
  "shop_category": "",
