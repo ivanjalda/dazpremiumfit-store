@@ -288,7 +288,12 @@
     }
   },
   "meta_publisher": {
-    "enabled": false
+    "enabled": true,
+    "max_per_day": 2,
+    "min_gap_hours": 5,
+    "reels": true,
+    "setup_v": 1,
+    "page_id": "1491111907418427"
   },
   "_nota": "Cuando dazpremiumfit.com deje Shopify y apunte aquí, poner domain = dazpremiumfit.com",
   "migr_cls3": true,
