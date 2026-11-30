@@ -58,7 +58,11 @@ def resolve_template(key, tpl, cache, catalog):
     prov = next((p for p in providers if pref and pref in p.get("title", "").lower()), providers[0])
     vs = printify(f"/catalog/blueprints/{bp['id']}/print_providers/{prov['id']}/variants.json").get("variants", [])
     color = (tpl.get("color") or "").lower()
-    chosen = [v for v in vs if not color or (v.get("options", {}).get("color", "").lower() == color)] or vs
+    chosen = [v for v in vs if not color or (v.get("options", {}).get("color", "").lower() == color)]
+    if not chosen:
+        if color:
+            raise RuntimeError(f"'{bp['title']}' no tiene el color {tpl.get('color')}")
+        chosen = vs
     chosen = chosen[:100]
     positions, areas = [], {}
     for v in chosen:
@@ -131,6 +135,77 @@ def brand_print_areas(r, tpl, design_id, design_aspect, registry, variant_ids):
         holders.append({"position": front, "images": [dict(id=design_id,
                         **place(design_aspect, areas.get(front), 0.80, 0.74, 0.06))]})
     return [{"variant_ids": variant_ids, "placeholders": holders}]
+
+
+# ------------------------------------------------ estampado ENTERO (leggings, faldas, zapatillas, botellas…)
+# El diseño va centrado sobre un fondo de marca que cubre TODA la prenda: nunca zonas en blanco.
+BG = {"men": (11, 11, 11), "women": (20, 10, 28), "emblem": (11, 11, 11)}
+ACCENT = {"men": (200, 16, 46), "women": (176, 60, 200), "emblem": (212, 175, 55)}
+
+
+def line_of(fname):
+    n = fname.lower()
+    return "women" if re.search(r"tough|bitch|girl|queen|bunny|glutes|slay|elegance", n) else \
+        "men" if re.search(r"immortal|warrior|beast|tiger|built|discipline|fight|no-excuses|outwork", n) else "emblem"
+
+
+def full_bleed(design_path, aw, ah, line, with_design):
+    """Imagen del tamaño exacto del área: fondo de marca con textura suave + diseño centrado sin salirse."""
+    from PIL import Image, ImageDraw
+    k = 2400 / max(aw, ah)
+    W, H = max(64, int(aw * k)), max(64, int(ah * k))
+    bg = Image.new("RGB", (W, H), BG[line])
+    d = ImageDraw.Draw(bg)
+    acc = ACCENT[line]
+    step = max(40, min(W, H) // 6)
+    for i in range(-H, W + H, step):  # líneas diagonales muy suaves (textura premium, no blanco)
+        d.line([(i, 0), (i + H, H)], fill=tuple(int(c * 0.11 + b * 0.89) for c, b in zip(acc, BG[line])), width=max(2, step // 12))
+    if with_design:
+        art = Image.open(design_path).convert("RGBA")
+        narrow = W / H < 0.55
+        max_w, max_h = (0.86 * W, 0.40 * H) if narrow else (0.72 * W, 0.72 * H)
+        r = min(max_w / art.width, max_h / art.height)
+        art = art.resize((max(1, int(art.width * r)), max(1, int(art.height * r))), Image.LANCZOS)
+        cy = int(H * 0.30) if narrow else H // 2      # en piernas: a la altura del muslo
+        bg.paste(art, ((W - art.width) // 2, cy - art.height // 2), art)
+    return bg
+
+
+def full_print_areas(r, design_path, registry, variant_ids, fname):
+    """Todas las zonas de impresión cubiertas; el diseño en las caras principales, fondo de marca en el resto."""
+    import io
+    areas = r.get("areas") or {}
+    positions = r.get("positions") or list(areas) or ["front"]
+    line = line_of(fname)
+    up = registry.setdefault("full_uploads", {})
+    holders = []
+    for pos in positions:
+        aw, ah = areas.get(pos) or [4000, 4800]
+        main = not re.search(r"back|sleeve|hood|pocket|waist|strap|tongue|heel|lining|inside|label|side", pos)
+        key = f"{fname}|{aw}x{ah}|{int(main)}|{line}"
+        if key not in up:
+            img = full_bleed(os.path.join(DESIGNS, fname), aw, ah, line, main)
+            buf = io.BytesIO()
+            img.save(buf, "JPEG", quality=90)
+            up[key] = printify("/uploads/images.json", {"file_name": f"full-{len(up)}.jpg",
+                                                         "contents": base64.b64encode(buf.getvalue()).decode()})["id"]
+        holders.append({"position": pos, "images": [{"id": up[key], "x": 0.5, "y": 0.5, "scale": 1, "angle": 0}]})
+    return [{"variant_ids": variant_ids, "placeholders": holders}]
+
+
+# colores oscuros (los diseños son claros: nunca blanco sobre blanco). Cada prenda y color, como mucho 2 veces.
+DARK_COLORS = ["Black", "Navy", "Maroon", "Military Green", "Dark Heather", "Charcoal", "Forest Green",
+               "Dark Grey Heather", "Dark Chocolate", "True Royal", "Purple", "Team Purple", "Heather Navy", "Red"]
+
+
+def pick_color(key, tpl, registry):
+    """El color menos usado de esa prenda que aún no tenga 2 diseños."""
+    if not tpl.get("color"):
+        return None
+    used = registry.setdefault("color_count", {}).setdefault(key, {})
+    opts = [tpl["color"]] + [c for c in (tpl.get("colores") or DARK_COLORS) if c != tpl["color"]]
+    free = [c for c in opts if used.get(c, 0) < 2 and c not in registry.get("color_missing", {}).get(key, [])]
+    return sorted(free, key=lambda c: used.get(c, 0))[0] if free else "LLENO"
 
 
 def areas_of_product(prod, memo):
@@ -344,13 +419,30 @@ def main():
             for key in keys:
                 if key in entry["products"] or created_total >= limit:
                     continue
-                t = known[key]
-                try:
-                    r = resolve_template(key, t, cache, catalog)
-                except Exception as te:  # una plantilla que falla no frena las demás
-                    entry.setdefault("skipped", {})[key] = str(te)[:150]
-                    log(f"Plantilla '{key}' saltada: {str(te)[:150]}")
+                t = dict(known[key])
+                r = None
+                for _ in range(6):  # prueba colores hasta dar con uno que exista y no esté repetido 2 veces
+                    color = pick_color(key, t, registry)
+                    if color == "LLENO":
+                        break
+                    if color:
+                        t["color"] = color
+                    try:
+                        r = resolve_template(f"{key}|{color}" if color else key, t, cache, catalog)
+                        break
+                    except Exception as te:
+                        if color and "no tiene el color" in str(te):
+                            registry.setdefault("color_missing", {}).setdefault(key, []).append(color)
+                            continue
+                        entry.setdefault("skipped", {})[key] = str(te)[:150]
+                        log(f"Plantilla '{key}' saltada: {str(te)[:150]}")
+                        break
+                if not r:
+                    if color == "LLENO":
+                        entry.setdefault("skipped", {})[key] = "ya hay 2 de cada color: se usa otra prenda"
+                        log(f"'{key}': ya hay 2 diseños en cada color, se salta (calidad)")
                     continue
+                full = not known[key].get("color")  # plantilla estampada entera (AOP, calzado, botella…)
                 body = {
                     "title": f"{title} {t.get('nombre_en', key.title())}",
                     "description": f"DAZ Premium Fit — {title}. Made to order.",
@@ -358,11 +450,15 @@ def main():
                     "blueprint_id": r["blueprint_id"],
                     "print_provider_id": r["provider_id"],
                     "variants": [{"id": v, "price": 4999, "is_enabled": True} for v in r["variant_ids"]],
-                    "print_areas": brand_print_areas(r, t, entry["image_id"], aspect_of(os.path.join(DESIGNS, f)),
-                                                     registry, r["variant_ids"]),
+                    "print_areas": (full_print_areas(r, os.path.join(DESIGNS, f), registry, r["variant_ids"], f) if full else
+                                    brand_print_areas(r, t, entry["image_id"], aspect_of(os.path.join(DESIGNS, f)),
+                                                      registry, r["variant_ids"])),
                 }
                 prod = printify(f"/shops/{shop}/products.json", body)
                 entry["products"][key] = prod.get("id")
+                if t.get("color"):
+                    cc = registry.setdefault("color_count", {}).setdefault(key, {})
+                    cc[t["color"]] = cc.get(t["color"], 0) + 1
                 entry["layout"] = LAYOUT_V
                 created_total += 1
                 log(f"Producto creado: {body['title']}")
