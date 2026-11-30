@@ -34,6 +34,9 @@ jobs:
       - name: 0. Curador (cada producto en su sección, accesorios a su sitio, sin productos de DAZMOND)
         run: python scripts/curador.py
 
+      - name: 0b. Motor de calidad (nada repetido, máximo 2 por prenda y color, fotos revisadas con IA)
+        run: python scripts/calidad.py
+
       - name: 1. Médico de la tienda (busca errores y los arregla solo)
         run: python scripts/doctor.py
 
