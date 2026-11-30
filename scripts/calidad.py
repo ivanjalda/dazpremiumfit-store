@@ -4,10 +4,11 @@ MOTOR DE CALIDAD de DAZ Premium Fit (cada hora, después del curador y antes de 
 
 Revisa cada producto ANTES de que se vea en la tienda, como lo haría el director de calidad de una marca de lujo:
   1. Mismo diseño en la misma prenda → solo se queda uno (nada de repetidos).
-  2. Misma prenda (mismo modelo y color) con diseños distintos → como máximo 2 a la vista.
-     Se quedan las 2 mejores; las demás esperan su turno (vuelven si una de las 2 sale).
+  2. Mismo modelo de prenda → como máximo 3 a la vista, aunque cambie el color o el logo (variedad, no mercadillo).
+     Y del mismo modelo y color, como mucho 2. Se quedan los mejores; los demás esperan su turno.
   3. Revisión de la foto con IA: el diseño centrado, sin salirse de la prenda, sin zonas en blanco
-     en las prendas estampadas enteras y con aspecto profesional. Lo que no pasa, no sale.
+     en las prendas estampadas enteras, el logo grande y bien visible, y aspecto profesional.
+     Las gorras solo salen con una foto real (no un dibujo digital plano). Lo que no pasa, no sale.
 Todo lo que se aparta se explica en data/calidad.json y en el informe por Telegram (una vez al día).
 """
 
@@ -24,7 +25,10 @@ from dz_common import load_json, notify, save_json  # noqa: E402
 
 NOW = datetime.now(timezone.utc)
 TODAY = NOW.strftime("%Y-%m-%d")
-MAX_SAME_GARMENT = 2
+MAX_SAME_GARMENT = 2   # mismo modelo y color
+MAX_SAME_MODEL = 3     # mismo modelo, cualquier color o logo
+CHECK_V = 2            # versión de la revisión (al subirla se vuelve a mirar todo)
+CAP = re.compile(r"\b(cap|caps|snapback|trucker|gorra|gorras|hat|dad hat|visor)\b", re.I)
 AI_BUDGET = int(os.environ.get("CALIDAD_FOTOS", "120"))
 TAG = "calidad: "
 # prendas estampadas enteras (deben ir cubiertas del todo, sin blanco)
@@ -58,16 +62,24 @@ def garment_and_design(p, tpl_names):
     return f"{garment}|{color}", re.sub(r"\s+", " ", design)
 
 
+def model_of(p, tpl_names):
+    """El modelo base de la prenda (sin color ni diseño). Si viene de Printify, el número del modelo."""
+    bp = p.get("blueprint_id") or (p.get("supplier_meta") or {}).get("blueprint_id")
+    if bp:
+        return f"bp{bp}"
+    return garment_and_design(p, tpl_names)[0].split("|")[0]
+
+
 def score(p):
     """Cuál se queda: el mejor valorado, con foto real, más vendido y más nuevo."""
     return (float(p.get("art_score") or 0), 1 if p.get("images_model") else 0,
             float(p.get("score") or 0), str(p.get("created") or ""))
 
 
-def ai_check(url, is_aop, cache, budget):
+def ai_check(url, is_aop, cache, budget, is_cap=False):
     """La IA mira la foto como un jefe de calidad. Devuelve (vale, motivo) o (None, '') si no se pudo mirar."""
     st = cache.setdefault("revision", {})
-    key = f"{url}|{int(is_aop)}"
+    key = f"v{CHECK_V}|{url}|{int(is_aop)}|{int(is_cap)}"
     if key in st:
         return tuple(st[key])
     if budget[0] <= 0:
@@ -83,18 +95,27 @@ def ai_check(url, is_aop, cache, budget):
         with open(small, "rb") as fh:
             data = base64.b64encode(fh.read()).decode()
         budget[0] -= 1
-        extra = ("Es una prenda estampada ENTERA: debe estar cubierta del todo por el estampado, sin zonas blancas "
-                 "o vacías sin imprimir. " if is_aop else "")
+        extra = ("Es una prenda estampada ENTERA: debe estar cubierta del todo por el estampado o un color de fondo; "
+                 "si la prenda se ve blanca o casi toda blanca, sin estampar, cubierta=false. " if is_aop else "")
+        if is_cap:
+            extra += ("Es una gorra: foto_real=true solo si parece una foto real de producto (de frente, con el logo "
+                      "a la vista, o puesta en una persona); si es un dibujo digital plano o se ve por detrás sin logo, "
+                      "foto_real=false. ")
         out = ai_vision.generate_json({"contents": [{"role": "user", "parts": [
             {"text": "Eres el jefe de control de calidad de una marca deportiva de lujo (nivel Nike, Gymshark). "
                      "Mira esta foto de producto. " + extra +
                      "Comprueba: 1) el diseño/logo está centrado en la prenda; 2) el diseño no se corta ni se sale "
-                     "por los bordes, costuras o la silueta; 3) se ve profesional y de tienda cara, no de mercadillo. "
+                     "por los bordes, costuras o la silueta; 3) logo_grande: el logo o diseño se ve GRANDE y se lee bien "
+                     "en una miniatura (si es diminuto o casi no se ve, false); 4) se ve profesional y de tienda cara, "
+                     "no de mercadillo. "
                      'Responde SOLO JSON: {"centrado":true|false,"dentro":true|false,"cubierta":true|false,'
-                     '"nota":1-10,"motivo":"frase corta en español"}'},
+                     '"logo_grande":true|false,"foto_real":true|false,"nota":1-10,"motivo":"frase corta en español"}'},
             {"inline_data": {"mime_type": "image/jpeg", "data": data}}]}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0}}) or {}
-        ok = bool(out.get("centrado", True)) and bool(out.get("dentro", True)) and int(out.get("nota") or 0) >= 6
+        ok = bool(out.get("centrado", True)) and bool(out.get("dentro", True)) and int(out.get("nota") or 0) >= 6 \
+            and bool(out.get("logo_grande", True))
+        if is_cap:
+            ok = ok and bool(out.get("foto_real", True))
         if is_aop:
             ok = ok and bool(out.get("cubierta", True))
         res = (ok, str(out.get("motivo") or "")[:120])
@@ -137,9 +158,22 @@ def main():
         if not img:
             continue
         kind = f"{p.get('source_title') or ''} {p.get('ai_type') or ''} {p.get('name_en') or ''}"
-        ok, why = ai_check(img, bool(AOP.search(kind)), cache, budget)
+        is_aop, is_cap = bool(AOP.search(kind)), bool(CAP.search(kind))
+        ok, why = ai_check(img, is_aop, cache, budget, is_cap)
+        if ok is False and is_cap:
+            # gorra: se busca entre sus otras fotos una real, de frente y con el logo, y se pone de portada
+            for alt in (p.get("display_images") or [])[1:5]:
+                ok2, _ = ai_check(alt, is_aop, cache, budget, True)
+                if ok2:
+                    imgs = p["display_images"]
+                    imgs.remove(alt)
+                    imgs.insert(0, alt)
+                    ok = True
+                    break
+                if ok2 is None:
+                    break
         if ok is False:
-            drop(p, f"foto no pasa la revisión: {why or 'diseño descentrado o cortado'}")
+            drop(p, f"foto no pasa la revisión: {why or 'diseño descentrado, logo pequeño o foto no real'}")
     vis = [p for p in vis if not p.get("hidden")]
 
     # 1) mismo diseño en la misma prenda → uno
@@ -153,7 +187,7 @@ def main():
                 drop(p, "repetido: mismo diseño en la misma prenda")
     vis = [p for p in vis if not p.get("hidden")]
 
-    # 2) misma prenda y color con distintos diseños → máximo 2
+    # 2a) misma prenda y color con distintos diseños → máximo 2
     same = defaultdict(list)
     for p in vis:
         same[garment_and_design(p, tpl_names)[0]].append(p)
@@ -161,6 +195,16 @@ def main():
         if len(items) > MAX_SAME_GARMENT:
             for p in sorted(items, key=score, reverse=True)[MAX_SAME_GARMENT:]:
                 drop(p, f"en espera: ya hay {MAX_SAME_GARMENT} de la misma prenda y color")
+    vis = [p for p in vis if not p.get("hidden")]
+
+    # 2b) mismo modelo (aunque cambie el color o el logo) → máximo 3: variedad de modelos
+    model = defaultdict(list)
+    for p in vis:
+        model[model_of(p, tpl_names)].append(p)
+    for m, items in model.items():
+        if m and len(items) > MAX_SAME_MODEL:
+            for p in sorted(items, key=score, reverse=True)[MAX_SAME_MODEL:]:
+                drop(p, f"en espera: ya hay {MAX_SAME_MODEL} del mismo modelo")
 
     # 4) lo nuevo que ha pasado la revisión te llega a Telegram: hasta tu «sí» no sale (24 h sin respuesta → sale)
     try:

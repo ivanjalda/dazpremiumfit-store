@@ -33,36 +33,52 @@ def log(msg):
     print(f"[diseños] {msg}", flush=True)
 
 
-def resolve_template(key, tpl, cache, catalog):
-    """Encuentra en el catálogo de Printify el producto base, el taller y las variantes del color."""
-    if key in cache and cache[key].get("v") == 2:
-        return cache[key]
-    matches = []
-    # 1.º el nombre exacto, 2.º los nombres alternativos, 3.º todas las palabras del nombre (en cualquier orden)
+MAX_PER_MODEL = 3  # nunca más de 3 productos del mismo modelo (aunque cambie el color o el logo)
+
+
+def candidates(tpl, catalog):
+    """Todos los modelos de Printify que sirven para esta plantilla, del más exacto al menos."""
+    out = []
     for want in [tpl["buscar"]] + list(tpl.get("alternativas") or []):
         want = want.lower()
-        matches = [b for b in catalog if want in b.get("title", "").lower()]
-        if not matches:
-            words = [w for w in want.replace("(", " ").replace(")", " ").split() if len(w) > 2]
-            matches = [b for b in catalog if words and all(w in b.get("title", "").lower() for w in words)]
-        if matches:
-            matches.sort(key=lambda b: (b.get("title", "").lower() != want, len(b.get("title", ""))))
-            break
-    if not matches:
+        m = [b for b in catalog if want in b.get("title", "").lower()]
+        words = [w for w in want.replace("(", " ").replace(")", " ").split() if len(w) > 2]
+        m += [b for b in catalog if words and all(w in b.get("title", "").lower() for w in words)]
+        m.sort(key=lambda b: (b.get("title", "").lower() != want, len(b.get("title", ""))))
+        for b in m:
+            if b["id"] not in {x["id"] for x in out}:
+                out.append(b)
+    return out
+
+
+def resolve_template(key, tpl, cache, catalog, full=None):
+    """Encuentra en el catálogo de Printify el producto base, el taller y las variantes del color.
+    Si un modelo ya tiene 3 productos, pasa al siguiente modelo parecido (variedad, no repetir)."""
+    full = full or set()
+    if key in cache and cache[key].get("v") == 2 and cache[key].get("blueprint_id") not in full:
+        return cache[key]
+    cands = candidates(tpl, catalog)
+    if not cands:
         raise RuntimeError(f"no encuentro '{tpl['buscar']}' (ni sus alternativas) en el catálogo de Printify")
-    bp = matches[0]
-    providers = printify(f"/catalog/blueprints/{bp['id']}/print_providers.json")
-    if not providers:
-        raise RuntimeError(f"'{bp['title']}' no tiene talleres disponibles")
-    pref = (tpl.get("taller") or "").lower()
-    prov = next((p for p in providers if pref and pref in p.get("title", "").lower()), providers[0])
-    vs = printify(f"/catalog/blueprints/{bp['id']}/print_providers/{prov['id']}/variants.json").get("variants", [])
+    cands = [b for b in cands if b["id"] not in full]
+    if not cands:
+        raise RuntimeError("MODELOS LLENOS: ya hay 3 productos de cada modelo de esta prenda")
     color = (tpl.get("color") or "").lower()
-    chosen = [v for v in vs if not color or (v.get("options", {}).get("color", "").lower() == color)]
+    chosen, bp, prov = [], None, None
+    for bp in cands[:6]:
+        providers = printify(f"/catalog/blueprints/{bp['id']}/print_providers.json")
+        if not providers:
+            continue
+        pref = (tpl.get("taller") or "").lower()
+        prov = next((p for p in providers if pref and pref in p.get("title", "").lower()), providers[0])
+        vs = printify(f"/catalog/blueprints/{bp['id']}/print_providers/{prov['id']}/variants.json").get("variants", [])
+        chosen = [v for v in vs if not color or (v.get("options", {}).get("color", "").lower() == color)]
+        if chosen:
+            break
     if not chosen:
         if color:
-            raise RuntimeError(f"'{bp['title']}' no tiene el color {tpl.get('color')}")
-        chosen = vs
+            raise RuntimeError(f"'{cands[0]['title']}' no tiene el color {tpl.get('color')}")
+        raise RuntimeError(f"'{cands[0]['title']}' no tiene talleres disponibles")
     chosen = chosen[:100]
     positions, areas = [], {}
     for v in chosen:
@@ -163,7 +179,7 @@ def full_bleed(design_path, aw, ah, line, with_design):
     if with_design:
         art = Image.open(design_path).convert("RGBA")
         narrow = W / H < 0.55
-        max_w, max_h = (0.86 * W, 0.40 * H) if narrow else (0.72 * W, 0.72 * H)
+        max_w, max_h = (0.92 * W, 0.48 * H) if narrow else (0.86 * W, 0.84 * H)  # grande: que se vea
         r = min(max_w / art.width, max_h / art.height)
         art = art.resize((max(1, int(art.width * r)), max(1, int(art.height * r))), Image.LANCZOS)
         cy = int(H * 0.30) if narrow else H // 2      # en piernas: a la altura del muslo
@@ -182,9 +198,9 @@ def full_print_areas(r, design_path, registry, variant_ids, fname):
     for pos in positions:
         aw, ah = areas.get(pos) or [4000, 4800]
         main = not re.search(r"back|sleeve|hood|pocket|waist|strap|tongue|heel|lining|inside|label|side", pos)
-        key = f"{fname}|{aw}x{ah}|{int(main)}|{line}"
+        key = f"v2|{fname}|{aw}x{ah}|{int(main)}|{line}"
         if key not in up:
-            img = full_bleed(os.path.join(DESIGNS, fname), aw, ah, line, main)
+            img = full_bleed(design_path, aw, ah, line, main)
             buf = io.BytesIO()
             img.save(buf, "JPEG", quality=90)
             up[key] = printify("/uploads/images.json", {"file_name": f"full-{len(up)}.jpg",
@@ -227,7 +243,7 @@ def areas_of_product(prod, memo):
 
 
 def logo_print_areas(r, tpl, registry, variant_ids):
-    """Línea DPF Essential: solo el emblema DPF, pequeño y elegante (nunca se sale del área)."""
+    """Línea DPF Essential: el emblema DPF grande y bien visible (nunca se sale del área)."""
     areas = r.get("areas") or {}
     positions = r.get("positions") or [r.get("position", "front")]
     pos = "front" if "front" in positions else positions[0]
@@ -235,12 +251,86 @@ def logo_print_areas(r, tpl, registry, variant_ids):
     lg = tpl.get("logo") or {}
     asp = aspect_of(CHEST[k], 1.33)
     top = lg.get("top", 0.10)
+    w = min(0.9, max(0.6, lg.get("w", 0.4) * 1.8))  # logo grande y legible (antes casi no se veía)
     if top == "center":
-        pl = place(asp, areas.get(pos), lg.get("w", 0.4), 0.6, 0.0)
+        pl = place(asp, areas.get(pos), w, 0.8, 0.0)
         pl["y"] = 0.5
     else:
-        pl = place(asp, areas.get(pos), lg.get("w", 0.32), 0.30, float(top))
+        pl = place(asp, areas.get(pos), w, 0.45, float(top))
     return [{"variant_ids": variant_ids, "placeholders": [{"position": pos, "images": [dict(id=chest_image(registry, k), **pl)]}]}]
+
+
+def emblem_file():
+    for f in sorted(os.listdir(DESIGNS)) if os.path.isdir(DESIGNS) else []:
+        if f.startswith("dpf-gold-emblem") or f.startswith("dpf-emblem__"):
+            return f
+    return None
+
+
+def basic_areas(r, t, registry, variant_ids):
+    """Prenda estampada entera (sin color): fondo de marca entero + emblema grande. Si no, logo grande."""
+    em = emblem_file()
+    if not t.get("color") and em:
+        return full_print_areas(r, os.path.join(DESIGNS, em), registry, variant_ids, em)
+    return logo_print_areas(r, t, registry, variant_ids)
+
+
+def relayout_v4(registry, known, shop, budget=60):
+    """Arregla lo ya creado: prendas estampadas enteras que salieron en blanco y logos pequeños → fondo de
+    marca entero y logo grande. Poco a poco (budget por vuelta) para no saturar Printify."""
+    done, memo = 0, {}
+    jobs = []
+    for k, b in (registry.get("basics") or {}).items():
+        if b.get("product_id") and b.get("layout") != 4 and k in known:
+            jobs.append(("basic", k, b, None))
+    for f, e in (registry.get("files") or {}).items():
+        for k, pid in (e.get("products") or {}).items():
+            if pid and k in known and not known[k].get("color") and k not in (e.get("v4") or []):
+                jobs.append(("file", k, e, f))
+    for kind, k, holder, f in jobs:
+        if done >= budget:
+            break
+        pid = holder.get("product_id") if kind == "basic" else holder["products"][k]
+        try:
+            prod = printify(f"/shops/{shop}/products/{pid}.json")
+            r = areas_of_product(prod, memo)
+            vids = [v["id"] for v in prod.get("variants", [])]
+            if kind == "basic":
+                pa = basic_areas(r, known[k], registry, vids)
+            else:
+                pa = full_print_areas(r, os.path.join(DESIGNS, f), registry, vids, f)
+            printify(f"/shops/{shop}/products/{pid}.json", {"print_areas": pa}, method="PUT")
+            if kind == "basic":
+                holder["layout"] = 4
+            else:
+                holder.setdefault("v4", []).append(k)
+            done += 1
+            time.sleep(1.2)
+        except Exception as ex:
+            log(f"No pude arreglar {k} ({pid}): {str(ex)[:150]}")
+            if kind == "basic":
+                holder["layout"] = 4  # no insistir cada hora con uno roto
+            else:
+                holder.setdefault("v4", []).append(k)
+    if done:
+        log(f"Arreglados {done} productos: estampado entero sin blanco y logo grande")
+    return done
+
+
+def model_counts(registry, cache):
+    """Cuántos productos hay ya de cada modelo de Printify (para no pasar de 3)."""
+    mc = registry.get("model_count")
+    if mc is None:
+        mc = {}
+        for e in (registry.get("files") or {}).values():
+            for k, pid in (e.get("products") or {}).items():
+                if not pid:
+                    continue
+                c = cache.get(k) or next((v for ck, v in cache.items() if ck.startswith(k + "|")), None)
+                if c and c.get("blueprint_id"):
+                    mc[str(c["blueprint_id"])] = mc.get(str(c["blueprint_id"]), 0) + 1
+        registry["model_count"] = mc
+    return mc
 
 
 def make_basics(registry, tpls, known, cache, catalog, shop, budget):
@@ -262,10 +352,10 @@ def make_basics(registry, tpls, known, cache, catalog, shop, budget):
                 "blueprint_id": r["blueprint_id"],
                 "print_provider_id": r["provider_id"],
                 "variants": [{"id": v, "price": 4999, "is_enabled": True} for v in r["variant_ids"]],
-                "print_areas": logo_print_areas(r, t, registry, r["variant_ids"]),
+                "print_areas": basic_areas(r, t, registry, r["variant_ids"]),
             }
             prod = printify(f"/shops/{shop}/products.json", body)
-            basics[key] = {"product_id": prod.get("id"), "date": TODAY, "title": body["title"]}
+            basics[key] = {"product_id": prod.get("id"), "date": TODAY, "title": body["title"], "layout": 4}
             made += 1
             log(f"DPF Essential creado: {body['title']}")
             time.sleep(1.5)
@@ -386,7 +476,10 @@ def main():
     basics_todo = [k for k in tpls.get("basicos", []) if k in known
                    and not registry.get("basics", {}).get(k, {}).get("product_id")
                    and registry.get("basics", {}).get(k, {}).get("error_date") != TODAY]
-    if not pending and not needs_fix and not basics_todo:
+    relayout_todo = any(b.get("product_id") and b.get("layout") != 4 for b in (registry.get("basics") or {}).values()) \
+        or any(pid and k in known and not known[k].get("color") and k not in (e.get("v4") or [])
+               for e in registry.get("files", {}).values() for k, pid in (e.get("products") or {}).items())
+    if not pending and not needs_fix and not basics_todo and not relayout_todo:
         log("No hay diseños nuevos.")
         return 0
     catalog = printify("/catalog/blueprints.json")
@@ -402,6 +495,13 @@ def main():
         created_total += make_basics(registry, tpls, known, cache, catalog, shop, limit)
         save_json("disenos.json", registry)
         save_json("plantillas_resueltas.json", cache)
+    try:
+        relayout_v4(registry, known, shop)
+    except Exception as ex:
+        log(f"Arreglo de diseños pendiente: {str(ex)[:160]}")
+    save_json("disenos.json", registry)
+    mc = model_counts(registry, cache)
+    full_models = lambda: {int(b) for b, n in mc.items() if n >= MAX_PER_MODEL}
     for f in pending:
         if created_total >= limit:
             break
@@ -428,9 +528,13 @@ def main():
                     if color:
                         t["color"] = color
                     try:
-                        r = resolve_template(f"{key}|{color}" if color else key, t, cache, catalog)
+                        r = resolve_template(f"{key}|{color}" if color else key, t, cache, catalog, full_models())
                         break
                     except Exception as te:
+                        if "MODELOS LLENOS" in str(te):
+                            entry.setdefault("skipped", {})[key] = "ya hay 3 de cada modelo de esta prenda"
+                            log(f"'{key}': todos sus modelos tienen ya 3 productos, se salta (variedad)")
+                            break
                         if color and "no tiene el color" in str(te):
                             registry.setdefault("color_missing", {}).setdefault(key, []).append(color)
                             continue
@@ -456,6 +560,7 @@ def main():
                 }
                 prod = printify(f"/shops/{shop}/products.json", body)
                 entry["products"][key] = prod.get("id")
+                mc[str(r["blueprint_id"])] = mc.get(str(r["blueprint_id"]), 0) + 1
                 if t.get("color"):
                     cc = registry.setdefault("color_count", {}).setdefault(key, {})
                     cc[t["color"]] = cc.get(t["color"], 0) + 1

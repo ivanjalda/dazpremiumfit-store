@@ -517,6 +517,7 @@ def read_printify():
                         "shipping_worst_usd": str(printify_shipping(p.get("blueprint_id"), p.get("print_provider_id"))[1]),
                         "sizes": "|".join(sizes[:30]), "images": "|".join(imgs[:10]),
                         "variant_map": vmap, "skus": [v.get("sku", "") for v in vs if v.get("sku")],
+                        "blueprint_id": p.get("blueprint_id"),
                         "description": re.sub(r"<[^>]+>", " ", p.get("description", ""))[:600],
                     })
             if page >= data.get("last_page", 1):
@@ -1694,6 +1695,8 @@ def main():
             p["archived"], p["hidden"], p["needs_review"] = "no-es-producto", True, False  # p. ej. "Package Protection" de Shopify
         if r.get("supplier_product_id"):
             p["supplier_product_id"] = r["supplier_product_id"]
+        if r.get("blueprint_id"):
+            p["blueprint_id"] = r["blueprint_id"]  # el modelo base (para no repetir más de 3 del mismo modelo)
         if r.get("gender"):
             p["gender"] = r["gender"]
         p["shop_verified"] = r.get("verified") == "yes"
