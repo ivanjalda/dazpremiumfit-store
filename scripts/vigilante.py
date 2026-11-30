@@ -60,17 +60,19 @@ def url_ok(u, site):
 SPORT_MENUS = {  # las secciones que quiere el dueño (orden = orden del menú; las vacías no se enseñan)
     "hombre": ("Hombre · Immortal Warrior", "Men · Immortal Warrior", [
         ("camiseta", "Camisetas y tirantes", "T-Shirts & Tanks"),
+        ("manga-larga", "Manga larga y compresión", "Long Sleeve & Compression"),
         ("chandal-sudaderas", "Sudaderas y chándal", "Hoodies & Tracksuits"),
+        ("abrigo-chaqueta-sueter", "Chaquetas y cortavientos", "Jackets & Windbreakers"),
         ("pantalones-cortos", "Shorts", "Shorts"),
         ("mallas-leggings", "Mallas y leggings", "Compression & Leggings"),
         ("pantalones", "Joggers y pantalones", "Joggers & Pants"),
         ("gorro-bufanda", "Gorras y gorros", "Caps & Beanies"),
-        ("abrigo-chaqueta-sueter", "Chaquetas", "Jackets"),
         ("mallas", "Mallas", "Tights"),
         ("conjuntos", "Conjuntos", "Sets")]),
     "mujer": ("Mujer · Tough Bitch", "Women · Tough Bitch", [
         ("camisetas-deportivas", "Camisetas deportivas", "Training Tees"),
         ("camisetas-blusas-tops", "Tops y sujetadores deportivos", "Tops & Sports Bras"),
+        ("manga-larga", "Manga larga", "Long Sleeve"),
         ("leggings", "Leggings", "Leggings"),
         ("pantalones-cortos", "Shorts", "Shorts"),
         ("chaqueta-sudadera-sueter", "Sudaderas y chaquetas", "Hoodies & Jackets"),

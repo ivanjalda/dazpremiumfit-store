@@ -37,11 +37,19 @@ def resolve_template(key, tpl, cache, catalog):
     """Encuentra en el catálogo de Printify el producto base, el taller y las variantes del color."""
     if key in cache and cache[key].get("v") == 2:
         return cache[key]
-    want = tpl["buscar"].lower()
-    matches = [b for b in catalog if want in b.get("title", "").lower()]
-    matches.sort(key=lambda b: (b.get("title", "").lower() != want, len(b.get("title", ""))))
+    matches = []
+    # 1.º el nombre exacto, 2.º los nombres alternativos, 3.º todas las palabras del nombre (en cualquier orden)
+    for want in [tpl["buscar"]] + list(tpl.get("alternativas") or []):
+        want = want.lower()
+        matches = [b for b in catalog if want in b.get("title", "").lower()]
+        if not matches:
+            words = [w for w in want.replace("(", " ").replace(")", " ").split() if len(w) > 2]
+            matches = [b for b in catalog if words and all(w in b.get("title", "").lower() for w in words)]
+        if matches:
+            matches.sort(key=lambda b: (b.get("title", "").lower() != want, len(b.get("title", ""))))
+            break
     if not matches:
-        raise RuntimeError(f"no encuentro '{tpl['buscar']}' en el catálogo de Printify")
+        raise RuntimeError(f"no encuentro '{tpl['buscar']}' (ni sus alternativas) en el catálogo de Printify")
     bp = matches[0]
     providers = printify(f"/catalog/blueprints/{bp['id']}/print_providers.json")
     if not providers:
@@ -284,7 +292,8 @@ def main():
     cfg = load_json("config.json", {})
     if not cfg.get("design_factory", {}).get("enabled", True):
         return 0
-    limit = cfg.get("design_factory", {}).get("max_new_products_per_run", 12)
+    # cada día entran unos 48 productos nuevos (2 por sección): 30 por hora da margen de sobra
+    limit = max(int(cfg.get("design_factory", {}).get("max_new_products_per_run", 12) or 12), 30)
     tpls = load_json("plantillas.json", {})
     known = tpls.get("plantillas", {})
     registry = load_json("disenos.json", {"files": {}})

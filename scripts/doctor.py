@@ -17,10 +17,12 @@ Solo usa Python estándar (gratis).
 """
 
 import json
+import re
 import os
 import sys
 import traceback
 import urllib.request
+from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dz_common import DATA, NOW, ROOT, load_json, notify, save_json  # noqa: E402
@@ -168,6 +170,87 @@ def check_live(cfg, products):
             PROBLEMS.append(f"Fotos que no cargan en la web: {len(broken)} de 12 revisadas (el vigilante las sustituye o las oculta).")
 
 
+
+# ---------- Guardián de los motores: si un motor falla o no ha trabajado, se relanza solo ----------
+GH_API = "https://api.github.com"
+
+
+def _gh(path, data=None, method=None, raw=False):
+    token = os.environ.get("GITHUB_TOKEN", "")
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    if not token or not repo:
+        return None
+    req = urllib.request.Request(f"{GH_API}/repos/{repo}{path}",
+                                 data=json.dumps(data).encode() if data is not None else None,
+                                 method=method or ("POST" if data is not None else "GET"),
+                                 headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
+                                          "User-Agent": "dpf-medico"})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        body = r.read()
+    if raw:
+        return body.decode("utf-8", "replace")
+    return json.loads(body or b"{}")
+
+
+def _last_error(run_id):
+    """Las líneas exactas del fallo (para el aviso por Telegram)."""
+    try:
+        jobs = _gh(f"/actions/runs/{run_id}/jobs").get("jobs", [])
+        for j in jobs:
+            if j.get("conclusion") == "failure":
+                step = next((s["name"] for s in j.get("steps", []) if s.get("conclusion") == "failure"), "")
+                txt = _gh(f"/actions/jobs/{j['id']}/logs", raw=True) or ""
+                lines = [ln.split("Z ", 1)[-1] for ln in txt.splitlines()
+                         if re.search(r"Error|Traceback|Exception|exit code", ln)]
+                return step, " | ".join(lines[-3:])[:400]
+    except Exception as e:
+        return "", f"(sin detalle: {str(e)[:80]})"
+    return "", ""
+
+
+# motor → (archivo, horas máximas sin un trabajo bueno)
+ENGINES = {"Tienda cada hora": ("tienda-cada-hora.yml", 3), "Motor diario (contenido de redes)": ("motor-diario.yml", 26)}
+
+
+def guard_engines():
+    if not os.environ.get("GITHUB_TOKEN"):
+        return
+    st = load_json("guardian.json", {"rerun": [], "dispatch": {}})
+    for name, (wf, max_h) in ENGINES.items():
+        try:
+            runs = _gh(f"/actions/workflows/{wf}/runs?per_page=6").get("workflow_runs", [])
+        except Exception as e:
+            log(f"guardián: no pude mirar {wf}: {str(e)[:80]}")
+            continue
+        if any(r.get("status") in ("queued", "in_progress", "waiting", "pending") for r in runs):
+            continue  # ya está trabajando
+        ok = [r for r in runs if r.get("conclusion") == "success"]
+        last_ok_h = 9999
+        if ok:
+            t = datetime.strptime(ok[0]["updated_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+            last_ok_h = (NOW - t).total_seconds() / 3600
+        last = runs[0] if runs else None
+        if last and last.get("conclusion") == "failure" and last["id"] not in st["rerun"]:
+            step, err = _last_error(last["id"])
+            try:
+                _gh(f"/actions/runs/{last['id']}/rerun-failed-jobs", {})
+                st["rerun"] = (st["rerun"] + [last["id"]])[-100:]
+                FIXES.append(f"{name} falló en «{step or 'un paso'}»: relanzado solo. Motivo: {err or 'sin detalle'}")
+            except Exception as e:
+                PROBLEMS.append(f"{name} falló en «{step}»: {err} (relanzar: {str(e)[:80]})")
+            continue
+        if last_ok_h > max_h:
+            hour_key = NOW.strftime("%Y-%m-%d %H")
+            if st["dispatch"].get(wf) != hour_key:
+                try:
+                    _gh(f"/actions/workflows/{wf}/dispatches", {"ref": "main"})
+                    st["dispatch"][wf] = hour_key
+                    FIXES.append(f"{name} llevaba {int(last_ok_h) if last_ok_h < 9999 else 'mucho'} h sin trabajar bien: lanzado ahora.")
+                except Exception as e:
+                    PROBLEMS.append(f"{name} sin trabajar {int(last_ok_h)} h (lanzar: {str(e)[:80]})")
+    save_json("guardian.json", st)
+
+
 def main():
     cfg = load_json("config.json", {})
     kind = store_kind(cfg)
@@ -177,6 +260,10 @@ def main():
     check_payments(products, kind)
     check_feeds()
     check_live(cfg, products)
+    try:
+        guard_engines()
+    except Exception as e:
+        log(f"guardián: {str(e)[:120]}")
 
     st = load_json("medico.json", {"last_ok": "", "history": []})
     name = "DAZ Premium Fit" if kind == "dpf" else "DAZMOND"

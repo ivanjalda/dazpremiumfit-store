@@ -58,6 +58,34 @@ TAGS = ["DAZ PREMIUM FIT", "BORN TO FIGHT · BUILT TO LAST", "TRAINING DEPT.", "
 # Productos que se crean (claves de data/plantillas.json)
 TEMPLATES = {"men": "camiseta-tirantes-hombre-sudadera-capucha",
              "women": "tirantes-mujer-camiseta-mujer-sudadera-mujer"}
+# PLAN DIARIO: cada sección de la tienda recibe como mínimo 2 productos nuevos cada día.
+# (sección, línea, plantillas, diseños al día) → diseños × plantillas = productos nuevos en esa sección.
+PLAN = [
+    ("hombre-camisetas", "men", "camiseta-tirantes-hombre", 1),
+    ("hombre-sudaderas", "men", "sudadera-capucha-sudadera", 1),
+    ("hombre-chaquetas", "men", "chaqueta-cremallera-cortavientos", 1),
+    ("hombre-manga-larga", "men", "manga-larga-compresion-hombre", 1),
+    ("hombre-shorts", "men", "shorts-hombre-aop-shorts-hombre", 1),
+    ("hombre-mallas", "men", "mallas-hombre", 2),
+    ("hombre-joggers", "men", "joggers-hombre", 2),
+    ("hombre-gorras", "men", "gorra-gorro", 1),
+    ("mujer-camisetas", "women", "camiseta-mujer-tirantes-mujer", 1),
+    ("mujer-tops", "women", "sujetador-aop-sujetador-deportivo", 1),
+    ("mujer-leggings", "women", "leggings-aop-leggings-mujer", 1),
+    ("mujer-shorts", "women", "shorts-mujer-biker-mujer", 1),
+    ("mujer-sudaderas", "women", "sudadera-mujer-chaqueta-cremallera", 1),
+    ("mujer-manga-larga", "women", "manga-larga-mujer", 2),
+    ("mujer-monos", "women", "mono-deportivo-vestido-deportivo", 1),
+    ("mujer-faldas", "women", "falda-deportiva-falda-deportiva-2", 1),
+    ("mujer-joggers", "women", "joggers-mujer", 2),
+    ("mujer-gorras", "women", "gorra-trucker-gorra-snapback", 1),
+    ("calzado-hombre", "men", "zapatillas-hombre", 2),
+    ("calzado-mujer", "women", "zapatillas-mujer", 2),
+    ("accesorios-bolsas", "men", "bolsa-gimnasio-mochila", 1),
+    ("accesorios-bolsas-mujer", "women", "bolsa-cuerdas", 2),
+    ("accesorios-entreno", "women", "toalla-gimnasio-esterilla-yoga", 1),
+    ("accesorios-botellas", "men", "botella-calcetines", 1),
+]
 STYLES = ["marca", "escudo", "marca", "bloque", "atletico"]  # sobrio primero: es la espalda de una prenda de marca
 
 
@@ -309,8 +337,8 @@ COLLECTIONS = {"men": "Immortal Warrior", "women": "Tough Bitch", "emblem": "DPF
 WEEK = {}  # frases decididas en la reunión semanal (config.json → design_studio.slogans_semana)
 
 
-def make(rng, n, used):
-    gender = "women" if n % 2 else "men"
+def make(rng, n, used, gender=None):
+    gender = gender or ("women" if n % 2 else "men")
     pool = WOMEN if gender == "women" else MEN
     fresh = [s for s in WEEK.get(gender, []) if s and s not in used]
     if fresh:
@@ -341,38 +369,36 @@ def main():
         print("[estudio] Desactivado en config.json")
         return 0
     WEEK.update(conf.get("slogans_semana") or {})
-    per_day = int(conf.get("designs_per_day", 2))
-    if per_day <= 0:
-        print("[estudio] designs_per_day = 0: hoy no se crean diseños.")
-        return 0
     state = load(STATE, {"made": [], "days": {}})
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    done_today = state["days"].get(today, 0)
-    if done_today >= per_day:
-        print(f"[estudio] Hoy ya hay {done_today} diseños nuevos. Nada que hacer.")
-        return 0
+    plan_done = state.setdefault("plan", {}).setdefault(today, {})
     os.makedirs(OUT, exist_ok=True)
-    used = {x.get("slogan") for x in state["made"]}
+    used = {x.get("slogan") for x in state["made"][-40:]}  # no repetir las frases de los últimos días
     made = 0
-    while done_today + made < per_day:
-        n = len(state["made"])
-        rng = random.Random(f"dpf-sport-{n}-{today}")
-        slogan, style, gender, art = make(rng, n, used)
-        edition = sum(1 for x in state["made"] if x.get("slogan") == slogan) + 1
-        coll = COLLECTIONS["emblem"] if style == "escudo" else COLLECTIONS[gender]
-        clean = slogan.replace(">", "over").replace("&", "and")
-        title = f"{coll} {clean}" if clean.upper() != coll.upper() else coll
-        title += "" if edition == 1 else f" {edition}"
-        # Orden: fecha + colección + frase (la fecha no sale en el nombre del producto)
-        fname = f"{today}_{slug(title)}__{TEMPLATES[gender]}.png"
-        art.save(os.path.join(OUT, fname), optimize=True)
-        state["made"].append({"name": title, "collection": coll, "slogan": slogan, "style": style, "gender": gender,
-                              "file": fname, "date": today})
-        used.add(slogan)
-        made += 1
-        print(f"[estudio] Nuevo diseño: {title} ({style}, {gender}) → disenos/{fname}")
+    for sec, gender, tpls, per_day in PLAN:
+        while plan_done.get(sec, 0) < per_day:
+            n = len(state["made"])
+            rng = random.Random(f"dpf-sport-{n}-{today}-{sec}")
+            slogan, style, gender_d, art = make(rng, n, used, gender)
+            edition = sum(1 for x in state["made"] if x.get("slogan") == slogan) + 1
+            coll = COLLECTIONS["emblem"] if style == "escudo" else COLLECTIONS[gender_d]
+            clean = slogan.replace(">", "over").replace("&", "and")
+            title = f"{coll} {clean}" if clean.upper() != coll.upper() else coll
+            title += "" if edition == 1 else f" {edition}"
+            fname = f"{today}_{slug(title)}__{tpls}.png"
+            art.save(os.path.join(OUT, fname), optimize=True)
+            state["made"].append({"name": title, "collection": coll, "slogan": slogan, "style": style,
+                                  "gender": gender_d, "file": fname, "date": today, "section": sec})
+            used.add(slogan)
+            plan_done[sec] = plan_done.get(sec, 0) + 1
+            made += 1
+            print(f"[estudio] Nuevo diseño para {sec}: {title} ({style}) → disenos/{fname}")
+    if not made:
+        print("[estudio] Hoy ya están hechos los diseños de todas las secciones.")
+    state["plan"] = {k: v for k, v in state["plan"].items() if k >= today[:7]}
     state["days"] = {k: v for k, v in state["days"].items() if k >= today[:7]}
-    state["days"][today] = done_today + made
+    state["days"][today] = state["days"].get(today, 0) + made
+    state["made"] = state["made"][-3000:]
     with open(STATE, "w", encoding="utf-8") as f:
         json.dump(state, f, ensure_ascii=False, indent=1)
     return 0

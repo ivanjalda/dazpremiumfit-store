@@ -103,16 +103,16 @@ def gender_of(p, kind):
 DPF_GEAR = re.compile(r"esterilla|yoga ?mat|\bmat\b|botella|bottle|shaker|toalla|towel|bolsa|gym ?bag|duffel|mochila|backpack|"
                       r"calcet|\bsocks?\b|banda el[aá]stica|resistance band|guantes|gloves|cintur[oó]n de levantamiento|"
                       r"lifting belt|mu[ñn]equera|wrist|rodillera|knee|comba|jump rope|mancuerna|dumbbell|kettlebell", re.I)
-DPF_MAP = {"hombre/camisas": "hombre/camiseta", "hombre/polos": "hombre/camiseta", "hombre/abrigo-chaqueta-sueter": "hombre/chandal-sudaderas",
+DPF_MAP = {"hombre/camisas": "hombre/camiseta", "hombre/polos": "hombre/camiseta", "hombre/abrigo-chaqueta-sueter": "hombre/abrigo-chaqueta-sueter",
            "hombre/conjuntos": "hombre/chandal-sudaderas", "hombre/americana-blazer": "hombre/chandal-sudaderas",
            "hombre/banador": "hombre/pantalones-cortos", "hombre/albornoz-pijama": "hombre/chandal-sudaderas",
            "mujer/camisas": "mujer/camisetas-blusas-tops", "mujer/polo": "mujer/camisetas-blusas-tops",
            "mujer/bodies": "mujer/camisetas-blusas-tops", "mujer/trajes-bano": "mujer/camisetas-blusas-tops",
            "mujer/batas-pijamas": "mujer/conjuntos", "hombre/gorro-bufanda": "hombre/gorro-bufanda"}
 _VALID = None
-DPF_MEN = {"chaqueta-sudadera-sueter": "hombre/chandal-sudaderas", "camisetas-deportivas": "hombre/camiseta", "camisetas-blusas-tops": "hombre/camiseta",
+DPF_MEN = {"manga-larga": "hombre/manga-larga", "chaqueta-sudadera-sueter": "hombre/chandal-sudaderas", "camisetas-deportivas": "hombre/camiseta", "camisetas-blusas-tops": "hombre/camiseta",
            "leggings": "hombre/mallas-leggings", "pantalones": "hombre/pantalones", "pantalones-cortos": "hombre/pantalones-cortos", "gorros-bufandas": "hombre/gorro-bufanda"}
-DPF_WOMEN = {"chandal-sudaderas": "mujer/chaqueta-sudadera-sueter", "camiseta": "mujer/camisetas-deportivas", "mallas-leggings": "mujer/leggings",
+DPF_WOMEN = {"manga-larga": "mujer/manga-larga", "abrigo-chaqueta-sueter": "mujer/chaqueta-sudadera-sueter", "chandal-sudaderas": "mujer/chaqueta-sudadera-sueter", "camiseta": "mujer/camisetas-deportivas", "mallas-leggings": "mujer/leggings",
              "pantalones": "mujer/pantalones", "pantalones-cortos": "mujer/pantalones-cortos", "gorro-bufanda": "mujer/gorros-bufandas"}
 
 
@@ -209,6 +209,23 @@ def _target_cats(p):
         line_w = re.search(r"tough|bitch|lift like a girl|queen|girl|bunny|coneja", nmd, re.I)
         if re.search(r"jogger|ch[aá]ndal|sweatpants|track ?pants", nmd, re.I):
             return ["mujer/pantalones"] if (line_w or gender_of(p, nmd) == "women") else ["hombre/pantalones"]
+        # manga larga y compresión: sección propia (hombre y mujer)
+        if re.search(r"long ?sleeve|manga larga|compression|compresi[oó]n|rash ?guard", nmd, re.I) \
+                and not re.search(r"legging|tights|mallas|hoodie|sudadera|sweatshirt|jacket|zip", nmd, re.I):
+            g = gender_of(p, nmd)
+            if line_w or (g == "women" and not line_m):
+                return ["mujer/manga-larga"]
+            if line_m or g == "men":
+                return ["hombre/manga-larga"]
+            return ["hombre/manga-larga", "mujer/manga-larga"]
+        # chaquetas con cremallera y cortavientos: hombre → «Chaquetas y cortavientos»; mujer → «Sudaderas y chaquetas»
+        if re.search(r"\bjacket\b|chaqueta|cortavientos|windbreaker|full[- ]?zip|\bzip\b|cremallera", nmd, re.I):
+            g = gender_of(p, nmd)
+            if line_w or (g == "women" and not line_m):
+                return ["mujer/chaqueta-sudadera-sueter"]
+            if line_m or g == "men":
+                return ["hombre/abrigo-chaqueta-sueter"]
+            return ["hombre/abrigo-chaqueta-sueter", "mujer/chaqueta-sudadera-sueter"]
         # sudaderas (también las cortas/crop) SIEMPRE en sudaderas, nunca en camisetas ni en tops
         # (antes "sweatshirt" contenía "tshirt" y una sudadera acababa en Camisetas)
         if re.search(r"hoodie|sweatshirt|sudadera|crewneck|quarter[- ]zip|cortavientos|windbreaker|\bjacket\b|chaqueta|\bzip\b", nmd, re.I):
