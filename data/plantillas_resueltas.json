@@ -1392,5 +1392,125 @@
       ]
     },
     "v": 2
+  },
+  "esterilla-yoga": {
+    "blueprint_id": 588,
+    "blueprint": "Foam Yoga Mat",
+    "provider_id": 99,
+    "provider": "Printify Choice",
+    "variant_ids": [
+      71786
+    ],
+    "position": "front",
+    "positions": [
+      "front"
+    ],
+    "areas": {
+      "front": [
+        3600,
+        10800
+      ]
+    },
+    "v": 2
+  },
+  "manga-larga-mujer": {
+    "blueprint_id": 6494,
+    "blueprint": "Women's Long Sleeve Piqué Polo",
+    "provider_id": 99,
+    "provider": "Printify Choice",
+    "variant_ids": [
+      284383,
+      284385,
+      284390,
+      284398,
+      284408,
+      284414,
+      284431
+    ],
+    "position": "left_chest_dtf",
+    "positions": [
+      "left_chest_dtf",
+      "right_chest_dtf",
+      "back_dtf",
+      "left_sleeve_dtf",
+      "right_sleeve_dtf"
+    ],
+    "areas": {
+      "left_chest_dtf": [
+        1200,
+        1050
+      ],
+      "right_chest_dtf": [
+        1200,
+        1050
+      ],
+      "back_dtf": [
+        3000,
+        900
+      ],
+      "left_sleeve_dtf": [
+        1050,
+        4200
+      ],
+      "right_sleeve_dtf": [
+        1050,
+        4200
+      ]
+    },
+    "v": 2
+  },
+  "gorra-snapback": {
+    "blueprint_id": 5177,
+    "blueprint": "Snapback Cap",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      242758
+    ],
+    "position": "front_left_dtf",
+    "positions": [
+      "front_left_dtf",
+      "front_right_dtf"
+    ],
+    "areas": {
+      "front_left_dtf": [
+        750,
+        705
+      ],
+      "front_right_dtf": [
+        750,
+        705
+      ]
+    },
+    "v": 2
+  },
+  "sujetador-aop": {
+    "blueprint_id": 1725,
+    "blueprint": "Polyester Sports Bra (AOP)",
+    "provider_id": 332,
+    "provider": "Printdoors",
+    "variant_ids": [
+      118121,
+      118122,
+      118123,
+      118124,
+      118125
+    ],
+    "position": "front_side_dye-sublimation",
+    "positions": [
+      "front_side_dye-sublimation",
+      "back_side_dye-sublimation"
+    ],
+    "areas": {
+      "front_side_dye-sublimation": [
+        1692,
+        1729
+      ],
+      "back_side_dye-sublimation": [
+        1643,
+        1685
+      ]
+    },
+    "v": 2
   }
 }

@@ -25,8 +25,8 @@
  "details_en": "· Made to order\n· Worldwide shipping",
  "details_es": "· Hecho a pedido\n· Envío a todo el mundo",
  "display_images": [
-  "https://images-api.printify.com/mockup/6b0da3b3c5d5ba909406227d/149563/120833/dpf-emblem-lift-heavy-training-sneakers.jpg?camera_label=left-shoe-outside",
   "https://images-api.printify.com/mockup/6b0da3b3c5d5ba909406227d/149563/120820/dpf-emblem-lift-heavy-training-sneakers.jpg?camera_label=left-and-right-top",
+  "https://images-api.printify.com/mockup/6b0da3b3c5d5ba909406227d/149563/120833/dpf-emblem-lift-heavy-training-sneakers.jpg?camera_label=left-shoe-outside",
   "https://images-api.printify.com/mockup/6b0da3b3c5d5ba909406227d/149563/120834/dpf-emblem-lift-heavy-training-sneakers.jpg?camera_label=left-shoe-inside",
   "https://images-api.printify.com/mockup/6b0da3b3c5d5ba909406227d/149563/120827/dpf-emblem-lift-heavy-training-sneakers.jpg?camera_label=right-shoe-inside"
  ],
@@ -35,12 +35,13 @@
  "fixed_cats": [
   "calzado-hombre/zapatillas-hombre"
  ],
+ "gender": "unisex",
  "hidden": false,
  "id": "printify-6b0da3b3c5d5ba909406227d-black",
  "img_checked": "2026-11-30",
  "look": [
-  "printify-6b0d513625d50c51760a1097",
-  "printify-6b0da3f78ec834c6420e29fe",
+  "printify-6b0daf1c7d7e816e1102aa1f",
+  "printify-6b0da3ea3c05d2886604a445",
   "printify-6b0cc730f353bdbec60e9254",
   "printify-6b0da3c7efc40294550ce56d"
  ],
@@ -51,7 +52,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 51.99,
- "rank": 65,
+ "rank": 89,
  "shipping_usd": 18.79,
  "shipping_worst_usd": 18.79,
  "shop_category": "",
