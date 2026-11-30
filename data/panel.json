@@ -1,17 +1,17 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-11-30 18:55 UTC",
+  "updated": "2026-11-30 23:43 UTC",
   "totals": {
-    "catalogo": 734,
-    "a_la_vista": 654,
-    "disenos_a_la_vista": 556,
+    "catalogo": 750,
+    "a_la_vista": 670,
+    "disenos_a_la_vista": 572,
     "ocultos": 80,
     "ia_revisados": 699,
-    "ia_pendientes": 35,
-    "con_boton_de_pago": 654,
+    "ia_pendientes": 51,
+    "con_boton_de_pago": 670,
     "sin_boton_de_pago": 0,
-    "seccion_dudosa": 54,
+    "seccion_dudosa": 53,
     "ventas_30_dias": 0,
     "visitas_30_dias": 0,
     "fotos_de_campana": 0
@@ -21,8 +21,12 @@
     "Ya no está en el proveedor": 31
   },
   "suppliers": {
+    "InterestPrint": {
+      "visibles": 67,
+      "ocultos": 0
+    },
     "Printify": {
-      "visibles": 375,
+      "visibles": 387,
       "ocultos": 31
     },
     "Productifi": {
@@ -32,10 +36,6 @@
     "Printful": {
       "visibles": 20,
       "ocultos": 49
-    },
-    "InterestPrint": {
-      "visibles": 63,
-      "ocultos": 0
     }
   },
   "guard": [
@@ -145,14 +145,6 @@
   "top_sales": [],
   "top_views": [],
   "review": [
-    {
-      "id": "printify-6b0daf047d7e816e1102a9e6",
-      "n": "Mat de Entrenamiento Tough Bitch",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0daf047d7e816e1102a9e6/71786/15497/tough-bitch-lift-like-a-girl-3-training-mat.jpg?camera_label=context-1",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 97.99
-    },
     {
       "id": "productifi-hyaluronic-acid-serum",
       "n": "Suero de Ácido Hialurónico",
@@ -1302,30 +1294,56 @@
   ],
   "log": [
     "Dirección de la tienda: https://dazpremiumfit.com",
+    "CSV leído: interestprint_dpf.csv",
     "CSV leído: shopify_productos.csv",
     "CSV leído: telegram.csv",
     "CSV leído: wish4.csv",
-    "Printify: 375 piezas leídas",
+    "Printify: 387 piezas leídas",
     "Printful: 18 piezas (0 actualizadas ahora)",
     "⏱ lectura de proveedores: 34 s",
-    "Productos en catálogo: 734 · a la vista: 703 · archivados: 31",
+    "Productos en catálogo: 750 · a la vista: 719 · archivados: 31",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
     "Campaña activa: black-week · 0 ofertas · 0 regalos",
+    "IA: fallo con printify-6b0dc6b4bc236a6adb00a058: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
+    "IA: fallo con printify-6b0db901dbdcca7fb1074032: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
     "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
-    "IA: 1 productos revisados (fotos, guía de tallas y textos) · quedan 35",
-    "⏱ revisión con IA: 91 s",
-    "⏱ vigilante: 6 s",
+    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 51",
+    "⏱ revisión con IA: 207 s",
+    "⏱ vigilante: 9 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: enlace normal listo para printify-6b0dc6b4bc236a6adb00a058",
-    "Stripe: enlace normal listo para printify-6b0dc6b1bc236a6adb00a050",
-    "Stripe: enlace normal listo para printify-6b0dc6a5d3674341e90dea3c",
-    "Stripe: enlace normal listo para printify-6b0dc6ad25fae169a10945cd",
-    "Stripe: enlace normal listo para printify-6b0dc6b9dbdcca7fb107573a",
-    "Stripe: enlace normal listo para printify-6b0dc6a9f8e9f21d2b0757ef",
-    "Stripe: 6 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 3 s",
+    "Stripe: enlace normal listo para interestprint-interestprint-dpf-sport-polo-tiger-gold",
+    "Stripe: enlace normal listo para interestprint-interestprint-dpf-yoga-set-bunny-gold",
+    "Stripe: enlace normal listo para interestprint-interestprint-dpf-yoga-top-bunny-pink",
+    "Stripe: enlace normal listo para interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet",
+    "Stripe: enlace normal listo para printify-6b0dd57c52de3f08940d8c42",
+    "Stripe: enlace normal listo para printify-6b0dda427d7e816e1102eb78",
+    "Stripe: enlace normal listo para printify-6b0de39cec79e9c1cb0d702f",
+    "Stripe: enlace normal listo para printify-6b0df1817d7e816e110309c8",
+    "Stripe: enlace normal listo para printify-6b0dffa752de3f08940dc461",
+    "Stripe: enlace normal listo para printify-6b0e0a37d3674341e90e4bce",
+    "Stripe: enlace normal listo para printify-6b0dd580dbdcca7fb1076e64",
+    "Stripe: enlace normal listo para printify-6b0dda46e81b410377044265",
+    "Stripe: enlace normal listo para printify-6b0de3a0ec79e9c1cb0d7036",
+    "Stripe: enlace normal listo para printify-6b0df185bf4144e0b407b6cd",
+    "Stripe: enlace normal listo para printify-6b0dffab97debc985c0dc099",
+    "Stripe: enlace normal listo para printify-6b0e0a3b52de3f08940dd466",
+    "Stripe: enlace normal listo para printify-6b0da3aeefc40294550ce54e-black",
+    "Stripe: enlace normal listo para printify-6b0da3aeefc40294550ce54e-dark-smoke-grey",
+    "Stripe: enlace normal listo para printify-6b0da3aeefc40294550ce54e-true-red",
+    "Stripe: enlace normal listo para printify-6b0da3aeefc40294550ce54e-white",
+    "Stripe: enlace normal listo para printify-6b0da3aeefc40294550ce54e-true-royal",
+    "Stripe: enlace normal listo para printify-6b0daf3a2140564520011b06-black",
+    "Stripe: enlace normal listo para printify-6b0daf3a2140564520011b06-iron-grey",
+    "Stripe: enlace normal listo para printify-6b0daf3a2140564520011b06-true-navy",
+    "Stripe: enlace normal listo para printify-6b0daf3a2140564520011b06-white",
+    "Stripe: enlace normal listo para printify-6b0ca95c45fbfa32520917cb-black",
+    "Stripe: enlace normal listo para printify-6b0ca95c45fbfa32520917cb-iron-grey",
+    "Stripe: enlace normal listo para printify-6b0ca95c45fbfa32520917cb-true-navy",
+    "Stripe: enlace normal listo para printify-6b0ca95c45fbfa32520917cb-white",
+    "Stripe: 29 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 27 s",
     "Cambio actualizado: 1 USD = 0.9179 EUR",
     "Listo."
   ]
