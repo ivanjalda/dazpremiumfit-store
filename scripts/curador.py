@@ -86,6 +86,9 @@ def source_text(p):
 def gender_of(p, kind):
     g = str(p.get("ai_gender") or p.get("gender") or "unisex").lower()
     src = source_text(p)
+    sid = f"{p.get('source_title') or ''} {p.get('supplier_id') or ''} {p.get('id') or ''}"
+    if re.search(r"\bmens?\b|men's|\bmen-|-mens-|-men-", sid, re.I) and not re.search(r"women|womens|ladies|mujer", sid, re.I):
+        return "men"  # el proveedor dice que es de hombre (p. ej. «mens-all-over-print-tank-top»)
     if re.search(r"mujer|women|woman|womens|ladies|chicas|girls|femenin", src, re.I) and not re.search(r"unisex|hombre|\bmen\b|mens", src, re.I):
         return "women"
     if re.search(r"hombre|\bmen\b|mens\b|caballero|chicos|boys|masculin", src, re.I) and not re.search(r"unisex|mujer|women", src, re.I):
@@ -177,9 +180,9 @@ def target_cats(p):
         return out
     ok = valid_sections()
     nm = f"{base_name(p)} | {p.get('ai_type') or ''}"
-    if re.search(r"immortal|warrior|beast", nm, re.I) and not re.search(r"tough|bitch|girl|queen", nm, re.I):
+    if re.search(r"immortal|warrior|beast|tiger|tigre", nm, re.I) and not re.search(r"tough|bitch|girl|queen|bunny|coneja", nm, re.I):
         out = [c for c in out if not c.startswith("mujer")] or [DPF_MEN.get(out[0].split("/")[-1], "hombre/chandal-sudaderas")]
-    elif re.search(r"tough|bitch|lift like a girl|queen", nm, re.I):
+    elif re.search(r"tough|bitch|lift like a girl|queen|bunny|coneja", nm, re.I):
         out = [c for c in out if not c.startswith("hombre")] or [DPF_WOMEN.get(out[0].split("/")[-1], "mujer/chaqueta-sudadera-sueter")]
     fixed = []
     for c in out:
@@ -202,8 +205,8 @@ def _target_cats(p):
         if re.search(r"sneaker|zapatilla|\bshoes?\b|trainer|calzado", nmd, re.I):
             return ["calzado-mujer/zapatillas"] if gender_of(p, nmd) == "women" else ["calzado-hombre/zapatillas-hombre"]
         cats_w = any(c.startswith("mujer") for c in cats)
-        line_m = re.search(r"immortal|warrior|beast", nmd, re.I)
-        line_w = re.search(r"tough|bitch|lift like a girl|queen|girl", nmd, re.I)
+        line_m = re.search(r"immortal|warrior|beast|tiger|tigre", nmd, re.I)
+        line_w = re.search(r"tough|bitch|lift like a girl|queen|girl|bunny|coneja", nmd, re.I)
         if re.search(r"jogger|ch[aá]ndal|sweatpants|track ?pants", nmd, re.I):
             return ["mujer/pantalones"] if (line_w or gender_of(p, nmd) == "women") else ["hombre/pantalones"]
         # sudaderas (también las cortas/crop) SIEMPRE en sudaderas, nunca en camisetas ni en tops
