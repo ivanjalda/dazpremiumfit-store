@@ -104,6 +104,25 @@
       ]
     },
     {
+      "id": "calzado",
+      "es": "Calzado deportivo",
+      "en": "Training Shoes",
+      "groups": [
+        {
+          "id": "calzado-hombre",
+          "es": "Hombre",
+          "en": "Men",
+          "items": [
+            {
+              "id": "zapatillas-hombre",
+              "es": "Zapatillas de entreno",
+              "en": "Training Sneakers"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "decor",
       "es": "Accesorios de entreno y suplementos",
       "en": "Training Gear & Supplements",
