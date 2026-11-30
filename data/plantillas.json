@@ -347,6 +347,131 @@
     "w": 0.3,
     "top": 0.15
    }
+  },
+  "manga-larga": {
+   "buscar": "Unisex Jersey Long Sleeve Tee",
+   "alternativas": [
+    "Long Sleeve Tee",
+    "Unisex Long Sleeve"
+   ],
+   "color": "Black",
+   "tipo": "long sleeve tee",
+   "para": "men",
+   "nombre_en": "Long Sleeve Tee"
+  },
+  "compresion-hombre": {
+   "buscar": "Men's Long Sleeve Rash Guard (AOP)",
+   "alternativas": [
+    "Rash Guard",
+    "Men's Compression",
+    "Long Sleeve Sports Jersey (AOP)"
+   ],
+   "color": "",
+   "tipo": "compression long sleeve",
+   "para": "men",
+   "nombre_en": "Compression Top",
+   "logo": {
+    "w": 0.3,
+    "top": 0.15
+   }
+  },
+  "manga-larga-mujer": {
+   "buscar": "Women's Long Sleeve Crop Top",
+   "alternativas": [
+    "Long Sleeve Crop",
+    "Women's Cropped Long Sleeve",
+    "Women's Long Sleeve"
+   ],
+   "color": "Black",
+   "tipo": "women's long sleeve top",
+   "para": "women",
+   "nombre_en": "Long Sleeve Crop Top"
+  },
+  "mallas-hombre": {
+   "buscar": "Men's Leggings (AOP)",
+   "alternativas": [
+    "Men's Compression Leggings",
+    "Men's Leggings",
+    "Unisex Leggings (AOP)"
+   ],
+   "color": "",
+   "tipo": "men's compression leggings",
+   "para": "men",
+   "nombre_en": "Compression Tights",
+   "logo": {
+    "w": 0.3,
+    "top": 0.1
+   }
+  },
+  "chaqueta-cremallera": {
+   "buscar": "Unisex Heavy Blend™ Full Zip Hooded Sweatshirt",
+   "alternativas": [
+    "Full Zip Hooded Sweatshirt",
+    "Full Zip Hoodie",
+    "Zip Hoodie"
+   ],
+   "color": "Black",
+   "tipo": "zip hoodie jacket",
+   "para": "unisex",
+   "nombre_en": "Zip Jacket"
+  },
+  "cortavientos": {
+   "buscar": "Unisex Lightweight Windbreaker",
+   "alternativas": [
+    "Windbreaker",
+    "Wind Jacket",
+    "Track Jacket"
+   ],
+   "color": "Black",
+   "tipo": "windbreaker jacket",
+   "para": "men",
+   "nombre_en": "Windbreaker"
+  },
+  "biker-mujer": {
+   "buscar": "Women's Biker Shorts (AOP)",
+   "alternativas": [
+    "Biker Shorts",
+    "Bike Shorts",
+    "Women's Cycling Shorts"
+   ],
+   "color": "",
+   "tipo": "women's biker shorts",
+   "para": "women",
+   "nombre_en": "Biker Shorts",
+   "logo": {
+    "w": 0.35,
+    "top": 0.15
+   }
+  },
+  "bolsa-cuerdas": {
+   "buscar": "Drawstring Bag",
+   "alternativas": [
+    "Drawstring Backpack",
+    "Gym Sack"
+   ],
+   "color": "Black",
+   "tipo": "drawstring gym bag",
+   "para": "unisex",
+   "nombre_en": "Gym Sack",
+   "logo": {
+    "w": 0.5,
+    "top": "center"
+   }
+  },
+  "esterilla-yoga": {
+   "buscar": "Yoga Mat",
+   "alternativas": [
+    "Exercise Mat",
+    "Fitness Mat"
+   ],
+   "color": "",
+   "tipo": "yoga mat",
+   "para": "unisex",
+   "nombre_en": "Training Mat",
+   "logo": {
+    "w": 0.5,
+    "top": "center"
+   }
   }
  },
  "nota_basicos": "'basicos' = línea DPF Essential: cada plantilla se crea UNA sola vez con el emblema DPF pequeño (no por cada diseño).",
@@ -364,5 +489,6 @@
   "gorro",
   "botella",
   "mochila"
- ]
+ ],
+ "nota_alternativas": "Si 'buscar' no aparece en el catálogo de Printify, se prueban los nombres de 'alternativas' y después todas sus palabras."
 }
