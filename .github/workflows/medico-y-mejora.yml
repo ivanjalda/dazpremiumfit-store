@@ -9,6 +9,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: write   # el médico relanza solo los motores que fallan
 
 concurrency:
   group: medico
@@ -22,6 +23,7 @@ jobs:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -62,6 +64,21 @@ jobs:
           done
           echo "cambios=si" >> $GITHUB_OUTPUT
 
+
   publicar:
     needs: medico
     uses: ./.github/workflows/publicar-web.yml
+
+  siguiente:   # la web se publica ya; en paralelo se espera a la próxima hora y se arranca la tienda
+    needs: medico
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Siguiente vuelta (la tienda vuelve a trabajar cada hora, pase lo que pase)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # el reloj de GitHub se salta muchas horas: esta cadena asegura una vuelta completa cada hora
+          espera=$(( 3300 - $(date +%s) % 3600 )); [ $espera -lt 600 ] && espera=$((espera+3600)); [ $espera -gt 3300 ] && espera=3300
+          sleep $espera
+          gh workflow run tienda-cada-hora.yml --ref main -R "$GITHUB_REPOSITORY"

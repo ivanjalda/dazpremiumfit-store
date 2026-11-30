@@ -9,9 +9,10 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: write
 
 concurrency:
-  group: tienda
+  group: diario   # fila propia: antes compartía la de la tienda y se cancelaba solo
   cancel-in-progress: false
 
 jobs:
@@ -51,8 +52,11 @@ jobs:
           git add -A data assets disenos p feeds policies contact sitemap.xml robots.txt
           git diff --cached --quiet && exit 0
           git commit -m "Motor diario: catálogo actualizado"
-          git pull --rebase -q || true
-          git push
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs -q && git push && break
+            git rebase --abort 2>/dev/null || true
+            sleep $((i*7))
+          done
 
       - name: 5. Preparar FFmpeg y tipografía de la marca
         run: |

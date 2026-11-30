@@ -14,6 +14,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: write   # para encadenar: al terminar la tienda arranca el médico
 
 concurrency:
   group: tienda
@@ -85,8 +86,17 @@ jobs:
           git add -A
           git diff --cached --quiet && exit 0
           git commit -m "Tienda: actualización automática"
-          git pull --rebase -q || true
-          git push
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs -q && git push && break
+            git rebase --abort 2>/dev/null || true
+            sleep $((i*7))
+          done
+
+      - name: 6. Encadenar con el médico (aunque algo haya fallado)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run medico-y-mejora.yml --ref main -R "$GITHUB_REPOSITORY" || true
 
   publicar:
     needs: tienda
