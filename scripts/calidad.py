@@ -162,7 +162,17 @@ def main():
             for p in sorted(items, key=score, reverse=True)[MAX_SAME_GARMENT:]:
                 drop(p, f"en espera: ya hay {MAX_SAME_GARMENT} de la misma prenda y color")
 
-    total = sum(out.values())
+    # 4) lo nuevo que ha pasado la revisión te llega a Telegram: hasta tu «sí» no sale (24 h sin respuesta → sale)
+    try:
+        import aprobacion
+
+        def tag(p, why):
+            p["hidden"], p["available"], p["hidden_reason"] = True, False, TAG + why
+        out["esperando tu sí"] = aprobacion.apply_products(products, tag)
+    except Exception as e:
+        log(f"aprobación: {str(e)[:150]}")
+
+    total = sum(v for k, v in out.items() if k != "esperando tu sí")
     st["days"][TODAY] = {"apartados": dict(out), "a_la_vista": sum(1 for p in products if not p.get("hidden")),
                          "ejemplos": examples}
     st["days"] = dict(sorted(st["days"].items())[-30:])

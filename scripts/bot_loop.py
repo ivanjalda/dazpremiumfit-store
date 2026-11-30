@@ -1,0 +1,156 @@
+#!/usr/bin/env python3
+"""
+BOT DE TELEGRAM SIEMPRE ESCUCHANDO (unos 50 minutos por vuelta; al terminar se vuelve a lanzar solo).
+
+- Botones ✅ / ❌ de productos y publicaciones → guarda tu decisión al momento y te contesta.
+  «Publicar» lanza la publicación en redes en ese mismo minuto.
+- Mensajes de texto → el asistente te entiende y hace lo que pides (ocultar, mostrar, mover, diseños nuevos…).
+- Fotos y archivos → se dejan en cola para el buzón de la tienda (diseños, productos, exportaciones).
+Cada pocos minutos guarda los cambios en GitHub.
+"""
+
+import json
+import os
+import subprocess
+import sys
+import time
+import traceback
+import urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from dz_common import ROOT, env, load_json, save_json, telegram, tg_ready  # noqa: E402
+
+RUN_SECONDS = int(os.environ.get("BOT_SEGUNDOS", "3000"))
+
+
+def log(m):
+    print(f"[bot] {m}", flush=True)
+
+
+def heartbeat():
+    save_json("bot_loop.json", {"vivo": int(time.time())})
+
+
+def dispatch(workflow):
+    token, repo = os.environ.get("GITHUB_TOKEN", ""), os.environ.get("GITHUB_REPOSITORY", "")
+    if not token or not repo:
+        return
+    try:
+        req = urllib.request.Request(f"https://api.github.com/repos/{repo}/actions/workflows/{workflow}/dispatches",
+                                     data=json.dumps({"ref": "main"}).encode(), method="POST",
+                                     headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
+                                              "User-Agent": "dpf-bot"})
+        urllib.request.urlopen(req, timeout=30).read()
+    except Exception as e:
+        log(f"no pude lanzar {workflow}: {str(e)[:100]}")
+
+
+def git_save(msg):
+    try:
+        if not subprocess.run(["git", "status", "--porcelain", "data"], cwd=ROOT, capture_output=True, text=True).stdout.strip():
+            return
+        subprocess.run(["git", "add", "-A", "data"], cwd=ROOT)
+        subprocess.run(["git", "commit", "-q", "-m", msg], cwd=ROOT)
+        subprocess.run(["git", "stash", "-u", "-q"], cwd=ROOT)
+        for i in range(5):
+            if subprocess.run(["git", "pull", "--rebase", "-X", "theirs", "-q"], cwd=ROOT).returncode == 0 and \
+                    subprocess.run(["git", "push", "-q"], cwd=ROOT).returncode == 0:
+                return
+            subprocess.run(["git", "rebase", "--abort"], cwd=ROOT, capture_output=True)
+            time.sleep(5 * (i + 1))
+    except Exception as e:
+        log(f"guardar: {str(e)[:100]}")
+
+
+def on_button(q, me):
+    import aprobacion
+    data = q.get("data") or ""
+    if str((q.get("from") or {}).get("id")) != me:
+        return
+    text = aprobacion.decide(data)
+    try:
+        telegram("answerCallbackQuery", {"callback_query_id": q["id"], "text": text[:190]})
+    except Exception:
+        pass
+    msg = q.get("message") or {}
+    try:  # quita los botones y deja escrita la decisión
+        mark = "✅ APROBADO" if data.startswith("si") else "❌ DESCARTADO"
+        if msg.get("caption") is not None:
+            telegram("editMessageCaption", {"chat_id": me, "message_id": msg.get("message_id"),
+                                            "caption": (mark + "\n\n" + msg.get("caption", ""))[:1000]})
+        else:
+            telegram("editMessageText", {"chat_id": me, "message_id": msg.get("message_id"),
+                                         "text": (mark + "\n\n" + msg.get("text", ""))[:4000]})
+    except Exception:
+        pass
+    if ":post:" in data:
+        dispatch("publicar-redes.yml")  # publica (o prepara otra propuesta) en este mismo minuto
+    telegram("sendMessage", {"chat_id": me, "text": text})
+
+
+def on_message(m, me):
+    if str((m.get("chat") or {}).get("id")) != me:
+        return
+    if m.get("photo") or m.get("document") or m.get("video"):
+        q = load_json("tg_cola.json", {"mensajes": []})
+        q["mensajes"].append(m)
+        save_json("tg_cola.json", q)
+        telegram("sendMessage", {"chat_id": me, "text": "📥 Recibido. Lo proceso en la próxima vuelta de la tienda (máx. 1 hora)."})
+        return
+    text = (m.get("text") or "").strip()
+    if not text:
+        return
+    try:
+        telegram("sendChatAction", {"chat_id": me, "action": "typing"})
+    except Exception:
+        pass
+    try:
+        import asistente
+        answer = asistente.responder(text)
+    except Exception as e:
+        answer = f"He tenido un problema entendiendo eso ({str(e)[:80]}). Prueba a decírmelo de otra forma."
+    for i in range(0, len(answer or ""), 3900):
+        telegram("sendMessage", {"chat_id": me, "text": answer[i:i + 3900], "disable_web_page_preview": "true"})
+
+
+def main():
+    if not tg_ready():
+        log("Sin Telegram configurado.")
+        return 0
+    me = str(env("TELEGRAM_CHAT_ID"))
+    try:
+        telegram("deleteWebhook", {})
+    except Exception:
+        pass
+    state = load_json("telegram_state.json", {"offset": 0})
+    end, last_save = time.time() + RUN_SECONDS, time.time()
+    heartbeat()
+    while time.time() < end:
+        try:
+            ups = telegram("getUpdates", {"offset": state.get("offset", 0), "timeout": 25,
+                                          "allowed_updates": '["message","callback_query"]'}).get("result", [])
+        except Exception as e:
+            log(f"Telegram: {str(e)[:100]}")
+            time.sleep(10)
+            continue
+        for u in ups:
+            state["offset"] = u["update_id"] + 1
+            save_json("telegram_state.json", state)
+            try:
+                if u.get("callback_query"):
+                    on_button(u["callback_query"], me)
+                elif u.get("message"):
+                    on_message(u["message"], me)
+            except Exception:
+                log(traceback.format_exc()[-400:])
+        if time.time() - last_save > 150:
+            heartbeat()
+            git_save("Bot de Telegram: tus decisiones y mensajes")
+            last_save = time.time()
+    heartbeat()
+    git_save("Bot de Telegram: tus decisiones y mensajes")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

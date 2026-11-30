@@ -359,11 +359,27 @@ def main():
         log("La última publicación fue hace poco; espero al siguiente turno.")
         return 0
     products = load_json("products.json", {"products": []}).get("products", [])
-    rng = random.Random(slot)
+    seed = slot
+    try:  # si rechazaste la propuesta anterior, se eligen otros productos
+        import aprobacion
+        prev = aprobacion.load()["posts"].get(slot)
+        if prev and prev.get("estado") == "no":
+            state["used"] = state.get("used", []) + prev.get("ids", [])
+            seed = f"{slot}-{prev.get('rechazadas', 0) + 1}"
+    except Exception:
+        aprobacion = None
+    rng = random.Random(seed)
     items = pick(products, state, conf["products_per_post"], rng)
     if not items:
         log("No hay productos con foto para publicar.")
         return 0
+    if aprobacion and conf.get("aprobar", True):  # antes de publicar, te llega a Telegram: ✅ Publicar / ❌ Otra
+        ids = aprobacion.post_gate(slot, items, None, caption(items, site))
+        if ids is None:
+            log("Propuesta enviada a Telegram: espero tu «sí» (si no contestas en 4 h, se publica sola).")
+            return 0
+        byid = {p["id"]: p for p in products}
+        items = [byid[i] for i in ids if i in byid] or items
     result = {"slot": slot, "ids": [p["id"] for p in items]}
     conf = discover(conf, token)
     ptoken = page_token(conf["page_id"], token)

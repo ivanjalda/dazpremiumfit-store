@@ -159,18 +159,27 @@ def main():
         return 0
     me = str(env("TELEGRAM_CHAT_ID"))
     state = load_json("telegram_state.json", {"offset": 0})
-    try:
-        updates = telegram("getUpdates", {"offset": state.get("offset", 0), "timeout": 0,
-                                          "allowed_updates": '["message"]'}).get("result", [])
-    except Exception as e:  # p. ej. el bot lo usa otra web con "webhook": entonces el buzón se apaga y sigue todo
-        log(f"El buzón de Telegram no está disponible ({str(e)[:80]}); sigo sin él.")
-        return 0
+    import time as _t
+    if _t.time() - load_json("bot_loop.json", {}).get("vivo", 0) < 900:
+        # el bot siempre despierto ya lee Telegram: aquí solo se procesan las fotos y archivos que dejó en cola
+        q = load_json("tg_cola.json", {"mensajes": []})
+        updates = [{"update_id": state.get("offset", 1) - 1, "message": m} for m in q.get("mensajes", [])]
+        save_json("tg_cola.json", {"mensajes": []})
+        offset_keep = state.get("offset", 0)
+    else:
+        offset_keep = None
+        try:
+            updates = telegram("getUpdates", {"offset": state.get("offset", 0), "timeout": 0,
+                                              "allowed_updates": '["message"]'}).get("result", [])
+        except Exception as e:  # p. ej. el bot lo usa otra web con "webhook": entonces el buzón se apaga y sigue todo
+            log(f"El buzón de Telegram no está disponible ({str(e)[:80]}); sigo sin él.")
+            return 0
     if not updates:
         log("No hay mensajes nuevos.")
         return 0
     groups, singles = {}, []
     for u in updates:
-        state["offset"] = u["update_id"] + 1
+        state["offset"] = offset_keep if offset_keep is not None else u["update_id"] + 1
         m = u.get("message") or {}
         if str((m.get("chat") or {}).get("id")) != me:
             continue  # solo te obedece a ti
@@ -312,7 +321,8 @@ def main():
             log(f"Error: {str(e)[:160]}")
     save_rows(rows)
     save_json("disenos.json", registry)
-    save_json("telegram_state.json", state)
+    if offset_keep is None:  # con el bot despierto, el que lleva la cuenta de mensajes es él
+        save_json("telegram_state.json", state)
     return 0
 
 
