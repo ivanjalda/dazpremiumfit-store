@@ -21,19 +21,9 @@
               "en": "Hoodies & Tracksuits"
             },
             {
-              "id": "abrigo-chaqueta-sueter",
-              "es": "Chaquetas y cortavientos",
-              "en": "Jackets & Windbreakers"
-            },
-            {
               "id": "pantalones-cortos",
               "es": "Shorts",
               "en": "Shorts"
-            },
-            {
-              "id": "mallas-leggings",
-              "es": "Mallas y leggings",
-              "en": "Compression & Leggings"
             },
             {
               "id": "pantalones",
@@ -44,11 +34,6 @@
               "id": "gorro-bufanda",
               "es": "Gorras y gorros",
               "en": "Caps & Beanies"
-            },
-            {
-              "id": "mallas",
-              "es": "Mallas",
-              "en": "Tights"
             }
           ]
         }
@@ -113,37 +98,6 @@
               "id": "gorros-bufandas",
               "es": "Gorras y gorros",
               "en": "Caps & Beanies"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "calzado",
-      "es": "Calzado deportivo",
-      "en": "Training Shoes",
-      "groups": [
-        {
-          "id": "calzado-hombre",
-          "es": "Hombre",
-          "en": "Men",
-          "items": [
-            {
-              "id": "zapatillas-hombre",
-              "es": "Zapatillas de entreno",
-              "en": "Training Sneakers"
-            }
-          ]
-        },
-        {
-          "id": "calzado-mujer",
-          "es": "Mujer",
-          "en": "Women",
-          "items": [
-            {
-              "id": "zapatillas",
-              "es": "Zapatillas de entreno",
-              "en": "Training Sneakers"
             }
           ]
         }
