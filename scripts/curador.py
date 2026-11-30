@@ -653,7 +653,8 @@ def main():
                 p["hidden"], p["hidden_reason"] = True, "prenda lisa o con logo diminuto (sin diseño DPF grande)"
                 n_col += 1
                 continue
-            if grandes and imgs[0] not in grandes:
+            first_v = dict(checks).get(imgs[0])
+            if grandes and imgs[0] not in grandes and first_v is False:  # solo si la portada se ha visto y es lisa
                 # la portada tiene que enseñar el diseño (p. ej. sudaderas con el diseño detrás: primero la espalda)
                 p["display_images"] = grandes + [i for i in imgs if i not in grandes]
                 imgs = p["display_images"]
