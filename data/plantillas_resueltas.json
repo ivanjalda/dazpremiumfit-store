@@ -1862,41 +1862,29 @@
     "v": 2
   },
   "joggers-hombre|Black": {
-    "blueprint_id": 1398,
+    "blueprint_id": 6847,
     "blueprint": "Unisex Sweatpants",
-    "provider_id": 99,
-    "provider": "Printify Choice",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
     "variant_ids": [
-      103932,
-      103933,
-      103934,
-      103935,
-      103936,
-      103937
+      296479,
+      296480,
+      296509,
+      296516
     ],
-    "position": "left_leg_front",
+    "position": "front_left_leg_dtf",
     "positions": [
-      "left_leg_front",
-      "left_leg_back",
-      "right_leg_front",
-      "right_leg_back"
+      "front_left_leg_dtf",
+      "front_right_leg_dtf"
     ],
     "areas": {
-      "left_leg_front": [
+      "front_left_leg_dtf": [
         1200,
-        4800
+        4200
       ],
-      "left_leg_back": [
+      "front_right_leg_dtf": [
         1200,
-        4800
-      ],
-      "right_leg_front": [
-        1200,
-        4800
-      ],
-      "right_leg_back": [
-        1200,
-        4800
+        4200
       ]
     },
     "v": 2
@@ -2749,6 +2737,26 @@
       "right_sleeve_dtf": [
         1050,
         4200
+      ]
+    },
+    "v": 2
+  },
+  "gorro|Red": {
+    "blueprint_id": 1691,
+    "blueprint": "Classic Cuffed Beanie (Embroidery)",
+    "provider_id": 410,
+    "provider": "Printful",
+    "variant_ids": [
+      116428
+    ],
+    "position": "front",
+    "positions": [
+      "front"
+    ],
+    "areas": {
+      "front": [
+        1500,
+        525
       ]
     },
     "v": 2
