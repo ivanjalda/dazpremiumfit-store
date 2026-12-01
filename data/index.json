@@ -1,6 +1,535 @@
 {
   "products": [
     {
+      "id": "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet",
+      "name_es": "Mono Yoga Tough",
+      "name_en": "Mono Yoga Tough Jumpsuit",
+      "price_usd": 23.99,
+      "badge": "new",
+      "categories": [
+        "mujer/vestidos-monos-petos"
+      ],
+      "available": true,
+      "rank": 238,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "interestprint-dpf-yoga-jumpsuit-bunny-violet",
+      "fam": "mono-yoga-tough",
+      "cg": "t-mono-de-yoga-tough-bitch-violeta",
+      "img": "https://cdn.sdspod.com/out/2538/202612/0e46640a92fd27c33de12e7903c12e42.jpg"
+    },
+    {
+      "id": "printify-6b0e1b22dbdcca7fb107d1ed",
+      "name_es": "Calcetines Immortal Warrior Discipline · Blanco",
+      "name_en": "Immortal Warrior Discipline Socks · White",
+      "price_usd": 26.99,
+      "badge": "new",
+      "categories": [
+        "decor"
+      ],
+      "available": true,
+      "rank": 228,
+      "created": "2026-12-01",
+      "page": true,
+      "supplier_id": "6b0e1b22dbdcca7fb107d1ed",
+      "fam": "immortal-warrior-discipline",
+      "cg": "printify-6b0e1b22dbdcca7fb107d1ed",
+      "color": "White",
+      "img": "https://images-api.printify.com/mockup/6b0e1b22dbdcca7fb107d1ed/71924/50616/immortal-warrior-discipline-over-motivation-3-training-socks.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0e1b3b187006c1f3072f01",
+      "name_es": "Camiseta Manga Larga Immortal Warrior",
+      "name_en": "Immortal Warrior Long Sleeve Tee",
+      "price_usd": 40.99,
+      "badge": "new",
+      "categories": [
+        "hombre/camiseta"
+      ],
+      "available": true,
+      "rank": 127,
+      "created": "2026-12-01",
+      "page": true,
+      "supplier_id": "6b0e1b3b187006c1f3072f01",
+      "fam": "immortal-warrior-no",
+      "cg": "printify-6b0e1b3b187006c1f3072f01",
+      "color": "Black",
+      "art_score": 5,
+      "img": "https://images-api.printify.com/mockup/6b0e1b3b187006c1f3072f01/24996/103304/immortal-warrior-no-excuses-2-long-sleeve-tee.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0e607d44de4bac060a0eb8",
+      "name_es": "Camiseta Tough Bitch Pain · Negro",
+      "name_en": "Tough Bitch Pain Tee · Black",
+      "price_usd": 43.99,
+      "badge": "new",
+      "categories": [
+        "mujer/camisetas-deportivas"
+      ],
+      "available": true,
+      "rank": 229,
+      "created": "2026-12-01",
+      "page": true,
+      "supplier_id": "6b0e607d44de4bac060a0eb8",
+      "fam": "tough-bitch-no",
+      "cg": "printify-6b0e607d44de4bac060a0eb8",
+      "color": "Black",
+      "img": "https://images-api.printify.com/mockup/6b0e607d44de4bac060a0eb8/172481/121610/tough-bitch-no-pain-no-gain-2-long-sleeve-crop-top.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0e1b82187006c1f3072f78",
+      "name_es": "Camiseta Tough Bitch Strong · Azul Marino",
+      "name_en": "Tough Bitch Strong Tee · Navy",
+      "price_usd": 35.99,
+      "badge": "new",
+      "categories": [
+        "mujer/camisetas-deportivas"
+      ],
+      "available": true,
+      "rank": 241,
+      "created": "2026-12-01",
+      "page": true,
+      "supplier_id": "6b0e1b82187006c1f3072f78",
+      "fam": "tough-bitch-strong",
+      "cg": "printify-6b0e1b82187006c1f3072f78",
+      "color": "Navy",
+      "img": "https://images-api.printify.com/mockup/6b0e1b82187006c1f3072f78/209566/148180/tough-bitch-strong-girls-club-2-womens-tee.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0e1b1fdbdcca7fb107d1ea-black",
+      "name_es": "Termo Immortal Warrior Discipline · Negro",
+      "name_en": "Immortal Warrior Discipline Bottle · Black",
+      "price_usd": 47.99,
+      "badge": "new",
+      "categories": [
+        "decor"
+      ],
+      "available": true,
+      "rank": 230,
+      "created": "2026-12-01",
+      "page": true,
+      "supplier_id": "6b0e1b1fdbdcca7fb107d1ea-black",
+      "fam": "immortal-warrior-discipline",
+      "cg": "printify-6b0e1b1fdbdcca7fb107d1ea",
+      "color": "Black",
+      "img": "https://images-api.printify.com/mockup/6b0e1b1fdbdcca7fb107d1ea/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0e1aeff8e856821b07ec96",
+      "name_es": "Sujetador Deportivo Emblem Glutes Glory · Negro",
+      "name_en": "Emblem Glutes Glory Sports Bra · Black",
+      "price_usd": 63.99,
+      "badge": "new",
+      "categories": [
+        "mujer/camisetas-blusas-tops"
+      ],
+      "available": true,
+      "rank": 249,
+      "created": "2026-12-01",
+      "page": true,
+      "supplier_id": "6b0e1aeff8e856821b07ec96",
+      "fam": "emblem-glutes-glory",
+      "cg": "printify-6b0e1aeff8e856821b07ec96",
+      "color": "Black",
+      "img": "https://images-api.printify.com/mockup/6b0e1aeff8e856821b07ec96/322431/168084/dpf-emblem-glutes-and-glory-2-womens-sports-bra.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0cc730f353bdbec60e9254",
+      "name_es": "Camisetas Sin Mangas Immortal Warrior",
+      "name_en": "Immortal Warrior Tank Top",
+      "price_usd": 33.99,
+      "badge": "new",
+      "categories": [
+        "hombre/camiseta"
+      ],
+      "available": true,
+      "rank": 139,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0cc730f353bdbec60e9254",
+      "fam": "immortal-warrior-standard",
+      "cg": "printify-6b0cc730f353bdbec60e9254",
+      "color": "Black",
+      "art_score": 5,
+      "img": "https://images-api.printify.com/mockup/6b0cc730f353bdbec60e9254/24639/101889/immortal-warrior-daz-gold-standard-tank-top.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0dd57c52de3f08940d8c42",
+      "name_es": "Camiseta Tirantes Tough Bitch Bunny",
+      "name_en": "Tough Bitch Bunny Tank Top",
+      "price_usd": 37.99,
+      "badge": "new",
+      "categories": [
+        "mujer/camisetas-deportivas"
+      ],
+      "available": true,
+      "rank": 181,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0dd57c52de3f08940d8c42",
+      "fam": "tough-bitch-bunny",
+      "cg": "printify-6b0dd57c52de3f08940d8c42",
+      "color": "Red",
+      "art_score": 3,
+      "img": "https://images-api.printify.com/mockup/6b0dd57c52de3f08940d8c42/171930/121539/tough-bitch-bunny-pink-racerback-tank.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0da3ab8423b620e0065202",
+      "name_es": "Camiseta de Manga Larga Immortal Warrior",
+      "name_en": "Immortal Warrior Long Sleeve Tee",
+      "price_usd": 40.99,
+      "badge": "new",
+      "categories": [
+        "hombre/camiseta",
+        "mujer/camisetas-blusas-tops"
+      ],
+      "available": true,
+      "rank": 77,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0da3ab8423b620e0065202",
+      "fam": "emblem-immortal-warrior",
+      "cg": "printify-6b0da3ab8423b620e0065202",
+      "color": "Black",
+      "art_score": 6,
+      "img": "https://images-api.printify.com/mockup/6b0da3ab8423b620e0065202/24996/103304/dpf-emblem-immortal-warrior-long-sleeve-tee.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0db89a8d4172f518002e1b",
+      "name_es": "Falda Bunny Violet Sport",
+      "name_en": "Bunny Violet Sport Skirt",
+      "price_usd": 47.99,
+      "badge": "new",
+      "categories": [
+        "mujer/falda"
+      ],
+      "available": true,
+      "rank": 232,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0db89a8d4172f518002e1b",
+      "fam": "bunny-violet-skirt",
+      "cg": "printify-6b0db89a8d4172f518002e1b",
+      "img": "https://images-api.printify.com/mockup/6b0db89a8d4172f518002e1b/43199/699/bunny-violet-skirt-sport-skirt.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0dd580dbdcca7fb1076e64",
+      "name_es": "Camiseta Tough Bitch Bunny · Rojo",
+      "name_en": "Tough Bitch Bunny Tee · Red",
+      "price_usd": 35.99,
+      "badge": "new",
+      "categories": [
+        "mujer/camisetas-deportivas"
+      ],
+      "available": true,
+      "rank": 238,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0dd580dbdcca7fb1076e64",
+      "fam": "tough-bitch-bunny",
+      "cg": "printify-6b0dd580dbdcca7fb1076e64",
+      "color": "Red",
+      "img": "https://images-api.printify.com/mockup/6b0dd580dbdcca7fb1076e64/209570/148180/tough-bitch-bunny-purple-womens-tee.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0cc7331f8ab9ae6d07fef5",
+      "name_es": "Sudadera Immortal Warrior Gold Standard",
+      "name_en": "Immortal Warrior Gold Standard Hoodie",
+      "price_usd": 46.99,
+      "badge": "new",
+      "categories": [
+        "hombre/chandal-sudaderas"
+      ],
+      "available": true,
+      "rank": 80,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0cc7331f8ab9ae6d07fef5",
+      "fam": "immortal-warrior-standard",
+      "cg": "printify-6b0cc7331f8ab9ae6d07fef5",
+      "color": "Black",
+      "art_score": 6,
+      "img": "https://images-api.printify.com/mockup/6b0cc7331f8ab9ae6d07fef5/32920/98424/immortal-warrior-daz-gold-standard-hoodie.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0da3f0affc1ce584012c89",
+      "name_es": "Sudadera con Capucha Immortal Warrior",
+      "name_en": "Immortal Warrior Hoodie",
+      "price_usd": 46.99,
+      "badge": "new",
+      "categories": [
+        "hombre/chandal-sudaderas"
+      ],
+      "available": true,
+      "rank": 81,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0da3f0affc1ce584012c89",
+      "fam": "immortal-warrior-power",
+      "cg": "printify-6b0da3f0affc1ce584012c89",
+      "color": "Black",
+      "art_score": 6,
+      "img": "https://images-api.printify.com/mockup/6b0da3f0affc1ce584012c89/32920/98424/immortal-warrior-power-never-rests-hoodie.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0da40ecc2dd86855067750",
+      "name_es": "Mochila Saco Built Different",
+      "name_en": "Built Different Gym Sack",
+      "price_usd": 47.99,
+      "badge": "new",
+      "categories": [
+        "decor"
+      ],
+      "available": true,
+      "rank": 138,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0da40ecc2dd86855067750",
+      "fam": "tough-bitch-built",
+      "cg": "printify-6b0da40ecc2dd86855067750",
+      "color": "White",
+      "art_score": 5,
+      "img": "https://images-api.printify.com/mockup/6b0da40ecc2dd86855067750/61365/2999/tough-bitch-built-different-3-gym-sack.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0daefac5d5ba90940632a2",
+      "name_es": "Saco de Deporte Tough Bitch",
+      "name_en": "Tough Bitch Gym Sack",
+      "price_usd": 47.99,
+      "badge": "new",
+      "categories": [
+        "decor"
+      ],
+      "available": true,
+      "rank": 172,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0daefac5d5ba90940632a2",
+      "fam": "tough-bitch-lift",
+      "cg": "printify-6b0daefac5d5ba90940632a2",
+      "color": "white",
+      "art_score": 3,
+      "img": "https://images-api.printify.com/mockup/6b0daefac5d5ba90940632a2/61365/2999/tough-bitch-lift-like-a-girl-2-gym-sack.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0da3b3c5d5ba909406227d-black",
+      "name_es": "Zapatillas Emblem Lift Heavy · Negro",
+      "name_en": "Emblem Lift Heavy Sneakers · Black",
+      "price_usd": 51.99,
+      "badge": "new",
+      "categories": [
+        "calzado-hombre/zapatillas-hombre"
+      ],
+      "available": true,
+      "rank": 82,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0da3b3c5d5ba909406227d-black",
+      "fam": "emblem-lift-heavy",
+      "cg": "printify-6b0da3b3c5d5ba909406227d",
+      "color": "Black",
+      "art_score": 6,
+      "img": "https://images-api.printify.com/mockup/6b0da3b3c5d5ba909406227d/149563/120833/dpf-emblem-lift-heavy-training-sneakers.jpg?camera_label=left-shoe-outside"
+    },
+    {
+      "id": "printify-6b0da404bf4144e0b40742a9-black-sole",
+      "name_es": "Zapatillas de entrenamiento Tough Bitch 2 · Black Sole",
+      "name_en": "Tough Bitch 2 Training Sneakers · Black Sole",
+      "price_usd": 75.99,
+      "badge": "new",
+      "categories": [
+        "calzado-mujer/zapatillas"
+      ],
+      "available": true,
+      "rank": 50,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0da404bf4144e0b40742a9-black-sole",
+      "fam": "tough-bitch-women",
+      "cg": "printify-6b0da404bf4144e0b40742a9",
+      "color": "Black sole",
+      "art_score": 8,
+      "img": "https://images-api.printify.com/mockup/6b0da404bf4144e0b40742a9/92334/74748/tough-bitch-2-womens-training-sneakers.jpg?camera_label=both-angle"
+    },
+    {
+      "id": "printify-6b0daf26cc2dd86855068802-black-sole",
+      "name_es": "Zapatillas de Entrenamiento Unstoppable 2 · Black Sole",
+      "name_en": "Unstoppable 2 Training Sneakers · Black Sole",
+      "price_usd": 75.99,
+      "badge": "new",
+      "categories": [
+        "calzado-mujer/zapatillas"
+      ],
+      "available": true,
+      "rank": 52,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0daf26cc2dd86855068802-black-sole",
+      "fam": "tough-bitch-unstoppable",
+      "cg": "printify-6b0daf26cc2dd86855068802",
+      "color": "Black sole",
+      "art_score": 8,
+      "img": "https://images-api.printify.com/mockup/6b0daf26cc2dd86855068802/92334/74748/tough-bitch-unstoppable-2-womens-training-sneakers.jpg?camera_label=both-angle"
+    },
+    {
+      "id": "printify-6b0daf67cc2dd86855068864",
+      "name_es": "Mallas Bunny Violet",
+      "name_en": "Bunny Violet Leggings",
+      "price_usd": 58.99,
+      "badge": "new",
+      "categories": [
+        "mujer/leggings"
+      ],
+      "available": true,
+      "rank": 190,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0daf67cc2dd86855068864",
+      "fam": "bunny-violet-set",
+      "cg": "printify-6b0daf67cc2dd86855068864",
+      "color": "Bunny Violet",
+      "art_score": 3,
+      "img": "https://images-api.printify.com/mockup/6b0daf67cc2dd86855068864/91871/60894/bunny-violet-set-leggings.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0db8a8bf4144e0b40760e5-black",
+      "name_es": "Zapatillas Tiger Training · Negro",
+      "name_en": "Tiger Training Sneakers · Black",
+      "price_usd": 51.99,
+      "badge": "new",
+      "categories": [
+        "calzado-hombre/zapatillas-hombre"
+      ],
+      "available": true,
+      "rank": 235,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0db8a8bf4144e0b40760e5-black",
+      "fam": "tiger-training-sneakers",
+      "cg": "printify-6b0db8a8bf4144e0b40760e5",
+      "color": "Black",
+      "img": "https://images-api.printify.com/mockup/6b0db8a8bf4144e0b40760e5/149563/120820/dpf-tiger-gold-training-sneakers.jpg?camera_label=left-and-right-top"
+    },
+    {
+      "id": "printify-6b0cc72dc12473780d0867e1",
+      "name_es": "Camiseta Immortal Warrior Daz Gold Standard",
+      "name_en": "Immortal Warrior Daz Gold Standard Tee",
+      "price_usd": 28.99,
+      "badge": "new",
+      "categories": [
+        "hombre/camiseta"
+      ],
+      "available": true,
+      "rank": 98,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0cc72dc12473780d0867e1",
+      "fam": "immortal-warrior-standard",
+      "cg": "printify-6b0cc72dc12473780d0867e1",
+      "color": "Black",
+      "art_score": 6,
+      "img": "https://images-api.printify.com/mockup/6b0cc72dc12473780d0867e1/12124/102005/immortal-warrior-daz-gold-standard-tee.jpg?camera_label=front-2"
+    },
+    {
+      "id": "printify-6b0db8e5ec79e9c1cb0d3209",
+      "name_es": "Camiseta Immortal Warrior Tiger · Azul Marino",
+      "name_en": "Immortal Warrior Tiger Tee · Navy",
+      "price_usd": 61.99,
+      "badge": "new",
+      "categories": [
+        "hombre/camiseta"
+      ],
+      "available": true,
+      "rank": 237,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0db8e5ec79e9c1cb0d3209",
+      "fam": "immortal-warrior-tiger",
+      "cg": "printify-6b0db8e5ec79e9c1cb0d3209",
+      "color": "Navy",
+      "img": "https://images-api.printify.com/mockup/6b0db8e5ec79e9c1cb0d3209/32417/101889/immortal-warrior-tiger-tank-top.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0cc73a1f8ab9ae6d07feff",
+      "name_es": "Camiseta Elegance In Motion",
+      "name_en": "Elegance In Motion Tee",
+      "price_usd": 46.99,
+      "badge": "new",
+      "categories": [
+        "mujer/camisetas-deportivas"
+      ],
+      "available": true,
+      "rank": 150,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0cc73a1f8ab9ae6d07feff",
+      "fam": "tough-bitch-elegance",
+      "cg": "printify-6b0cc73a1f8ab9ae6d07feff",
+      "color": "Black",
+      "art_score": 4,
+      "img": "https://images-api.printify.com/mockup/6b0cc73a1f8ab9ae6d07feff/33869/101402/tough-bitch-elegance-in-motion-womens-tee.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0da412cc2dd8685506775e",
+      "name_es": "Camiseta Golden Energy",
+      "name_en": "Golden Energy Tee",
+      "price_usd": 46.99,
+      "badge": "new",
+      "categories": [
+        "mujer/camisetas-deportivas"
+      ],
+      "available": true,
+      "rank": 174,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0da412cc2dd8685506775e",
+      "fam": "tough-bitch-golden",
+      "cg": "printify-6b0da412cc2dd8685506775e",
+      "color": "Black",
+      "art_score": 3,
+      "img": "https://images-api.printify.com/mockup/6b0da412cc2dd8685506775e/33869/101402/tough-bitch-golden-energy-womens-tee.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0daf35d3674341e90dc515",
+      "name_es": "Chaqueta con Cremallera Unstoppable",
+      "name_en": "Unstoppable Zip Jacket",
+      "price_usd": 73.99,
+      "badge": "new",
+      "categories": [
+        "hombre/abrigo-chaqueta-sueter",
+        "mujer/chaqueta-sudadera-sueter"
+      ],
+      "available": true,
+      "rank": 30,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0daf35d3674341e90dc515",
+      "fam": "tough-bitch-unstoppable",
+      "cg": "printify-6b0daf35d3674341e90dc515",
+      "color": "Black",
+      "art_score": 4,
+      "img": "https://images-api.printify.com/mockup/6b0daf35d3674341e90dc515/31950/110719/tough-bitch-unstoppable-zip-jacket.jpg?camera_label=front-2"
+    },
+    {
+      "id": "printify-6b0dc6a9f8e9f21d2b0757ef",
+      "name_es": "Camiseta Tough Bitch Bunny · Azul Marino",
+      "name_en": "Tough Bitch Bunny Tee · Navy",
+      "price_usd": 24.99,
+      "badge": "new",
+      "categories": [
+        "mujer/camisetas-deportivas"
+      ],
+      "available": true,
+      "rank": 227,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0dc6a9f8e9f21d2b0757ef",
+      "fam": "tough-bitch-bunny",
+      "cg": "printify-6b0dc6a9f8e9f21d2b0757ef",
+      "color": "Navy",
+      "img": "https://images-api.printify.com/mockup/6b0dc6a9f8e9f21d2b0757ef/33862/101402/tough-bitch-bunny-pink-womens-tee.jpg?camera_label=front"
+    },
+    {
       "id": "printify-6b0c8315981a4f08b00f09ee",
       "name_es": "Camiseta de Tirantes Immortal Warrior Gold Tiger",
       "name_en": "Immortal Warrior Gold Tiger Tank Top",
@@ -30,7 +559,7 @@
         "mujer/camisetas-deportivas"
       ],
       "available": true,
-      "rank": 25,
+      "rank": 192,
       "created": "2026-11-29",
       "page": true,
       "supplier_id": "6b0b79e4dd73b80fc2039f3b",
@@ -50,7 +579,7 @@
         "mujer/falda"
       ],
       "available": true,
-      "rank": 19,
+      "rank": 145,
       "created": "2026-11-29",
       "page": true,
       "supplier_id": "6b0ca95ed27742f229010fcd",
@@ -110,7 +639,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 27,
+      "rank": 202,
       "created": "2026-11-26",
       "page": true,
       "supplier_id": "wish4-2564",
@@ -152,7 +681,7 @@
       "available": true,
       "rank": 5,
       "created": "2026-11-28",
-      "page": false,
+      "page": true,
       "supplier_id": "6b0a430451bee69afc0a2c85",
       "fam": "immortal-warrior-train",
       "cg": "printify-6b0a430451bee69afc0a2c85",
@@ -170,9 +699,9 @@
         "mujer/camisetas-deportivas"
       ],
       "available": true,
-      "rank": 20,
+      "rank": 159,
       "created": "2026-11-27",
-      "page": false,
+      "page": true,
       "supplier_id": "6b08e9fb185c69c666042851",
       "fam": "emblem-built-different",
       "cg": "printify-6b08e9fb185c69c666042851",
@@ -190,7 +719,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 22,
+      "rank": 166,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "advanced-whey-protein-chocolate",
