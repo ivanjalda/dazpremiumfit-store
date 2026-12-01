@@ -1172,8 +1172,10 @@
       }
     },
     "2026-12-01_tough-bitch-no-pain-no-gain-2__manga-larga-mujer.png": {
-      "status": "pendiente",
-      "products": {},
+      "status": "hecho",
+      "products": {
+        "manga-larga-mujer": "6b0e89b42eef35e31909de92"
+      },
       "image_id": "6b0e1b6edd10b56e2a28e30d",
       "date": "2026-12-01",
       "layout": 3
@@ -1554,7 +1556,7 @@
     "bolsa-cuerdas": {},
     "joggers-mujer": {},
     "manga-larga-mujer": {
-      "Black": 1
+      "Black": 2
     }
   },
   "color_missing": {
@@ -1713,7 +1715,8 @@
       "True Royal",
       "Purple",
       "Team Purple",
-      "Heather Navy"
+      "Heather Navy",
+      "Red"
     ]
   },
   "model_count": {
@@ -1769,6 +1772,7 @@
     "6844": 1,
     "10": 1,
     "6847": 1,
-    "1691": 1
+    "1691": 1,
+    "3044": 1
   }
 }
