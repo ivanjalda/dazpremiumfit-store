@@ -19,6 +19,26 @@
               "id": "chandal-sudaderas",
               "es": "Sudaderas y chándal",
               "en": "Hoodies & Tracksuits"
+            },
+            {
+              "id": "abrigo-chaqueta-sueter",
+              "es": "Chaquetas y cortavientos",
+              "en": "Jackets & Windbreakers"
+            },
+            {
+              "id": "pantalones-cortos",
+              "es": "Shorts",
+              "en": "Shorts"
+            },
+            {
+              "id": "mallas-leggings",
+              "es": "Mallas y leggings",
+              "en": "Compression & Leggings"
+            },
+            {
+              "id": "mallas",
+              "es": "Mallas",
+              "en": "Tights"
             }
           ]
         }
@@ -40,9 +60,60 @@
               "en": "Training Tees"
             },
             {
+              "id": "camisetas-blusas-tops",
+              "es": "Tops y sujetadores deportivos",
+              "en": "Tops & Sports Bras"
+            },
+            {
+              "id": "leggings",
+              "es": "Leggings",
+              "en": "Leggings"
+            },
+            {
+              "id": "chaqueta-sudadera-sueter",
+              "es": "Sudaderas y chaquetas",
+              "en": "Hoodies & Jackets"
+            },
+            {
+              "id": "vestidos-monos-petos",
+              "es": "Monos deportivos",
+              "en": "Jumpsuits"
+            },
+            {
               "id": "falda",
               "es": "Faldas deportivas",
               "en": "Sport Skirts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calzado",
+      "es": "Calzado deportivo",
+      "en": "Training Shoes",
+      "groups": [
+        {
+          "id": "calzado-hombre",
+          "es": "Hombre",
+          "en": "Men",
+          "items": [
+            {
+              "id": "zapatillas-hombre",
+              "es": "Zapatillas de entreno",
+              "en": "Training Sneakers"
+            }
+          ]
+        },
+        {
+          "id": "calzado-mujer",
+          "es": "Mujer",
+          "en": "Women",
+          "items": [
+            {
+              "id": "zapatillas",
+              "es": "Zapatillas de entreno",
+              "en": "Training Sneakers"
             }
           ]
         }
