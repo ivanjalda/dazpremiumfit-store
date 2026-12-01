@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-11-30 23:59 UTC",
+  "updated": "2026-12-01 03:55 UTC",
   "totals": {
-    "catalogo": 752,
-    "a_la_vista": 672,
-    "disenos_a_la_vista": 574,
-    "ocultos": 80,
+    "catalogo": 884,
+    "a_la_vista": 798,
+    "disenos_a_la_vista": 668,
+    "ocultos": 86,
     "ia_revisados": 699,
-    "ia_pendientes": 53,
-    "con_boton_de_pago": 672,
+    "ia_pendientes": 185,
+    "con_boton_de_pago": 798,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 53,
     "ventas_30_dias": 0,
@@ -17,8 +17,8 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Vigilante": 49,
-    "Ya no está en el proveedor": 31
+    "Esperando la IA": 4,
+    "Ya no está en el proveedor": 82
   },
   "suppliers": {
     "InterestPrint": {
@@ -26,16 +26,16 @@
       "ocultos": 0
     },
     "Printify": {
-      "visibles": 389,
-      "ocultos": 31
+      "visibles": 517,
+      "ocultos": 35
     },
     "Productifi": {
       "visibles": 196,
       "ocultos": 0
     },
     "Printful": {
-      "visibles": 20,
-      "ocultos": 49
+      "visibles": 18,
+      "ocultos": 51
     }
   },
   "guard": [
@@ -138,6 +138,11 @@
     },
     {
       "date": "2026-11-30",
+      "n": 0,
+      "fixes": []
+    },
+    {
+      "date": "2026-12-01",
       "n": 0,
       "fixes": []
     }
@@ -572,13 +577,58 @@
   ],
   "hidden": [
     {
+      "id": "printify-6b0e1b5d693dc3d55a046719",
+      "n": "Pieza Tough Bitch Built",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e1b5d693dc3d55a046719/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
+      "c": "hombre/camiseta",
+      "pr": 97.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
+    {
+      "id": "printify-6b0e2999dcfb7a0e5808c972",
+      "n": "Pieza Tough Bitch Built",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e2999dcfb7a0e5808c972/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
+      "c": "hombre/camiseta",
+      "pr": 97.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
+    {
+      "id": "printify-6b0e374d065c1d56f00b5682",
+      "n": "Pieza Tough Bitch Built",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e374d065c1d56f00b5682/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
+      "c": "hombre/camiseta",
+      "pr": 97.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
+    {
+      "id": "printify-6b0e44f852de3f08940e2f5e",
+      "n": "Pieza Tough Bitch Built",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e44f852de3f08940e2f5e/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
+      "c": "hombre/camiseta",
+      "pr": 97.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
+    {
+      "id": "dz-printful-345759651",
+      "n": "Zapatillas Luxury Navy",
+      "s": "Printful",
+      "img": "https://dazmond.com/assets/products/shop/efdf2955a804708d574f.jpg",
+      "c": "calzado-hombre/zapatillas-hombre",
+      "pr": 56.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
       "id": "dz-printful-346231972",
       "n": "Pieza No Disponible",
       "s": "Printful",
       "img": "",
       "c": "hombre/pantalones-cortos",
       "pr": 64.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-346233020",
@@ -587,7 +637,7 @@
       "img": "",
       "c": "hombre/camiseta",
       "pr": 61.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350684556",
@@ -596,7 +646,7 @@
       "img": "",
       "c": "decor",
       "pr": 23.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350684703",
@@ -605,7 +655,7 @@
       "img": "",
       "c": "decor",
       "pr": 23.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350684788",
@@ -614,7 +664,7 @@
       "img": "",
       "c": "decor",
       "pr": 23.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350685348",
@@ -623,7 +673,7 @@
       "img": "",
       "c": "decor",
       "pr": 23.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350685519",
@@ -632,7 +682,7 @@
       "img": "",
       "c": "decor",
       "pr": 23.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350685608",
@@ -641,7 +691,7 @@
       "img": "",
       "c": "decor",
       "pr": 23.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350685758",
@@ -650,7 +700,7 @@
       "img": "",
       "c": "decor",
       "pr": 23.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350686245",
@@ -659,7 +709,7 @@
       "img": "",
       "c": "decor",
       "pr": 23.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350693301",
@@ -668,7 +718,7 @@
       "img": "",
       "c": "decor",
       "pr": 23.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350921166",
@@ -677,7 +727,7 @@
       "img": "",
       "c": "mujer/leggings",
       "pr": 39.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350921824",
@@ -686,7 +736,7 @@
       "img": "",
       "c": "mujer/leggings",
       "pr": 48.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350922835",
@@ -695,7 +745,7 @@
       "img": "",
       "c": "mujer/leggings",
       "pr": 48.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350925543",
@@ -704,7 +754,7 @@
       "img": "",
       "c": "mujer/leggings",
       "pr": 48.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350934118",
@@ -713,7 +763,7 @@
       "img": "",
       "c": "mujer/leggings",
       "pr": 62.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350935068",
@@ -722,7 +772,7 @@
       "img": "",
       "c": "mujer/leggings",
       "pr": 62.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350935783",
@@ -731,7 +781,7 @@
       "img": "",
       "c": "mujer/leggings",
       "pr": 62.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350938353",
@@ -740,7 +790,7 @@
       "img": "",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 50.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350938936",
@@ -749,7 +799,7 @@
       "img": "",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 50.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350939577",
@@ -758,7 +808,7 @@
       "img": "",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 50.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350940188",
@@ -767,7 +817,7 @@
       "img": "",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 50.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350941809",
@@ -776,7 +826,7 @@
       "img": "",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 50.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-350950976",
@@ -785,7 +835,7 @@
       "img": "",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 50.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-351334398",
@@ -794,7 +844,7 @@
       "img": "",
       "c": "mujer/pantalones-cortos",
       "pr": 54.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-351334683",
@@ -803,7 +853,7 @@
       "img": "",
       "c": "mujer/pantalones-cortos",
       "pr": 54.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-351335038",
@@ -812,7 +862,7 @@
       "img": "",
       "c": "mujer/pantalones-cortos",
       "pr": 54.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-351335271",
@@ -821,7 +871,7 @@
       "img": "",
       "c": "mujer/pantalones-cortos",
       "pr": 54.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-351969651",
@@ -830,7 +880,7 @@
       "img": "",
       "c": "hombre/camiseta",
       "pr": 66.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-351973802",
@@ -839,7 +889,7 @@
       "img": "",
       "c": "hombre/camiseta",
       "pr": 51.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-351974298",
@@ -848,7 +898,7 @@
       "img": "",
       "c": "hombre/camiseta",
       "pr": 51.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-351993139",
@@ -857,7 +907,7 @@
       "img": "",
       "c": "hombre/pantalones",
       "pr": 56.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-351993507",
@@ -866,7 +916,7 @@
       "img": "",
       "c": "hombre/pantalones",
       "pr": 56.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-351994215",
@@ -875,7 +925,7 @@
       "img": "",
       "c": "hombre/pantalones",
       "pr": 56.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-351994757",
@@ -884,7 +934,7 @@
       "img": "",
       "c": "hombre/pantalones",
       "pr": 56.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-351995957",
@@ -893,7 +943,7 @@
       "img": "",
       "c": "hombre/pantalones",
       "pr": 56.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-351997422",
@@ -902,7 +952,7 @@
       "img": "",
       "c": "hombre/pantalones",
       "pr": 56.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-351997890",
@@ -911,7 +961,7 @@
       "img": "",
       "c": "hombre/pantalones",
       "pr": 56.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-351998454",
@@ -920,7 +970,7 @@
       "img": "",
       "c": "hombre/pantalones",
       "pr": 56.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-352000081",
@@ -929,7 +979,7 @@
       "img": "",
       "c": "hombre/pantalones",
       "pr": 56.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-352001765",
@@ -938,7 +988,16 @@
       "img": "",
       "c": "hombre/pantalones",
       "pr": 56.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "dz-printful-355649830-black",
+      "n": "Mallas de alto rendimiento DAZ",
+      "s": "Printful",
+      "img": "https://dazmond.com/assets/products/shop/078486f9226ea7a5c7fb.jpg",
+      "c": "mujer/leggings",
+      "pr": 35.99,
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-365295456",
@@ -947,7 +1006,7 @@
       "img": "",
       "c": "hombre/camiseta",
       "pr": 75.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-379234884",
@@ -956,7 +1015,7 @@
       "img": "",
       "c": "mujer/leggings",
       "pr": 41.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-379236736",
@@ -965,7 +1024,7 @@
       "img": "",
       "c": "mujer/leggings",
       "pr": 41.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-379325480",
@@ -974,7 +1033,7 @@
       "img": "",
       "c": "mujer/leggings",
       "pr": 48.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-379325836",
@@ -983,7 +1042,7 @@
       "img": "",
       "c": "mujer/leggings",
       "pr": 49.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-383435466",
@@ -992,7 +1051,7 @@
       "img": "",
       "c": "mujer/camisetas-blusas-tops",
       "pr": 81.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-383479506",
@@ -1001,7 +1060,7 @@
       "img": "",
       "c": "hombre/camiseta",
       "pr": 79.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-397250241",
@@ -1010,7 +1069,7 @@
       "img": "",
       "c": "hombre/camiseta",
       "pr": 72.99,
-      "why": "Vigilante: no tiene ninguna foto"
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "printify-tarro-de-cristal-con-diseno-de-diamante-y-pajita",
@@ -1293,59 +1352,64 @@
     }
   ],
   "log": [
-    "Dirección de la tienda: https://dazpremiumfit.com",
-    "CSV leído: interestprint_dpf.csv",
-    "CSV leído: shopify_productos.csv",
-    "CSV leído: telegram.csv",
-    "CSV leído: wish4.csv",
-    "Printify: 389 piezas leídas",
-    "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 25 s",
-    "Productos en catálogo: 752 · a la vista: 721 · archivados: 31",
-    "⏱ catálogo, precios y limpieza: 0 s",
-    "Stripe: ventas leídas de 0 productos",
-    "⏱ ventas, visitas y cupones: 0 s",
-    "Campaña activa: black-week · 0 ofertas · 0 regalos",
-    "IA: fallo con printify-6b0dc6b4bc236a6adb00a058: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
-    "IA: fallo con printify-6b0db901dbdcca7fb1074032: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
-    "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
-    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 53",
-    "⏱ revisión con IA: 125 s",
-    "⏱ vigilante: 6 s",
-    "⏱ estudio de fotos: 0 s",
-    "Stripe: enlace normal listo para interestprint-interestprint-dpf-sport-polo-tiger-gold",
-    "Stripe: enlace normal listo para interestprint-interestprint-dpf-yoga-set-bunny-gold",
-    "Stripe: enlace normal listo para interestprint-interestprint-dpf-yoga-top-bunny-pink",
-    "Stripe: enlace normal listo para interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet",
-    "Stripe: enlace normal listo para printify-6b0dd57c52de3f08940d8c42",
-    "Stripe: enlace normal listo para printify-6b0dda427d7e816e1102eb78",
-    "Stripe: enlace normal listo para printify-6b0de39cec79e9c1cb0d702f",
-    "Stripe: enlace normal listo para printify-6b0df1817d7e816e110309c8",
-    "Stripe: enlace normal listo para printify-6b0dffa752de3f08940dc461",
-    "Stripe: enlace normal listo para printify-6b0e0a37d3674341e90e4bce",
-    "Stripe: enlace normal listo para printify-6b0e0dc2ec79e9c1cb0da83a",
-    "Stripe: enlace normal listo para printify-6b0dd580dbdcca7fb1076e64",
-    "Stripe: enlace normal listo para printify-6b0dda46e81b410377044265",
-    "Stripe: enlace normal listo para printify-6b0de3a0ec79e9c1cb0d7036",
-    "Stripe: enlace normal listo para printify-6b0df185bf4144e0b407b6cd",
-    "Stripe: enlace normal listo para printify-6b0dffab97debc985c0dc099",
-    "Stripe: enlace normal listo para printify-6b0e0a3b52de3f08940dd466",
-    "Stripe: enlace normal listo para printify-6b0e0dc5bf4144e0b407de1c",
-    "Stripe: enlace normal listo para printify-6b0da3aeefc40294550ce54e-black",
-    "Stripe: enlace normal listo para printify-6b0da3aeefc40294550ce54e-dark-smoke-grey",
-    "Stripe: enlace normal listo para printify-6b0da3aeefc40294550ce54e-true-red",
-    "Stripe: enlace normal listo para printify-6b0da3aeefc40294550ce54e-white",
-    "Stripe: enlace normal listo para printify-6b0da3aeefc40294550ce54e-true-royal",
-    "Stripe: enlace normal listo para printify-6b0daf3a2140564520011b06-black",
-    "Stripe: enlace normal listo para printify-6b0daf3a2140564520011b06-iron-grey",
-    "Stripe: enlace normal listo para printify-6b0daf3a2140564520011b06-true-navy",
-    "Stripe: enlace normal listo para printify-6b0daf3a2140564520011b06-white",
-    "Stripe: enlace normal listo para printify-6b0ca95c45fbfa32520917cb-black",
-    "Stripe: enlace normal listo para printify-6b0ca95c45fbfa32520917cb-iron-grey",
-    "Stripe: enlace normal listo para printify-6b0ca95c45fbfa32520917cb-true-navy",
-    "Stripe: enlace normal listo para printify-6b0ca95c45fbfa32520917cb-white",
-    "Stripe: 31 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 25 s",
+    "Stripe: enlace normal listo para printify-6b0e1b0cb3dbee131708f8ef-white",
+    "Stripe: enlace normal listo para printify-6b0e2942ec79e9c1cb0dd2ee",
+    "Stripe: enlace normal listo para printify-6b0e2948065c1d56f00b40ce-black",
+    "Stripe: enlace normal listo para printify-6b0e2948065c1d56f00b40ce-white",
+    "Stripe: enlace normal listo para printify-6b0e295bb3dbee1317090f12-black",
+    "Stripe: enlace normal listo para printify-6b0e295bb3dbee1317090f12-white",
+    "Stripe: enlace normal listo para printify-6b0e36f7b3dbee131709235c",
+    "Stripe: enlace normal listo para printify-6b0e36fd01e50265350d807e-black",
+    "Stripe: enlace normal listo para printify-6b0e36fd01e50265350d807e-white",
+    "Stripe: enlace normal listo para printify-6b0e3710a0fe8901c606052a-black",
+    "Stripe: enlace normal listo para printify-6b0e3710a0fe8901c606052a-white",
+    "Stripe: enlace normal listo para printify-6b0e44afb3dbee13170939c6",
+    "Stripe: enlace normal listo para printify-6b0e44b45271e393210e6cda-black",
+    "Stripe: enlace normal listo para printify-6b0e44b45271e393210e6cda-white",
+    "Stripe: enlace normal listo para printify-6b0e44c3214056452001f845-black",
+    "Stripe: enlace normal listo para printify-6b0e44c3214056452001f845-white",
+    "Stripe: enlace normal listo para printify-6b0e1afbf8e856821b07ecac",
+    "Stripe: enlace normal listo para printify-6b0e1b3f3e54c7dbe7059f44-black",
+    "Stripe: enlace normal listo para printify-6b0e1b3f3e54c7dbe7059f44-dark-smoke-grey",
+    "Stripe: enlace normal listo para printify-6b0e1b3f3e54c7dbe7059f44-true-red",
+    "Stripe: enlace normal listo para printify-6b0e1b3f3e54c7dbe7059f44-white",
+    "Stripe: enlace normal listo para printify-6b0e294d693dc3d55a047cfa",
+    "Stripe: enlace normal listo para printify-6b0e2983dcfb7a0e5808c942-black",
+    "Stripe: enlace normal listo para printify-6b0e2983dcfb7a0e5808c942-dark-smoke-grey",
+    "Stripe: enlace normal listo para printify-6b0e2983dcfb7a0e5808c942-true-red",
+    "Stripe: enlace normal listo para printify-6b0e2983dcfb7a0e5808c942-white",
+    "Stripe: enlace normal listo para printify-6b0e3702f8e856821b0818ee",
+    "Stripe: enlace normal listo para printify-6b0e37365271e393210e5755-black",
+    "Stripe: enlace normal listo para printify-6b0e37365271e393210e5755-dark-smoke-grey",
+    "Stripe: enlace normal listo para printify-6b0e37365271e393210e5755-true-red",
+    "Stripe: enlace normal listo para printify-6b0e37365271e393210e5755-white",
+    "Stripe: enlace normal listo para printify-6b0e44b89376fbc4db0a1e89",
+    "Stripe: enlace normal listo para printify-6b0e44e6a0fe8901c6061c33-black",
+    "Stripe: enlace normal listo para printify-6b0e44e6a0fe8901c6061c33-dark-smoke-grey",
+    "Stripe: enlace normal listo para printify-6b0e44e6a0fe8901c6061c33-true-red",
+    "Stripe: enlace normal listo para printify-6b0e44e6a0fe8901c6061c33-white",
+    "Stripe: enlace normal listo para printify-6b0e1aebf8e856821b07ec88",
+    "Stripe: enlace normal listo para printify-6b0e293d065c1d56f00b40c5",
+    "Stripe: enlace normal listo para printify-6b0e36f2dcb95b6fad010fc3",
+    "Stripe: enlace normal listo para printify-6b0e44ab065c1d56f00b6e24",
+    "Stripe: enlace normal listo para printify-6b0e1b3f3e54c7dbe7059f44-true-royal",
+    "Stripe: enlace normal listo para printify-6b0e2983dcfb7a0e5808c942-true-royal",
+    "Stripe: enlace normal listo para printify-6b0e37365271e393210e5755-true-royal",
+    "Stripe: enlace normal listo para printify-6b0e44e6a0fe8901c6061c33-true-royal",
+    "Stripe: enlace normal listo para printify-6b0e1afe3e54c7dbe7059ed4",
+    "Stripe: enlace normal listo para printify-6b0e2950ec79e9c1cb0dd305",
+    "Stripe: enlace normal listo para printify-6b0e3705693dc3d55a0491c5",
+    "Stripe: enlace normal listo para printify-6b0e44bb435c93069a0a1117",
+    "Stripe: enlace normal listo para printify-6b0e1ae8f8e856821b07ec7e",
+    "Stripe: enlace normal listo para printify-6b0e293adbdcca7fb107e8b1",
+    "Stripe: enlace normal listo para printify-6b0e36efbdb11ce0cd008efd",
+    "Stripe: enlace normal listo para printify-6b0e44a8a0fe8901c6061b9a",
+    "Stripe: enlace normal listo para printify-6b0e1b5d693dc3d55a046719",
+    "Stripe: enlace normal listo para printify-6b0e2999dcfb7a0e5808c972",
+    "Stripe: enlace normal listo para printify-6b0e374d065c1d56f00b5682",
+    "Stripe: enlace normal listo para printify-6b0e44f852de3f08940e2f5e",
+    "Stripe: 132 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 88 s",
     "Cambio actualizado: 1 USD = 0.9179 EUR",
     "Listo."
   ]

@@ -765,12 +765,13 @@
     "v": 2
   },
   "botella": {
-    "blueprint_id": 892,
-    "blueprint": "Stainless Steel Water Bottle",
-    "provider_id": 41,
-    "provider": "Duplium",
+    "blueprint_id": 5483,
+    "blueprint": "Stainless Steel Water Bottle, 17oz",
+    "provider_id": 410,
+    "provider": "Printful",
     "variant_ids": [
-      77102
+      248812,
+      248813
     ],
     "position": "front",
     "positions": [
@@ -778,69 +779,44 @@
     ],
     "areas": {
       "front": [
-        2700,
-        1688
+        2557,
+        1582
       ]
     },
     "v": 2
   },
   "mochila": {
-    "blueprint_id": 413,
+    "blueprint_id": 10823,
     "blueprint": "Backpack",
-    "provider_id": 10,
-    "provider": "MWW On Demand",
+    "provider_id": 99,
+    "provider": "Printify Choice",
     "variant_ids": [
-      61364
+      401444
     ],
-    "position": "front",
+    "position": "front_dtf",
     "positions": [
-      "front_pocket",
-      "front_pocket_flap",
-      "front",
-      "top_part_to_back",
-      "top_part_to_front",
-      "bottom"
+      "front_dtf"
     ],
     "areas": {
-      "front_pocket": [
-        1815,
-        1254
-      ],
-      "front_pocket_flap": [
-        1787,
-        398
-      ],
-      "front": [
-        1925,
-        2796
-      ],
-      "top_part_to_back": [
-        3938,
-        544
-      ],
-      "top_part_to_front": [
-        3937,
-        351
-      ],
-      "bottom": [
-        4282,
-        919
+      "front_dtf": [
+        2400,
+        900
       ]
     },
     "v": 2
   },
   "shorts-mujer": {
-    "blueprint_id": 1110,
-    "blueprint": "Women's Shorts (AOP)",
+    "blueprint_id": 1132,
+    "blueprint": "Women's Biker Shorts (AOP)",
     "provider_id": 99,
     "provider": "Printify Choice",
     "variant_ids": [
-      86201,
-      86202,
-      86203,
-      86204,
-      86205,
-      86206
+      86209,
+      86210,
+      86211,
+      86212,
+      86213,
+      86214
     ],
     "position": "right_leg",
     "positions": [
@@ -849,12 +825,12 @@
     ],
     "areas": {
       "right_leg": [
-        3491,
-        2382
+        3724,
+        2922
       ],
       "left_leg": [
-        3491,
-        2382
+        3724,
+        2922
       ]
     },
     "v": 2
@@ -1010,33 +986,31 @@
     "v": 2
   },
   "zapatillas-hombre": {
-    "blueprint_id": 2768,
-    "blueprint": "Men's Low-Top Leather Sneakers",
+    "blueprint_id": 2793,
+    "blueprint": "Women's Low-Top Leather Sneakers",
     "provider_id": 90,
     "provider": "Smart Printee",
     "variant_ids": [
-      149563,
-      149564,
-      149565,
-      149566,
-      149567,
-      149568,
-      149569,
-      149570,
-      149571,
-      149572,
-      149573,
-      149606,
-      149607,
-      149608,
-      149609,
-      149610,
-      149611,
-      149612,
-      149613,
-      149614,
-      149615,
-      149616
+      150743,
+      150744,
+      150745,
+      150746,
+      150747,
+      150748,
+      150749,
+      150750,
+      150751,
+      150752,
+      150753,
+      150754,
+      150755,
+      150756,
+      150757,
+      150758,
+      150759,
+      150760,
+      150761,
+      150762
     ],
     "position": "left_outside",
     "positions": [
@@ -1276,18 +1250,18 @@
     "v": 2
   },
   "leggings-aop": {
-    "blueprint_id": 1185,
-    "blueprint": "Kids Leggings (AOP)",
+    "blueprint_id": 1097,
+    "blueprint": "Youth Leggings (AOP)",
     "provider_id": 83,
     "provider": "Subliminator",
     "variant_ids": [
-      91871,
-      91872,
-      91873,
-      91874,
-      91875,
-      91876,
-      91877
+      84654,
+      84655,
+      84656,
+      84657,
+      84658,
+      84659,
+      84660
     ],
     "position": "all",
     "positions": [
@@ -1295,24 +1269,30 @@
     ],
     "areas": {
       "all": [
-        5200,
-        5200
+        6200,
+        6200
       ]
     },
     "v": 2
   },
   "mallas-hombre": {
-    "blueprint_id": 947,
-    "blueprint": "Women's Casual Leggings (AOP)",
-    "provider_id": 47,
-    "provider": "Miami Sublimation",
+    "blueprint_id": 509,
+    "blueprint": "Women's Casual Spandex Leggings (AOP)",
+    "provider_id": 99,
+    "provider": "Printify Choice",
     "variant_ids": [
-      78566,
-      78567,
-      78568,
-      78569,
-      78570,
-      78571
+      72429,
+      72430,
+      72431,
+      72432,
+      72433,
+      72434,
+      112129,
+      112130,
+      112131,
+      112132,
+      112133,
+      112134
     ],
     "position": "right_leg",
     "positions": [
@@ -1321,12 +1301,12 @@
     ],
     "areas": {
       "right_leg": [
-        3659,
-        5868
+        3144,
+        5706
       ],
       "left_leg": [
-        3659,
-        5868
+        3144,
+        5706
       ]
     },
     "v": 2
@@ -2189,36 +2169,23 @@
     "v": 2
   },
   "tirantes-mujer|Black": {
-    "blueprint_id": 1326,
-    "blueprint": "Women's Racerback Tank",
-    "provider_id": 217,
-    "provider": "Fulfill Engine",
+    "blueprint_id": 10,
+    "blueprint": "Women's Flowy Racerback Tank",
+    "provider_id": 61,
+    "provider": "Dimona Tee",
     "variant_ids": [
-      251654,
-      251655,
-      251656,
-      251657,
-      251658,
-      251659
+      11521,
+      11544,
+      11567
     ],
     "position": "front",
     "positions": [
-      "front",
-      "back",
-      "upper_back"
+      "front"
     ],
     "areas": {
       "front": [
-        3000,
-        3600
-      ],
-      "back": [
-        3000,
-        3600
-      ],
-      "upper_back": [
-        900,
-        900
+        2634,
+        2988
       ]
     },
     "v": 2
@@ -2254,60 +2221,31 @@
     "v": 2
   },
   "camiseta-mujer|Navy": {
-    "blueprint_id": 88,
-    "blueprint": "Women's Softstyle Tee",
-    "provider_id": 410,
-    "provider": "Printful",
+    "blueprint_id": 3828,
+    "blueprint": "Women's Softstyle Midweight Tee",
+    "provider_id": 99,
+    "provider": "Printify Choice",
     "variant_ids": [
-      33836,
-      33849,
-      33862,
-      33875,
-      33888
+      209508,
+      209542,
+      209566,
+      209585,
+      209604,
+      209614
     ],
-    "position": "front",
+    "position": "front_dtg",
     "positions": [
-      "front",
-      "back",
-      "left_sleeve",
-      "right_sleeve",
-      "front_dtf",
-      "back_dtf",
-      "left_sleeve_dtf",
-      "right_sleeve_dtf"
+      "front_dtg",
+      "back_dtg"
     ],
     "areas": {
-      "front": [
-        3224,
-        3650
+      "front_dtg": [
+        2681,
+        3051
       ],
-      "back": [
-        3224,
-        3650
-      ],
-      "left_sleeve": [
-        1050,
-        1050
-      ],
-      "right_sleeve": [
-        1050,
-        1050
-      ],
-      "front_dtf": [
-        3600,
-        4800
-      ],
-      "back_dtf": [
-        3600,
-        4800
-      ],
-      "left_sleeve_dtf": [
-        1200,
-        1050
-      ],
-      "right_sleeve_dtf": [
-        1200,
-        1050
+      "back_dtg": [
+        2681,
+        3051
       ]
     },
     "v": 2
@@ -2421,6 +2359,396 @@
       "back_dtg": [
         2681,
         3051
+      ]
+    },
+    "v": 2
+  },
+  "chaqueta-cremallera|Black": {
+    "blueprint_id": 66,
+    "blueprint": "Unisex Heavy Blend™ Full Zip Hooded Sweatshirt",
+    "provider_id": 39,
+    "provider": "SwiftPOD",
+    "variant_ids": [
+      31930,
+      31940,
+      31950,
+      31960,
+      31970,
+      32791,
+      32801,
+      32811
+    ],
+    "position": "front",
+    "positions": [
+      "front",
+      "back"
+    ],
+    "areas": {
+      "front": [
+        3461,
+        2306
+      ],
+      "back": [
+        3461,
+        3955
+      ]
+    },
+    "v": 2
+  },
+  "cortavientos|Black": {
+    "blueprint_id": 6983,
+    "blueprint": "Unisex Lightweight Quarter-Zip Windbreaker Pullover Jacket",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      301981,
+      301983,
+      301991,
+      301994,
+      301995,
+      301996,
+      302011
+    ],
+    "position": "left_chest_dtf",
+    "positions": [
+      "left_chest_dtf",
+      "right_chest_dtf",
+      "back_dtf",
+      "left_sleeve_dtf",
+      "right_sleeve_dtf"
+    ],
+    "areas": {
+      "left_chest_dtf": [
+        1200,
+        1050
+      ],
+      "right_chest_dtf": [
+        1200,
+        1050
+      ],
+      "back_dtf": [
+        3312,
+        3864
+      ],
+      "left_sleeve_dtf": [
+        1050,
+        4200
+      ],
+      "right_sleeve_dtf": [
+        1050,
+        4200
+      ]
+    },
+    "v": 2
+  },
+  "sujetador-deportivo|Black": {
+    "blueprint_id": 7593,
+    "blueprint": "Women's Medium Impact Sports Bra",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      322431,
+      322432,
+      322433,
+      322434,
+      322435,
+      322437
+    ],
+    "position": "front_dtf",
+    "positions": [
+      "front_dtf"
+    ],
+    "areas": {
+      "front_dtf": [
+        3000,
+        1200
+      ]
+    },
+    "v": 2
+  },
+  "leggings-mujer|Black": {
+    "blueprint_id": 3934,
+    "blueprint": "Women's Ankle-Crop Leggings",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      214131,
+      214134,
+      214137,
+      214140,
+      214143,
+      214144,
+      214147,
+      214149
+    ],
+    "position": "front_left_leg_dtf",
+    "positions": [
+      "front_left_leg_dtf",
+      "front_right_leg_dtf"
+    ],
+    "areas": {
+      "front_left_leg_dtf": [
+        900,
+        4200
+      ],
+      "front_right_leg_dtf": [
+        900,
+        4200
+      ]
+    },
+    "v": 2
+  },
+  "gorra-snapback|Navy": {
+    "blueprint_id": 5831,
+    "blueprint": "Snapback Cap",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      259148
+    ],
+    "position": "front_left_dtf",
+    "positions": [
+      "front_left_dtf"
+    ],
+    "areas": {
+      "front_left_dtf": [
+        750,
+        705
+      ]
+    },
+    "v": 2
+  },
+  "joggers-hombre|Dark Heather": {
+    "blueprint_id": 6039,
+    "blueprint": "Unisex Pocket Sweatpants",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      263540,
+      263541,
+      263551,
+      263565,
+      263570,
+      263582
+    ],
+    "position": "front_left_leg_dtf",
+    "positions": [
+      "front_left_leg_dtf",
+      "front_right_leg_dtf"
+    ],
+    "areas": {
+      "front_left_leg_dtf": [
+        1200,
+        4200
+      ],
+      "front_right_leg_dtf": [
+        1200,
+        4200
+      ]
+    },
+    "v": 2
+  },
+  "camiseta|Charcoal": {
+    "blueprint_id": 1350,
+    "blueprint": "Unisex Heavy Cotton Pocket Tee",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      102569,
+      102570,
+      102571,
+      102572,
+      102573,
+      102574
+    ],
+    "position": "pocket",
+    "positions": [
+      "pocket",
+      "above_pocket",
+      "back"
+    ],
+    "areas": {
+      "pocket": [
+        900,
+        900
+      ],
+      "above_pocket": [
+        900,
+        900
+      ],
+      "back": [
+        2976,
+        3398
+      ]
+    },
+    "v": 2
+  },
+  "tirantes-hombre|Dark Grey Heather": {
+    "blueprint_id": 2039,
+    "blueprint": "Unisex Jersey Muscle Tank",
+    "provider_id": 29,
+    "provider": "Monster Digital",
+    "variant_ids": [
+      125354,
+      125355,
+      125362
+    ],
+    "position": "front",
+    "positions": [
+      "front",
+      "back"
+    ],
+    "areas": {
+      "front": [
+        2850,
+        3450
+      ],
+      "back": [
+        2850,
+        3450
+      ]
+    },
+    "v": 2
+  },
+  "manga-larga|Black": {
+    "blueprint_id": 41,
+    "blueprint": "Unisex Jersey Long Sleeve Tee",
+    "provider_id": 3,
+    "provider": "Marco Fine Arts",
+    "variant_ids": [
+      24998,
+      24999,
+      25000
+    ],
+    "position": "front",
+    "positions": [
+      "front",
+      "back"
+    ],
+    "areas": {
+      "front": [
+        2976,
+        3398
+      ],
+      "back": [
+        2976,
+        3398
+      ]
+    },
+    "v": 2
+  },
+  "chaqueta-cremallera|Navy": {
+    "blueprint_id": 6844,
+    "blueprint": "Full-Zip Hooded Sweatshirt",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      296394,
+      296399,
+      296404,
+      296405,
+      296406,
+      296407
+    ],
+    "position": "left_chest_dtf",
+    "positions": [
+      "left_chest_dtf",
+      "left_chest_dtg",
+      "right_chest_dtf",
+      "right_chest_dtg",
+      "back_dtf",
+      "back_dtg",
+      "left_sleeve_dtf",
+      "left_sleeve_dtg",
+      "right_sleeve_dtf",
+      "right_sleeve_dtg"
+    ],
+    "areas": {
+      "left_chest_dtf": [
+        1200,
+        1050
+      ],
+      "left_chest_dtg": [
+        1200,
+        1050
+      ],
+      "right_chest_dtf": [
+        1200,
+        1050
+      ],
+      "right_chest_dtg": [
+        1200,
+        1050
+      ],
+      "back_dtf": [
+        3600,
+        4200
+      ],
+      "back_dtg": [
+        3600,
+        4200
+      ],
+      "left_sleeve_dtf": [
+        1050,
+        4200
+      ],
+      "left_sleeve_dtg": [
+        1050,
+        4200
+      ],
+      "right_sleeve_dtf": [
+        1050,
+        4200
+      ],
+      "right_sleeve_dtg": [
+        1050,
+        4200
+      ]
+    },
+    "v": 2
+  },
+  "manga-larga-mujer|Black": {
+    "blueprint_id": 6494,
+    "blueprint": "Women's Long Sleeve Piqué Polo",
+    "provider_id": 99,
+    "provider": "Printify Choice",
+    "variant_ids": [
+      284383,
+      284385,
+      284390,
+      284398,
+      284408,
+      284414,
+      284431
+    ],
+    "position": "left_chest_dtf",
+    "positions": [
+      "left_chest_dtf",
+      "right_chest_dtf",
+      "back_dtf",
+      "left_sleeve_dtf",
+      "right_sleeve_dtf"
+    ],
+    "areas": {
+      "left_chest_dtf": [
+        1200,
+        1050
+      ],
+      "right_chest_dtf": [
+        1200,
+        1050
+      ],
+      "back_dtf": [
+        3000,
+        900
+      ],
+      "left_sleeve_dtf": [
+        1050,
+        4200
+      ],
+      "right_sleeve_dtf": [
+        1050,
+        4200
       ]
     },
     "v": 2

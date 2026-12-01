@@ -869,7 +869,7 @@
       ]
     },
     "tough-bitch-bunny-purple__camiseta-mujer-tirantes-mujer-sudadera-mujer-shorts-mujer.png": {
-      "status": "pendiente",
+      "status": "hecho",
       "products": {
         "tirantes-mujer": "6b0dc6b4bc236a6adb00a058",
         "shorts-mujer": "6b0dc6b9dbdcca7fb107573a",
@@ -877,10 +877,306 @@
       },
       "image_id": "6b0d5132470a7f6270705601",
       "layout": 3,
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "v4": [
         "shorts-mujer"
-      ]
+      ],
+      "skipped": {
+        "sudadera-mujer": "ya hay 2 de cada color: se usa otra prenda"
+      }
+    },
+    "2026-12-01_dpf-emblem-beast-mode-2__chaqueta-cremallera-cortavientos.png": {
+      "status": "hecho",
+      "products": {
+        "chaqueta-cremallera": "6b0e44a8a0fe8901c6061b9a",
+        "cortavientos": "6b0e44ab065c1d56f00b6e24"
+      },
+      "image_id": "6b0e1ae5acc59af4b514508f",
+      "layout": 3,
+      "date": "2026-12-01"
+    },
+    "2026-12-01_dpf-emblem-glutes-and-glory-2__sujetador-aop-sujetador-deportivo.png": {
+      "status": "hecho",
+      "products": {
+        "sujetador-deportivo": "6b0e44afb3dbee13170939c6"
+      },
+      "image_id": "6b0e1aedfeb669074d17d0c0",
+      "skipped": {
+        "sujetador-aop": "ya hay 3 de cada modelo de esta prenda"
+      },
+      "layout": 3,
+      "date": "2026-12-01"
+    },
+    "2026-12-01_dpf-emblem-lift-heavy-2__zapatillas-hombre.png": {
+      "status": "hecho",
+      "products": {
+        "zapatillas-hombre": "6b0e44b45271e393210e6cda"
+      },
+      "image_id": "6b0e1af227668078b93c2ded",
+      "layout": 3,
+      "date": "2026-12-01"
+    },
+    "2026-12-01_dpf-emblem-lift-like-a-girl-4__leggings-aop-leggings-mujer.png": {
+      "status": "hecho",
+      "products": {
+        "leggings-aop": "6b0e44b89376fbc4db0a1e89",
+        "leggings-mujer": "6b0e44bb435c93069a0a1117"
+      },
+      "image_id": "6b0e1af87d7776f054946666",
+      "layout": 3,
+      "date": "2026-12-01"
+    },
+    "2026-12-01_dpf-emblem-outwork-everyone-2__sudadera-capucha-sudadera.png": {
+      "status": "hecho",
+      "products": {},
+      "image_id": "6b0e1b0084413d5f283eff8a",
+      "skipped": {
+        "sudadera-capucha": "ya hay 3 de cada modelo de esta prenda",
+        "sudadera": "ya hay 3 de cada modelo de esta prenda"
+      },
+      "date": "2026-12-01"
+    },
+    "2026-12-01_dpf-emblem-queen-of-iron-3__gorra-trucker-gorra-snapback.png": {
+      "status": "hecho",
+      "products": {
+        "gorra-snapback": "6b0e44bf509affb3c90068c6"
+      },
+      "image_id": "6b0e1b03ec3397d0a8b4a68b",
+      "skipped": {
+        "gorra-trucker": "ya hay 3 de cada modelo de esta prenda"
+      },
+      "layout": 3,
+      "date": "2026-12-01"
+    },
+    "2026-12-01_immortal-warrior-2__zapatillas-hombre.png": {
+      "status": "hecho",
+      "products": {
+        "zapatillas-hombre": "6b0e44c3214056452001f845"
+      },
+      "image_id": "6b0e1b08e3fdafbfdc355eb1",
+      "layout": 3,
+      "date": "2026-12-01"
+    },
+    "2026-12-01_immortal-warrior-built-not-born-2__joggers-hombre.png": {
+      "status": "hecho",
+      "products": {
+        "joggers-hombre": "6b0e44c980cca87b9300c0a0"
+      },
+      "image_id": "6b0e1b0f84413d5f283eff8c",
+      "layout": 3,
+      "date": "2026-12-01"
+    },
+    "2026-12-01_immortal-warrior-discipline-over-motivation-2__mallas-hombre.png": {
+      "status": "hecho",
+      "products": {
+        "mallas-hombre": "6b0e44cd5271e393210e6d09"
+      },
+      "image_id": "6b0e1b17ebebd37b62c2e243",
+      "layout": 3,
+      "date": "2026-12-01"
+    },
+    "2026-12-01_immortal-warrior-discipline-over-motivation-3__botella-calcetines.png": {
+      "status": "hecho",
+      "products": {
+        "botella": "6b0e44d1a0fe8901c6061bf5",
+        "calcetines": "6b0e44d4a0fe8901c6061bf9"
+      },
+      "image_id": "6b0e1b1cb5f1e3c70b7f68fd",
+      "layout": 3,
+      "date": "2026-12-01"
+    },
+    "2026-12-01_immortal-warrior-earn-your-body-3__joggers-hombre.png": {
+      "status": "pendiente",
+      "products": {},
+      "image_id": "6b0e1b256e6edfb91eec5ada",
+      "date": "2026-12-01"
+    },
+    "2026-12-01_immortal-warrior-no-days-off-2__camiseta-tirantes-hombre.png": {
+      "status": "hecho",
+      "products": {
+        "camiseta": "6b0e44dba0fe8901c6061c05",
+        "tirantes-hombre": "6b0e44dea0fe8901c6061c17"
+      },
+      "image_id": "6b0e1b30a681536eaba8c7b1",
+      "layout": 3,
+      "date": "2026-12-01"
+    },
+    "2026-12-01_immortal-warrior-no-excuses-2__manga-larga-compresion-hombre.png": {
+      "status": "hecho",
+      "products": {
+        "manga-larga": "6b0e44e25271e393210e6d3f",
+        "compresion-hombre": "6b0e44e6a0fe8901c6061c33"
+      },
+      "image_id": "6b0e1b3a7d7776f054946670",
+      "layout": 3,
+      "date": "2026-12-01"
+    },
+    "2026-12-01_immortal-warrior-no-excuses-3__gorra-gorro.png": {
+      "status": "pendiente",
+      "products": {},
+      "image_id": "6b0e1b42a912ffa83b542424",
+      "skipped": {
+        "gorra": "ya hay 2 de cada color: se usa otra prenda"
+      },
+      "date": "2026-12-01"
+    },
+    "2026-12-01_immortal-warrior-pr-or-die-2__bolsa-gimnasio-mochila.png": {
+      "status": "hecho",
+      "products": {
+        "mochila": "6b0e44eba0fe8901c6061c3e"
+      },
+      "image_id": "6b0e1b44d67e966738040f0f",
+      "skipped": {
+        "bolsa-gimnasio": "ya hay 3 de cada modelo de esta prenda"
+      },
+      "layout": 3,
+      "date": "2026-12-01"
+    },
+    "2026-12-01_immortal-warrior-train-insane-2__shorts-hombre-aop-shorts-hombre.png": {
+      "status": "hecho",
+      "products": {},
+      "image_id": "6b0e1b4a9715fac008e228f5",
+      "skipped": {
+        "shorts-hombre-aop": "no encuentro 'Men's Sports Shorts (AOP)' (ni sus alternativas) en el catálogo de Printify",
+        "shorts-hombre": "ya hay 2 de cada color: se usa otra prenda"
+      },
+      "date": "2026-12-01"
+    },
+    "2026-12-01_immortal-warrior-train-insane-3__mallas-hombre.png": {
+      "status": "hecho",
+      "products": {
+        "mallas-hombre": "6b0e44ef065c1d56f00b6ec7"
+      },
+      "image_id": "6b0e1b4c255bf86e338e07cd",
+      "layout": 3,
+      "date": "2026-12-01"
+    },
+    "2026-12-01_tough-bitch-3__sudadera-mujer-chaqueta-cremallera.png": {
+      "status": "hecho",
+      "products": {
+        "chaqueta-cremallera": "6b0e44f4065c1d56f00b6ed4"
+      },
+      "image_id": "6b0e1b523ff9095f42bc0fe7",
+      "skipped": {
+        "sudadera-mujer": "ya hay 2 de cada color: se usa otra prenda"
+      },
+      "layout": 3,
+      "date": "2026-12-01"
+    },
+    "2026-12-01_tough-bitch-4__bolsa-cuerdas.png": {
+      "status": "pendiente",
+      "products": {},
+      "image_id": "6b0e1b59bb47d509f13a9d78",
+      "date": "2026-12-01"
+    },
+    "2026-12-01_tough-bitch-built-different-4__toalla-gimnasio-esterilla-yoga.png": {
+      "status": "hecho",
+      "products": {
+        "esterilla-yoga": "6b0e44f852de3f08940e2f5e"
+      },
+      "image_id": "6b0da4077c73e5be9265d27f",
+      "skipped": {
+        "toalla-gimnasio": "ya hay 3 de cada modelo de esta prenda"
+      },
+      "layout": 3,
+      "date": "2026-12-01"
+    },
+    "2026-12-01_tough-bitch-glutes-and-glory-3__joggers-mujer.png": {
+      "status": "hecho",
+      "products": {},
+      "image_id": "6b0e1b60513aed018abc2299",
+      "skipped": {
+        "joggers-mujer": "ya hay 3 de cada modelo de esta prenda"
+      },
+      "date": "2026-12-01"
+    },
+    "2026-12-01_tough-bitch-glutes-and-glory-4__zapatillas-mujer.png": {
+      "status": "hecho",
+      "products": {},
+      "image_id": "6b0e1b62dd10b56e2a28e30c",
+      "skipped": {
+        "zapatillas-mujer": "ya hay 3 de cada modelo de esta prenda"
+      },
+      "date": "2026-12-01"
+    },
+    "2026-12-01_tough-bitch-lift-like-a-girl-5__manga-larga-mujer.png": {
+      "status": "hecho",
+      "products": {
+        "manga-larga-mujer": "6b0e44fd9376fbc4db0a1ef2"
+      },
+      "image_id": "6b0e1b64e3a45336b97b11cc",
+      "layout": 3,
+      "date": "2026-12-01"
+    },
+    "2026-12-01_tough-bitch-lift-like-a-girl-6__falda-deportiva-falda-deportiva-2.png": {
+      "status": "hecho",
+      "products": {},
+      "image_id": "6b0e1b6b1954c39e5b7dfc8a",
+      "skipped": {
+        "falda-deportiva": "ya hay 3 de cada modelo de esta prenda",
+        "falda-deportiva-2": "ya hay 3 de cada modelo de esta prenda"
+      },
+      "date": "2026-12-01"
+    },
+    "2026-12-01_tough-bitch-lift-like-a-girl-7__bolsa-cuerdas.png": {
+      "status": "pendiente",
+      "products": {},
+      "image_id": "6b0e1b6da5cbba8fc0725f06",
+      "date": "2026-12-01"
+    },
+    "2026-12-01_tough-bitch-no-pain-no-gain-2__manga-larga-mujer.png": {
+      "status": "pendiente",
+      "products": {},
+      "image_id": "6b0e1b6edd10b56e2a28e30d",
+      "date": "2026-12-01"
+    },
+    "2026-12-01_tough-bitch-no-pain-no-gain-3__joggers-mujer.png": {
+      "status": "hecho",
+      "products": {},
+      "image_id": "6b0e1b757867637ad68f7d65",
+      "skipped": {
+        "joggers-mujer": "ya hay 3 de cada modelo de esta prenda"
+      },
+      "date": "2026-12-01"
+    },
+    "2026-12-01_tough-bitch-queen-of-iron-2__shorts-mujer-biker-mujer.png": {
+      "status": "hecho",
+      "products": {
+        "shorts-mujer": "6b0e4507065c1d56f00b6f09",
+        "biker-mujer": "6b0e45097d7e816e1103887f"
+      },
+      "image_id": "6b0e1b76befaa88649977aac",
+      "layout": 3,
+      "date": "2026-12-01"
+    },
+    "2026-12-01_tough-bitch-queen-of-iron-4__zapatillas-mujer.png": {
+      "status": "hecho",
+      "products": {},
+      "image_id": "6b0e1b76befaa88649977aac",
+      "skipped": {
+        "zapatillas-mujer": "ya hay 3 de cada modelo de esta prenda"
+      },
+      "date": "2026-12-01"
+    },
+    "2026-12-01_tough-bitch-strong-girls-club-2__camiseta-mujer-tirantes-mujer.png": {
+      "status": "hecho",
+      "products": {
+        "camiseta-mujer": "6b0e450d52de3f08940e2f84",
+        "tirantes-mujer": "6b0e4510a0fe8901c6061c98"
+      },
+      "image_id": "6b0e1b80a4cd8c8a87b71bb4",
+      "layout": 3,
+      "date": "2026-12-01"
+    },
+    "2026-12-01_tough-bitch-sweat-slay-repeat-2__mono-deportivo-vestido-deportivo.png": {
+      "status": "hecho",
+      "products": {},
+      "image_id": "6b0e1b884f98c9ce68cc1669",
+      "skipped": {
+        "mono-deportivo": "no encuentro 'Jumpsuit' (ni sus alternativas) en el catálogo de Printify",
+        "vestido-deportivo": "ya hay 3 de cada modelo de esta prenda"
+      },
+      "date": "2026-12-01"
     }
   },
   "chest": {
@@ -1101,7 +1397,26 @@
     "v2|tiger-gold-gear__toalla-gimnasio-bolsa-gimnasio-mochila-botella.png|4282x919|1|men": "6b0dd56cfc632f01fd0aa79e",
     "v2|tiger-gold-gear__toalla-gimnasio-bolsa-gimnasio-mochila-botella.png|2700x1688|1|men": "6b0dd56f0cdbc8ffb2e7c17d",
     "v2|tough-bitch-bunny-pink__camiseta-mujer-tirantes-mujer-shorts-mujer-gorro.png|3491x2382|1|women": "6b0dd572f07be9dab3f50ee5",
-    "v2|tough-bitch-bunny-purple__camiseta-mujer-tirantes-mujer-sudadera-mujer-shorts-mujer.png|3491x2382|1|women": "6b0dd576cf2043ba43cabaa0"
+    "v2|tough-bitch-bunny-purple__camiseta-mujer-tirantes-mujer-sudadera-mujer-shorts-mujer.png|3491x2382|1|women": "6b0dd576cf2043ba43cabaa0",
+    "v2|2026-12-01_dpf-emblem-lift-heavy-2__zapatillas-hombre.png|1550x711|0|emblem": "6b0dd4fd4de2f4a070104e14",
+    "v2|2026-12-01_dpf-emblem-lift-heavy-2__zapatillas-hombre.png|1555x711|0|emblem": "6b0dd4fd451627bd6222188c",
+    "v2|2026-12-01_dpf-emblem-lift-heavy-2__zapatillas-hombre.png|915x590|0|emblem": "6b0dd4fe7631fcf8d9902bd7",
+    "v2|2026-12-01_dpf-emblem-lift-heavy-2__zapatillas-hombre.png|1000x1369|0|emblem": "6b0dd4fe89e76332073a0bf4",
+    "v2|2026-12-01_dpf-emblem-lift-like-a-girl-4__leggings-aop-leggings-mujer.png|6200x6200|1|women": "6b0e1afa8d026f7ae21e14c8",
+    "v2|2026-12-01_immortal-warrior-2__zapatillas-hombre.png|1550x711|0|men": "6b0db8a6c7dbf3ec72df7017",
+    "v2|2026-12-01_immortal-warrior-2__zapatillas-hombre.png|1555x711|0|men": "6b0db8a6609c9a9f330d2887",
+    "v2|2026-12-01_immortal-warrior-2__zapatillas-hombre.png|915x590|0|men": "6b0db8a777018ac8e8e98b61",
+    "v2|2026-12-01_immortal-warrior-2__zapatillas-hombre.png|1000x1369|0|men": "6b0db8a7dcbf1af764140a54",
+    "v2|2026-12-01_immortal-warrior-discipline-over-motivation-2__mallas-hombre.png|3659x5868|1|men": "6b0e1b183ff9095f42bc0fe1",
+    "v2|2026-12-01_immortal-warrior-discipline-over-motivation-3__botella-calcetines.png|2557x1582|1|men": "6b0e1b1edc0fb1c835781ae7",
+    "v2|2026-12-01_immortal-warrior-discipline-over-motivation-3__botella-calcetines.png|3000x5254|1|men": "6b0e1b2134d77634beaaa5b7",
+    "v2|2026-12-01_immortal-warrior-no-excuses-2__manga-larga-compresion-hombre.png|3425x3882|1|men": "6b0e1b3e554534386f15b4a5",
+    "v2|2026-12-01_immortal-warrior-no-excuses-2__manga-larga-compresion-hombre.png|3425x3882|0|men": "6b0dd508027dc9e16ea3607a",
+    "v2|2026-12-01_immortal-warrior-no-excuses-2__manga-larga-compresion-hombre.png|1181x1181|0|men": "6b0dd50979261eb5b2a0ee97",
+    "v2|2026-12-01_immortal-warrior-pr-or-die-2__bolsa-gimnasio-mochila.png|2400x900|1|men": "6b0e1b47b9d2661eb72ecbd2",
+    "v2|2026-12-01_immortal-warrior-train-insane-3__mallas-hombre.png|3144x5706|1|men": "6b0e1b4e0bd86ef75cdb7971",
+    "v2|2026-12-01_tough-bitch-built-different-4__toalla-gimnasio-esterilla-yoga.png|3600x10800|1|women": "6b0e1b5d82637b063add28cb",
+    "v2|2026-12-01_tough-bitch-queen-of-iron-2__shorts-mujer-biker-mujer.png|3724x2922|1|women": "6b0e1b781d040b4e3ea1c756"
   },
   "color_count": {
     "gorra": {
@@ -1116,7 +1431,8 @@
       "Maroon": 1
     },
     "gorra-snapback": {
-      "Black": 1
+      "Black": 1,
+      "Navy": 1
     },
     "bolsa-gimnasio": {
       "Navy": 1,
@@ -1129,7 +1445,8 @@
     "camiseta": {
       "Black": 1,
       "Navy": 1,
-      "Maroon": 1
+      "Maroon": 1,
+      "Charcoal": 1
     },
     "sudadera-capucha": {
       "Black": 1,
@@ -1137,7 +1454,8 @@
     },
     "tirantes-hombre": {
       "Black": 1,
-      "Navy": 1
+      "Navy": 1,
+      "Dark Grey Heather": 1
     },
     "sudadera": {
       "Black": 1
@@ -1145,19 +1463,41 @@
     "shorts-hombre": {},
     "joggers-hombre": {
       "Black": 1,
-      "Navy": 1
+      "Navy": 1,
+      "Dark Heather": 1
     },
     "camiseta-mujer": {
       "Black": 1,
-      "Navy": 1,
+      "Navy": 2,
       "Red": 1
     },
     "tirantes-mujer": {
-      "Black": 1,
+      "Black": 2,
       "True Royal": 1,
       "Red": 1
     },
     "sudadera-mujer": {
+      "Black": 1
+    },
+    "chaqueta-cremallera": {
+      "Black": 1,
+      "Navy": 1
+    },
+    "cortavientos": {
+      "Black": 1
+    },
+    "sujetador-deportivo": {
+      "Black": 1
+    },
+    "leggings-mujer": {
+      "Black": 1
+    },
+    "manga-larga": {
+      "Black": 1
+    },
+    "bolsa-cuerdas": {},
+    "joggers-mujer": {},
+    "manga-larga-mujer": {
       "Black": 1
     }
   },
@@ -1234,7 +1574,8 @@
       "True Royal",
       "Purple",
       "Team Purple",
-      "Heather Navy"
+      "Heather Navy",
+      "Black"
     ],
     "sudadera-mujer": [
       "Navy",
@@ -1248,7 +1589,60 @@
       "True Royal",
       "Purple",
       "Team Purple",
-      "Heather Navy"
+      "Heather Navy",
+      "Red",
+      "Black"
+    ],
+    "joggers-hombre": [
+      "Maroon",
+      "Military Green",
+      "Charcoal",
+      "Forest Green",
+      "Dark Grey Heather",
+      "Dark Chocolate",
+      "True Royal",
+      "Purple"
+    ],
+    "camiseta": [
+      "Military Green",
+      "Dark Heather"
+    ],
+    "tirantes-hombre": [
+      "Maroon",
+      "Military Green",
+      "Dark Heather",
+      "Charcoal",
+      "Forest Green"
+    ],
+    "gorro": [
+      "Military Green",
+      "Dark Heather",
+      "Charcoal",
+      "Forest Green",
+      "Dark Grey Heather",
+      "Dark Chocolate"
+    ],
+    "bolsa-cuerdas": [
+      "Black",
+      "Navy",
+      "Maroon",
+      "Military Green",
+      "Dark Heather",
+      "Charcoal",
+      "Forest Green",
+      "Dark Grey Heather",
+      "Dark Chocolate",
+      "True Royal",
+      "Purple",
+      "Team Purple"
+    ],
+    "manga-larga-mujer": [
+      "Navy",
+      "Maroon",
+      "Military Green",
+      "Dark Heather",
+      "Charcoal",
+      "Forest Green"
     ]
   },
   "model_count": {
@@ -1271,26 +1665,37 @@
     "413": 4,
     "892": 4,
     "2768": 3,
-    "1132": 1,
-    "41": 1,
-    "2928": 1,
-    "66": 2,
-    "6983": 1,
+    "1132": 3,
+    "41": 2,
+    "2928": 2,
+    "66": 3,
+    "6983": 2,
     "1185": 3,
-    "3934": 1,
+    "3934": 2,
     "1398": 4,
-    "574": 1,
+    "574": 2,
     "1574": 1,
     "5665": 5,
-    "947": 2,
+    "947": 3,
     "1219": 3,
     "414": 2,
-    "588": 1,
-    "6494": 2,
+    "588": 2,
+    "6494": 3,
     "5177": 3,
     "1725": 3,
-    "7593": 1,
+    "7593": 2,
     "3038": 1,
-    "3828": 1
+    "3828": 2,
+    "2793": 2,
+    "1097": 1,
+    "5831": 1,
+    "6039": 1,
+    "5483": 1,
+    "1350": 1,
+    "2039": 1,
+    "10823": 1,
+    "509": 1,
+    "6844": 1,
+    "10": 1
   }
 }
