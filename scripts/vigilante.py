@@ -128,7 +128,8 @@ def store_rules(cfg, products, hide, hide_fixes=None):
         name = " ".join(str(p.get(k) or "") for k in ("name_es", "name_en", "source_title")).lower()
         is_supp = p.get("supplier") == "Productifi" or re.search(SUPPLEMENT_WORDS, name)
         if is_supp:
-            if not any(a in name for a in allowed):
+            # los de wish4 (Productifi) son siempre del proveedor autorizado
+            if not str(p.get("id", "")).startswith("productifi-wish4-") and not any(a in name for a in allowed):
                 hide(p, "suplemento que no es del proveedor autorizado")
             else:
                 for pat, es, en in SUPP_NAMES:

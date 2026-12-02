@@ -369,7 +369,8 @@ def main():
         ok = {"productifi-advanced-whey-protein-chocolate", "productifi-wish4-2562", "productifi-wish4-2563", "productifi-wish4-2564"}
         gone = 0
         for p in products:
-            if str(p.get("id", "")).startswith("productifi-") and p["id"] not in ok and not p.get("hidden"):
+            if str(p.get("id", "")).startswith("productifi-") and p["id"] not in ok \
+                    and not str(p["id"]).startswith("productifi-wish4-") and not p.get("hidden"):
                 p["hidden"], p["available"] = True, False
                 gone += 1
         if gone:

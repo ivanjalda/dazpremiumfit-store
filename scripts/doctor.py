@@ -80,7 +80,7 @@ def check_index(kind):
             why = "sin precio"
         elif os.path.isdir(items_dir) and not os.path.exists(os.path.join(items_dir, f"{pid}.json")):
             why = "sin ficha"
-        elif kind == "dpf" and pid.startswith("productifi-") and pid not in SUPP_OK:
+        elif kind == "dpf" and pid.startswith("productifi-") and pid not in SUPP_OK and not pid.startswith("productifi-wish4-"):
             why = "suplemento no autorizado"
         if why:
             removed += 1
