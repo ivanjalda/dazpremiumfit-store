@@ -1,7 +1,7 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-02 14:50 UTC",
+  "updated": "2026-12-02 15:55 UTC",
   "totals": {
     "catalogo": 953,
     "a_la_vista": 865,
@@ -1361,7 +1361,7 @@
       "n": "Camiseta Queen Of Iron",
       "s": "Printify",
       "img": "https://images.printify.com/mockup/6b089b44c9d405a5820236f1/33869/137313/tough-bitch-queen-of-iron-womens-tee.jpg?camera_label=left-sleeve",
-      "c": "mujer/camisetas-blusas-tops",
+      "c": "mujer/camisetas-deportivas",
       "pr": 46.99,
       "why": "Ya no está en el proveedor"
     }
@@ -1374,22 +1374,19 @@
     "CSV leído: wish4.csv",
     "Printify: 590 piezas leídas",
     "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 51 s",
+    "⏱ lectura de proveedores: 48 s",
     "Productos en catálogo: 953 · a la vista: 865 · archivados: 82",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
     "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
-    "IA: fallo con printify-6b0f6b9e41c1cef1da044782-true-red: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
-    "IA: fallo con printify-6b0f6b9e41c1cef1da044782-white: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
-    "IA: fallo con printify-6b0f7d3fd44f481a6a0d3383: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
     "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
-    "IA: 5 productos revisados (fotos, guía de tallas y textos) · quedan 124",
-    "⏱ revisión con IA: 299 s",
+    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 124",
+    "⏱ revisión con IA: 127 s",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
-    "Cambio actualizado: 1 USD = 0.9168 EUR",
+    "Cambio actualizado: 1 USD = 0.9211 EUR",
     "Listo."
   ]
 }
