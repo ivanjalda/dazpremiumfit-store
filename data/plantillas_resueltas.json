@@ -1772,12 +1772,15 @@
     "v": 2
   },
   "tirantes-hombre|Black": {
-    "blueprint_id": 39,
-    "blueprint": "Unisex Jersey Tank",
-    "provider_id": 30,
-    "provider": "OPT OnDemand",
+    "blueprint_id": 2039,
+    "blueprint": "Unisex Jersey Muscle Tank",
+    "provider_id": 29,
+    "provider": "Monster Digital",
     "variant_ids": [
-      24641
+      125342,
+      125343,
+      125344,
+      125345
     ],
     "position": "front",
     "positions": [
@@ -1786,12 +1789,12 @@
     ],
     "areas": {
       "front": [
-        3709,
-        4203
+        2850,
+        3450
       ],
       "back": [
-        3709,
-        4203
+        2850,
+        3450
       ]
     },
     "v": 2
@@ -2898,6 +2901,71 @@
       "front": [
         3600,
         4800
+      ]
+    },
+    "v": 2
+  },
+  "camiseta|Red": {
+    "blueprint_id": 1350,
+    "blueprint": "Unisex Heavy Cotton Pocket Tee",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      102599,
+      102600,
+      102601,
+      102602,
+      102603,
+      102604
+    ],
+    "position": "pocket",
+    "positions": [
+      "pocket",
+      "above_pocket",
+      "back"
+    ],
+    "areas": {
+      "pocket": [
+        900,
+        900
+      ],
+      "above_pocket": [
+        900,
+        900
+      ],
+      "back": [
+        2976,
+        3398
+      ]
+    },
+    "v": 2
+  },
+  "chaqueta-cremallera|Red": {
+    "blueprint_id": 2035,
+    "blueprint": "Unisex Full-Zip Hooded Sweatshirt",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      125244,
+      125245,
+      125246,
+      125247,
+      125248,
+      125249
+    ],
+    "position": "front_left_chest",
+    "positions": [
+      "front_left_chest",
+      "front_right_chest"
+    ],
+    "areas": {
+      "front_left_chest": [
+        1200,
+        1050
+      ],
+      "front_right_chest": [
+        1200,
+        1050
       ]
     },
     "v": 2

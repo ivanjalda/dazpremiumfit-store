@@ -1236,10 +1236,14 @@
       "layout": 3
     },
     "2026-12-02_dpf-emblem-power-never-rests-2__camiseta-tirantes-hombre.png": {
-      "status": "pendiente",
-      "products": {},
+      "status": "hecho",
+      "products": {
+        "camiseta": "6b0f872057d40efe1c0f4515",
+        "tirantes-hombre": "6b0f8723d44f481a6a0d4366"
+      },
       "image_id": "6b0f6b63cc3c05dea98db1a7",
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "layout": 3
     },
     "2026-12-02_dpf-emblem-relentless-ambition-2__sudadera-capucha-sudadera.png": {
       "status": "hecho",
@@ -1249,7 +1253,8 @@
         "sudadera-capucha": "ya hay 3 de cada modelo de esta prenda",
         "sudadera": "ya hay 3 de cada modelo de esta prenda"
       },
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "layout": 3
     },
     "2026-12-02_dpf-emblem-strength-meets-beauty-2__camiseta-mujer-tirantes-mujer.png": {
       "status": "hecho",
@@ -1269,7 +1274,11 @@
       },
       "image_id": "6b0f6b72da544eb04cc4d75a",
       "layout": 3,
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "v4": [
+        "botella",
+        "calcetines"
+      ]
     },
     "2026-12-02_dpf-emblem-unstoppable-4__joggers-mujer.png": {
       "status": "hecho",
@@ -1278,7 +1287,8 @@
       "skipped": {
         "joggers-mujer": "ya hay 3 de cada modelo de esta prenda"
       },
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "layout": 3
     },
     "2026-12-02_dpf-emblem-unstoppable-5__gorra-trucker-gorra-snapback.png": {
       "status": "hecho",
@@ -1299,7 +1309,8 @@
       "skipped": {
         "sujetador-aop": "ya hay 3 de cada modelo de esta prenda"
       },
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "layout": 3
     },
     "2026-12-02_immortal-warrior-born-to-fight-2__mallas-hombre.png": {
       "status": "hecho",
@@ -1308,7 +1319,10 @@
       },
       "image_id": "6b0f6b832810b7872b475f43",
       "layout": 3,
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "v4": [
+        "mallas-hombre"
+      ]
     },
     "2026-12-02_immortal-warrior-built-not-born-3__bolsa-gimnasio-mochila.png": {
       "status": "hecho",
@@ -1320,7 +1334,10 @@
         "bolsa-gimnasio": "ya hay 3 de cada modelo de esta prenda"
       },
       "layout": 3,
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "v4": [
+        "mochila"
+      ]
     },
     "2026-12-02_immortal-warrior-daz-gold-standard-2__chaqueta-cremallera-cortavientos.png": {
       "status": "hecho",
@@ -1340,7 +1357,10 @@
       },
       "image_id": "6b0f6b98cf89b1945c46f04f",
       "layout": 3,
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "v4": [
+        "compresion-hombre"
+      ]
     },
     "2026-12-02_immortal-warrior-iron-never-lies-2__shorts-hombre-aop-shorts-hombre.png": {
       "status": "hecho",
@@ -1350,7 +1370,8 @@
         "shorts-hombre-aop": "no encuentro 'Men's Sports Shorts (AOP)' (ni sus alternativas) en el catálogo de Printify",
         "shorts-hombre": "ya hay 2 de cada color: se usa otra prenda"
       },
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "layout": 3
     },
     "2026-12-02_immortal-warrior-iron-never-lies-3__zapatillas-hombre.png": {
       "status": "hecho",
@@ -1359,7 +1380,10 @@
       },
       "image_id": "6b0f6ba40154aaa8ab8b5a9e",
       "layout": 3,
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "v4": [
+        "zapatillas-hombre"
+      ]
     },
     "2026-12-02_immortal-warrior-lift-heavy-3__joggers-hombre.png": {
       "status": "hecho",
@@ -1377,7 +1401,8 @@
       "skipped": {
         "zapatillas-hombre": "ya hay 3 de cada modelo de esta prenda"
       },
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "layout": 3
     },
     "2026-12-02_immortal-warrior-stay-hungry-2__mallas-hombre.png": {
       "status": "hecho",
@@ -1386,7 +1411,10 @@
       },
       "image_id": "6b0f6baf20a2b21216ae02d6",
       "layout": 3,
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "v4": [
+        "mallas-hombre"
+      ]
     },
     "2026-12-02_immortal-warrior-stay-hungry-3__gorra-gorro.png": {
       "status": "hecho",
@@ -1416,7 +1444,8 @@
       "skipped": {
         "manga-larga-mujer": "ya hay 2 de cada color: se usa otra prenda"
       },
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "layout": 3
     },
     "2026-12-02_tough-bitch-6__falda-deportiva-falda-deportiva-2.png": {
       "status": "hecho",
@@ -1426,7 +1455,8 @@
         "falda-deportiva": "ya hay 3 de cada modelo de esta prenda",
         "falda-deportiva-2": "ya hay 3 de cada modelo de esta prenda"
       },
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "layout": 3
     },
     "2026-12-02_tough-bitch-7__joggers-mujer.png": {
       "status": "hecho",
@@ -1435,7 +1465,8 @@
       "skipped": {
         "joggers-mujer": "ya hay 3 de cada modelo de esta prenda"
       },
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "layout": 3
     },
     "2026-12-02_tough-bitch-built-different-5__zapatillas-mujer.png": {
       "status": "hecho",
@@ -1444,7 +1475,8 @@
       "skipped": {
         "zapatillas-mujer": "ya hay 3 de cada modelo de esta prenda"
       },
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "layout": 3
     },
     "2026-12-02_tough-bitch-elegance-in-motion-2__shorts-mujer-biker-mujer.png": {
       "status": "hecho",
@@ -1454,7 +1486,11 @@
       },
       "image_id": "6b0f6bc164e67826385a8149",
       "layout": 3,
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "v4": [
+        "shorts-mujer",
+        "biker-mujer"
+      ]
     },
     "2026-12-02_tough-bitch-glutes-and-glory-5__bolsa-cuerdas.png": {
       "status": "hecho",
@@ -1463,7 +1499,8 @@
       "skipped": {
         "bolsa-cuerdas": "ya hay 2 de cada color: se usa otra prenda"
       },
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "layout": 3
     },
     "2026-12-02_tough-bitch-golden-energy-2__leggings-aop-leggings-mujer.png": {
       "status": "pendiente",
@@ -1472,7 +1509,10 @@
       },
       "image_id": "6b0f6bce42f92d245008b95b",
       "layout": 3,
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "v4": [
+        "leggings-aop"
+      ]
     },
     "2026-12-02_tough-bitch-lift-like-a-girl-8__mono-deportivo-vestido-deportivo.png": {
       "status": "hecho",
@@ -1482,7 +1522,8 @@
         "mono-deportivo": "no encuentro 'Jumpsuit' (ni sus alternativas) en el catálogo de Printify",
         "vestido-deportivo": "ya hay 3 de cada modelo de esta prenda"
       },
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "layout": 3
     },
     "2026-12-02_tough-bitch-no-pain-no-gain-4__bolsa-cuerdas.png": {
       "status": "hecho",
@@ -1491,7 +1532,8 @@
       "skipped": {
         "bolsa-cuerdas": "ya hay 2 de cada color: se usa otra prenda"
       },
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "layout": 3
     },
     "2026-12-02_tough-bitch-queen-of-iron-5__toalla-gimnasio-esterilla-yoga.png": {
       "status": "hecho",
@@ -1503,7 +1545,10 @@
         "toalla-gimnasio": "ya hay 3 de cada modelo de esta prenda"
       },
       "layout": 3,
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "v4": [
+        "esterilla-yoga"
+      ]
     },
     "2026-12-02_tough-bitch-strong-girls-club-3__zapatillas-mujer.png": {
       "status": "hecho",
@@ -1512,16 +1557,20 @@
       "skipped": {
         "zapatillas-mujer": "ya hay 3 de cada modelo de esta prenda"
       },
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "layout": 3
     },
     "2026-12-02_tough-bitch-strong-is-sexy-4__sudadera-mujer-chaqueta-cremallera.png": {
-      "status": "pendiente",
-      "products": {},
+      "status": "hecho",
+      "products": {
+        "chaqueta-cremallera": "6b0f872bbc09cd488c0d0b91"
+      },
       "image_id": "6b0f6bde6365d45b16367389",
       "skipped": {
         "sudadera-mujer": "ya hay 2 de cada color: se usa otra prenda"
       },
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "layout": 3
     },
     "2026-12-02_tough-bitch-unstoppable-3__manga-larga-mujer.png": {
       "status": "hecho",
@@ -1530,7 +1579,8 @@
       "skipped": {
         "manga-larga-mujer": "ya hay 2 de cada color: se usa otra prenda"
       },
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "layout": 3
     }
   },
   "chest": {
@@ -1823,14 +1873,15 @@
       "Black": 1,
       "Navy": 1,
       "Maroon": 1,
-      "Charcoal": 1
+      "Charcoal": 1,
+      "Red": 1
     },
     "sudadera-capucha": {
       "Black": 1,
       "Navy": 1
     },
     "tirantes-hombre": {
-      "Black": 1,
+      "Black": 2,
       "Navy": 1,
       "Dark Grey Heather": 1
     },
@@ -1859,7 +1910,8 @@
     "chaqueta-cremallera": {
       "Black": 1,
       "Navy": 1,
-      "Charcoal": 1
+      "Charcoal": 1,
+      "Red": 1
     },
     "cortavientos": {
       "Black": 1,
@@ -1994,7 +2046,8 @@
       "Dark Chocolate",
       "True Royal",
       "Purple",
-      "Team Purple"
+      "Team Purple",
+      "Heather Navy"
     ],
     "tirantes-hombre": [
       "Maroon",
@@ -2058,7 +2111,13 @@
       "Military Green",
       "Dark Heather",
       "Charcoal",
-      "Forest Green"
+      "Forest Green",
+      "Dark Grey Heather",
+      "Dark Chocolate",
+      "True Royal",
+      "Purple",
+      "Team Purple",
+      "Heather Navy"
     ],
     "chaqueta-cremallera": [
       "Maroon",
@@ -2069,7 +2128,8 @@
       "Dark Chocolate",
       "True Royal",
       "Purple",
-      "Team Purple"
+      "Team Purple",
+      "Heather Navy"
     ],
     "cortavientos": [
       "Navy"
@@ -2080,7 +2140,13 @@
       "Military Green",
       "Dark Heather",
       "Charcoal",
-      "Forest Green"
+      "Forest Green",
+      "Dark Grey Heather",
+      "Dark Chocolate",
+      "True Royal",
+      "Purple",
+      "Team Purple",
+      "Heather Navy"
     ]
   },
   "model_count": {
@@ -2129,8 +2195,8 @@
     "5831": 2,
     "6039": 2,
     "5483": 2,
-    "1350": 1,
-    "2039": 1,
+    "1350": 2,
+    "2039": 2,
     "10823": 2,
     "509": 3,
     "6844": 1,
@@ -2138,7 +2204,7 @@
     "6847": 2,
     "1691": 2,
     "3044": 1,
-    "2035": 1,
+    "2035": 2,
     "1660": 1,
     "1177": 1,
     "10754": 1
