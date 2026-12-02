@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TikTok connection · Conexión TikTok — DAZ Premium Fit</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/icon-192.png">
+<style>
+.tt{max-width:none;width:100%;padding:40px 6vw;text-align:center}
+.tt img.logo{width:120px;height:120px;border-radius:14px;margin:0 auto 22px;display:block}
+.tt h1{font-size:clamp(28px,5vw,46px);font-weight:300;margin-bottom:14px}
+.tt p{max-width:820px;margin:10px auto;line-height:1.6}
+.tt .btn{display:inline-block;margin:26px auto 8px;padding:16px 34px;background:#fe2c55;color:#fff;border:0;border-radius:8px;font-size:17px;font-weight:500;text-decoration:none;cursor:pointer}
+.tt .box{display:none;max-width:820px;margin:24px auto;padding:22px;border:1px solid #c9a24a;border-radius:10px;background:#0d0d0d}
+.tt code{display:block;word-break:break-all;font-size:15px;padding:14px;background:#000;border:1px solid #333;border-radius:6px;margin:12px 0;color:#f3d98a}
+.tt ul{text-align:left;max-width:820px;margin:18px auto;line-height:1.7}
+</style>
+</head>
+<body>
+<header class="header" style="justify-content:center"><a href="../" class="logo">DAZ <span>Premium</span> Fit</a></header>
+<main><section class="section"><div class="tt">
+<img class="logo" src="/assets/brand/logo-512.jpg" alt="DAZ Premium Fit">
+<h1>Connect TikTok · Conectar TikTok</h1>
+<p>DAZ Premium Fit publishes its own brand videos (new sportswear and supplements) to the brand's official TikTok account. Only the brand owner uses this page.</p>
+<p>DAZ Premium Fit publica sus propios vídeos de marca (ropa deportiva y suplementos nuevos) en su cuenta oficial de TikTok. Solo el dueño de la marca usa esta página.</p>
+
+<a id="go" class="btn" href="#">Continue with TikTok · Continuar con TikTok</a>
+
+<div id="ok" class="box">
+<h2 style="margin-bottom:6px">✅ TikTok authorized · TikTok autorizado</h2>
+<p>Copy this one-time code and save it as the secret <b>TIKTOK_AUTH_CODE</b>. It is used once to create the brand's connection, which then renews itself.</p>
+<p>Copia este código de un solo uso y guárdalo como secreto <b>TIKTOK_AUTH_CODE</b>. Se usa una sola vez para crear la conexión, que después se renueva sola.</p>
+<code id="code"></code>
+<a id="copy" class="btn" href="#">Copy code · Copiar código</a>
+</div>
+<div id="err" class="box"><h2>Authorization cancelled · Autorización cancelada</h2><p id="errmsg"></p></div>
+
+<ul>
+<li><b>What we access:</b> your basic profile (user.info.basic) to show which account is connected, and permission to upload and publish the brand's own videos (video.upload, video.publish).</li>
+<li><b>What we never do:</b> read your messages, followers or other people's content, or post anything that is not a DAZ Premium Fit brand video.</li>
+<li>You can disconnect at any time from TikTok → Settings → Security → Manage app permissions. See our <a href="../policies/privacy/">Privacy Policy</a> and <a href="../policies/terms/">Terms</a>.</li>
+</ul>
+</div></section></main>
+<footer class="footer"><div class="footer-logo">DAZ <span>Premium</span> Fit</div>
+<p class="muted" style="text-align:center"><a href="../policies/privacy/">Privacy</a> · <a href="../policies/terms/">Terms</a> · <a href="../contact/">Contact</a></p>
+<p class="copyright">© 2026 DAZ Premium Fit&reg; · Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA</p></footer>
+<script>
+(function(){
+  var KEY="awr5803kevv0g0wq", REDIR="https://dazpremiumfit.com/tiktok/";
+  var q=new URLSearchParams(location.search);
+  var st=""; try{st=sessionStorage.getItem("tt_state")||"";}catch(e){}
+  document.getElementById("go").onclick=function(e){
+    e.preventDefault();
+    var s=Math.random().toString(36).slice(2)+Date.now().toString(36);
+    try{sessionStorage.setItem("tt_state",s);}catch(x){}
+    location.href="https://www.tiktok.com/v2/auth/authorize/?client_key="+KEY+
+      "&scope=user.info.basic,video.publish,video.upload&response_type=code"+
+      "&redirect_uri="+encodeURIComponent(REDIR)+"&state="+s;
+  };
+  if(q.get("code")){
+    if(st && q.get("state") && q.get("state")!==st){
+      document.getElementById("err").style.display="block";
+      document.getElementById("errmsg").textContent="Security check failed, please try again. / La comprobación de seguridad falló, vuelve a intentarlo.";
+      return;
+    }
+    var c=q.get("code");
+    document.getElementById("code").textContent=c;
+    document.getElementById("ok").style.display="block";
+    document.getElementById("go").style.display="none";
+    document.getElementById("copy").onclick=function(e){
+      e.preventDefault();
+      navigator.clipboard.writeText(c).then(function(){document.getElementById("copy").textContent="✔ Copied · Copiado";});
+    };
+  } else if(q.get("error")){
+    document.getElementById("err").style.display="block";
+    document.getElementById("errmsg").textContent=(q.get("error_description")||q.get("error"));
+  }
+})();
+</script>
+</body>
+</html>
