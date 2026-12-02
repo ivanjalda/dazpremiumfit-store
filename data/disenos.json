@@ -1303,8 +1303,10 @@
       "date": "2026-12-02"
     },
     "2026-12-02_dpf-emblem-unstoppable-grace-2__sujetador-aop-sujetador-deportivo.png": {
-      "status": "pendiente",
-      "products": {},
+      "status": "hecho",
+      "products": {
+        "sujetador-deportivo": "6b0fa25aa73ca3ef4502dcd6"
+      },
       "image_id": "6b0f6b8196f80d78ff1f978c",
       "skipped": {
         "sujetador-aop": "ya hay 3 de cada modelo de esta prenda"
@@ -1503,9 +1505,10 @@
       "layout": 3
     },
     "2026-12-02_tough-bitch-golden-energy-2__leggings-aop-leggings-mujer.png": {
-      "status": "pendiente",
+      "status": "hecho",
       "products": {
-        "leggings-aop": "6b0f7d72fb460b59d902c92f"
+        "leggings-aop": "6b0f7d72fb460b59d902c92f",
+        "leggings-mujer": "6b0fa25d7eb5f2e1e50bd81c"
       },
       "image_id": "6b0f6bce42f92d245008b95b",
       "layout": 3,
@@ -1918,10 +1921,10 @@
       "Maroon": 1
     },
     "sujetador-deportivo": {
-      "Black": 1
+      "Black": 2
     },
     "leggings-mujer": {
-      "Black": 1
+      "Black": 2
     },
     "manga-larga": {
       "Black": 1,
@@ -2117,7 +2120,8 @@
       "True Royal",
       "Purple",
       "Team Purple",
-      "Heather Navy"
+      "Heather Navy",
+      "Red"
     ],
     "chaqueta-cremallera": [
       "Maroon",
@@ -2146,7 +2150,8 @@
       "True Royal",
       "Purple",
       "Team Purple",
-      "Heather Navy"
+      "Heather Navy",
+      "Red"
     ]
   },
   "model_count": {
@@ -2175,7 +2180,7 @@
     "66": 3,
     "6983": 2,
     "1185": 3,
-    "3934": 2,
+    "3934": 3,
     "1398": 4,
     "574": 3,
     "1574": 1,
@@ -2187,7 +2192,7 @@
     "6494": 3,
     "5177": 3,
     "1725": 3,
-    "7593": 2,
+    "7593": 3,
     "3038": 2,
     "3828": 3,
     "2793": 3,
