@@ -77,8 +77,10 @@ def names(catalog):
 
 
 def visible(products):
-    return [p for p in products if p.get("available") and p.get("price_usd", 0) > 0 and p.get("display_images")
-            and not str(p.get("supplier_id", "")).upper().startswith("DEMO-")]
+    # Solo lo que está a la vista en la tienda: lo oculto (calidad, repetido, DAZMOND, esperando tu sí...)
+    # no puede salir en Google, Pinterest, Bing ni Meta.
+    return [p for p in products if p.get("available") and not p.get("hidden") and p.get("price_usd", 0) > 0
+            and p.get("display_images") and not str(p.get("supplier_id", "")).upper().startswith("DEMO-")]
 
 
 # ------------------------------------------------------------ página de cada pieza

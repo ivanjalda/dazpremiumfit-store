@@ -218,6 +218,15 @@ def main():
                 p["hidden"], p["available"] = False, True
                 fixes.append(f"vuelve a la web «{p.get('name_es') or pid}» ({m.group(1)})")
 
+    # 0b) Los "repetidos" se vuelven a calcular en cada vuelta: si el que se quedó a la vista sale de la tienda
+    #     (p. ej. por la revisión de calidad), su gemelo bueno vuelve a salir en su lugar.
+    for pid, why in list(st["hidden"].items()):
+        if str(why).startswith("repetido de"):
+            st["hidden"].pop(pid, None)
+            p = by_id.get(pid)
+            if p and p.get("hidden") and not p.get("hidden_reason"):
+                p["hidden"], p["available"] = False, True
+
     # 1) Vuelve a aplicar lo que ya se ocultó antes (el motor regenera el catálogo cada hora)
     for p in products:
         if p["id"] in st["hidden"]:
@@ -226,7 +235,8 @@ def main():
     store_rules(cfg, products, hide, fixes)
 
     seen = {}
-    for p in products:
+    order = sorted(products, key=lambda q: (-len(q.get("display_images") or []), str(q.get("created") or "")), reverse=False)
+    for p in order:
         if p.get("hidden"):
             continue
         price = p.get("price_usd") or 0
