@@ -349,7 +349,8 @@ def check_feed(xml, lang):
     noprice = sum(1 for it in items if not _re.search(r"<g:price>\d", it))
     if noprice:
         problems.append(f"{noprice} sin precio")
-    dimg = sum(1 for it in items if len(set(_re.findall(r"image_link>(.*?)<", it))) < len(_re.findall(r"image_link>(.*?)<", it)))
+    _imgs = lambda it: _re.findall(r"image_link>(https?://[^<]+)</", it)  # solo las URL (no las etiquetas de cierre)
+    dimg = sum(1 for it in items if len(set(_imgs(it))) < len(_imgs(it)))
     if dimg:
         problems.append(f"{dimg} con fotos repetidas")
     print(f"[escaparates] catálogo {lang}: {len(items)} artículos · " + ("; ".join(problems) if problems else "sin problemas"))
