@@ -15,9 +15,9 @@
  "badge": "new",
  "blueprint_id": 6,
  "categories": [
-  "hombre/camiseta",
-  "mujer/camisetas-blusas-tops"
+  "hombre/camiseta"
  ],
+ "cats_curador": "2026-12-02",
  "cg": "printify-6b0c861b4d4072425d0c3ea7",
  "color": "Black",
  "created": "2026-11-29",
@@ -32,6 +32,9 @@
  ],
  "draft": false,
  "fam": "beast-mode-tee",
+ "fixed_cats": [
+  "hombre/camiseta"
+ ],
  "gender": "unisex",
  "hidden": false,
  "id": "printify-6b0c861b4d4072425d0c3ea7",
@@ -49,7 +52,7 @@
  "needs_studio": true,
  "page": false,
  "price_usd": 28.99,
- "rank": 510,
+ "rank": 17,
  "shipping_usd": 7.99,
  "shipping_worst_usd": 7.99,
  "shop_category": "",
