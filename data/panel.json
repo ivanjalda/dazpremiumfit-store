@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-01 23:51 UTC",
+  "updated": "2026-12-02 02:08 UTC",
   "totals": {
-    "catalogo": 890,
-    "a_la_vista": 804,
-    "disenos_a_la_vista": 674,
-    "ocultos": 86,
+    "catalogo": 946,
+    "a_la_vista": 858,
+    "disenos_a_la_vista": 712,
+    "ocultos": 88,
     "ia_revisados": 799,
-    "ia_pendientes": 91,
-    "con_boton_de_pago": 804,
+    "ia_pendientes": 147,
+    "con_boton_de_pago": 858,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 53,
     "ventas_30_dias": 0,
@@ -17,17 +17,17 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Esperando la IA": 4,
+    "Esperando la IA": 6,
     "Ya no está en el proveedor": 82
   },
   "suppliers": {
+    "Printify": {
+      "visibles": 577,
+      "ocultos": 37
+    },
     "InterestPrint": {
       "visibles": 67,
       "ocultos": 0
-    },
-    "Printify": {
-      "visibles": 523,
-      "ocultos": 35
     },
     "Productifi": {
       "visibles": 196,
@@ -39,14 +39,6 @@
     }
   },
   "guard": [
-    {
-      "date": "2026-11-25",
-      "n": 2,
-      "fixes": [
-        "Café Mezcla Brasileña: inspección IA: era coffee bag (unisex) → hombre/bolsos-carteras, mujer/bolsos-carteras",
-        "Café Fruity Bloom Tueste Ligero: inspección IA: era coffee bag (unisex) → hombre/bolsos-carteras, mujer/bolsos-carteras"
-      ]
-    },
     {
       "date": "2026-11-26",
       "n": 5,
@@ -143,6 +135,11 @@
     },
     {
       "date": "2026-12-01",
+      "n": 0,
+      "fixes": []
+    },
+    {
+      "date": "2026-12-02",
       "n": 0,
       "fixes": []
     }
@@ -576,6 +573,24 @@
     }
   ],
   "hidden": [
+    {
+      "id": "printify-6b0f6bda57d40efe1c0f1a71",
+      "n": "Pieza Tough Bitch Queen",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0f6bda57d40efe1c0f1a71/71786/15497/tough-bitch-queen-of-iron-5-training-mat.jpg?camera_label=context-1",
+      "c": "hombre/camiseta",
+      "pr": 97.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
+    {
+      "id": "printify-6b0f7d78ab3469c587020a57",
+      "n": "Pieza Tough Bitch Queen",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0f7d78ab3469c587020a57/71786/15497/tough-bitch-queen-of-iron-5-training-mat.jpg?camera_label=context-1",
+      "c": "hombre/camiseta",
+      "pr": 97.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
     {
       "id": "printify-6b0e1b5d693dc3d55a046719",
       "n": "Pieza Tough Bitch Built",
@@ -1352,25 +1367,64 @@
     }
   ],
   "log": [
-    "Dirección de la tienda: https://dazpremiumfit.com",
-    "CSV leído: interestprint_dpf.csv",
-    "CSV leído: shopify_productos.csv",
-    "CSV leído: telegram.csv",
-    "CSV leído: wish4.csv",
-    "Printify: 527 piezas leídas",
-    "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 37 s",
-    "Productos en catálogo: 890 · a la vista: 804 · archivados: 82",
-    "⏱ catálogo, precios y limpieza: 0 s",
-    "Stripe: ventas leídas de 0 productos",
-    "⏱ ventas, visitas y cupones: 0 s",
-    "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
-    "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
-    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 91",
-    "⏱ revisión con IA: 126 s",
-    "⏱ vigilante: 0 s",
-    "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: enlace normal listo para printify-6b0f6b787432ec888f0448f7",
+    "Stripe: enlace normal listo para printify-6b0f7d1efb460b59d902c897",
+    "Stripe: enlace normal listo para printify-6b0f6b85e6e7301b2d03d3bc-black-stitching",
+    "Stripe: enlace normal listo para printify-6b0f6b85e6e7301b2d03d3bc-seam-thread-color-automatically-matched-to-design",
+    "Stripe: enlace normal listo para printify-6b0f6bb1ab3469c58701efca-black-stitching",
+    "Stripe: enlace normal listo para printify-6b0f6bb1ab3469c58701efca-seam-thread-color-automatically-matched-to-design",
+    "Stripe: enlace normal listo para printify-6b0f7d2b15fe14053105976b-black-stitching",
+    "Stripe: enlace normal listo para printify-6b0f7d2b15fe14053105976b-seam-thread-color-automatically-matched-to-design",
+    "Stripe: enlace normal listo para printify-6b0f7d57ab3469c587020a21-black-stitching",
+    "Stripe: enlace normal listo para printify-6b0f7d57ab3469c587020a21-seam-thread-color-automatically-matched-to-design",
+    "Stripe: enlace normal listo para printify-6b0f6b6f7432ec888f0448e9",
+    "Stripe: enlace normal listo para printify-6b0f7d16fb460b59d902c87d",
+    "Stripe: enlace normal listo para printify-6b0f6b7ece19445fe00c461e",
+    "Stripe: enlace normal listo para printify-6b0f7d25bc09cd488c0cfc84",
+    "Stripe: enlace normal listo para printify-6b0f6bc515fe140531057d03",
+    "Stripe: enlace normal listo para printify-6b0f7d6900e40320de0b3008",
+    "Stripe: enlace normal listo para printify-6b0f6b8a00e40320de0b15a7",
+    "Stripe: enlace normal listo para printify-6b0f7d3015fe140531059774",
+    "Stripe: enlace normal listo para printify-6b0f6bb67486b201fc06eb48",
+    "Stripe: enlace normal listo para printify-6b0f7d5cd44f481a6a0d33b4",
+    "Stripe: enlace normal listo para printify-6b0f6b6bd44f481a6a0d18d4",
+    "Stripe: enlace normal listo para printify-6b0f7d1115fe140531059718",
+    "Stripe: enlace normal listo para printify-6b0f6bb9ab3469c58701efd1",
+    "Stripe: enlace normal listo para printify-6b0f7d5fd44f481a6a0d33bb",
+    "Stripe: enlace normal listo para printify-6b0f6b74ab3469c58701ef7d-black",
+    "Stripe: enlace normal listo para printify-6b0f6b74ab3469c58701ef7d-white",
+    "Stripe: enlace normal listo para printify-6b0f7d1b57d40efe1c0f357c-black",
+    "Stripe: enlace normal listo para printify-6b0f7d1b57d40efe1c0f357c-white",
+    "Stripe: enlace normal listo para printify-6b0f6b9157d40efe1c0f19f3",
+    "Stripe: enlace normal listo para printify-6b0f7d397432ec888f0462a7",
+    "Stripe: enlace normal listo para printify-6b0f6ba615fe140531057cdf-black",
+    "Stripe: enlace normal listo para printify-6b0f6ba615fe140531057cdf-white",
+    "Stripe: enlace normal listo para printify-6b0f6bc97432ec888f044957",
+    "Stripe: enlace normal listo para printify-6b0f7d4e8354af0b0f0f85be-black",
+    "Stripe: enlace normal listo para printify-6b0f7d4e8354af0b0f0f85be-white",
+    "Stripe: enlace normal listo para printify-6b0f7d6dfb460b59d902c926",
+    "Stripe: enlace normal listo para printify-6b0f6b96402e353ab00a4fa8",
+    "Stripe: enlace normal listo para printify-6b0f6b9e41c1cef1da044782-black",
+    "Stripe: enlace normal listo para printify-6b0f6b9e41c1cef1da044782-dark-smoke-grey",
+    "Stripe: enlace normal listo para printify-6b0f6b9e41c1cef1da044782-true-red",
+    "Stripe: enlace normal listo para printify-6b0f6b9e41c1cef1da044782-white",
+    "Stripe: enlace normal listo para printify-6b0f6bd1bc09cd488c0ce2eb",
+    "Stripe: enlace normal listo para printify-6b0f7d3fd44f481a6a0d3383",
+    "Stripe: enlace normal listo para printify-6b0f7d478354af0b0f0f85ae-black",
+    "Stripe: enlace normal listo para printify-6b0f7d478354af0b0f0f85ae-dark-smoke-grey",
+    "Stripe: enlace normal listo para printify-6b0f7d478354af0b0f0f85ae-true-red",
+    "Stripe: enlace normal listo para printify-6b0f7d478354af0b0f0f85ae-white",
+    "Stripe: enlace normal listo para printify-6b0f7d72fb460b59d902c92f",
+    "Stripe: enlace normal listo para printify-6b0f6bab41c1cef1da044798",
+    "Stripe: enlace normal listo para printify-6b0f7d5257d40efe1c0f35f4",
+    "Stripe: enlace normal listo para printify-6b0f6b9e41c1cef1da044782-true-royal",
+    "Stripe: enlace normal listo para printify-6b0f7d478354af0b0f0f85ae-true-royal",
+    "Stripe: enlace normal listo para printify-6b0f6b9a15fe140531057cc2",
+    "Stripe: enlace normal listo para printify-6b0f7d43d44f481a6a0d338d",
+    "Stripe: enlace normal listo para printify-6b0f6bda57d40efe1c0f1a71",
+    "Stripe: enlace normal listo para printify-6b0f7d78ab3469c587020a57",
+    "Stripe: 56 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 31 s",
     "Cambio actualizado: 1 USD = 0.9168 EUR",
     "Listo."
   ]

@@ -806,31 +806,55 @@
     "v": 2
   },
   "shorts-mujer": {
-    "blueprint_id": 1132,
-    "blueprint": "Women's Biker Shorts (AOP)",
-    "provider_id": 99,
-    "provider": "Printify Choice",
+    "blueprint_id": 1177,
+    "blueprint": "Women's Casual Shorts (AOP)",
+    "provider_id": 90,
+    "provider": "Smart Printee",
     "variant_ids": [
-      86209,
-      86210,
-      86211,
-      86212,
-      86213,
-      86214
+      91323,
+      91324,
+      91325,
+      91326,
+      91327
     ],
-    "position": "right_leg",
+    "position": "front_right_leg",
     "positions": [
-      "right_leg",
-      "left_leg"
+      "front_right_leg",
+      "front_left_leg",
+      "back_right_leg",
+      "back_left_leg",
+      "pocket_right",
+      "pocket_left",
+      "waistband"
     ],
     "areas": {
-      "right_leg": [
-        3724,
-        2922
+      "front_right_leg": [
+        1999,
+        1951
       ],
-      "left_leg": [
-        3724,
-        2922
+      "front_left_leg": [
+        1999,
+        1951
+      ],
+      "back_right_leg": [
+        2553,
+        2367
+      ],
+      "back_left_leg": [
+        2552,
+        2367
+      ],
+      "pocket_right": [
+        1093,
+        1318
+      ],
+      "pocket_left": [
+        1093,
+        1318
+      ],
+      "waistband": [
+        6334,
+        603
       ]
     },
     "v": 2
@@ -1060,31 +1084,36 @@
     "v": 2
   },
   "biker-mujer": {
-    "blueprint_id": 1132,
-    "blueprint": "Women's Biker Shorts (AOP)",
-    "provider_id": 99,
-    "provider": "Printify Choice",
+    "blueprint_id": 10754,
+    "blueprint": "Women's Active Bike Shorts",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
     "variant_ids": [
-      86209,
-      86210,
-      86211,
-      86212,
-      86213,
-      86214
+      400176,
+      400177,
+      400178,
+      400179,
+      400180,
+      400181
     ],
-    "position": "right_leg",
+    "position": "front_left_leg_dtf",
     "positions": [
-      "right_leg",
-      "left_leg"
+      "front_left_leg_dtf",
+      "front_right_leg_dtf",
+      "back_dtf"
     ],
     "areas": {
-      "right_leg": [
-        3724,
-        2922
+      "front_left_leg_dtf": [
+        1200,
+        1050
       ],
-      "left_leg": [
-        3724,
-        2922
+      "front_right_leg_dtf": [
+        1200,
+        1050
+      ],
+      "back_dtf": [
+        1350,
+        900
       ]
     },
     "v": 2
@@ -1539,21 +1568,21 @@
     "v": 2
   },
   "gorro|Black": {
-    "blueprint_id": 5665,
-    "blueprint": "12\" Solid Cuffed Beanie",
-    "provider_id": 217,
-    "provider": "Fulfill Engine",
+    "blueprint_id": 1691,
+    "blueprint": "Classic Cuffed Beanie (Embroidery)",
+    "provider_id": 410,
+    "provider": "Printful",
     "variant_ids": [
-      254054
+      116417
     ],
-    "position": "front_embroidery",
+    "position": "front",
     "positions": [
-      "front_embroidery"
+      "front"
     ],
     "areas": {
-      "front_embroidery": [
-        1200,
-        675
+      "front": [
+        1500,
+        525
       ]
     },
     "v": 2
@@ -2058,41 +2087,28 @@
     "v": 2
   },
   "joggers-hombre|Navy": {
-    "blueprint_id": 1398,
+    "blueprint_id": 6847,
     "blueprint": "Unisex Sweatpants",
-    "provider_id": 99,
-    "provider": "Printify Choice",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
     "variant_ids": [
-      253662,
-      253663,
-      253664,
-      253665,
-      253666,
-      253667
+      296502,
+      296523,
+      296525
     ],
-    "position": "left_leg_front",
+    "position": "front_left_leg_dtf",
     "positions": [
-      "left_leg_front",
-      "left_leg_back",
-      "right_leg_front",
-      "right_leg_back"
+      "front_left_leg_dtf",
+      "front_right_leg_dtf"
     ],
     "areas": {
-      "left_leg_front": [
-        1200,
-        4800
+      "front_left_leg_dtf": [
+        1008,
+        3528
       ],
-      "left_leg_back": [
-        1200,
-        4800
-      ],
-      "right_leg_front": [
-        1200,
-        4800
-      ],
-      "right_leg_back": [
-        1200,
-        4800
+      "front_right_leg_dtf": [
+        1008,
+        3528
       ]
     },
     "v": 2
@@ -2259,35 +2275,29 @@
     "v": 2
   },
   "tirantes-mujer|True Royal": {
-    "blueprint_id": 1326,
-    "blueprint": "Women's Racerback Tank",
-    "provider_id": 217,
-    "provider": "Fulfill Engine",
+    "blueprint_id": 3038,
+    "blueprint": "Women's Jersey Racerback Tank",
+    "provider_id": 74,
+    "provider": "Ink Blot",
     "variant_ids": [
-      251718,
-      251719,
-      251720,
-      251721,
-      251722
+      171876,
+      171921,
+      171932,
+      171941
     ],
-    "position": "front",
+    "position": "front_dtg",
     "positions": [
-      "front",
-      "back",
-      "upper_back"
+      "front_dtg",
+      "back_dtg"
     ],
     "areas": {
-      "front": [
-        3000,
-        3600
+      "front_dtg": [
+        4200,
+        4500
       ],
-      "back": [
-        3000,
-        3600
-      ],
-      "upper_back": [
-        900,
-        900
+      "back_dtg": [
+        4200,
+        4500
       ]
     },
     "v": 2
@@ -2770,6 +2780,124 @@
       "front": [
         1500,
         525
+      ]
+    },
+    "v": 2
+  },
+  "gorra-snapback|Maroon": {
+    "blueprint_id": 5831,
+    "blueprint": "Snapback Cap",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      259137
+    ],
+    "position": "front_left_dtf",
+    "positions": [
+      "front_left_dtf"
+    ],
+    "areas": {
+      "front_left_dtf": [
+        750,
+        705
+      ]
+    },
+    "v": 2
+  },
+  "chaqueta-cremallera|Charcoal": {
+    "blueprint_id": 2035,
+    "blueprint": "Unisex Full-Zip Hooded Sweatshirt",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      125272,
+      125273,
+      125274,
+      125275,
+      125276,
+      125277
+    ],
+    "position": "front_left_chest",
+    "positions": [
+      "front_left_chest",
+      "front_right_chest"
+    ],
+    "areas": {
+      "front_left_chest": [
+        1200,
+        1050
+      ],
+      "front_right_chest": [
+        1200,
+        1050
+      ]
+    },
+    "v": 2
+  },
+  "cortavientos|Maroon": {
+    "blueprint_id": 1660,
+    "blueprint": "Unisex Full-Zip Windbreaker Jacket",
+    "provider_id": 99,
+    "provider": "Printify Choice",
+    "variant_ids": [
+      114749,
+      114750,
+      114751,
+      114752,
+      114753,
+      114754
+    ],
+    "position": "pocket_dtf",
+    "positions": [
+      "pocket_dtf",
+      "dtf_b",
+      "neck",
+      "dtf_left",
+      "dtf_right"
+    ],
+    "areas": {
+      "pocket_dtf": [
+        1500,
+        1500
+      ],
+      "dtf_b": [
+        3461,
+        3955
+      ],
+      "neck": [
+        750,
+        750
+      ],
+      "dtf_left": [
+        1181,
+        4134
+      ],
+      "dtf_right": [
+        1181,
+        4134
+      ]
+    },
+    "v": 2
+  },
+  "manga-larga|Navy": {
+    "blueprint_id": 41,
+    "blueprint": "Unisex Jersey Long Sleeve Tee",
+    "provider_id": 27,
+    "provider": "Print Geek",
+    "variant_ids": [
+      25046,
+      25047,
+      25048,
+      25050
+    ],
+    "position": "front",
+    "positions": [
+      "front"
+    ],
+    "areas": {
+      "front": [
+        3600,
+        4800
       ]
     },
     "v": 2
