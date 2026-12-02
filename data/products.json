@@ -82,7 +82,7 @@
       "stripe_price_cents": 2699,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "hidden_reason": "calidad: esperando tu sí en Telegram"
     },
     {
       "id": "printify-6b0f7d1efb460b59d902c897",
@@ -495,7 +495,7 @@
         "hombre/mallas-leggings"
       ],
       "page": true,
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0f6bb1ab3469c58701efca-black-stitching",
@@ -717,7 +717,7 @@
         "hombre/mallas-leggings"
       ],
       "page": true,
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0f7d2b15fe14053105976b-black-stitching",
@@ -3104,7 +3104,7 @@
       "stripe_price_cents": 4799,
       "stripe_site": "https://dazpremiumfit.com",
       "page": true,
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0f7d1b57d40efe1c0f357c-black",
@@ -3824,7 +3824,7 @@
         "calzado-hombre/zapatillas-hombre"
       ],
       "page": true,
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0f6bc97432ec888f044957",
@@ -4584,7 +4584,7 @@
         "hombre/mallas-leggings"
       ],
       "page": true,
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0f6b9e41c1cef1da044782-true-red",
@@ -4669,7 +4669,7 @@
         "hombre/mallas-leggings"
       ],
       "page": true,
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0f6b9e41c1cef1da044782-white",
@@ -5751,7 +5751,7 @@
         "hombre/mallas-leggings"
       ],
       "page": true,
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0f7d478354af0b0f0f85ae-true-royal",
@@ -116619,7 +116619,7 @@
       "display_images": [
         "https://files.cdn.printful.com/files/bc8/bc8b6de1fd173109b81bf68255ccf287_preview.png"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-25": 90.99,
         "2026-11-26": 90.99,
@@ -116630,7 +116630,7 @@
         "2026-12-01": 90.99,
         "2026-12-02": 90.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 15.52,
       "rank": 170,
       "img_checked": "2026-11-25",
@@ -116694,8 +116694,7 @@
         "assets/products/shop/76807efbf4eb569cc2bf.jpg"
       ],
       "audited": "2026-11-28",
-      "badge": "new",
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "badge": "new"
     },
     {
       "id": "productifi-trufas-de-birch-chaga-daz-premium-fit",
@@ -116961,7 +116960,7 @@
       ],
       "audited": "2026-11-28",
       "badge": "new",
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
     },
     {
       "id": "printful-484200714-stone",
@@ -117100,7 +117099,7 @@
         "assets/products/shop/6fe2dda22b1165a7c0b5.jpg"
       ],
       "audited": "2026-11-28",
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
       "id": "printify-6b090887d60c2fd53c025918",
@@ -117307,7 +117306,7 @@
       "display_images": [
         "https://files.cdn.printful.com/files/0fa/0fa1b5b4835bc40ec9f0fb44e10755e5_preview.png"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-25": 54.99,
         "2026-11-26": 54.99,
@@ -117318,7 +117317,7 @@
         "2026-12-01": 54.99,
         "2026-12-02": 54.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 15.5,
       "rank": 67,
       "ai_priority": true,
@@ -117392,8 +117391,7 @@
       "fixed_cats": [
         "hombre/chandal-sudaderas"
       ],
-      "badge": "new",
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "badge": "new"
     },
     {
       "id": "printful-484188638-forest-camo",
@@ -117542,7 +117540,7 @@
       "fixed_cats": [
         "hombre/chandal-sudaderas"
       ],
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
       "id": "printify-6b08e9feedc552ae3508c0cb",
