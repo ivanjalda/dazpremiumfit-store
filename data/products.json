@@ -4862,7 +4862,7 @@
         "hombre/mallas-leggings"
       ],
       "page": true,
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0f6b9e41c1cef1da044782-white",
@@ -5944,7 +5944,7 @@
         "hombre/mallas-leggings"
       ],
       "page": true,
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0f7d478354af0b0f0f85ae-true-royal",
@@ -117036,7 +117036,7 @@
       "display_images": [
         "https://files.cdn.printful.com/files/bc8/bc8b6de1fd173109b81bf68255ccf287_preview.png"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-25": 90.99,
         "2026-11-26": 90.99,
@@ -117047,7 +117047,7 @@
         "2026-12-01": 90.99,
         "2026-12-02": 90.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 15.52,
       "rank": 33,
       "img_checked": "2026-11-25",
@@ -117111,8 +117111,7 @@
         "assets/products/shop/76807efbf4eb569cc2bf.jpg"
       ],
       "audited": "2026-11-28",
-      "badge": "new",
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "badge": "new"
     },
     {
       "id": "productifi-trufas-de-birch-chaga-daz-premium-fit",
@@ -117378,7 +117377,7 @@
       ],
       "audited": "2026-11-28",
       "badge": "new",
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
     },
     {
       "id": "printful-484200714-stone",
@@ -117441,7 +117440,7 @@
       "display_images": [
         "https://files.cdn.printful.com/files/677/6774ca2b8462578e557461d5cb10bbe0_preview.png"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 86.99,
         "2026-11-26": 86.99,
@@ -117452,7 +117451,7 @@
         "2026-12-01": 86.99,
         "2026-12-02": 86.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 15.51,
       "rank": 15,
       "badge": "new",
@@ -117516,7 +117515,8 @@
         "assets/products/shop/b8dffd911c0cdbb4e54a.jpg",
         "assets/products/shop/6fe2dda22b1165a7c0b5.jpg"
       ],
-      "audited": "2026-11-28"
+      "audited": "2026-11-28",
+      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
       "id": "printify-6b090887d60c2fd53c025918",
