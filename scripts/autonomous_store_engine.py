@@ -451,6 +451,9 @@ def read_csvs():
             for r in csv.DictReader(f):
                 r = {k.strip(): (v or "").strip() for k, v in r.items() if k}
                 if r.get("title") and r.get("supplier"):
+                    # Reserva: los productos creados por tandas salen poco a poco, cada uno en su fecha
+                    if r.get("publicar_desde") and r["publicar_desde"] > TODAY:
+                        continue
                     rows.append(r)
         log(f"CSV leído: {os.path.basename(path)}")
     return rows
