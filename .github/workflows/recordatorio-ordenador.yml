@@ -1,12 +1,12 @@
 name: Aviso diario - encender el ordenador (InterestPrint)
 
-# Cada día a las 9:00 de España te llega por el bot de DAZ Premium Fit un aviso para encender el
-# ordenador: InterestPrint solo deja crear productos desde su web, y a las 10:00 Claude los crea
-# en tu Chrome (tarea programada). Gratis: corre en GitHub.
+# Lunes y jueves a las 9:00 de España te llega por el bot de DAZ Premium Fit un aviso para encender el
+# ordenador: InterestPrint solo deja crear productos desde su web, y a las 10:03 Claude crea una tanda
+# de 20 modelos en tu Chrome (tarea programada) que salen a la tienda poco a poco durante la semana. Gratis: corre en GitHub.
 
 on:
   schedule:
-    - cron: "0 8 * * *"
+    - cron: "0 8 * * 1,4"
   workflow_dispatch:
 
 permissions:
@@ -23,7 +23,7 @@ jobs:
           CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           if [ -z "$TOKEN" ] || [ -z "$CHAT" ]; then echo "Falta Telegram"; exit 0; fi
-          MSG="☀️ Buenos días. Enciende el ordenador y deja Chrome abierto: a las 10:00 creo los modelos nuevos de InterestPrint para DAZ Premium Fit (diseño, fotos y subida a la tienda). Te llegarán aquí para tu ✅ antes de salir."
+          MSG="☀️ Buenos días. Hoy toca tanda: enciende el ordenador y deja Chrome abierto toda la mañana. A las 9:41 creo suplementos nuevos y a las 10:03 unos 20 modelos nuevos de InterestPrint para DAZ Premium Fit. Salen a la tienda poco a poco durante la semana y te llegan aquí para tu ✅."
           curl -s -X POST "https://api.telegram.org/bot${TOKEN}/sendMessage" \
             --data-urlencode "chat_id=${CHAT}" --data-urlencode "text=${MSG}" > /dev/null
           echo "Aviso enviado"
