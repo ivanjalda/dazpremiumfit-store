@@ -1,4 +1,4 @@
-name: Publicar en redes (Facebook e Instagram)
+name: Publicar en redes (Facebook, Instagram y Threads)
 
 on:
   schedule:
@@ -23,6 +23,7 @@ jobs:
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -34,6 +35,8 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
       - name: Publicar en Facebook e Instagram de DAZ Premium Fit
         run: python scripts/meta_publisher.py
+      - name: Publicar en Threads de DAZ Premium Fit (la llave se renueva sola)
+        run: python scripts/threads_publisher.py || true
       - name: Guardar lo publicado
         run: |
           git config user.name "dpf-bot"
