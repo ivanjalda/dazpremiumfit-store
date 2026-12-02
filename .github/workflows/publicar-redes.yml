@@ -1,4 +1,4 @@
-name: Publicar en redes (Facebook, Instagram y Threads)
+name: Publicar en redes (Facebook, Instagram, Threads y TikTok)
 
 on:
   schedule:
@@ -24,6 +24,8 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+      TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+      TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,6 +39,8 @@ jobs:
         run: python scripts/meta_publisher.py
       - name: Publicar en Threads de DAZ Premium Fit (la llave se renueva sola)
         run: python scripts/threads_publisher.py || true
+      - name: Publicar en TikTok de DAZ Premium Fit (un vídeo al día, la llave se renueva sola)
+        run: python scripts/tiktok_publisher.py || true
       - name: Guardar lo publicado
         run: |
           git config user.name "dpf-bot"
