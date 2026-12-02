@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T11:18:03Z",
+  "updated": "2026-12-02T11:53:04Z",
   "products": [
     {
       "id": "printify-6b0f6b787432ec888f0448f7",
@@ -65,7 +65,7 @@
       },
       "hidden": true,
       "score": 24.37,
-      "rank": 235,
+      "rank": 237,
       "badge": "new",
       "img_checked": "2026-12-02",
       "fam": "emblem-train-insane",
@@ -1067,10 +1067,10 @@
       "fam": "immortal-warrior-born",
       "cg": "printify-6b0f7d2b15fe14053105976b",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjW3XULfWBUuhd",
       "size_values": {
@@ -1326,7 +1326,7 @@
       "shop_verified": false,
       "size_guide": [],
       "size_chart": null,
-      "source_text": "Immortal Warrior Stay Hungry 2 Compression Tights Black stitching DAZ Premium Fit — Immortal Warrior Stay Hungry 2. Made to order.",
+      "source_text": "Immortal Warrior Stay Hungry 2 Compression Tights Compression Tights Black stitching DAZ Premium Fit — Immortal Warrior Stay Hungry 2. Made to order.",
       "name_es": "Mallas de compresión Immortal Warrior · Black Stitching",
       "name_en": "Immortal Warrior Compression Tights · Black Stitching",
       "desc_es": "Diseñadas para el rendimiento de alta intensidad. Estas mallas de compresión combinan soporte técnico y estética depurada. Cada pieza se elabora bajo pedido para garantizar un estándar superior. Con costuras en contraste y detalles gráficos distintivos que definen una silueta atlética y precisa. Ofrecemos envíos a todo el mundo para atletas que exigen excelencia en cada entrenamiento.",
@@ -1420,7 +1420,8 @@
       "details_es": "· Hecho a pedido",
       "details_en": "· Made to order",
       "ai_copy": true,
-      "ai_done": true
+      "ai_done": true,
+      "gender": "unisex"
     },
     {
       "id": "printify-6b0f7d57ab3469c587020a21-seam-thread-color-automatically-matched-to-design",
@@ -1428,7 +1429,6 @@
       "supplier_id": "6b0f7d57ab3469c587020a21-seam-thread-color-automatically-matched-to-design",
       "source_title": "Immortal Warrior Stay Hungry 2 Compression Tights",
       "categories": [
-        "hombre/mallas",
         "mujer/leggings"
       ],
       "cost_usd": 36.74,
@@ -1476,8 +1476,8 @@
       "source_text": "Immortal Warrior Stay Hungry 2 Compression Tights Seam thread color automatically matched to design DAZ Premium Fit — Immortal Warrior Stay Hungry 2. Made to order.",
       "name_es": "Mallas de compresión Immortal Warrior · Seam Thread Color Automatically Matched To Design",
       "name_en": "Immortal Warrior Compression Tights · Seam Thread Color Automatically Matched To Design",
-      "desc_es": "Libertad de movimiento y actitud. Una prenda DAZ Premium Fit para culturismo, fitness y CrossFit.",
-      "desc_en": "Built to train hard. Made to order, comfortable and durable for every session.",
+      "desc_es": "Diseñadas para la máxima exigencia física. Estas mallas de compresión combinan soporte estratégico con una estética depurada y contundente. El diseño se adapta con precisión a la silueta, ofreciendo una sujeción firme sin sacrificar la libertad de movimiento. Pensadas para entrenamientos intensos donde cada detalle cuenta. Silueta esculpida para destacar el rendimiento atlético. Confección bajo demanda. Envío a todo el mundo.",
+      "desc_en": "Engineered for uncompromising physical demand. These compression tights combine targeted support with a sharp, commanding aesthetic. The design adapts precisely to the silhouette, offering firm support without sacrificing freedom of movement. Crafted for intense training sessions where every detail matters. Sculpted silhouette designed to highlight athletic performance. Made to order. Worldwide shipping.",
       "price_usd": 67.99,
       "margin_pct": 32.1,
       "shipping_usd": 6.09,
@@ -1509,10 +1509,10 @@
       "fam": "immortal-warrior-stay",
       "cg": "printify-6b0f7d57ab3469c587020a21",
       "look": [
-        "printify-6b0f8723d44f481a6a0d4366",
-        "printify-6b0f6b85e6e7301b2d03d3bc-black-stitching",
-        "interestprint-interestprint-dpf-sport-polo-tiger-gold",
-        "printify-6b0f6b7ece19445fe00c461e"
+        "printify-6b0f6b6f7432ec888f0448e9",
+        "interestprint-interestprint-dpf-yoga-set-bunny-gold",
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjW3t7JglGunEj",
       "size_values": {
@@ -1527,7 +1527,46 @@
       "stripe_link_id": "plink_1Ui31QLJVU4oTPuXK4Wx3gtC",
       "stripe_price_cents": 6799,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "art_score": 3,
+      "art_note": "Standard template mockup with flat-pasted graphics, lacking high-end campaign aesthetics.",
+      "needs_studio": true,
+      "ai_ver": 2,
+      "ai_images": {
+        "keep": [
+          {
+            "u": "https://images-api.printify.com/mockup/6b0f7d57ab3469c587020a21/72432/8382/immortal-warrior-stay-hungry-2-compression-tights.jpg?camera_label=front",
+            "k": "model",
+            "q": "cheap"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0f7d57ab3469c587020a21/72432/8383/immortal-warrior-stay-hungry-2-compression-tights.jpg?camera_label=back",
+            "k": "model",
+            "q": "cheap"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0f7d57ab3469c587020a21/72432/8384/immortal-warrior-stay-hungry-2-compression-tights.jpg?camera_label=left-side",
+            "k": "model",
+            "q": "cheap"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0f7d57ab3469c587020a21/72432/8385/immortal-warrior-stay-hungry-2-compression-tights.jpg?camera_label=right-side",
+            "k": "model",
+            "q": "cheap"
+          }
+        ],
+        "guides": []
+      },
+      "ai_type": "compression tights",
+      "ai_gender": "women",
+      "ai_color": "black",
+      "ai_cats": [
+        "mujer/leggings"
+      ],
+      "details_es": "· Mallas de compresión\n· Hecho a pedido",
+      "details_en": "· Compression tights\n· Made to order",
+      "ai_copy": true,
+      "ai_done": true
     },
     {
       "id": "printify-6b0f6b6f7432ec888f0448e9",
@@ -1535,7 +1574,6 @@
       "supplier_id": "6b0f6b6f7432ec888f0448e9",
       "source_title": "Dpf Emblem Strength Meets Beauty 2 Racerback Tank",
       "categories": [
-        "hombre/camiseta",
         "mujer/camisetas-deportivas"
       ],
       "cost_usd": 19.74,
@@ -1575,10 +1613,10 @@
       "size_guide": [],
       "size_chart": null,
       "source_text": "Dpf Emblem Strength Meets Beauty 2 Racerback Tank True Royal DAZ Premium Fit — Dpf Emblem Strength Meets Beauty 2. Made to order.",
-      "name_es": "Camiseta Emblem Strength Meets",
-      "name_en": "Emblem Strength Meets Tee",
-      "desc_es": "Libertad de movimiento y actitud. Una prenda DAZ Premium Fit para culturismo, fitness y CrossFit.",
-      "desc_en": "Built to train hard. Made to order, comfortable and durable for every session.",
+      "name_es": "Camiseta sin mangas Emblem Strength",
+      "name_en": "Emblem Strength Tank Top",
+      "desc_es": "Diseñada para el movimiento y la precisión. Esta camiseta sin mangas combina una silueta técnica con una estética depurada. El diseño de espalda deportiva ofrece total libertad de movimiento durante el entrenamiento. Cada pieza se confecciona bajo pedido para garantizar un estándar exclusivo. Disponible con envío a todo el mundo. Eleve su equipamiento deportivo con una estética moderna.",
+      "desc_en": "Designed for movement and precision. This tank top combines a technical silhouette with a refined aesthetic. The racerback design offers total freedom of movement during training. Each piece is made to order to guarantee an exclusive standard. Available with worldwide shipping. Elevate your athletic wardrobe with modern sophistication.",
       "price_usd": 37.99,
       "margin_pct": 27.8,
       "shipping_usd": 5.69,
@@ -1603,17 +1641,17 @@
       },
       "hidden": true,
       "score": 23.78,
-      "rank": 236,
+      "rank": 173,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-02",
       "fam": "emblem-strength-meets",
       "cg": "printify-6b0f6b6f7432ec888f0448e9",
       "look": [
-        "printify-6b0f6b85e6e7301b2d03d3bc-black-stitching",
-        "printify-6b0f7d2b15fe14053105976b-seam-thread-color-automatically-matched-to-design",
-        "interestprint-interestprint-dpf-sport-polo-tiger-gold",
-        "printify-6b0f6b7ece19445fe00c461e"
+        "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "interestprint-interestprint-dpf-yoga-set-bunny-gold",
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjW3lGca81xPxW",
       "size_values": {
@@ -1628,10 +1666,48 @@
       "stripe_site": "https://dazpremiumfit.com",
       "cats_curador": "2026-12-02",
       "fixed_cats": [
-        "hombre/camiseta",
         "mujer/camisetas-deportivas"
       ],
       "page": false,
+      "art_score": 3,
+      "art_note": "Flat vector mockups instead of high-end photography.",
+      "needs_studio": true,
+      "ai_ver": 2,
+      "ai_images": {
+        "keep": [
+          {
+            "u": "https://images-api.printify.com/mockup/6b0f6b6f7432ec888f0448e9/171932/121539/dpf-emblem-strength-meets-beauty-2-racerback-tank.jpg?camera_label=front",
+            "k": "product",
+            "q": "cheap"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0f6b6f7432ec888f0448e9/171932/121547/dpf-emblem-strength-meets-beauty-2-racerback-tank.jpg?camera_label=back",
+            "k": "product",
+            "q": "cheap"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0f6b6f7432ec888f0448e9/171932/121555/dpf-emblem-strength-meets-beauty-2-racerback-tank.jpg?camera_label=left-chest",
+            "k": "product",
+            "q": "cheap"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0f6b6f7432ec888f0448e9/171932/121560/dpf-emblem-strength-meets-beauty-2-racerback-tank.jpg?camera_label=right-chest",
+            "k": "product",
+            "q": "cheap"
+          }
+        ],
+        "guides": []
+      },
+      "ai_type": "Tank Top",
+      "ai_gender": "women",
+      "ai_color": "True Royal",
+      "ai_cats": [
+        "mujer/camisetas-blusas-tops"
+      ],
+      "details_es": "· Confección bajo pedido\n· Envío a todo el mundo",
+      "details_en": "· Made to order\n· Worldwide shipping",
+      "ai_copy": true,
+      "ai_done": true,
       "hidden_reason": "calidad: foto no pasa la revisión: Es un diseño digital básico y el logo es demasiado pequeño para una marca de lujo."
     },
     {
@@ -1640,7 +1716,6 @@
       "supplier_id": "6b0f7d16fb460b59d902c87d",
       "source_title": "Dpf Emblem Strength Meets Beauty 2 Racerback Tank",
       "categories": [
-        "hombre/camiseta",
         "mujer/camisetas-blusas-tops"
       ],
       "cost_usd": 19.74,
@@ -1680,10 +1755,10 @@
       "size_guide": [],
       "size_chart": null,
       "source_text": "Dpf Emblem Strength Meets Beauty 2 Racerback Tank True Royal DAZ Premium Fit — Dpf Emblem Strength Meets Beauty 2. Made to order.",
-      "name_es": "Camiseta Emblem Strength Meets",
-      "name_en": "Emblem Strength Meets Tee",
-      "desc_es": "Libertad de movimiento y actitud. Una prenda DAZ Premium Fit para culturismo, fitness y CrossFit.",
-      "desc_en": "DPF design for the gym and the street. Each piece is produced only when you order it.",
+      "name_es": "Camiseta sin mangas Emblem Strength",
+      "name_en": "Emblem Strength Tank Top",
+      "desc_es": "Diseñada para la máxima libertad de movimiento. Esta prenda combina funcionalidad y estética depurada. Silueta aerodinámica pensada para el rendimiento diario. Disponible exclusivamente bajo pedido con envíos a todo el mundo.",
+      "desc_en": "Engineered for uncompromising freedom of movement. This piece merges high performance with refined aesthetics. Streamlined silhouette designed for daily training. Available exclusively made to order with worldwide shipping.",
       "price_usd": 37.99,
       "margin_pct": 27.8,
       "shipping_usd": 5.69,
@@ -1715,10 +1790,10 @@
       "fam": "emblem-strength-meets",
       "cg": "printify-6b0f7d16fb460b59d902c87d",
       "look": [
-        "printify-6b0f6b85e6e7301b2d03d3bc-black-stitching",
-        "printify-6b0f7d2b15fe14053105976b-seam-thread-color-automatically-matched-to-design",
-        "interestprint-interestprint-dpf-sport-polo-tiger-gold",
-        "printify-6b0f6b7ece19445fe00c461e"
+        "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "interestprint-interestprint-dpf-yoga-set-bunny-gold",
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjW3CVAL22jc1g",
       "size_values": {
@@ -1731,7 +1806,46 @@
       "stripe_link_id": "plink_1Ui31RLJVU4oTPuXs9LylCRo",
       "stripe_price_cents": 3799,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "art_score": 3,
+      "art_note": "Flat vector-style mockups lacking realistic lighting, texture, and professional model photography.",
+      "needs_studio": true,
+      "ai_ver": 2,
+      "ai_images": {
+        "keep": [
+          {
+            "u": "https://images-api.printify.com/mockup/6b0f7d16fb460b59d902c87d/171932/121539/dpf-emblem-strength-meets-beauty-2-racerback-tank.jpg?camera_label=front",
+            "k": "product",
+            "q": "cheap"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0f7d16fb460b59d902c87d/171932/121547/dpf-emblem-strength-meets-beauty-2-racerback-tank.jpg?camera_label=back",
+            "k": "product",
+            "q": "cheap"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0f7d16fb460b59d902c87d/171932/121555/dpf-emblem-strength-meets-beauty-2-racerback-tank.jpg?camera_label=left-chest",
+            "k": "product",
+            "q": "cheap"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0f7d16fb460b59d902c87d/171932/121560/dpf-emblem-strength-meets-beauty-2-racerback-tank.jpg?camera_label=right-chest",
+            "k": "product",
+            "q": "cheap"
+          }
+        ],
+        "guides": []
+      },
+      "ai_type": "Tank Top",
+      "ai_gender": "women",
+      "ai_color": "True Royal",
+      "ai_cats": [
+        "mujer/camisetas-blusas-tops"
+      ],
+      "details_es": "· Hecho bajo pedido\n· Disponible con envío mundial",
+      "details_en": "· Made to order\n· Worldwide shipping available",
+      "ai_copy": true,
+      "ai_done": true
     },
     {
       "id": "interestprint-interestprint-dpf-sport-polo-tiger-gold",
@@ -1895,9 +2009,9 @@
       "cg": "t-conjunto-yoga-tough-bitch",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_Vj6jvQL1eHqwU9",
       "size_values": {
@@ -1950,10 +2064,10 @@
       "size_guide": [],
       "size_chart": null,
       "source_text": "Dpf Emblem Unstoppable 5 Snapback Maroon DAZ Premium Fit — Dpf Emblem Unstoppable 5. Made to order.",
-      "name_es": "Gorro Emblem Unstoppable Snapback",
-      "name_en": "Emblem Unstoppable Snapback Hat",
-      "desc_es": "Diseño DPF para el gimnasio y para la calle. Cada unidad se fabrica solo cuando la pides.",
-      "desc_en": "Built to train hard. Made to order, comfortable and durable for every session.",
+      "name_es": "Gorra Snapback Unstoppable Maroon",
+      "name_en": "Unstoppable Maroon Snapback Cap",
+      "desc_es": "Diseñada para quienes exigen concentración absoluta en cada entrenamiento. Esta gorra snapback en tono burdeos combina estructura clásica y estética depurada. Ideal para acompañar tus rutinas de alta intensidad o completar un estilismo urbano con carácter. Cada pieza se confecciona bajo demanda para garantizar una calidad excepcional. Disponible con envíos a todo el mundo.",
+      "desc_en": "Designed for those who demand absolute focus during every training session. This maroon snapback cap combines classic structure with a refined aesthetic. Ideal to accompany your high-intensity routines or complete a characteristically urban look. Each piece is crafted on demand to ensure exceptional quality. Available with worldwide shipping.",
       "price_usd": 43.99,
       "margin_pct": 26.3,
       "shipping_usd": 4.99,
@@ -1976,7 +2090,7 @@
       },
       "hidden": true,
       "score": 23.63,
-      "rank": 248,
+      "rank": 212,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-02",
@@ -1997,6 +2111,37 @@
       "stripe_price_cents": 4399,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
+      "art_score": 2,
+      "art_note": "Flat vector illustrations rather than real photography, lacking premium e-commerce standards.",
+      "needs_studio": true,
+      "ai_ver": 2,
+      "ai_images": {
+        "keep": [
+          {
+            "u": "https://images-api.printify.com/mockup/6b0f6b7ece19445fe00c461e/259137/135312/dpf-emblem-unstoppable-5-snapback.jpg?camera_label=front",
+            "k": "product",
+            "q": "cheap"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0f6b7ece19445fe00c461e/259137/135314/dpf-emblem-unstoppable-5-snapback.jpg?camera_label=front-left",
+            "k": "product",
+            "q": "cheap"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b0f6b7ece19445fe00c461e/259137/135316/dpf-emblem-unstoppable-5-snapback.jpg?camera_label=front-right",
+            "k": "product",
+            "q": "cheap"
+          }
+        ],
+        "guides": []
+      },
+      "ai_type": "Snapback",
+      "ai_gender": "unisex",
+      "ai_color": "Maroon",
+      "details_es": "· Hecho a pedido",
+      "details_en": "· Made to order",
+      "ai_copy": true,
+      "ai_done": true,
       "hidden_reason": "calidad: foto no pasa la revisión: Es un dibujo digital plano y la gorra no tiene ningún logotipo impreso o bordado."
     },
     {
@@ -2152,9 +2297,9 @@
       "cg": "t-top-deportivo-tough-bitch",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_Vj6jYl0fTBeRKG",
       "size_values": {
@@ -2373,9 +2518,9 @@
       "cg": "printify-6b0f6bc515fe140531057d03",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VjW3rLzo4auXB0",
       "size_values": {
@@ -2476,9 +2621,9 @@
       "cg": "printify-6b0f7d6900e40320de0b3008",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VjW3aMFycCwIzQ",
       "size_values": {
@@ -2565,9 +2710,9 @@
       "cg": "t-mono-de-yoga-tough-bitch-violeta",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj6jeT8J8LLtal",
       "size_values": {
@@ -3000,9 +3145,9 @@
       "cg": "printify-6b0f6b6bd44f481a6a0d18d4",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjW3YauNDxcH9b",
       "size_values": {
@@ -3386,7 +3531,7 @@
       },
       "hidden": true,
       "score": 23.11,
-      "rank": 237,
+      "rank": 238,
       "badge": "new",
       "img_checked": "2026-12-02",
       "fam": "emblem-train-insane",
@@ -3930,9 +4075,9 @@
       "cg": "printify-6b0f872bbc09cd488c0d0b91",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VjWhGWLS6qTJ3I",
       "size_values": {
@@ -4045,7 +4190,7 @@
       },
       "hidden": true,
       "score": 23.06,
-      "rank": 238,
+      "rank": 239,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-02",
@@ -4292,9 +4437,9 @@
       "cg": "printify-6b0f6bc97432ec888f044957",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VjW3bE2vidHHcC",
       "size_values": {
@@ -5442,10 +5587,10 @@
       "fam": "tough-bitch-golden",
       "cg": "printify-6b0f6bd1bc09cd488c0ce2eb",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjW34GQ3pq124H",
       "size_values": {
@@ -6031,10 +6176,10 @@
       "fam": "tough-bitch-golden",
       "cg": "printify-6b0f7d72fb460b59d902c92f",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjW3zlJk3jOoQf",
       "size_values": {
@@ -6510,10 +6655,10 @@
       "fam": "tough-bitch-golden",
       "cg": "printify-6b0f9491ab3469c587022cd4",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjYZmchM4TGGrP",
       "size_values": {
@@ -6618,10 +6763,10 @@
       "fam": "tough-bitch-golden",
       "cg": "printify-6b0fa25d7eb5f2e1e50bd81c",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjYZSsrKTevwP7",
       "size_values": {
@@ -6716,7 +6861,7 @@
       },
       "hidden": true,
       "score": 23.0,
-      "rank": 230,
+      "rank": 232,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-02",
@@ -6913,7 +7058,7 @@
       },
       "hidden": false,
       "score": 22.87,
-      "rank": 60,
+      "rank": 240,
       "img_checked": "2026-12-01",
       "fam": "immortal-warrior-discipline",
       "cg": "printify-6b0e1b22dbdcca7fb107d1ed",
@@ -7421,10 +7566,10 @@
       "fam": "immortal-warrior-discipline",
       "cg": "printify-6b0e2966693dc3d55a047d21",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAYBHfDP5E2UR",
       "size_values": {
@@ -7570,10 +7715,10 @@
       "fam": "immortal-warrior-discipline",
       "cg": "printify-6b0e371bbdb11ce0cd008f3e",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAYvwWDAdYVSS",
       "size_values": {
@@ -7719,10 +7864,10 @@
       "fam": "immortal-warrior-discipline",
       "cg": "printify-6b0e44cd5271e393210e6d09",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAYS0KoCceZyJ",
       "size_values": {
@@ -7860,7 +8005,7 @@
       },
       "hidden": true,
       "score": 22.71,
-      "rank": 173,
+      "rank": 174,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-01",
@@ -8171,10 +8316,10 @@
       "fam": "immortal-warrior-train",
       "cg": "printify-6b0e298fdcfb7a0e5808c953",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAYCYTNYxIil5",
       "size_values": {
@@ -8319,10 +8464,10 @@
       "fam": "immortal-warrior-train",
       "cg": "printify-6b0e298fdcfb7a0e5808c953",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAYSqQqajwW4F",
       "size_values": {
@@ -8467,10 +8612,10 @@
       "fam": "immortal-warrior-train",
       "cg": "printify-6b0e3742509affb3c90051c4",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAYrxCo08nyO1",
       "size_values": {
@@ -8615,10 +8760,10 @@
       "fam": "immortal-warrior-train",
       "cg": "printify-6b0e3742509affb3c90051c4",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAYhXTXGA4Rx5",
       "size_values": {
@@ -8763,10 +8908,10 @@
       "fam": "immortal-warrior-train",
       "cg": "printify-6b0e44ef065c1d56f00b6ec7",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAYX3V9SxUku1",
       "size_values": {
@@ -8911,10 +9056,10 @@
       "fam": "immortal-warrior-train",
       "cg": "printify-6b0e44ef065c1d56f00b6ec7",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAY0v5JVaHM6X",
       "size_values": {
@@ -9863,9 +10008,9 @@
       "cg": "printify-6b0e1b7952de3f08940dee72",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VjAYyn4POeIYZs",
       "size_values": {
@@ -9974,9 +10119,9 @@
       "cg": "printify-6b0e1b7b214056452001b8e9",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VjAY9tTdx6kQOS",
       "size_values": {
@@ -10126,9 +10271,9 @@
       "cg": "printify-6b0e29ad509affb3c9003d18",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VjAYPXZv4nmlsR",
       "size_values": {
@@ -10236,9 +10381,9 @@
       "cg": "printify-6b0e29b05271e393210e425b",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VjAYYnQiipTipy",
       "size_values": {
@@ -10384,9 +10529,9 @@
       "cg": "printify-6b0e375f5271e393210e5793",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VjAY6tCigwRqtF",
       "size_values": {
@@ -10492,9 +10637,9 @@
       "cg": "printify-6b0e3762d3674341e90e90d3",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VjAYaEj9UoJHza",
       "size_values": {
@@ -10640,9 +10785,9 @@
       "cg": "printify-6b0e4507065c1d56f00b6f09",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VjAYquaxbUrhzY",
       "size_values": {
@@ -10750,9 +10895,9 @@
       "cg": "printify-6b0e45097d7e816e1103887f",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VjAYt1Bymfgp5J",
       "size_values": {
@@ -11702,7 +11847,7 @@
       },
       "hidden": true,
       "score": 22.13,
-      "rank": 187,
+      "rank": 188,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-01",
@@ -11710,9 +11855,9 @@
       "cg": "printify-6b0e1b05dbdcca7fb107d1bd",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VjAYEtwnyzo7ym",
       "size_values": {
@@ -12810,15 +12955,15 @@
       },
       "hidden": false,
       "score": 21.94,
-      "rank": 61,
+      "rank": 241,
       "img_checked": "2026-12-01",
       "fam": "tough-bitch-no",
       "cg": "printify-6b0e607d44de4bac060a0eb8",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjFZryWmW4inql",
       "size_values": {
@@ -13217,9 +13362,9 @@
       "cg": "printify-6b0e1b85d3674341e90e6581",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAYIj0kaIvneI",
       "size_values": {
@@ -14229,9 +14374,9 @@
       "cg": "printify-6b0e1b82187006c1f3072f78",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAYdkwY1hdUHa",
       "size_values": {
@@ -15019,7 +15164,7 @@
       },
       "hidden": false,
       "score": 21.61,
-      "rank": 62,
+      "rank": 242,
       "img_checked": "2026-12-01",
       "fam": "immortal-warrior-discipline",
       "cg": "printify-6b0e1b1fdbdcca7fb107d1ea",
@@ -15699,16 +15844,16 @@
       },
       "hidden": true,
       "score": 21.6,
-      "rank": 174,
+      "rank": 175,
       "badge": "new",
       "ai_priority": true,
       "fam": "tough-bitch-zip",
       "cg": "printify-6b0e1b5752de3f08940dee39",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VjAY6EvzDkU3eN",
       "size_values": {
@@ -15855,15 +16000,15 @@
       },
       "hidden": true,
       "score": 21.6,
-      "rank": 242,
+      "rank": 243,
       "badge": "new",
       "fam": "tough-bitch-lift",
       "cg": "printify-6b0e1b68b3dbee131708f970",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAYLsLsm9Byo2",
       "size_values": {
@@ -19795,10 +19940,10 @@
       "fam": "emblem-lift-like",
       "cg": "printify-6b0e1afbf8e856821b07ecac",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAZHkgTHJRimz",
       "size_values": {
@@ -19880,7 +20025,7 @@
       },
       "hidden": true,
       "score": 21.55,
-      "rank": 191,
+      "rank": 192,
       "badge": "new",
       "ai_priority": true,
       "fam": "immortal-warrior-no",
@@ -20270,7 +20415,7 @@
       },
       "hidden": true,
       "score": 21.55,
-      "rank": 192,
+      "rank": 193,
       "badge": "new",
       "ai_priority": true,
       "fam": "immortal-warrior-no",
@@ -20421,10 +20566,10 @@
       "fam": "emblem-lift-like",
       "cg": "printify-6b0e294d693dc3d55a047cfa",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAZGNypFuadWm",
       "size_values": {
@@ -21028,10 +21173,10 @@
       "fam": "emblem-lift-like",
       "cg": "printify-6b0e3702f8e856821b0818ee",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAZ2Ymz0dskqw",
       "size_values": {
@@ -21635,10 +21780,10 @@
       "fam": "emblem-lift-like",
       "cg": "printify-6b0e44b89376fbc4db0a1e89",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAZKjC8e3rqhE",
       "size_values": {
@@ -23312,10 +23457,10 @@
       "fam": "emblem-lift-like",
       "cg": "printify-6b0e1afe3e54c7dbe7059ed4",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAZtjKLhz305j",
       "size_values": {
@@ -23421,10 +23566,10 @@
       "fam": "emblem-lift-like",
       "cg": "printify-6b0e2950ec79e9c1cb0dd305",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAZIvslbrrNEu",
       "size_values": {
@@ -23529,10 +23674,10 @@
       "fam": "emblem-lift-like",
       "cg": "printify-6b0e3705693dc3d55a0491c5",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAZn2JpNNVNoA",
       "size_values": {
@@ -23637,10 +23782,10 @@
       "fam": "emblem-lift-like",
       "cg": "printify-6b0e44bb435c93069a0a1117",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VjAZogzlxuVdCU",
       "size_values": {
@@ -24963,9 +25108,9 @@
       "cg": "printify-6b0d513625d50c51760a1097",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VizmOrOYa4M6y9",
       "size_values": {
@@ -25208,9 +25353,9 @@
       "cg": "printify-6b0daf56ad82a9bca0039270",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0OJwrRjGjEHc",
       "size_values": {
@@ -26218,9 +26363,9 @@
       "cg": "printify-6b0cc74078a4245a520e49a5",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VikTfKmczOHThM",
       "size_values": {
@@ -26369,9 +26514,9 @@
       "cg": "printify-6b0d512ad1d3c536df0f3512",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vizmfsm53UvaEK",
       "size_values": {
@@ -26519,9 +26664,9 @@
       "cg": "printify-6b0d514225d50c51760a109e",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VizmG4DWTlGFuL",
       "size_values": {
@@ -26669,9 +26814,9 @@
       "cg": "printify-6b0daf08f8e9f21d2b0733a0",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0OB5hQFMboTf",
       "size_values": {
@@ -26819,9 +26964,9 @@
       "cg": "printify-6b0daf4a510fb7756a042939",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0OkYe1jQNe6c",
       "size_values": {
@@ -26968,9 +27113,9 @@
       "cg": "printify-6b0daf62c5d5ba9094063349",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0O7D20T2uruS",
       "size_values": {
@@ -27060,7 +27205,7 @@
       },
       "hidden": true,
       "score": 20.99,
-      "rank": 193,
+      "rank": 194,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-11-30",
@@ -27068,9 +27213,9 @@
       "cg": "printify-6b0dc6b4bc236a6adb00a058",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_Vj1pxqmprnNPSA",
       "size_values": {
@@ -27236,9 +27381,9 @@
       "cg": "printify-6b0cc747c50f9eb93904e47c",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VikT8CUELm4yyh",
       "size_values": {
@@ -27371,9 +27516,9 @@
       "cg": "printify-6b0d5133a1f4668df6049df0",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VizmD8qwa24sOw",
       "size_values": {
@@ -27506,9 +27651,9 @@
       "cg": "printify-6b0daf197d7e816e1102aa15",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0O4P8NQzT5fm",
       "size_values": {
@@ -27641,9 +27786,9 @@
       "cg": "printify-6b0daf53ec79e9c1cb0d2516",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0OgelMo1od53",
       "size_values": {
@@ -28489,7 +28634,7 @@
       },
       "hidden": true,
       "score": 20.9,
-      "rank": 175,
+      "rank": 176,
       "badge": "new",
       "art_score": 3,
       "art_note": "Flat vector-style mockups lack texture, depth, and campaign atmosphere.",
@@ -28623,7 +28768,7 @@
       },
       "hidden": true,
       "score": 20.89,
-      "rank": 215,
+      "rank": 217,
       "badge": "new",
       "art_score": 2,
       "art_note": "Flat vector mockups with a pasted graphic design rather than professional product photography.",
@@ -28659,9 +28804,9 @@
       "cg": "printify-6b0cc7384d4072425d0c99dd",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VikTvq8WTDkxP5",
       "size_values": {
@@ -28774,9 +28919,9 @@
       "cg": "printify-6b0d5139b537130bd803e551",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vizmb4sWF53NIS",
       "size_values": {
@@ -28852,7 +28997,7 @@
       },
       "hidden": true,
       "score": 20.89,
-      "rank": 206,
+      "rank": 207,
       "badge": "new",
       "art_score": 3,
       "art_note": "Flat vector mockup style lacks depth and fails to showcase the actual garment quality.",
@@ -29013,9 +29158,9 @@
       "cg": "printify-6b0da415c5d5ba9094062305",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VizmgvnlocpRAM",
       "size_values": {
@@ -29104,9 +29249,9 @@
       "cg": "printify-6b0daf587d7e816e1102aa94",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0OPdQ3WSxRsv",
       "size_values": {
@@ -29206,7 +29351,7 @@
       },
       "hidden": true,
       "score": 20.89,
-      "rank": 223,
+      "rank": 225,
       "badge": "new",
       "art_score": 2,
       "art_note": "Flat vector mockup with no real depth or professional studio photography.",
@@ -29315,7 +29460,7 @@
       },
       "hidden": true,
       "score": 20.89,
-      "rank": 207,
+      "rank": 208,
       "badge": "new",
       "ai_fail": 1,
       "ai_priority": true,
@@ -29444,7 +29589,7 @@
       },
       "hidden": true,
       "score": 20.89,
-      "rank": 216,
+      "rank": 218,
       "badge": "new",
       "ai_fail": 2,
       "ai_priority": true,
@@ -29453,9 +29598,9 @@
       "cg": "printify-6b0db901dbdcca7fb1074032",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_Vj0vVAexSirRyh",
       "size_values": {
@@ -29564,7 +29709,7 @@
       },
       "hidden": true,
       "score": 20.89,
-      "rank": 224,
+      "rank": 226,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-11-30",
@@ -29572,9 +29717,9 @@
       "cg": "printify-6b0dc6b1bc236a6adb00a050",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj1pkOBk8hLLor",
       "size_values": {
@@ -29748,9 +29893,9 @@
       "cg": "printify-6b0da3a3ec79e9c1cb0d13ed",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VizmsD2Iobkk7b",
       "size_values": {
@@ -29900,9 +30045,9 @@
       "cg": "printify-6b0da3a67d7e816e1102994b",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VizmPbnr5w835W",
       "size_values": {
@@ -29984,7 +30129,7 @@
       },
       "hidden": true,
       "score": 20.79,
-      "rank": 211,
+      "rank": 213,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-11-30",
@@ -30111,7 +30256,7 @@
       },
       "hidden": true,
       "score": 20.79,
-      "rank": 188,
+      "rank": 189,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-11-30",
@@ -30119,9 +30264,9 @@
       "cg": "printify-6b0dc6a5d3674341e90dea3c",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj1p4i6Zzpx9pf",
       "size_values": {
@@ -30263,9 +30408,9 @@
       "cg": "printify-6b0dc6ad25fae169a10945cd",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj1pseT9mWgGGw",
       "size_values": {
@@ -30372,9 +30517,9 @@
       "cg": "printify-6b0dc6b9dbdcca7fb107573a",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj1p7JJa4Hxhcz",
       "size_values": {
@@ -30479,9 +30624,9 @@
       "cg": "printify-6b0dd57c52de3f08940d8c42",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_Vj6jJyafBVfb7l",
       "size_values": {
@@ -34523,9 +34668,9 @@
       "cg": "printify-6b0daf3d3c05d2886604b563",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0OcwWy41qyCH",
       "size_values": {
@@ -34625,15 +34770,15 @@
       },
       "hidden": false,
       "score": 20.47,
-      "rank": 63,
+      "rank": 244,
       "img_checked": "2026-11-30",
       "fam": "bunny-violet-skirt",
       "cg": "printify-6b0db89a8d4172f518002e1b",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0v4fFzIC4Mbj",
       "size_values": {
@@ -35369,7 +35514,7 @@
       },
       "hidden": true,
       "score": 20.21,
-      "rank": 194,
+      "rank": 195,
       "badge": "new",
       "art_score": 3,
       "art_note": "Flat lay product shots with basic supplier styling and mockup aesthetic.",
@@ -36614,7 +36759,7 @@
       },
       "hidden": true,
       "score": 20.19,
-      "rank": 189,
+      "rank": 190,
       "badge": "new",
       "art_score": 3,
       "art_note": "Flat vector mockups instead of real photography, lacking editorial depth.",
@@ -36656,9 +36801,9 @@
       "cg": "printify-6b0cc745f353bdbec60e9285",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VikTZ5m354uI4X",
       "size_values": {
@@ -36740,7 +36885,7 @@
       },
       "hidden": true,
       "score": 20.19,
-      "rank": 212,
+      "rank": 214,
       "badge": "new",
       "art_score": 2,
       "art_note": "Flat vector mockups lack realism and do not meet premium e-commerce standards.",
@@ -37035,9 +37180,9 @@
       "cg": "printify-6b0da3d02140564520010a2f",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VizmNAmbvloADR",
       "size_values": {
@@ -37241,7 +37386,7 @@
       },
       "hidden": true,
       "score": 20.16,
-      "rank": 244,
+      "rank": 245,
       "badge": "new",
       "img_checked": "2026-11-30",
       "fam": "immortal-tiger-gear",
@@ -37326,7 +37471,7 @@
       },
       "hidden": true,
       "score": 20.16,
-      "rank": 245,
+      "rank": 246,
       "badge": "new",
       "img_checked": "2026-11-30",
       "fam": "tiger-gear-water",
@@ -37428,9 +37573,9 @@
       "cg": "printify-6b0dd580dbdcca7fb1076e64",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_Vj6jn2E0dneyuP",
       "size_values": {
@@ -39468,7 +39613,7 @@
       },
       "hidden": true,
       "score": 20.1,
-      "rank": 176,
+      "rank": 177,
       "badge": "new",
       "art_score": 3,
       "art_note": "Flat vector illustrations lack realism and visual depth, reducing brand appeal.",
@@ -39620,7 +39765,7 @@
       },
       "hidden": true,
       "score": 20.1,
-      "rank": 177,
+      "rank": 178,
       "badge": "new",
       "art_score": 3,
       "art_note": "Flat vector mockups lack real photography depth and brand prestige.",
@@ -40094,7 +40239,7 @@
       },
       "hidden": false,
       "score": 20.09,
-      "rank": 46,
+      "rank": 179,
       "art_score": 3,
       "art_note": "Mockup style photography reduces brand prestige.",
       "needs_studio": true,
@@ -40276,10 +40421,10 @@
       "fam": "bunny-set-leggings",
       "cg": "printify-6b0d512f25d50c51760a1094",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VizmxjQUZO5zKv",
       "size_values": {
@@ -40442,9 +40587,9 @@
       "cg": "printify-6b0da39e8423b620e00651e1",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VizmJWd1wEyKET",
       "size_values": {
@@ -40615,9 +40760,9 @@
       "cg": "printify-6b0da39e8423b620e00651e1",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vizmg1YB2EKWjU",
       "size_values": {
@@ -41072,7 +41217,7 @@
       },
       "hidden": true,
       "score": 20.08,
-      "rank": 195,
+      "rank": 196,
       "badge": "new",
       "art_score": 3,
       "art_note": "Flat-applied graphics and basic digital mockups lack the sophistication of high-end sportswear campaigns.",
@@ -41117,10 +41262,10 @@
       "fam": "emblem-strength-meets",
       "cg": "printify-6b0da3c0cc2dd86855067702",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VizmyuUBvofHli",
       "size_values": {
@@ -41275,9 +41420,9 @@
       "cg": "printify-6b0da404bf4144e0b40742a9",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vizm4UOTvZSH9B",
       "size_values": {
@@ -41435,9 +41580,9 @@
       "cg": "printify-6b0da404bf4144e0b40742a9",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vizma4vAiYJolw",
       "size_values": {
@@ -41594,9 +41739,9 @@
       "cg": "printify-6b0daf26cc2dd86855068802",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0OpMaS04N3s4",
       "size_values": {
@@ -41754,9 +41899,9 @@
       "cg": "printify-6b0daf26cc2dd86855068802",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0OvSCkP0efZj",
       "size_values": {
@@ -41905,10 +42050,10 @@
       "fam": "bunny-set-leggings",
       "cg": "printify-6b0daf4fbf4144e0b407535a",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_Vj0OWbjDYZpAbF",
       "size_values": {
@@ -42009,7 +42154,7 @@
       },
       "hidden": false,
       "score": 20.08,
-      "rank": 48,
+      "rank": 197,
       "art_score": 3,
       "art_note": "Flat-looking digital mockup composite on a mannequin and model, lacking true campaign depth.",
       "needs_studio": true,
@@ -42053,10 +42198,10 @@
       "fam": "bunny-violet-set",
       "cg": "printify-6b0daf67cc2dd86855068864",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_Vj0ORPln3OiyOd",
       "size_values": {
@@ -42172,7 +42317,7 @@
       },
       "hidden": false,
       "score": 20.08,
-      "rank": 64,
+      "rank": 247,
       "ai_priority": true,
       "img_checked": "2026-11-30",
       "fam": "tiger-training-sneakers",
@@ -42431,16 +42576,16 @@
       },
       "hidden": true,
       "score": 20.08,
-      "rank": 247,
+      "rank": 248,
       "badge": "new",
       "img_checked": "2026-11-30",
       "fam": "tiger-women-s",
       "cg": "printify-6b0db8ac21405645200128c4",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0vur6gWjvVu3",
       "size_values": {
@@ -42558,9 +42703,9 @@
       "cg": "printify-6b0db8ac21405645200128c4",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0vk8xfVCSy39",
       "size_values": {
@@ -42933,7 +43078,7 @@
       },
       "hidden": true,
       "score": 20.07,
-      "rank": 231,
+      "rank": 233,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-11-30",
@@ -43087,9 +43232,9 @@
       "cg": "printify-6b0cc73db322007ecc01fcd3",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VikTVvQZ0PHvSz",
       "size_values": {
@@ -43228,9 +43373,9 @@
       "cg": "printify-6b0d51260ac83d31eb0a3e40",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VizmuDrl74nQDl",
       "size_values": {
@@ -43325,7 +43470,7 @@
       },
       "hidden": true,
       "score": 20.06,
-      "rank": 225,
+      "rank": 227,
       "badge": "new",
       "art_score": 2,
       "art_note": "The image is a flat, generic supplier mockup rather than a real studio product shot.",
@@ -43497,9 +43642,9 @@
       "cg": "printify-6b0daf33f8e9f21d2b0733f7",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0OgdsvxjoY09",
       "size_values": {
@@ -43638,9 +43783,9 @@
       "cg": "printify-6b0daf46510fb7756a042932",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0OF7z7mAMXHP",
       "size_values": {
@@ -43749,9 +43894,9 @@
       "cg": "printify-6b0db904bf4144e0b4076165",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0viYvowH3icH",
       "size_values": {
@@ -44914,7 +45059,7 @@
       },
       "hidden": true,
       "score": 20.04,
-      "rank": 232,
+      "rank": 234,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-11-30",
@@ -45038,7 +45183,7 @@
       },
       "hidden": true,
       "score": 20.04,
-      "rank": 233,
+      "rank": 235,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-11-30",
@@ -45326,9 +45471,9 @@
       "cg": "printify-6b0d51242589693641094bc7",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViznnP7JokPKwA",
       "size_values": {
@@ -45622,9 +45767,9 @@
       "cg": "printify-6b0da409affc1ce584012cb7",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Viznqjirjb1Ab9",
       "size_values": {
@@ -45855,7 +46000,7 @@
       },
       "hidden": true,
       "score": 20.03,
-      "rank": 179,
+      "rank": 180,
       "badge": "new",
       "art_score": 3,
       "art_note": "Flat vector-style technical drawings instead of professional studio or model photography.",
@@ -45901,9 +46046,9 @@
       "cg": "printify-6b0daf147d7e816e1102aa0b",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0OKMa1gXNSy5",
       "size_values": {
@@ -46054,9 +46199,9 @@
       "cg": "printify-6b0daf44cc2dd86855068835",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0Oggp9VFdTCE",
       "size_values": {
@@ -46320,9 +46465,9 @@
       "cg": "printify-6b0daf3a2140564520011b06",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0OwIx9DDNgM5",
       "size_values": {
@@ -46454,9 +46599,9 @@
       "cg": "printify-6b0daf3a2140564520011b06",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0OgEshbqt0bM",
       "size_values": {
@@ -46590,9 +46735,9 @@
       "cg": "printify-6b0daf3a2140564520011b06",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0OpHi9rIjyJW",
       "size_values": {
@@ -46694,7 +46839,7 @@
       },
       "hidden": true,
       "score": 20.02,
-      "rank": 197,
+      "rank": 198,
       "badge": "new",
       "art_score": 3,
       "art_note": "Flat vector technical drawings rather than professional photography.",
@@ -46727,9 +46872,9 @@
       "cg": "printify-6b0daf3a2140564520011b06",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0OFV8pbq4l5Y",
       "size_values": {
@@ -46838,9 +46983,9 @@
       "cg": "printify-6b0db895d3674341e90dd256",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0vmV3rZnod44",
       "size_values": {
@@ -46945,9 +47090,9 @@
       "cg": "printify-6b0db895d3674341e90dd256",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0vsVFRFsfgbY",
       "size_values": {
@@ -47054,9 +47199,9 @@
       "cg": "printify-6b0db895d3674341e90dd256",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0vVBhvNctWqU",
       "size_values": {
@@ -47164,9 +47309,9 @@
       "cg": "printify-6b0db895d3674341e90dd256",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vj0vqYYg9QCXFD",
       "size_values": {
@@ -47301,10 +47446,10 @@
       "fam": "emblem-strength-meets",
       "cg": "printify-6b0da3c3510fb7756a0417c3",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_ViznUZE14Y0QtI",
       "size_values": {
@@ -47711,9 +47856,9 @@
       "cg": "printify-6b0cc73a1f8ab9ae6d07feff",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VikTFJ4lLTCIEZ",
       "size_values": {
@@ -48153,7 +48298,7 @@
       },
       "hidden": true,
       "score": 20.0,
-      "rank": 180,
+      "rank": 181,
       "art_score": 3,
       "art_note": "Flat mockup presentation lowers perceived value.",
       "needs_studio": true,
@@ -48199,9 +48344,9 @@
       "cg": "printify-6b0da412cc2dd8685506775e",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_Vizn0sY9jGumNI",
       "size_values": {
@@ -48543,9 +48688,9 @@
       "cg": "printify-6b0db8fedbdcca7fb107402b",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_Vj0v0qt3SZTYTZ",
       "size_values": {
@@ -48647,15 +48792,15 @@
       },
       "hidden": true,
       "score": 20.0,
-      "rank": 234,
+      "rank": 236,
       "img_checked": "2026-11-30",
       "fam": "tough-bitch-bunny",
       "cg": "printify-6b0dc6a9f8e9f21d2b0757ef",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_Vj1pfqJcvCVE9W",
       "size_values": {
@@ -52760,7 +52905,7 @@
       },
       "hidden": false,
       "score": 19.39,
-      "rank": 49,
+      "rank": 199,
       "art_score": 3,
       "art_note": "Flat vector mockup renders lacking dimensional depth and high-end studio lighting.",
       "needs_studio": true,
@@ -52796,9 +52941,9 @@
       "cg": "printify-6b0b79e4dd73b80fc2039f3b",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_ViNJLH95fqpAbv",
       "size_values": {
@@ -52897,7 +53042,7 @@
       },
       "hidden": true,
       "score": 19.39,
-      "rank": 199,
+      "rank": 200,
       "art_score": 3,
       "art_note": "Flat vector-style product mockup against a plain background lacking high-end realism.",
       "needs_studio": true,
@@ -53018,7 +53163,7 @@
       },
       "hidden": true,
       "score": 19.39,
-      "rank": 226,
+      "rank": 228,
       "art_score": 2,
       "art_note": "Flat vector mockup style drawing rather than a real product photography shot.",
       "needs_studio": true,
@@ -53370,7 +53515,7 @@
       },
       "hidden": true,
       "score": 19.39,
-      "rank": 227,
+      "rank": 229,
       "badge": "new",
       "art_score": 2,
       "art_note": "Flat vector mockup style drawing rather than a real product photography shot.",
@@ -53715,7 +53860,7 @@
       },
       "hidden": true,
       "score": 19.39,
-      "rank": 228,
+      "rank": 230,
       "badge": "new",
       "art_score": 2,
       "art_note": "Flat vector mockup style drawing rather than a real product photography shot.",
@@ -55456,9 +55601,9 @@
       "cg": "printify-6b0c84a7ef831803ba052114",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiWwf86PGCRPF",
       "size_values": {
@@ -55608,9 +55753,9 @@
       "cg": "printify-6b0c856d6203dbabd50fc8e2",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiWYMM4khjpnl",
       "size_values": {
@@ -55757,9 +55902,9 @@
       "cg": "printify-6b0c862960a1a77fdc05597f",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiWkGYxBIBMOO",
       "size_values": {
@@ -55906,9 +56051,9 @@
       "cg": "printify-6b0c86e93537f93c800678e7",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiWpkfRCYG2mr",
       "size_values": {
@@ -56055,9 +56200,9 @@
       "cg": "printify-6b0c8c72ad1e50676208b2c2",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiWY0tlwDup1x",
       "size_values": {
@@ -56205,9 +56350,9 @@
       "cg": "printify-6b0ca1453537f93c80069f73",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiWaGtUPeRsJF",
       "size_values": {
@@ -56356,9 +56501,9 @@
       "cg": "printify-6b0ca36b00d0f8054306143a",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiWnFeIBZq6sE",
       "size_values": {
@@ -56505,9 +56650,9 @@
       "cg": "printify-6b0ca958b322007ecc01d26b",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiWM6VfEyY1Vo",
       "size_values": {
@@ -56651,9 +56796,9 @@
       "cg": "printify-6b0c85743537f93c80067751",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiWEOjOrpoqrj",
       "size_values": {
@@ -56799,9 +56944,9 @@
       "cg": "printify-6b0c862fa1a9e69c94096ab0",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiWx2SFGM6ChM",
       "size_values": {
@@ -56945,9 +57090,9 @@
       "cg": "printify-6b0c86f1c472ba26ef0fc78a",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiWql6ZgC9wSB",
       "size_values": {
@@ -57091,9 +57236,9 @@
       "cg": "printify-6b0c8c79071efe07a406f9f0",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiWwZXvEQq3ME",
       "size_values": {
@@ -57237,9 +57382,9 @@
       "cg": "printify-6b0ca14b78a4245a520e12c0",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiWpq9yiQfCcm",
       "size_values": {
@@ -57383,9 +57528,9 @@
       "cg": "printify-6b0ca3737b9582003b0564cd",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiWl3d0CtFun5",
       "size_values": {
@@ -57528,9 +57673,9 @@
       "cg": "printify-6b0ca95ed27742f229010fcd",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiW5hRnAai46Y",
       "size_values": {
@@ -58640,7 +58785,7 @@
       },
       "hidden": true,
       "score": 18.69,
-      "rank": 213,
+      "rank": 215,
       "art_score": 2,
       "art_note": "Flat vector mockup style visuals fail to convey premium sportswear standards.",
       "needs_studio": true,
@@ -61032,9 +61177,9 @@
       "cg": "printify-6b0c857178a4245a520deca8",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXBJW8vOqEjr",
       "size_values": {
@@ -61135,7 +61280,7 @@
       },
       "hidden": true,
       "score": 18.6,
-      "rank": 200,
+      "rank": 201,
       "art_score": 3,
       "art_note": "Flat vector mockups instead of real photography, reducing the high-end appeal.",
       "needs_studio": true,
@@ -61169,9 +61314,9 @@
       "cg": "printify-6b0c857178a4245a520deca8",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXzZWaXu5lD4",
       "size_values": {
@@ -61310,9 +61455,9 @@
       "cg": "printify-6b0c857178a4245a520deca8",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXW32XtUNZva",
       "size_values": {
@@ -61451,9 +61596,9 @@
       "cg": "printify-6b0c857178a4245a520deca8",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXYfxWAtCSM3",
       "size_values": {
@@ -61722,9 +61867,9 @@
       "cg": "printify-6b0c862c981a4f08b00f0e15",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXXHyKliqdKX",
       "size_values": {
@@ -61860,9 +62005,9 @@
       "cg": "printify-6b0c862c981a4f08b00f0e15",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXXn6gnooQbY",
       "size_values": {
@@ -61965,7 +62110,7 @@
       },
       "hidden": true,
       "score": 18.6,
-      "rank": 201,
+      "rank": 202,
       "badge": "new",
       "art_score": 3,
       "art_note": "Flat vector mockups lack realism and do not meet high-end e-commerce standards.",
@@ -62000,9 +62145,9 @@
       "cg": "printify-6b0c862c981a4f08b00f0e15",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXWqKaipPIfp",
       "size_values": {
@@ -62141,9 +62286,9 @@
       "cg": "printify-6b0c862c981a4f08b00f0e15",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiX4sOvNhWe08",
       "size_values": {
@@ -62412,9 +62557,9 @@
       "cg": "printify-6b0c86eda1a9e69c94096b70",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXJqp0tScVQH",
       "size_values": {
@@ -62549,9 +62694,9 @@
       "cg": "printify-6b0c86eda1a9e69c94096b70",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXqrIfKN7DWJ",
       "size_values": {
@@ -62688,9 +62833,9 @@
       "cg": "printify-6b0c86eda1a9e69c94096b70",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXxYEgR0rrt3",
       "size_values": {
@@ -62828,9 +62973,9 @@
       "cg": "printify-6b0c86eda1a9e69c94096b70",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXwwoiloejRp",
       "size_values": {
@@ -63098,9 +63243,9 @@
       "cg": "printify-6b0c8c76ad1e50676208b2c5",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXorgN5c0Odb",
       "size_values": {
@@ -63236,9 +63381,9 @@
       "cg": "printify-6b0c8c76ad1e50676208b2c5",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXceOQI6bh22",
       "size_values": {
@@ -63341,7 +63486,7 @@
       },
       "hidden": true,
       "score": 18.6,
-      "rank": 202,
+      "rank": 203,
       "badge": "new",
       "art_score": 3,
       "art_note": "Flat vector illustrations rather than real product photography, lacking high-end campaign standards.",
@@ -63376,9 +63521,9 @@
       "cg": "printify-6b0c8c76ad1e50676208b2c5",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXAUj83TAZ5D",
       "size_values": {
@@ -63517,9 +63662,9 @@
       "cg": "printify-6b0c8c76ad1e50676208b2c5",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXwa41wZDjet",
       "size_values": {
@@ -63788,9 +63933,9 @@
       "cg": "printify-6b0ca148f353bdbec60e5d47",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXxtwVBBHq7U",
       "size_values": {
@@ -63925,9 +64070,9 @@
       "cg": "printify-6b0ca148f353bdbec60e5d47",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXXMfvEznzD6",
       "size_values": {
@@ -64064,9 +64209,9 @@
       "cg": "printify-6b0ca148f353bdbec60e5d47",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXQhgdzcXVBg",
       "size_values": {
@@ -64204,9 +64349,9 @@
       "cg": "printify-6b0ca148f353bdbec60e5d47",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXE1KRpeh6hD",
       "size_values": {
@@ -64474,9 +64619,9 @@
       "cg": "printify-6b0ca3707b9582003b0564c0",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXbO2MbMclxV",
       "size_values": {
@@ -64611,9 +64756,9 @@
       "cg": "printify-6b0ca3707b9582003b0564c0",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXwC6p7HEABr",
       "size_values": {
@@ -64750,9 +64895,9 @@
       "cg": "printify-6b0ca3707b9582003b0564c0",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXvQAUH7eFm4",
       "size_values": {
@@ -64890,9 +65035,9 @@
       "cg": "printify-6b0ca3707b9582003b0564c0",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiX9gb45FDzVq",
       "size_values": {
@@ -65779,9 +65924,9 @@
       "cg": "printify-6b0b79e9dd73b80fc2039f44",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViNJA7i3CaNrwA",
       "size_values": {
@@ -66070,9 +66215,9 @@
       "cg": "printify-6b0c83d7ad1e50676208a567",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXbsWcZZW2vX",
       "size_values": {
@@ -66504,9 +66649,9 @@
       "cg": "printify-6b0c8623c472ba26ef0fc667",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXezq2SHb3xw",
       "size_values": {
@@ -66645,9 +66790,9 @@
       "cg": "printify-6b0c86e25593bee60b0bb47e",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXFPTE6SeTF2",
       "size_values": {
@@ -66786,9 +66931,9 @@
       "cg": "printify-6b0c8c6bef831803ba052d0d",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXrG8sZ7rNsG",
       "size_values": {
@@ -67219,9 +67364,9 @@
       "cg": "printify-6b0ca952981a4f08b00f3fa0",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXGcSvl8FN3E",
       "size_values": {
@@ -70909,7 +71054,7 @@
       },
       "hidden": true,
       "score": 18.53,
-      "rank": 181,
+      "rank": 182,
       "art_score": 3,
       "art_note": "Flat vector-style technical drawings instead of professional studio photography.",
       "needs_studio": true,
@@ -70953,9 +71098,9 @@
       "cg": "printify-6b0c856a3537f93c80067741",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXWfo5dkNJ5Y",
       "size_values": {
@@ -71108,9 +71253,9 @@
       "cg": "printify-6b0c862660a1a77fdc055977",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiX6FFiPkq2eb",
       "size_values": {
@@ -71261,9 +71406,9 @@
       "cg": "printify-6b0c86e5ad1e50676208a968",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXBLsHcEhmZW",
       "size_values": {
@@ -71414,9 +71559,9 @@
       "cg": "printify-6b0c8c6fef831803ba052d18",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXHNNacNIPzf",
       "size_values": {
@@ -71567,9 +71712,9 @@
       "cg": "printify-6b0ca1413537f93c80069f6f",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXL5suxigfp6",
       "size_values": {
@@ -71720,9 +71865,9 @@
       "cg": "printify-6b0ca368981a4f08b00f37fb",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXTGqClI1th0",
       "size_values": {
@@ -71873,9 +72018,9 @@
       "cg": "printify-6b0ca955f353bdbec60e690b",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXw76f3cSt7S",
       "size_values": {
@@ -71978,7 +72123,7 @@
       },
       "hidden": true,
       "score": 18.52,
-      "rank": 217,
+      "rank": 219,
       "badge": "new",
       "art_score": 2,
       "art_note": "Flat vector templates lacking realistic lighting, texture, and photography.",
@@ -72013,9 +72158,9 @@
       "cg": "printify-6b0ca95c45fbfa32520917cb",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXAAytJ2amWQ",
       "size_values": {
@@ -72151,9 +72296,9 @@
       "cg": "printify-6b0ca95c45fbfa32520917cb",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXNc6mZJ81kt",
       "size_values": {
@@ -72291,9 +72436,9 @@
       "cg": "printify-6b0ca95c45fbfa32520917cb",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXfChx7vMJ0L",
       "size_values": {
@@ -72432,9 +72577,9 @@
       "cg": "printify-6b0ca95c45fbfa32520917cb",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiXsxXZNkQYrE",
       "size_values": {
@@ -72676,9 +72821,9 @@
       "cg": "printify-6b0b79e726d807955508929a",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_ViNJffwEAXWU8H",
       "size_values": {
@@ -73014,7 +73159,7 @@
       },
       "hidden": true,
       "score": 17.89,
-      "rank": 203,
+      "rank": 204,
       "badge": "new",
       "art_score": 3,
       "art_note": "Flat supplier mockup with digital print overlay lacks high-end e-commerce standards.",
@@ -73051,9 +73196,9 @@
       "cg": "printify-6b0a430ecefbb1b2e907a6f6",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_Vi1v2kbRKuKg2T",
       "size_values": {
@@ -73227,7 +73372,7 @@
       },
       "hidden": false,
       "score": 17.55,
-      "rank": 51,
+      "rank": 209,
       "art_score": 3,
       "art_note": "The image appears as a basic digital render with a generic composited product design against a flat black background.",
       "needs_studio": true,
@@ -73843,9 +73988,9 @@
       "cg": "printify-6b0a4313cefbb1b2e907a6fb",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_Vi1veCEg6GCLeS",
       "size_values": {
@@ -74299,9 +74444,9 @@
       "cg": "printify-6b0a4311cc80e1f59c068564",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_Vi1vMxAP53gbyU",
       "size_values": {
@@ -75780,15 +75925,15 @@
       },
       "hidden": true,
       "score": 16.44,
-      "rank": 204,
+      "rank": 205,
       "img_checked": "2026-11-25",
       "fam": "aesthetic-icon-women",
       "cg": "t-aesthetic-icon-women-s-racerback-tank-top-model-t60",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": false,
       "stripe_product_id": "prod_VhASWHYvfU6rd8",
@@ -76018,9 +76163,9 @@
       "cg": "t-sudadera-corta-de-mujer-dpf-monogram-de-cuello-redondo",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "art_score": 9,
@@ -76222,10 +76367,10 @@
       "fam": "leggings-cintura-alta",
       "cg": "t-leggings-de-cintura-alta-de-mujer-dpf-tough-bitch",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": false,
       "art_score": 8,
@@ -76413,15 +76558,15 @@
       },
       "hidden": true,
       "score": 16.43,
-      "rank": 182,
+      "rank": 183,
       "ai_fail": 1,
       "fam": "citron-leggings-cintura",
       "cg": "t-dpf-citron-leggings-de-cintura-alta",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": false,
       "art_score": 3,
@@ -77053,9 +77198,9 @@
       "cg": "t-a-picture-from-kefir-https-kefirapp-com-w-racerback-active-tank-tops",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": false,
       "art_score": 4,
@@ -77518,7 +77663,7 @@
       },
       "hidden": true,
       "score": 16.4,
-      "rank": 190,
+      "rank": 191,
       "ai_fail": 1,
       "fam": "premium-fit-immortal",
       "cg": "t-daz-premium-fit-immortal-mindset-abstract",
@@ -78018,9 +78163,9 @@
       "cg": "printify-6b08e9fb185c69c666042851",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VheD8G4W0H1YM6",
       "size_values": {
@@ -78182,9 +78327,9 @@
       "cg": "t-daz-premium-fit-plume-falda-deportiva-de-cintura-alta",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "art_score": 8,
@@ -79312,10 +79457,10 @@
       "fam": "ink-leggings-yoga",
       "cg": "t-dpf-ink-leggings-de-yoga",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": false,
       "ai_fail": 1,
@@ -81988,9 +82133,9 @@
       "cg": "t-descarga-racerback-sports-bra",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "img_checked": "2026-11-25",
@@ -82215,9 +82360,9 @@
       "cg": "t-daz-premium-fit-volt-top-deportivo-de-espalda-cruzada",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "art_score": 5,
@@ -82843,9 +82988,9 @@
       "cg": "t-design-yoga-top-xg005kn07",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": false,
       "art_score": 4,
@@ -85040,9 +85185,9 @@
       "cg": "t-conjunto-de-yoga-dpf-tough-bitch",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": false,
       "art_score": 4,
@@ -85257,14 +85402,14 @@
       },
       "hidden": true,
       "score": 16.09,
-      "rank": 183,
+      "rank": 184,
       "fam": "conjunto-tough-bitch",
       "cg": "t-conjunto-tough-bitch-women-s-short-yoga-set-modelsets",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": false,
       "img_checked": "2026-11-25",
@@ -85489,9 +85634,9 @@
       "cg": "t-conjunto-violeta-de-camiseta-y-shorts-dpf-tough-bitch",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": false,
       "stripe_product_id": "prod_VhAQ3ioWOU7ky2",
@@ -86015,10 +86160,10 @@
       "fam": "monochrome-star-leggings",
       "cg": "t-dpf-monochrome-star-leggings-de-cintura-alta",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": true,
       "stripe_product_id": "prod_VhAQbAG2MMBDww",
@@ -86208,10 +86353,10 @@
       "fam": "amethyst-leggings-yoga",
       "cg": "t-dpf-amethyst-leggings-de-yoga-de-cintura-alta",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": false,
       "stripe_product_id": "prod_VhAQkUSHs7Dusc",
@@ -86421,10 +86566,10 @@
       "fam": "kaleido-leggings-yoga",
       "cg": "t-dpf-kaleido-leggings-de-yoga-de-cintura-alta",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": false,
       "stripe_product_id": "prod_VhAQotcoE8U7kv",
@@ -87987,10 +88132,10 @@
       "fam": "rebel-hearts-leggings",
       "cg": "t-dpf-rebel-hearts-leggings-con-bolsillos",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": true,
       "stripe_product_id": "prod_VhARAlGqbIYDya",
@@ -88220,10 +88365,10 @@
       "fam": "star-pocket-leggings",
       "cg": "t-dpf-star-pocket-leggings-con-bolsillos",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": true,
       "stripe_product_id": "prod_VhARoAJUMgWno0",
@@ -89155,9 +89300,9 @@
       "cg": "t-design-yoga-zipper-vest",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "art_score": 4,
@@ -89877,9 +90022,9 @@
       "cg": "t-descarga-cross-back-sports-bra",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "img_checked": "2026-11-25",
@@ -90679,9 +90824,9 @@
       "cg": "t-ivan21-backless-split-knotted-yoga-active-tank-tops",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": false,
       "img_checked": "2026-11-25",
@@ -91606,9 +91751,9 @@
       "cg": "t-dpf-violette-top-deportivo-de-cuadros-y-espalda-cruzada",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "stripe_product_id": "prod_VhARemP59tWsS2",
@@ -91809,9 +91954,9 @@
       "cg": "t-dpf-onyx-top-deportivo-de-espalda-cruzada",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "img_checked": "2026-11-25",
@@ -92014,9 +92159,9 @@
       "cg": "t-dpf-sel-ne-top-deportivo-de-espalda-cruzada",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "stripe_product_id": "prod_VhARjmg6XkU2if",
@@ -92219,9 +92364,9 @@
       "cg": "t-dpf-amethyste-top-deportivo-de-espalda-cruzada",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "stripe_product_id": "prod_VhARQ9c3foIa2U",
@@ -92425,9 +92570,9 @@
       "cg": "t-descarga-cross-back-sports-bra",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "img_checked": "2026-11-25",
@@ -93279,9 +93424,9 @@
       "cg": "t-dpf-astrale-top-deportivo-de-estrellas-y-espalda-anudada",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "stripe_product_id": "prod_VhARG1TaK5RUK1",
@@ -93496,9 +93641,9 @@
       "cg": "t-dpf-rosea-top-deportivo-geometrico-de-espalda-anudada",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "stripe_product_id": "prod_VhAR6mjkm01MNf",
@@ -93702,7 +93847,7 @@
       },
       "hidden": true,
       "score": 15.94,
-      "rank": 184,
+      "rank": 185,
       "ai_priority": true,
       "fam": "top",
       "cg": "t-top-dpf",
@@ -94232,9 +94377,9 @@
       "cg": "t-balsamo-corporal-elevador-daz-premium-fit",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "art_score": 5,
@@ -94363,9 +94508,9 @@
       "cg": "t-balsamo-corporal-energetico-daz-premium-fit",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "art_score": 6,
@@ -94494,9 +94639,9 @@
       "cg": "t-balsamo-corporal-para-dormir-daz-premium-fit",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "art_score": 6,
@@ -94625,9 +94770,9 @@
       "cg": "t-balsamo-corporal-relajante-daz-premium-fit",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "art_score": 6,
@@ -94756,9 +94901,9 @@
       "cg": "t-balsamo-corporal-sin-perfume-daz-premium-fit",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "art_score": 6,
@@ -102726,9 +102871,9 @@
       "cg": "t-and-feathers-pattern-lilipinso-cross-back-string-sports-bra-high-waist-shorts",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "img_checked": "2026-11-25",
@@ -102891,9 +103036,9 @@
       "cg": "t-action-painting-i-mila-blau-women-s-all-over-print-sports-bra",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "img_checked": "2026-11-25",
@@ -104802,7 +104947,7 @@
       },
       "hidden": true,
       "score": 15.69,
-      "rank": 214,
+      "rank": 216,
       "ai_priority": true,
       "img_checked": "2026-11-27",
       "fam": "essential-performance-cap",
@@ -106159,7 +106304,7 @@
       },
       "hidden": true,
       "score": 15.67,
-      "rank": 209,
+      "rank": 210,
       "ai_priority": true,
       "img_checked": "2026-11-25",
       "fam": "sudadera-cuello-redondo",
@@ -106506,10 +106651,10 @@
       "fam": "wire-leggings-cintura",
       "cg": "t-dpf-wire-leggings-de-cintura-alta",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": false,
       "stripe_product_id": "prod_VhAR1hFqZQaE0q",
@@ -108016,9 +108161,9 @@
       "cg": "t-shorts-deportivos-de-mujer-dpf-tough-bitch-de-doble-capa",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "stripe_product_id": "prod_VhAREXK0yHWtG0",
@@ -108166,9 +108311,9 @@
       "cg": "printful-484199287",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VhARxCuJ4y7mtu",
       "size_values": {
@@ -108305,9 +108450,9 @@
       "cg": "printful-484199287",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VhARonzUuFtjnB",
       "size_values": {
@@ -108936,10 +109081,10 @@
       "fam": "smoke-leggings-estampados",
       "cg": "t-dpf-smoke-leggings-estampados",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": false,
       "stripe_product_id": "prod_VhAR2fAssaVpZF",
@@ -109143,10 +109288,10 @@
       "fam": "essential-leggings-negros",
       "cg": "t-dpf-essential-leggings-negros",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": false,
       "stripe_product_id": "prod_VhARexgwDqpDFa",
@@ -109291,15 +109436,15 @@
       },
       "hidden": true,
       "score": 15.61,
-      "rank": 210,
+      "rank": 211,
       "img_checked": "2026-11-25",
       "fam": "sudadera-mujer-tough",
       "cg": "printful-484201718",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VhAR3EqSLTwXZu",
       "size_values": {
@@ -109452,9 +109597,9 @@
       "cg": "printful-484201718",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VhARcilBkrjqx6",
       "size_values": {
@@ -111984,9 +112129,9 @@
       "cg": "t-descarga-cross-back-pocket-sport-dress",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "img_checked": "2026-11-25",
@@ -112206,9 +112351,9 @@
       "cg": "t-descarga-cross-back-pocket-sport-dress",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "img_checked": "2026-11-25",
@@ -112417,10 +112562,10 @@
       "fam": "premium-fit-tough",
       "cg": "t-daz-premium-fit-tough-leggings-de-cintura-alta-con-bolsillos",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": false,
       "stripe_product_id": "prod_VhASeCVBwbsCKr",
@@ -112630,10 +112775,10 @@
       "fam": "premium-fit-tough",
       "cg": "t-daz-premium-fit-tough-plaid-leggings-de-cintura-alta-a-cuadros",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": false,
       "stripe_product_id": "prod_VhASrz3KP4qzaV",
@@ -113083,9 +113228,9 @@
       "cg": "t-mono-corto-deportivo-dpf-no-permission-con-espalda-abierta",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "stripe_product_id": "prod_VhASbfyxWV2wdq",
@@ -113298,9 +113443,9 @@
       "cg": "t-mono-corto-deportivo-dpf-no-permission-con-espalda-abierta",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "stripe_product_id": "prod_VhASbvQqm0adAo",
@@ -113930,9 +114075,9 @@
       "cg": "printify-6b08ea0108b8102972076713",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VheDU6C5salEMr",
       "size_values": {
@@ -114027,7 +114172,7 @@
       },
       "hidden": true,
       "score": 15.56,
-      "rank": 229,
+      "rank": 231,
       "img_checked": "2026-11-27",
       "fam": "essential-women-s",
       "cg": "printify-6b0908851d99e97edf0dc8a0",
@@ -115761,9 +115906,9 @@
       "cg": "t-abstract-organic-pattern-design-background-free-vector-front-zip-racer-back-sports",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "page": false,
       "img_checked": "2026-11-25",
@@ -116017,10 +116162,10 @@
       "fam": "violet-star-leggings",
       "cg": "t-dpf-violet-star-leggings-de-tiro-bajo",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "page": false,
       "stripe_product_id": "prod_VhASp4c2N4mYX9",
@@ -116558,15 +116703,15 @@
       },
       "hidden": true,
       "score": 15.53,
-      "rank": 185,
+      "rank": 186,
       "img_checked": "2026-11-27",
       "fam": "essential-women-s",
       "cg": "printify-6b09088a6d0e8a5424044b32",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VhgNIcu42SvLEk",
       "size_values": {
@@ -117302,9 +117447,9 @@
       "cg": "printful-484206291",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VhASTShhGknj4u",
       "size_values": {
@@ -117434,9 +117579,9 @@
       "cg": "printful-484206291",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VhASc8sXrh5AL9",
       "size_values": {
@@ -117699,9 +117844,9 @@
       "cg": "printful-484200714",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VhAScwdAmAoqv1",
       "size_values": {
@@ -117839,9 +117984,9 @@
       "cg": "printful-484200714",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VhASMbiWrzrBwC",
       "size_values": {
@@ -117980,15 +118125,15 @@
       },
       "hidden": true,
       "score": 15.51,
-      "rank": 205,
+      "rank": 206,
       "img_checked": "2026-11-27",
       "fam": "essential-women-s",
       "cg": "printify-6b090887d60c2fd53c025918",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VhgN5p384toxNL",
       "size_values": {
@@ -118513,7 +118658,7 @@
       },
       "hidden": true,
       "score": 15.5,
-      "rank": 186,
+      "rank": 187,
       "badge": "new",
       "art_score": 3,
       "art_note": "Flat mockup style renders and supplier size chart limit visual elevation.",
@@ -118561,9 +118706,9 @@
       "cg": "printify-6b08e9feedc552ae3508c0cb",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VheDauChMkbT8x",
       "size_values": {
@@ -120058,7 +120203,7 @@
       },
       "hidden": true,
       "score": 14.89,
-      "rank": 218,
+      "rank": 220,
       "art_score": 2,
       "art_note": "Flat supplier mockup style lacking professional studio lighting and model photography.",
       "needs_studio": true,
@@ -120093,9 +120238,9 @@
       "cg": "printify-6b089504d4c50971c2032992",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VhYMDwAzoMN0Fo",
       "size_values": {
@@ -120199,7 +120344,7 @@
       },
       "hidden": true,
       "score": 14.89,
-      "rank": 219,
+      "rank": 221,
       "badge": "new",
       "art_score": 2,
       "art_note": "Flat vector mockup style graphics that lack realism and high-end studio photography standards.",
@@ -120235,9 +120380,9 @@
       "cg": "printify-6b089514edc552ae3508711c",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VhYMHpkfyuVTYh",
       "size_values": {
@@ -120340,7 +120485,7 @@
       },
       "hidden": true,
       "score": 14.89,
-      "rank": 220,
+      "rank": 222,
       "art_score": 2,
       "art_note": "",
       "needs_studio": true,
@@ -120375,9 +120520,9 @@
       "cg": "printify-6b08951c155f8bb8d107fbe2",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VhYN1Tvhb1hAmL",
       "size_values": {
@@ -120481,7 +120626,7 @@
       },
       "hidden": true,
       "score": 14.89,
-      "rank": 221,
+      "rank": 223,
       "badge": "new",
       "art_score": 2,
       "art_note": "Flat vector mockups lacking real photography or professional depth.",
@@ -120517,9 +120662,9 @@
       "cg": "printify-6b089a02867aed6ed008c517",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VhYhgzUKLHuMF1",
       "size_values": {
@@ -120625,7 +120770,7 @@
       },
       "hidden": false,
       "score": 14.73,
-      "rank": 56,
+      "rank": 224,
       "art_score": 2,
       "art_note": "The images are flat supplier mockups rather than professional campaign or studio shots.",
       "needs_studio": true,
@@ -120660,9 +120805,9 @@
       "cg": "printify-6b089524155f8bb8d107fbee",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VhYNCgUSHC5sa1",
       "size_values": {
@@ -122247,9 +122392,9 @@
       "cg": "printify-6b089526d4c50971c20329b9",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VhYNCBK1hkMY14",
       "size_values": {
@@ -122623,9 +122768,9 @@
       "cg": "printify-6b08950ad4c50971c2032998",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VhYNFmpXDfALep",
       "size_values": {
@@ -122773,9 +122918,9 @@
       "cg": "printify-6b089511a6afac34150de014",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VhYNyPcpnPa33U",
       "size_values": {
@@ -122919,9 +123064,9 @@
       "cg": "printify-6b089a07db66d9659e068f9a",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VhYhyumP46MgZv",
       "size_values": {
@@ -124965,9 +125110,9 @@
       "cg": "printify-6b0895076a219864bc0f1429",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VhYNi6kVM8G7Wn",
       "size_values": {
@@ -125188,9 +125333,9 @@
       "cg": "printify-6b08951fedc552ae35087130",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VhYNDrPo2Jwb8U",
       "size_values": {
@@ -125448,9 +125593,9 @@
       "cg": "printify-6b089a056a219864bc0f18e4",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_VhYht6NNLwifSk",
       "size_values": {
@@ -127506,10 +127651,10 @@
       "badge": "new",
       "fam": "exclusive-piece",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_ViiYLiCtCQ0VLs",
       "stripe_payment_link": "https://buy.stripe.com/7sY14oafiaCMeyW6iq1h03x",
@@ -127592,10 +127737,10 @@
       "badge": "new",
       "fam": "exclusive-piece",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_ViiYejhqtxwWL7",
       "stripe_payment_link": "https://buy.stripe.com/8x2aEYevy3ak62qayG1h03y",
@@ -127678,10 +127823,10 @@
       "badge": "new",
       "fam": "geometric-sunrise-capri",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_ViiYIBiZwEeEuH",
       "stripe_payment_link": "https://buy.stripe.com/00weVefzC3ak1MabCK1h03z",
@@ -127761,10 +127906,10 @@
       "badge": "new",
       "fam": "exclusive-piece",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_ViiYbxzwUkmEmB",
       "stripe_payment_link": "https://buy.stripe.com/aFaeVe0EIbGQ4YmcGO1h03A",
@@ -127867,10 +128012,10 @@
       "badge": "new",
       "fam": "retro-groove-flare",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_ViiYE0vkzFbrDW",
       "stripe_payment_link": "https://buy.stripe.com/9B65kEbjm3ak4Ym6iq1h03B",
@@ -127968,10 +128113,10 @@
       "badge": "new",
       "fam": "exclusive-piece",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_ViiYF5NtE9kkcP",
       "stripe_payment_link": "https://buy.stripe.com/7sYcN6dru7qAbmK22a1h03C",
@@ -128072,10 +128217,10 @@
       "badge": "new",
       "fam": "amethyst-bloom-flare",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_ViiYkB4ndFStNI",
       "stripe_payment_link": "https://buy.stripe.com/3cIfZievy6mwbmKbCK1h03D",
@@ -128684,9 +128829,9 @@
       "fam": "solar-athletic-shorts",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiYsfWLSMoMjL",
       "stripe_payment_link": "https://buy.stripe.com/eVq8wQdru8uE8ay7mu1h03K",
@@ -128773,9 +128918,9 @@
       "fam": "camo-emerald-athletic",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiYcJ4wMt7VNq",
       "stripe_payment_link": "https://buy.stripe.com/5kQ9AU87a5iscqO7mu1h03L",
@@ -128862,9 +129007,9 @@
       "fam": "night-camo-athletic",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiYANuRMGgfgv",
       "stripe_payment_link": "https://buy.stripe.com/9B68wQ5Z226gfD07mu1h03M",
@@ -128951,9 +129096,9 @@
       "fam": "golden-grain-athletic",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_ViiYoaEJVYfWg7",
       "stripe_payment_link": "https://buy.stripe.com/fZu6oIgDG8uEeyW0Y61h03N",
@@ -130240,10 +130385,10 @@
       "badge": "new",
       "fam": "high-performance-leggings",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_ViiYTBkDzKegRn",
       "stripe_payment_link": "https://buy.stripe.com/fZu8wQcnq8uE2Qe0Y61h041",
@@ -130443,10 +130588,10 @@
       "badge": "new",
       "fam": "luxury-leggings",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_ViiYCrcABS8S2c",
       "stripe_payment_link": "https://buy.stripe.com/28EbJ22MQ9yIduScGO1h043",
@@ -130526,10 +130671,10 @@
       "badge": "new",
       "fam": "leggings",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_ViiYv79qFQ7oJW",
       "stripe_payment_link": "https://buy.stripe.com/aFa14o87a12c2Qe36e1h044",
@@ -130609,10 +130754,10 @@
       "badge": "new",
       "fam": "essential-athletic-piece",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_ViiYV1Y0g9ABCA",
       "stripe_payment_link": "https://buy.stripe.com/fZufZibjmfX64Ym0Y61h045",
@@ -130695,10 +130840,10 @@
       "badge": "new",
       "fam": "leggings",
       "look": [
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
         "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03",
-        "interestprint-interestprint-dpf-yoga-jumpsuit-bunny-violet"
+        "printify-6b0f6bc515fe140531057d03"
       ],
       "stripe_product_id": "prod_ViiYjoIv0VQQsE",
       "stripe_payment_link": "https://buy.stripe.com/28EfZicnq8uEeyW0Y61h046",
@@ -136075,9 +136220,9 @@
       "cg": "printify-6b089b47867aed6ed008c5e1",
       "look": [
         "printify-6b0f7d2b15fe14053105976b-black-stitching",
+        "printify-6b0f6b6f7432ec888f0448e9",
         "interestprint-interestprint-dpf-yoga-set-bunny-gold",
-        "interestprint-interestprint-dpf-yoga-top-bunny-pink",
-        "printify-6b0f6bc515fe140531057d03"
+        "interestprint-interestprint-dpf-yoga-top-bunny-pink"
       ],
       "stripe_product_id": "prod_VhYwYwisLPM87a",
       "size_values": {
