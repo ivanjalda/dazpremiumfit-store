@@ -1146,56 +1146,56 @@
     "v": 2
   },
   "compresion-hombre": {
-    "blueprint_id": 2928,
-    "blueprint": "Rashguard Tee",
-    "provider_id": 52,
-    "provider": "Stakes Manufacturing",
+    "blueprint_id": 2867,
+    "blueprint": "Women's Rashguard Tee",
+    "provider_id": 99,
+    "provider": "Printify Choice",
     "variant_ids": [
-      157142,
-      157145,
-      157148,
-      157149,
-      157152,
-      157153,
-      157154,
-      157155,
-      157157,
-      157158,
-      157159,
-      157161,
-      157162,
-      157164,
-      157165,
-      157167,
-      157169,
-      157170,
-      157171,
-      157172,
-      157175
+      157939,
+      157940,
+      157941,
+      157942,
+      157943,
+      157946,
+      157947,
+      157949,
+      157950,
+      157951,
+      157952,
+      157954,
+      157956,
+      157957,
+      157958,
+      157959,
+      157960,
+      157961,
+      157962,
+      157964,
+      157965,
+      157966,
+      157967,
+      157968,
+      157969,
+      157971,
+      157972,
+      157973,
+      157974,
+      157975,
+      157976
     ],
     "position": "front",
     "positions": [
       "front",
-      "back",
-      "left_sleeve",
-      "right_sleeve"
+      "back"
     ],
     "areas": {
       "front": [
-        3425,
-        3882
+        2516,
+        2862
       ],
       "back": [
-        3425,
-        3882
-      ],
-      "left_sleeve": [
-        1181,
-        1181
-      ],
-      "right_sleeve": [
-        1181,
-        1181
+        2516,
+        2862
       ]
     },
     "v": 2
@@ -1305,37 +1305,31 @@
     "v": 2
   },
   "mallas-hombre": {
-    "blueprint_id": 509,
-    "blueprint": "Women's Casual Spandex Leggings (AOP)",
+    "blueprint_id": 256,
+    "blueprint": "Women's Cut & Sew Casual Leggings (AOP)",
     "provider_id": 99,
     "provider": "Printify Choice",
     "variant_ids": [
-      72429,
-      72430,
-      72431,
-      72432,
-      72433,
-      72434,
-      112129,
-      112130,
-      112131,
-      112132,
-      112133,
-      112134
+      45661,
+      45663,
+      45665,
+      45667,
+      45669,
+      45671
     ],
-    "position": "right_leg",
+    "position": "left_side",
     "positions": [
-      "right_leg",
-      "left_leg"
+      "left_side",
+      "right_side"
     ],
     "areas": {
-      "right_leg": [
-        3144,
-        5706
+      "left_side": [
+        7616,
+        12103
       ],
-      "left_leg": [
-        3144,
-        5706
+      "right_side": [
+        7616,
+        12103
       ]
     },
     "v": 2
@@ -1403,12 +1397,12 @@
     "v": 2
   },
   "esterilla-yoga": {
-    "blueprint_id": 588,
-    "blueprint": "Foam Yoga Mat",
+    "blueprint_id": 788,
+    "blueprint": "Rubber Yoga Mat",
     "provider_id": 99,
     "provider": "Printify Choice",
     "variant_ids": [
-      71786
+      74936
     ],
     "position": "front",
     "positions": [
@@ -1416,8 +1410,8 @@
     ],
     "areas": {
       "front": [
-        3600,
-        10800
+        7795,
+        21024
       ]
     },
     "v": 2
@@ -1588,21 +1582,21 @@
     "v": 2
   },
   "gorro|Navy": {
-    "blueprint_id": 5665,
-    "blueprint": "12\" Solid Cuffed Beanie",
-    "provider_id": 217,
-    "provider": "Fulfill Engine",
+    "blueprint_id": 1691,
+    "blueprint": "Classic Cuffed Beanie (Embroidery)",
+    "provider_id": 99,
+    "provider": "Printify Choice",
     "variant_ids": [
-      254072
+      116425
     ],
-    "position": "front_embroidery",
+    "position": "front",
     "positions": [
-      "front_embroidery"
+      "front"
     ],
     "areas": {
-      "front_embroidery": [
-        1200,
-        675
+      "front": [
+        1500,
+        525
       ]
     },
     "v": 2
@@ -1678,48 +1672,36 @@
     "v": 2
   },
   "camiseta|Black": {
-    "blueprint_id": 6,
-    "blueprint": "Unisex Heavy Cotton Tee",
-    "provider_id": 99,
-    "provider": "Printify Choice",
+    "blueprint_id": 1350,
+    "blueprint": "Unisex Heavy Cotton Pocket Tee",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
     "variant_ids": [
-      12124,
-      12125,
-      12126,
-      12127,
-      12128,
-      12129,
-      24039,
-      24171
+      102629,
+      102630,
+      102631,
+      102632,
+      102633,
+      102634
     ],
-    "position": "front",
+    "position": "pocket",
     "positions": [
-      "back",
-      "neck",
-      "front",
-      "right_sleeve",
-      "left_sleeve"
+      "pocket",
+      "above_pocket",
+      "back"
     ],
     "areas": {
+      "pocket": [
+        900,
+        900
+      ],
+      "above_pocket": [
+        900,
+        900
+      ],
       "back": [
-        3951,
-        4919
-      ],
-      "neck": [
-        750,
-        750
-      ],
-      "front": [
-        3951,
-        4919
-      ],
-      "right_sleeve": [
-        960,
-        960
-      ],
-      "left_sleeve": [
-        960,
-        960
+        2976,
+        3398
       ]
     },
     "v": 2
@@ -2365,33 +2347,48 @@
     "v": 2
   },
   "chaqueta-cremallera|Black": {
-    "blueprint_id": 66,
-    "blueprint": "Unisex Heavy Blend™ Full Zip Hooded Sweatshirt",
-    "provider_id": 39,
-    "provider": "SwiftPOD",
+    "blueprint_id": 3709,
+    "blueprint": "Full-Zip Hooded Sweatshirt",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
     "variant_ids": [
-      31930,
-      31940,
-      31950,
-      31960,
-      31970,
-      32791,
-      32801,
-      32811
+      204956,
+      204958,
+      204976,
+      204981,
+      205000,
+      205002,
+      205022,
+      205034
     ],
-    "position": "front",
+    "position": "left_chest_dtf",
     "positions": [
-      "front",
-      "back"
+      "left_chest_dtf",
+      "right_chest_dtf",
+      "back_dtf",
+      "left_sleeve_dtf",
+      "right_sleeve_dtf"
     ],
     "areas": {
-      "front": [
-        3461,
-        2306
+      "left_chest_dtf": [
+        1200,
+        1050
       ],
-      "back": [
-        3461,
-        3955
+      "right_chest_dtf": [
+        1200,
+        1050
+      ],
+      "back_dtf": [
+        2736,
+        3192
+      ],
+      "left_sleeve_dtf": [
+        1050,
+        4200
+      ],
+      "right_sleeve_dtf": [
+        1050,
+        4200
       ]
     },
     "v": 2
@@ -2966,6 +2963,116 @@
       "front_right_chest": [
         1200,
         1050
+      ]
+    },
+    "v": 2
+  },
+  "manga-larga|Charcoal": {
+    "blueprint_id": 1994,
+    "blueprint": "Men's Long Sleeve Tee",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      122856,
+      122857,
+      122858,
+      122859,
+      122860,
+      122861,
+      122862,
+      122863
+    ],
+    "position": "front",
+    "positions": [
+      "front",
+      "back",
+      "left_wrist_dtf",
+      "right_wrist_dtf"
+    ],
+    "areas": {
+      "front": [
+        2752,
+        3142
+      ],
+      "back": [
+        2752,
+        3142
+      ],
+      "left_wrist_dtf": [
+        1050,
+        600
+      ],
+      "right_wrist_dtf": [
+        1050,
+        600
+      ]
+    },
+    "v": 2
+  },
+  "cortavientos|Forest Green": {
+    "blueprint_id": 4103,
+    "blueprint": "Full-Zip Wind Jacket",
+    "provider_id": 99,
+    "provider": "Printify Choice",
+    "variant_ids": [
+      221341,
+      221371,
+      221372,
+      221392,
+      221394,
+      221410,
+      221411,
+      221422,
+      221423
+    ],
+    "position": "left_chest_dtf",
+    "positions": [
+      "left_chest_dtf",
+      "right_chest_dtf",
+      "back_dtf",
+      "left_sleeve_dtf",
+      "right_sleeve_dtf"
+    ],
+    "areas": {
+      "left_chest_dtf": [
+        1200,
+        1050
+      ],
+      "right_chest_dtf": [
+        1200,
+        1050
+      ],
+      "back_dtf": [
+        2700,
+        4200
+      ],
+      "left_sleeve_dtf": [
+        1050,
+        4200
+      ],
+      "right_sleeve_dtf": [
+        1050,
+        4200
+      ]
+    },
+    "v": 2
+  },
+  "gorra-snapback|Dark Heather": {
+    "blueprint_id": 1526,
+    "blueprint": "Flat Bill Snapback",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      109560
+    ],
+    "position": "front",
+    "positions": [
+      "front"
+    ],
+    "areas": {
+      "front": [
+        1200,
+        675
       ]
     },
     "v": 2

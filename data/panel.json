@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-02 23:55 UTC",
+  "updated": "2026-12-03 05:56 UTC",
   "totals": {
-    "catalogo": 953,
-    "a_la_vista": 865,
-    "disenos_a_la_vista": 719,
-    "ocultos": 88,
+    "catalogo": 1091,
+    "a_la_vista": 997,
+    "disenos_a_la_vista": 821,
+    "ocultos": 94,
     "ia_revisados": 832,
-    "ia_pendientes": 121,
-    "con_boton_de_pago": 865,
+    "ia_pendientes": 259,
+    "con_boton_de_pago": 997,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 53,
     "ventas_30_dias": 0,
@@ -17,13 +17,13 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Esperando la IA": 6,
+    "Esperando la IA": 12,
     "Ya no está en el proveedor": 82
   },
   "suppliers": {
     "Printify": {
-      "visibles": 584,
-      "ocultos": 37
+      "visibles": 716,
+      "ocultos": 43
     },
     "InterestPrint": {
       "visibles": 67,
@@ -39,17 +39,6 @@
     }
   },
   "guard": [
-    {
-      "date": "2026-11-26",
-      "n": 5,
-      "fixes": [
-        "Mezcla de Café de Cáñamo: inspección IA: era coffee bag (unisex) → hombre/bolsos-carteras, mujer/bolsos-carteras",
-        "Top Deportivo con Cremallera: inspección IA: era sports bra (women) → mujer/ropa-interior",
-        "DAZ Joint Support Capsules: inspección IA: era supplement (unisex) → decor",
-        "Café de Cáñamo Tostado Medio: inspección IA: era coffee bag (unisex) → hombre/bolsos-carteras, mujer/bolsos-carteras",
-        "Shorts de doble capa Tough: inspección IA: era shorts (women) → mujer/pantalones-cortos"
-      ]
-    },
     {
       "date": "2026-11-27",
       "n": 4,
@@ -140,6 +129,11 @@
     },
     {
       "date": "2026-12-02",
+      "n": 0,
+      "fixes": []
+    },
+    {
+      "date": "2026-12-03",
       "n": 0,
       "fixes": []
     }
@@ -573,6 +567,60 @@
     }
   ],
   "hidden": [
+    {
+      "id": "printify-6b10be4bb3077906f80efe15",
+      "n": "Pieza Emblem Sweat Slay",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10be4bb3077906f80efe15/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
+      "c": "hombre/camiseta",
+      "pr": 110.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
+    {
+      "id": "printify-6b10cc4c880d9c08ef0b1ac8",
+      "n": "Pieza Emblem Sweat Slay",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10cc4c880d9c08ef0b1ac8/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
+      "c": "hombre/camiseta",
+      "pr": 110.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
+    {
+      "id": "printify-6b10da5e9168ead975109a2e",
+      "n": "Pieza Emblem Sweat Slay",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10da5e9168ead975109a2e/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
+      "c": "hombre/camiseta",
+      "pr": 110.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
+    {
+      "id": "printify-6b10e88534cb734f74033d40",
+      "n": "Pieza Emblem Sweat Slay",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10e88534cb734f74033d40/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
+      "c": "hombre/camiseta",
+      "pr": 110.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
+    {
+      "id": "printify-6b10f68f3b166503c904e68b",
+      "n": "Pieza Emblem Sweat Slay",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10f68f3b166503c904e68b/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
+      "c": "hombre/camiseta",
+      "pr": 110.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
+    {
+      "id": "printify-6b1104398712c7ce330f6e7a",
+      "n": "Pieza Emblem Sweat Slay",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1104398712c7ce330f6e7a/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
+      "c": "hombre/camiseta",
+      "pr": 110.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
     {
       "id": "printify-6b0f6bda57d40efe1c0f1a71",
       "n": "Pieza Tough Bitch Queen",
@@ -1367,25 +1415,64 @@
     }
   ],
   "log": [
-    "Dirección de la tienda: https://dazpremiumfit.com",
-    "CSV leído: interestprint_dpf.csv",
-    "CSV leído: shopify_productos.csv",
-    "CSV leído: telegram.csv",
-    "CSV leído: wish4.csv",
-    "Printify: 590 piezas leídas",
-    "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 47 s",
-    "Productos en catálogo: 953 · a la vista: 865 · archivados: 82",
-    "⏱ catálogo, precios y limpieza: 0 s",
-    "Stripe: ventas leídas de 0 productos",
-    "⏱ ventas, visitas y cupones: 0 s",
-    "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
-    "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
-    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 121",
-    "⏱ revisión con IA: 126 s",
-    "⏱ vigilante: 0 s",
-    "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: enlace normal listo para printify-6b10be679a01d340b505e870-white",
+    "Stripe: enlace normal listo para printify-6b10cc602f092f163c087b7a-black",
+    "Stripe: enlace normal listo para printify-6b10cc602f092f163c087b7a-dark-smoke-grey",
+    "Stripe: enlace normal listo para printify-6b10cc602f092f163c087b7a-true-red",
+    "Stripe: enlace normal listo para printify-6b10cc602f092f163c087b7a-true-royal",
+    "Stripe: enlace normal listo para printify-6b10cc602f092f163c087b7a-white",
+    "Stripe: enlace normal listo para printify-6b10da7234cb734f740329ab-black",
+    "Stripe: enlace normal listo para printify-6b10da7234cb734f740329ab-dark-smoke-grey",
+    "Stripe: enlace normal listo para printify-6b10da7234cb734f740329ab-true-red",
+    "Stripe: enlace normal listo para printify-6b10da7234cb734f740329ab-true-royal",
+    "Stripe: enlace normal listo para printify-6b10da7234cb734f740329ab-white",
+    "Stripe: enlace normal listo para printify-6b10e897b0080b8f790d334d-black",
+    "Stripe: enlace normal listo para printify-6b10e897b0080b8f790d334d-dark-smoke-grey",
+    "Stripe: enlace normal listo para printify-6b10e897b0080b8f790d334d-true-red",
+    "Stripe: enlace normal listo para printify-6b10e897b0080b8f790d334d-true-royal",
+    "Stripe: enlace normal listo para printify-6b10e897b0080b8f790d334d-white",
+    "Stripe: enlace normal listo para printify-6b10f6a04c73e0ae93050eda-black",
+    "Stripe: enlace normal listo para printify-6b10f6a04c73e0ae93050eda-dark-smoke-grey",
+    "Stripe: enlace normal listo para printify-6b10f6a04c73e0ae93050eda-true-red",
+    "Stripe: enlace normal listo para printify-6b10f6a04c73e0ae93050eda-true-royal",
+    "Stripe: enlace normal listo para printify-6b10f6a04c73e0ae93050eda-white",
+    "Stripe: enlace normal listo para printify-6b110450b39962257a1047a4-black",
+    "Stripe: enlace normal listo para printify-6b110450b39962257a1047a4-dark-smoke-grey",
+    "Stripe: enlace normal listo para printify-6b110450b39962257a1047a4-true-red",
+    "Stripe: enlace normal listo para printify-6b110450b39962257a1047a4-true-royal",
+    "Stripe: enlace normal listo para printify-6b110450b39962257a1047a4-white",
+    "Stripe: enlace normal listo para printify-6b10be8e683ba99dde0d576c",
+    "Stripe: enlace normal listo para printify-6b10cc7d2f092f163c087bba",
+    "Stripe: enlace normal listo para printify-6b10da8d3b166503c904ba46",
+    "Stripe: enlace normal listo para printify-6b10e8af3b166503c904ce2b",
+    "Stripe: enlace normal listo para printify-6b10f6b916e64a4db80491fe",
+    "Stripe: enlace normal listo para printify-6b11046f759fe43270062eac",
+    "Stripe: enlace normal listo para printify-6b10be7316e64a4db804362c",
+    "Stripe: enlace normal listo para printify-6b10be9412c8b0f54f107183",
+    "Stripe: enlace normal listo para printify-6b10cc6d6a11cc2435032352",
+    "Stripe: enlace normal listo para printify-6b10cc8216e64a4db8044ffe",
+    "Stripe: enlace normal listo para printify-6b10da7d6a11cc243503354f",
+    "Stripe: enlace normal listo para printify-6b10da92b39962257a1000a7",
+    "Stripe: enlace normal listo para printify-6b10e8a09168ead97510ad60",
+    "Stripe: enlace normal listo para printify-6b10e8b32f092f163c08a0b1",
+    "Stripe: enlace normal listo para printify-6b10f6aa60d166c9390b47d8",
+    "Stripe: enlace normal listo para printify-6b10f6bc60d166c9390b4822",
+    "Stripe: enlace normal listo para printify-6b11045c7f90fedd960aa372",
+    "Stripe: enlace normal listo para printify-6b110474a8484659460d8ed8",
+    "Stripe: enlace normal listo para printify-6b10be6d16e64a4db804361c",
+    "Stripe: enlace normal listo para printify-6b10cc654c73e0ae9304cf21",
+    "Stripe: enlace normal listo para printify-6b10da769168ead975109a56",
+    "Stripe: enlace normal listo para printify-6b10e89bb0080b8f790d3359",
+    "Stripe: enlace normal listo para printify-6b10f6a460d166c9390b47b9",
+    "Stripe: enlace normal listo para printify-6b110455ee38dcdf870482e1",
+    "Stripe: enlace normal listo para printify-6b10be4bb3077906f80efe15",
+    "Stripe: enlace normal listo para printify-6b10cc4c880d9c08ef0b1ac8",
+    "Stripe: enlace normal listo para printify-6b10da5e9168ead975109a2e",
+    "Stripe: enlace normal listo para printify-6b10e88534cb734f74033d40",
+    "Stripe: enlace normal listo para printify-6b10f68f3b166503c904e68b",
+    "Stripe: enlace normal listo para printify-6b1104398712c7ce330f6e7a",
+    "Stripe: 138 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 113 s",
     "Cambio actualizado: 1 USD = 0.9211 EUR",
     "Listo."
   ]
