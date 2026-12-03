@@ -5557,7 +5557,7 @@
       "stripe_price_cents": 4799,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b110430ee38dcdf870482b3-black",
@@ -5723,7 +5723,7 @@
       "stripe_price_cents": 4799,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
-      "hidden_reason": "duplicado"
+      "hidden_reason": "calidad: esperando tu sí en Telegram"
     },
     {
       "id": "printify-6b10be9e24970dfabc07187a",
@@ -7051,8 +7051,7 @@
       "supplier_id": "6b10e88a880d9c08ef0b41e3",
       "source_title": "Immortal Warrior Discipline Over Motivation 4 Compression Tights",
       "categories": [
-        "hombre/mallas",
-        "mujer/leggings"
+        "hombre/mallas-leggings"
       ],
       "cost_usd": 25.73,
       "sizes": [
@@ -7119,13 +7118,13 @@
         "https://images-api.printify.com/mockup/6b10e88a880d9c08ef0b41e3/45665/478/immortal-warrior-discipline-over-motivation-4-compression-tights.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b10e88a880d9c08ef0b41e3/45665/545/immortal-warrior-discipline-over-motivation-4-compression-tights.jpg?camera_label=back-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 43.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.09,
-      "rank": 73,
+      "rank": 54,
       "badge": "new",
       "ai_priority": true,
       "fam": "immortal-warrior-discipline",
@@ -7149,7 +7148,12 @@
       "stripe_link_id": "plink_1UiT51LJVU4oTPuXZ7VEM00s",
       "stripe_price_cents": 4399,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "cats_curador": "2026-12-03",
+      "fixed_cats": [
+        "hombre/mallas-leggings"
+      ],
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10e88e6a11cc24350348b3",
@@ -7225,11 +7229,11 @@
         "https://images-api.printify.com/mockup/6b10e88e6a11cc24350348b3/45665/478/immortal-warrior-discipline-over-motivation-5-compression-tights.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b10e88e6a11cc24350348b3/45665/545/immortal-warrior-discipline-over-motivation-5-compression-tights.jpg?camera_label=back-side"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 43.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.09,
       "rank": 74,
       "badge": "new",
@@ -9987,7 +9991,7 @@
       "fixed_cats": [
         "hombre/mallas-leggings"
       ],
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10f6a04c73e0ae93050eda-true-red",
@@ -10099,7 +10103,7 @@
       "fixed_cats": [
         "hombre/mallas-leggings"
       ],
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10f6a04c73e0ae93050eda-true-royal",
@@ -10195,7 +10199,7 @@
       "fixed_cats": [
         "hombre/mallas-leggings"
       ],
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10f6a04c73e0ae93050eda-white",
@@ -10511,7 +10515,7 @@
       "fixed_cats": [
         "hombre/mallas-leggings"
       ],
-      "hidden_reason": "duplicado"
+      "hidden_reason": "calidad: esperando tu sí en Telegram"
     },
     {
       "id": "printify-6b110450b39962257a1047a4-true-red",
@@ -10623,7 +10627,7 @@
       "fixed_cats": [
         "hombre/mallas-leggings"
       ],
-      "hidden_reason": "duplicado"
+      "hidden_reason": "calidad: esperando tu sí en Telegram"
     },
     {
       "id": "printify-6b110450b39962257a1047a4-true-royal",
@@ -10719,7 +10723,7 @@
       "fixed_cats": [
         "hombre/mallas-leggings"
       ],
-      "hidden_reason": "duplicado"
+      "hidden_reason": "calidad: esperando tu sí en Telegram"
     },
     {
       "id": "printify-6b110450b39962257a1047a4-white",
@@ -13620,7 +13624,7 @@
       },
       "hidden": false,
       "score": 22.87,
-      "rank": 63,
+      "rank": 55,
       "badge": "new",
       "img_checked": "2026-12-02",
       "fam": "emblem-train-insane",
@@ -16383,7 +16387,7 @@
       },
       "hidden": false,
       "score": 21.8,
-      "rank": 75,
+      "rank": 63,
       "img_checked": "2026-11-30",
       "fam": "mono-yoga-tough",
       "cg": "t-mono-de-yoga-tough-bitch-violeta",
@@ -17365,7 +17369,7 @@
       },
       "hidden": false,
       "score": 21.61,
-      "rank": 64,
+      "rank": 56,
       "badge": "new",
       "img_checked": "2026-12-02",
       "fam": "emblem-train-insane",
@@ -18285,7 +18289,7 @@
       },
       "hidden": false,
       "score": 21.56,
-      "rank": 20,
+      "rank": 18,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-02",
@@ -19055,7 +19059,7 @@
       },
       "hidden": false,
       "score": 21.56,
-      "rank": 78,
+      "rank": 66,
       "badge": "new",
       "img_checked": "2026-12-02",
       "fam": "emblem-unstoppable-grace",
@@ -21489,7 +21493,7 @@
       },
       "hidden": false,
       "score": 21.37,
-      "rank": 65,
+      "rank": 57,
       "img_checked": "2026-12-01",
       "fam": "immortal-warrior-discipline",
       "cg": "printify-6b0e1b22dbdcca7fb107d1ed",
@@ -25605,7 +25609,7 @@
       },
       "hidden": false,
       "score": 20.73,
-      "rank": 33,
+      "rank": 30,
       "ai_priority": true,
       "img_checked": "2026-12-01",
       "fam": "immortal-warrior-no",
@@ -27497,7 +27501,7 @@
       },
       "hidden": false,
       "score": 20.44,
-      "rank": 66,
+      "rank": 58,
       "img_checked": "2026-12-01",
       "fam": "tough-bitch-no",
       "cg": "printify-6b0e607d44de4bac060a0eb8",
@@ -28954,7 +28958,7 @@
       },
       "hidden": false,
       "score": 20.16,
-      "rank": 76,
+      "rank": 64,
       "img_checked": "2026-12-01",
       "fam": "tough-bitch-strong",
       "cg": "printify-6b0e1b82187006c1f3072f78",
@@ -29776,7 +29780,7 @@
       },
       "hidden": false,
       "score": 20.11,
-      "rank": 67,
+      "rank": 59,
       "img_checked": "2026-12-01",
       "fam": "immortal-warrior-discipline",
       "cg": "printify-6b0e1b1fdbdcca7fb107d1ea",
@@ -31537,7 +31541,7 @@
       },
       "hidden": false,
       "score": 20.06,
-      "rank": 79,
+      "rank": 67,
       "fam": "emblem-glutes-glory",
       "cg": "printify-6b0e1aeff8e856821b07ec96",
       "look": [
@@ -38590,7 +38594,7 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
       "img_checked": "2026-12-01",
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e1ae8f8e856821b07ec7e",
@@ -38864,7 +38868,7 @@
       "fixed_cats": [
         "hombre/abrigo-chaqueta-sueter"
       ],
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "hidden_reason": "calidad: esperando tu sí en Telegram"
     },
     {
       "id": "printify-6b0e293adbdcca7fb107e8b1",
@@ -39138,7 +39142,7 @@
       "fixed_cats": [
         "hombre/abrigo-chaqueta-sueter"
       ],
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
       "id": "printify-6b0e36efbdb11ce0cd008efd",
@@ -39412,7 +39416,7 @@
       "fixed_cats": [
         "hombre/abrigo-chaqueta-sueter"
       ],
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
       "id": "printify-6b0e44a8a0fe8901c6061b9a",
@@ -39681,7 +39685,7 @@
       "ai_done": true,
       "img_checked": "2026-12-01",
       "gender": "men",
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
       "id": "printify-6b0da3d27d7e816e11029990",
@@ -41051,7 +41055,7 @@
       "fixed_cats": [
         "hombre/camiseta"
       ],
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
     },
     {
       "id": "printify-6b0cc74078a4245a520e49a5",
@@ -41806,7 +41810,7 @@
       "page": false,
       "gender": "women",
       "blueprint_id": 1262,
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "hidden_reason": "calidad: esperando tu sí en Telegram"
     },
     {
       "id": "printify-6b0daf62c5d5ba9094063349",
@@ -43229,7 +43233,7 @@
       },
       "hidden": false,
       "score": 19.4,
-      "rank": 43,
+      "rank": 42,
       "badge": "new",
       "art_score": 3,
       "art_note": "Flat mockup renders lacking realistic texture and depth, presenting a basic digital appearance.",
@@ -45479,7 +45483,7 @@
       },
       "hidden": false,
       "score": 19.28,
-      "rank": 45,
+      "rank": 43,
       "ai_priority": true,
       "img_checked": "2026-11-30",
       "fam": "tough-bitch-bunny",
@@ -49399,7 +49403,7 @@
       },
       "hidden": false,
       "score": 19.23,
-      "rank": 21,
+      "rank": 19,
       "art_score": 6,
       "art_note": "Clean studio product shots on invisible mannequin, lacks lifestyle context.",
       "needs_studio": true,
@@ -49696,7 +49700,7 @@
       },
       "hidden": false,
       "score": 18.97,
-      "rank": 68,
+      "rank": 60,
       "img_checked": "2026-11-30",
       "fam": "bunny-violet-skirt",
       "cg": "printify-6b0db89a8d4172f518002e1b",
@@ -52514,7 +52518,7 @@
       },
       "hidden": false,
       "score": 18.66,
-      "rank": 77,
+      "rank": 65,
       "img_checked": "2026-11-30",
       "fam": "tough-bitch-bunny",
       "cg": "printify-6b0dd580dbdcca7fb1076e64",
@@ -53382,7 +53386,7 @@
       },
       "hidden": false,
       "score": 18.64,
-      "rank": 22,
+      "rank": 20,
       "art_score": 6,
       "art_note": "Clean studio product photography against a plain background, standard e-commerce presentation without lifestyle context.",
       "needs_studio": true,
@@ -53675,7 +53679,7 @@
       },
       "hidden": false,
       "score": 18.64,
-      "rank": 23,
+      "rank": 21,
       "art_score": 6,
       "art_note": "Clean studio flat-lay product shots, but lacks dynamic model lifestyle imagery for a top-tier sportswear campaign feel.",
       "needs_studio": true,
@@ -55113,7 +55117,7 @@
       },
       "hidden": false,
       "score": 18.59,
-      "rank": 35,
+      "rank": 32,
       "art_score": 5,
       "art_note": "Clean studio product photography, but the lifestyle shot feels composited and marketplace-oriented.",
       "needs_studio": true,
@@ -55235,7 +55239,7 @@
       },
       "hidden": false,
       "score": 18.59,
-      "rank": 46,
+      "rank": 44,
       "art_score": 3,
       "art_note": "Mockup style photography reduces brand prestige.",
       "needs_studio": true,
@@ -55886,7 +55890,7 @@
       },
       "hidden": false,
       "score": 18.58,
-      "rank": 24,
+      "rank": 22,
       "art_score": 6,
       "art_note": "Clean digital product renders on a neutral white background, lacking environmental or model context.",
       "needs_studio": true,
@@ -57162,7 +57166,7 @@
       },
       "hidden": false,
       "score": 18.58,
-      "rank": 48,
+      "rank": 46,
       "art_score": 3,
       "art_note": "Flat-looking digital mockup composite on a mannequin and model, lacking true campaign depth.",
       "needs_studio": true,
@@ -57326,7 +57330,7 @@
       },
       "hidden": false,
       "score": 18.58,
-      "rank": 69,
+      "rank": 61,
       "ai_priority": true,
       "img_checked": "2026-11-30",
       "fam": "tiger-training-sneakers",
@@ -62679,7 +62683,7 @@
       },
       "hidden": false,
       "score": 18.51,
-      "rank": 71,
+      "rank": 62,
       "ai_priority": true,
       "img_checked": "2026-11-30",
       "fam": "immortal-warrior-tiger",
@@ -62858,7 +62862,7 @@
       },
       "hidden": false,
       "score": 18.5,
-      "rank": 37,
+      "rank": 34,
       "art_score": 4,
       "art_note": "Flat mockup renders lack campaign depth and dynamic styling.",
       "needs_studio": true,
@@ -68029,7 +68033,7 @@
       },
       "hidden": false,
       "score": 17.89,
-      "rank": 49,
+      "rank": 47,
       "art_score": 3,
       "art_note": "Flat vector mockup renders lacking dimensional depth and high-end studio lighting.",
       "needs_studio": true,
@@ -68534,7 +68538,7 @@
       },
       "hidden": false,
       "score": 17.89,
-      "rank": 54,
+      "rank": 52,
       "art_score": 2,
       "art_note": "The image is a flat, generic digital vector mockup rather than a professional product photograph.",
       "needs_studio": true,
@@ -69248,7 +69252,7 @@
       },
       "hidden": false,
       "score": 17.89,
-      "rank": 55,
+      "rank": 53,
       "art_score": 2,
       "art_note": "Flat vector mockup style image lacking photographic depth or realistic texture.",
       "needs_studio": true,
@@ -72103,7 +72107,7 @@
       },
       "hidden": false,
       "score": 17.47,
-      "rank": 36,
+      "rank": 33,
       "art_score": 5,
       "art_note": "Standard 3D mockups lacking high-end campaign atmosphere.",
       "needs_studio": true,
@@ -74385,7 +74389,7 @@
       },
       "hidden": false,
       "score": 17.16,
-      "rank": 25,
+      "rank": 23,
       "art_score": 6,
       "art_note": "Clean studio product renders against a pure white background, showcasing the branding clearly.",
       "needs_studio": true,
@@ -78041,7 +78045,7 @@
       },
       "hidden": false,
       "score": 17.1,
-      "rank": 50,
+      "rank": 48,
       "art_score": 3,
       "art_note": "Flat vector-style product sketches rather than real professional photography.",
       "needs_studio": true,
@@ -86540,7 +86544,7 @@
       },
       "hidden": false,
       "score": 17.03,
-      "rank": 47,
+      "rank": 45,
       "art_score": 3,
       "art_note": "Flat vector-style mockups lacking realistic lighting, texture, and depth.",
       "needs_studio": true,
@@ -88619,7 +88623,7 @@
       },
       "hidden": false,
       "score": 16.11,
-      "rank": 31,
+      "rank": 28,
       "art_score": 6,
       "art_note": "Clean product render on dark background, but lacks high-end campaign lighting and depth.",
       "needs_studio": true,
@@ -88717,7 +88721,7 @@
       },
       "hidden": false,
       "score": 16.05,
-      "rank": 51,
+      "rank": 49,
       "art_score": 3,
       "art_note": "The image appears as a basic digital render with a generic composited product design against a flat black background.",
       "needs_studio": true,
@@ -89052,7 +89056,7 @@
       },
       "hidden": false,
       "score": 15.64,
-      "rank": 32,
+      "rank": 29,
       "art_score": 6,
       "art_note": "Clean studio product shot on a dark background, simple vector-style rendering.",
       "needs_studio": true,
@@ -90877,7 +90881,7 @@
       },
       "hidden": false,
       "score": 14.96,
-      "rank": 38,
+      "rank": 35,
       "img_checked": "2026-11-25",
       "fam": "women-s-crop",
       "cg": "t-design-women-s-crop-rugby-jersey",
@@ -93498,7 +93502,7 @@
       },
       "hidden": false,
       "score": 14.89,
-      "rank": 40,
+      "rank": 37,
       "art_score": 4,
       "art_note": "Flat vector product mockups lacking realistic photography standards.",
       "needs_studio": true,
@@ -94307,7 +94311,7 @@
       },
       "hidden": false,
       "score": 14.81,
-      "rank": 44,
+      "rank": 41,
       "fam": "premium-fit-immortal",
       "cg": "t-daz-premium-fit-immortal-warrior-classic-camiseta-sin-mangas-de-hombre",
       "look": [
@@ -100388,7 +100392,7 @@
       },
       "hidden": false,
       "score": 14.6,
-      "rank": 26,
+      "rank": 24,
       "ai_priority": true,
       "fam": "yoga-top-yj053",
       "cg": "t-design-yoga-top-yj053",
@@ -121718,7 +121722,7 @@
       },
       "hidden": false,
       "score": 14.17,
-      "rank": 52,
+      "rank": 50,
       "ai_priority": true,
       "img_checked": "2026-11-25",
       "fam": "sudadera-cuello-redondo",
@@ -127931,7 +127935,7 @@
         "assets/products/shop/ec94c7cf337b9bf64c88.jpg",
         "assets/products/shop/7cd5b7d407e558052613.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 35.99,
         "2026-11-26": 35.99,
@@ -127943,9 +127947,9 @@
         "2026-12-02": 35.99,
         "2026-12-03": 35.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 14.09,
-      "rank": 39,
+      "rank": 36,
       "fam": "descarga-cross-back",
       "cg": "t-descarga-cross-back-pocket-sport-dress",
       "look": [
@@ -128016,7 +128020,8 @@
       "ai_done": true,
       "gender": "women",
       "audited": "2026-11-27",
-      "badge": "new"
+      "badge": "new",
+      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
     },
     {
       "id": "interestprint-descarga-43-all-over-print-high-waist-leggings-with-pockets-modell56",
@@ -133207,7 +133212,7 @@
       },
       "hidden": false,
       "score": 14.02,
-      "rank": 42,
+      "rank": 39,
       "img_checked": "2026-11-25",
       "fam": "sudadera-capucha-mujer",
       "cg": "printful-484206291",
@@ -135711,7 +135716,7 @@
       },
       "hidden": false,
       "score": 13.49,
-      "rank": 41,
+      "rank": 38,
       "art_score": 4,
       "art_note": "Flat supplier mockup images lack lifestyle depth and professional lighting.",
       "needs_studio": true,
@@ -136423,7 +136428,7 @@
       },
       "hidden": false,
       "score": 13.23,
-      "rank": 53,
+      "rank": 51,
       "art_score": 2,
       "art_note": "The images are flat supplier mockups rather than professional campaign or studio shots.",
       "needs_studio": true,
@@ -138004,7 +138009,7 @@
       },
       "hidden": false,
       "score": 12.58,
-      "rank": 34,
+      "rank": 31,
       "art_score": 5,
       "art_note": "Clean studio product shots with flat graphic placement, standard e-commerce presentation.",
       "needs_studio": true,
@@ -138237,7 +138242,7 @@
       },
       "hidden": false,
       "score": 12.57,
-      "rank": 28,
+      "rank": 26,
       "art_score": 6,
       "art_note": "Clean studio product shots, but lacks model imagery and features flat mockup styling.",
       "needs_studio": true,
@@ -140221,7 +140226,7 @@
       },
       "hidden": false,
       "score": 12.54,
-      "rank": 29,
+      "rank": 27,
       "art_score": 6,
       "art_note": "Clean studio product photography and styled flat-lay, maintaining a balanced presentation.",
       "needs_studio": true,
@@ -141219,7 +141224,7 @@
       },
       "hidden": false,
       "score": 12.5,
-      "rank": 27,
+      "rank": 25,
       "art_score": 6,
       "art_note": "Clean studio product shots with accurate garment representation, though standard flat lay display lacks dynamic model imagery.",
       "needs_studio": true,
@@ -141356,7 +141361,7 @@
       },
       "hidden": false,
       "score": 12.0,
-      "rank": 43,
+      "rank": 40,
       "fam": "advanced-whey-protein",
       "cg": "t-advanced-whey-protein-chocolate",
       "look": [
