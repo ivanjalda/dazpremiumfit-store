@@ -280,7 +280,6 @@
       "supplier_id": "6b10e8b9880d9c08ef0b4224",
       "source_title": "Tough Bitch No Pain No Gain 7 Snapback",
       "categories": [
-        "hombre/gorro-bufanda",
         "mujer/gorros-bufandas"
       ],
       "cost_usd": 17.95,
@@ -330,16 +329,16 @@
       "display_images": [
         "https://images-api.printify.com/mockup/6b10e8b9880d9c08ef0b4224/109560/104885/tough-bitch-no-pain-no-gain-7-snapback.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b10e8b9880d9c08ef0b4224/109560/105555/tough-bitch-no-pain-no-gain-7-snapback.jpg?camera_label=back",
-        "https://images-api.printify.com/mockup/6b10e8b9880d9c08ef0b4224/109560/105556/tough-bitch-no-pain-no-gain-7-snapback.jpg?camera_label=side",
-        "https://images-api.printify.com/mockup/6b10e8b9880d9c08ef0b4224/109560/110916/tough-bitch-no-pain-no-gain-7-snapback.jpg?camera_label=size-chart"
+        "https://images-api.printify.com/mockup/6b10e8b9880d9c08ef0b4224/109560/110916/tough-bitch-no-pain-no-gain-7-snapback.jpg?camera_label=size-chart",
+        "https://images-api.printify.com/mockup/6b10e8b9880d9c08ef0b4224/109560/105556/tough-bitch-no-pain-no-gain-7-snapback.jpg?camera_label=side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 35.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 24.09,
-      "rank": 4,
+      "rank": 55,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-03",
@@ -359,7 +358,12 @@
       "stripe_link_id": "plink_1UiT47LJVU4oTPuXTIYyIor0",
       "stripe_price_cents": 3599,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "cats_curador": "2026-12-03",
+      "fixed_cats": [
+        "mujer/gorros-bufandas"
+      ],
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10f6c12f092f163c08b9c4",
@@ -420,11 +424,11 @@
         "https://images-api.printify.com/mockup/6b10f6c12f092f163c08b9c4/109560/105556/tough-bitch-no-pain-no-gain-7-snapback.jpg?camera_label=side",
         "https://images-api.printify.com/mockup/6b10f6c12f092f163c08b9c4/109560/110916/tough-bitch-no-pain-no-gain-7-snapback.jpg?camera_label=size-chart"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 35.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 24.09,
       "rank": 5,
       "badge": "new",
@@ -1451,7 +1455,7 @@
       "source_title": "Dpf Emblem Sweat Slay Repeat 3 Racerback Tank",
       "categories": [
         "hombre/camiseta",
-        "mujer/camisetas-blusas-tops"
+        "mujer/camisetas-deportivas"
       ],
       "cost_usd": 19.74,
       "sizes": [
@@ -1515,13 +1519,13 @@
         "https://images-api.printify.com/mockup/6b10e880b39962257a101498/171930/121555/dpf-emblem-sweat-slay-repeat-3-racerback-tank.jpg?camera_label=left-chest",
         "https://images-api.printify.com/mockup/6b10e880b39962257a101498/171930/121560/dpf-emblem-sweat-slay-repeat-3-racerback-tank.jpg?camera_label=right-chest"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 37.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.78,
-      "rank": 16,
+      "rank": 56,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-03",
@@ -1545,7 +1549,13 @@
       "stripe_link_id": "plink_1UiT4HLJVU4oTPuX0tkxLvHK",
       "stripe_price_cents": 3799,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "cats_curador": "2026-12-03",
+      "fixed_cats": [
+        "hombre/camiseta",
+        "mujer/camisetas-deportivas"
+      ],
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10f68a7793df7c0a0e6514",
@@ -1618,11 +1628,11 @@
         "https://images-api.printify.com/mockup/6b10f68a7793df7c0a0e6514/171930/121555/dpf-emblem-sweat-slay-repeat-3-racerback-tank.jpg?camera_label=left-chest",
         "https://images-api.printify.com/mockup/6b10f68a7793df7c0a0e6514/171930/121560/dpf-emblem-sweat-slay-repeat-3-racerback-tank.jpg?camera_label=right-chest"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 37.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.78,
       "rank": 17,
       "badge": "new",
@@ -2734,8 +2744,7 @@
       "supplier_id": "6b10e894b0080b8f790d3348",
       "source_title": "Immortal Warrior No Excuses 4 Long Sleeve Tee",
       "categories": [
-        "hombre/camiseta",
-        "mujer/camisetas-blusas-tops"
+        "hombre/camiseta"
       ],
       "cost_usd": 26.83,
       "sizes": [
@@ -2802,13 +2811,13 @@
         "https://images-api.printify.com/mockup/6b10e894b0080b8f790d3348/122859/110614/immortal-warrior-no-excuses-4-long-sleeve-tee.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b10e894b0080b8f790d3348/122859/110615/immortal-warrior-no-excuses-4-long-sleeve-tee.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 44.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.32,
-      "rank": 28,
+      "rank": 71,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-03",
@@ -2835,7 +2844,12 @@
       "stripe_link_id": "plink_1UiT4QLJVU4oTPuXYHpa3AVv",
       "stripe_price_cents": 4499,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "cats_curador": "2026-12-03",
+      "fixed_cats": [
+        "hombre/camiseta"
+      ],
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10f69ce8cc31330f009b6f",
@@ -2911,11 +2925,11 @@
         "https://images-api.printify.com/mockup/6b10f69ce8cc31330f009b6f/122859/110614/immortal-warrior-no-excuses-4-long-sleeve-tee.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b10f69ce8cc31330f009b6f/122859/110615/immortal-warrior-no-excuses-4-long-sleeve-tee.jpg?camera_label=back"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 44.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.32,
       "rank": 29,
       "badge": "new",
@@ -3435,13 +3449,13 @@
         "https://images-api.printify.com/mockup/6b10e8ac34cb734f74033d6b/91323/72509/tough-bitch-glutes-and-glory-6-womens-training-shorts.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b10e8ac34cb734f74033d6b/91323/66104/tough-bitch-glutes-and-glory-6-womens-training-shorts.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 33.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.31,
-      "rank": 34,
+      "rank": 18,
       "badge": "new",
       "img_checked": "2026-12-03",
       "fam": "tough-bitch-glutes",
@@ -3464,7 +3478,8 @@
       "stripe_link_id": "plink_1UiT4VLJVU4oTPuXYTshED6w",
       "stripe_price_cents": 3399,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10f6b516e64a4db80491f4",
@@ -3537,11 +3552,11 @@
         "https://images-api.printify.com/mockup/6b10f6b516e64a4db80491f4/91323/72509/tough-bitch-glutes-and-glory-6-womens-training-shorts.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b10f6b516e64a4db80491f4/91323/66104/tough-bitch-glutes-and-glory-6-womens-training-shorts.jpg?camera_label=back"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 33.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.31,
       "rank": 35,
       "badge": "new",
@@ -4417,7 +4432,7 @@
       "supplier_id": "6b10e87860d166c9390b2ef0",
       "source_title": "Dpf Emblem Earn Your Body 5 Beanie",
       "categories": [
-        "mujer/gorros-bufandas"
+        "mujer/camisetas-blusas-tops"
       ],
       "cost_usd": 15.26,
       "sizes": [
@@ -4470,13 +4485,13 @@
         "https://images-api.printify.com/mockup/6b10e87860d166c9390b2ef0/116425/109382/dpf-emblem-earn-your-body-5-beanie.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b10e87860d166c9390b2ef0/116425/109401/dpf-emblem-earn-your-body-5-beanie.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 27.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.17,
-      "rank": 46,
+      "rank": 19,
       "badge": "new",
       "img_checked": "2026-12-03",
       "fam": "emblem-earn-your",
@@ -4495,7 +4510,12 @@
       "stripe_link_id": "plink_1UiT4fLJVU4oTPuXLqDURK29",
       "stripe_price_cents": 2799,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "cats_curador": "2026-12-03",
+      "fixed_cats": [
+        "mujer/camisetas-blusas-tops"
+      ],
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10f68360d166c9390b471c",
@@ -4556,11 +4576,11 @@
         "https://images-api.printify.com/mockup/6b10f68360d166c9390b471c/116425/109382/dpf-emblem-earn-your-body-5-beanie.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b10f68360d166c9390b471c/116425/109401/dpf-emblem-earn-your-body-5-beanie.jpg?camera_label=back"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 27.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.17,
       "rank": 47,
       "badge": "new",
@@ -4999,7 +5019,7 @@
       "stripe_price_cents": 4799,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10da559168ead975109a21-black",
@@ -5165,7 +5185,7 @@
       "stripe_price_cents": 4799,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
-      "hidden_reason": "duplicado"
+      "hidden_reason": "calidad: esperando tu sí en Telegram"
     },
     {
       "id": "printify-6b10e87db39962257a101496-black",
@@ -5221,17 +5241,17 @@
       "visual_verified": false,
       "display_images": [
         "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248813/128125/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=left",
         "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248813/128126/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=back",
+        "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248813/128125/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=left",
         "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248813/128127/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=right"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 47.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.11,
-      "rank": 55,
+      "rank": 57,
       "badge": "new",
       "img_checked": "2026-12-03",
       "fam": "emblem-pr-or",
@@ -5247,7 +5267,8 @@
       "stripe_link_id": "plink_1UiT4nLJVU4oTPuXH0n7kbHa",
       "stripe_price_cents": 4799,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10e87db39962257a101496-white",
@@ -5303,15 +5324,15 @@
       "visual_verified": false,
       "display_images": [
         "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248812/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248812/128125/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=left",
         "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248812/128126/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=back",
+        "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248812/128125/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=left",
         "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248812/128127/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=right"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 47.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.11,
       "rank": 56,
       "badge": "new",
@@ -5329,7 +5350,8 @@
       "stripe_link_id": "plink_1UiT4nLJVU4oTPuXBV2bB53X",
       "stripe_price_cents": 4799,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "hidden_reason": "duplicado"
     },
     {
       "id": "printify-6b10f687e8cc31330f009b0c-black",
@@ -5389,11 +5411,11 @@
         "https://images-api.printify.com/mockup/6b10f687e8cc31330f009b0c/248813/128126/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b10f687e8cc31330f009b0c/248813/128127/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=right"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 47.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.11,
       "rank": 57,
       "badge": "new",
@@ -5471,11 +5493,11 @@
         "https://images-api.printify.com/mockup/6b10f687e8cc31330f009b0c/248812/128126/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b10f687e8cc31330f009b0c/248812/128127/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=right"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 47.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.11,
       "rank": 58,
       "badge": "new",
@@ -5995,7 +6017,6 @@
       "supplier_id": "6b10e8bc60d166c9390b2f4c",
       "source_title": "Tough Bitch Queen Of Iron 6 Zip Jacket",
       "categories": [
-        "hombre/abrigo-chaqueta-sueter",
         "mujer/chaqueta-sudadera-sueter"
       ],
       "cost_usd": 47.45,
@@ -6058,18 +6079,18 @@
       "images_model": [],
       "visual_verified": false,
       "display_images": [
+        "https://images-api.printify.com/mockup/6b10e8bc60d166c9390b2f4c/296394/136785/tough-bitch-queen-of-iron-6-zip-jacket.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b10e8bc60d166c9390b2f4c/296394/136779/tough-bitch-queen-of-iron-6-zip-jacket.jpg?camera_label=left-chest",
         "https://images-api.printify.com/mockup/6b10e8bc60d166c9390b2f4c/296394/136782/tough-bitch-queen-of-iron-6-zip-jacket.jpg?camera_label=right-chest",
-        "https://images-api.printify.com/mockup/6b10e8bc60d166c9390b2f4c/296394/136785/tough-bitch-queen-of-iron-6-zip-jacket.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b10e8bc60d166c9390b2f4c/296394/136788/tough-bitch-queen-of-iron-6-zip-jacket.jpg?camera_label=left-sleeve"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 77.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.1,
-      "rank": 64,
+      "rank": 58,
       "badge": "new",
       "ai_priority": true,
       "fam": "tough-bitch-queen",
@@ -6093,7 +6114,12 @@
       "stripe_link_id": "plink_1UiT4uLJVU4oTPuXulazX0Yn",
       "stripe_price_cents": 7799,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "cats_curador": "2026-12-03",
+      "fixed_cats": [
+        "mujer/chaqueta-sudadera-sueter"
+      ],
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10f6c560d166c9390b483c",
@@ -6169,11 +6195,11 @@
         "https://images-api.printify.com/mockup/6b10f6c560d166c9390b483c/296394/136785/tough-bitch-queen-of-iron-6-zip-jacket.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b10f6c560d166c9390b483c/296394/136788/tough-bitch-queen-of-iron-6-zip-jacket.jpg?camera_label=left-sleeve"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 77.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.1,
       "rank": 65,
       "badge": "new",
@@ -6643,8 +6669,7 @@
       "supplier_id": "6b10cc55683ba99dde0d6e67",
       "source_title": "Immortal Warrior Discipline Over Motivation 5 Compression Tights",
       "categories": [
-        "hombre/mallas",
-        "mujer/leggings"
+        "hombre/mallas-leggings"
       ],
       "cost_usd": 25.73,
       "sizes": [
@@ -6711,13 +6736,13 @@
         "https://images-api.printify.com/mockup/6b10cc55683ba99dde0d6e67/45665/478/immortal-warrior-discipline-over-motivation-5-compression-tights.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b10cc55683ba99dde0d6e67/45665/545/immortal-warrior-discipline-over-motivation-5-compression-tights.jpg?camera_label=back-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 43.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.09,
-      "rank": 70,
+      "rank": 59,
       "badge": "new",
       "ai_priority": true,
       "fam": "immortal-warrior-discipline",
@@ -6741,7 +6766,12 @@
       "stripe_link_id": "plink_1UiT4zLJVU4oTPuX8l2iCdv4",
       "stripe_price_cents": 4399,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "cats_curador": "2026-12-03",
+      "fixed_cats": [
+        "hombre/mallas-leggings"
+      ],
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10da63075c2a42bb029c32",
@@ -6817,11 +6847,11 @@
         "https://images-api.printify.com/mockup/6b10da63075c2a42bb029c32/45665/478/immortal-warrior-discipline-over-motivation-4-compression-tights.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b10da63075c2a42bb029c32/45665/545/immortal-warrior-discipline-over-motivation-4-compression-tights.jpg?camera_label=back-side"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 43.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.09,
       "rank": 71,
       "badge": "new",
@@ -8325,7 +8355,7 @@
       "fixed_cats": [
         "hombre/mallas-leggings"
       ],
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10cc602f092f163c087b7a-true-red",
@@ -8437,7 +8467,7 @@
       "fixed_cats": [
         "hombre/mallas-leggings"
       ],
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10cc602f092f163c087b7a-true-royal",
@@ -8533,7 +8563,7 @@
       "fixed_cats": [
         "hombre/mallas-leggings"
       ],
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10cc602f092f163c087b7a-white",
@@ -8849,7 +8879,7 @@
       "fixed_cats": [
         "hombre/mallas-leggings"
       ],
-      "hidden_reason": "duplicado"
+      "hidden_reason": "calidad: esperando tu sí en Telegram"
     },
     {
       "id": "printify-6b10da7234cb734f740329ab-true-red",
@@ -8961,7 +8991,7 @@
       "fixed_cats": [
         "hombre/mallas-leggings"
       ],
-      "hidden_reason": "duplicado"
+      "hidden_reason": "calidad: esperando tu sí en Telegram"
     },
     {
       "id": "printify-6b10da7234cb734f740329ab-true-royal",
@@ -9057,7 +9087,7 @@
       "fixed_cats": [
         "hombre/mallas-leggings"
       ],
-      "hidden_reason": "duplicado"
+      "hidden_reason": "calidad: esperando tu sí en Telegram"
     },
     {
       "id": "printify-6b10da7234cb734f740329ab-white",
@@ -9169,8 +9199,7 @@
       "supplier_id": "6b10e897b0080b8f790d334d-black",
       "source_title": "Immortal Warrior No Excuses 4 Compression Top",
       "categories": [
-        "hombre/mallas",
-        "mujer/leggings"
+        "hombre/mallas-leggings"
       ],
       "cost_usd": 47.82,
       "sizes": [
@@ -9228,13 +9257,13 @@
         "https://images-api.printify.com/mockup/6b10e897b0080b8f790d334d/157967/146413/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b10e897b0080b8f790d334d/157967/146414/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=back-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 70.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.07,
-      "rank": 94,
+      "rank": 72,
       "badge": "new",
       "ai_priority": true,
       "fam": "immortal-warrior-no",
@@ -9257,7 +9286,12 @@
       "stripe_link_id": "plink_1UiT5ILJVU4oTPuX5yhoqMAu",
       "stripe_price_cents": 7099,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "cats_curador": "2026-12-03",
+      "fixed_cats": [
+        "hombre/mallas-leggings"
+      ],
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10e897b0080b8f790d334d-dark-smoke-grey",
@@ -9265,8 +9299,7 @@
       "supplier_id": "6b10e897b0080b8f790d334d-dark-smoke-grey",
       "source_title": "Immortal Warrior No Excuses 4 Compression Top",
       "categories": [
-        "hombre/mallas",
-        "mujer/leggings"
+        "hombre/mallas-leggings"
       ],
       "cost_usd": 47.82,
       "sizes": [
@@ -9333,11 +9366,11 @@
         "https://images-api.printify.com/mockup/6b10e897b0080b8f790d334d/157968/146413/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b10e897b0080b8f790d334d/157968/146414/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=back-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 70.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.07,
       "rank": 95,
       "badge": "new",
@@ -9365,7 +9398,12 @@
       "stripe_link_id": "plink_1UiT5JLJVU4oTPuXUuVunJCs",
       "stripe_price_cents": 7099,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "cats_curador": "2026-12-03",
+      "fixed_cats": [
+        "hombre/mallas-leggings"
+      ],
+      "hidden_reason": "duplicado"
     },
     {
       "id": "printify-6b10e897b0080b8f790d334d-true-red",
@@ -9373,8 +9411,7 @@
       "supplier_id": "6b10e897b0080b8f790d334d-true-red",
       "source_title": "Immortal Warrior No Excuses 4 Compression Top",
       "categories": [
-        "hombre/mallas",
-        "mujer/leggings"
+        "hombre/mallas-leggings"
       ],
       "cost_usd": 47.82,
       "sizes": [
@@ -9441,11 +9478,11 @@
         "https://images-api.printify.com/mockup/6b10e897b0080b8f790d334d/157969/146413/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b10e897b0080b8f790d334d/157969/146414/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=back-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 70.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.07,
       "rank": 96,
       "badge": "new",
@@ -9473,7 +9510,12 @@
       "stripe_link_id": "plink_1UiT5KLJVU4oTPuXEUxPIo3a",
       "stripe_price_cents": 7099,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "cats_curador": "2026-12-03",
+      "fixed_cats": [
+        "hombre/mallas-leggings"
+      ],
+      "hidden_reason": "duplicado"
     },
     {
       "id": "printify-6b10e897b0080b8f790d334d-true-royal",
@@ -9481,8 +9523,7 @@
       "supplier_id": "6b10e897b0080b8f790d334d-true-royal",
       "source_title": "Immortal Warrior No Excuses 4 Compression Top",
       "categories": [
-        "hombre/mallas",
-        "mujer/leggings"
+        "hombre/mallas-leggings"
       ],
       "cost_usd": 47.82,
       "sizes": [
@@ -9537,11 +9578,11 @@
         "https://images-api.printify.com/mockup/6b10e897b0080b8f790d334d/157970/146413/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b10e897b0080b8f790d334d/157970/146414/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=back-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 70.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.07,
       "rank": 97,
       "badge": "new",
@@ -9565,7 +9606,12 @@
       "stripe_link_id": "plink_1UiT5LLJVU4oTPuXCd5kq1iD",
       "stripe_price_cents": 7099,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "cats_curador": "2026-12-03",
+      "fixed_cats": [
+        "hombre/mallas-leggings"
+      ],
+      "hidden_reason": "duplicado"
     },
     {
       "id": "printify-6b10e897b0080b8f790d334d-white",
@@ -9573,8 +9619,7 @@
       "supplier_id": "6b10e897b0080b8f790d334d-white",
       "source_title": "Immortal Warrior No Excuses 4 Compression Top",
       "categories": [
-        "hombre/mallas",
-        "mujer/leggings"
+        "hombre/mallas-leggings"
       ],
       "cost_usd": 47.82,
       "sizes": [
@@ -9635,13 +9680,13 @@
         "https://images-api.printify.com/mockup/6b10e897b0080b8f790d334d/157971/146413/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b10e897b0080b8f790d334d/157971/146414/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=back-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 70.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.07,
-      "rank": 98,
+      "rank": 73,
       "badge": "new",
       "ai_priority": true,
       "fam": "immortal-warrior-no",
@@ -9665,7 +9710,12 @@
       "stripe_link_id": "plink_1UiT5MLJVU4oTPuXICyMtSng",
       "stripe_price_cents": 7099,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "cats_curador": "2026-12-03",
+      "fixed_cats": [
+        "hombre/mallas-leggings"
+      ],
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10f6a04c73e0ae93050eda-black",
@@ -9732,11 +9782,11 @@
         "https://images-api.printify.com/mockup/6b10f6a04c73e0ae93050eda/157967/146413/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b10f6a04c73e0ae93050eda/157967/146414/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=back-side"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 70.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.07,
       "rank": 99,
       "badge": "new",
@@ -9837,11 +9887,11 @@
         "https://images-api.printify.com/mockup/6b10f6a04c73e0ae93050eda/157968/146413/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b10f6a04c73e0ae93050eda/157968/146414/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=back-side"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 70.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.07,
       "rank": 100,
       "badge": "new",
@@ -9945,11 +9995,11 @@
         "https://images-api.printify.com/mockup/6b10f6a04c73e0ae93050eda/157969/146413/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b10f6a04c73e0ae93050eda/157969/146414/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=back-side"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 70.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.07,
       "rank": 101,
       "badge": "new",
@@ -10041,11 +10091,11 @@
         "https://images-api.printify.com/mockup/6b10f6a04c73e0ae93050eda/157970/146413/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b10f6a04c73e0ae93050eda/157970/146414/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=back-side"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 70.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.07,
       "rank": 102,
       "badge": "new",
@@ -10139,11 +10189,11 @@
         "https://images-api.printify.com/mockup/6b10f6a04c73e0ae93050eda/157971/146413/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b10f6a04c73e0ae93050eda/157971/146414/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=back-side"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 70.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.07,
       "rank": 103,
       "badge": "new",
@@ -11002,7 +11052,6 @@
       "supplier_id": "6b10e8af3b166503c904ce2b",
       "source_title": "Tough Bitch Glutes And Glory 6 Biker Shorts",
       "categories": [
-        "hombre/pantalones-cortos",
         "mujer/pantalones-cortos"
       ],
       "cost_usd": 60.49,
@@ -11063,17 +11112,17 @@
       "images_model": [],
       "visual_verified": false,
       "display_images": [
+        "https://images-api.printify.com/mockup/6b10e8af3b166503c904ce2b/400176/145440/tough-bitch-glutes-and-glory-6-biker-shorts.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b10e8af3b166503c904ce2b/400176/145434/tough-bitch-glutes-and-glory-6-biker-shorts.jpg?camera_label=front-left-leg",
-        "https://images-api.printify.com/mockup/6b10e8af3b166503c904ce2b/400176/145436/tough-bitch-glutes-and-glory-6-biker-shorts.jpg?camera_label=front-right-leg",
-        "https://images-api.printify.com/mockup/6b10e8af3b166503c904ce2b/400176/145440/tough-bitch-glutes-and-glory-6-biker-shorts.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b10e8af3b166503c904ce2b/400176/145436/tough-bitch-glutes-and-glory-6-biker-shorts.jpg?camera_label=front-right-leg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 94.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.06,
-      "rank": 112,
+      "rank": 69,
       "badge": "new",
       "ai_priority": true,
       "fam": "tough-bitch-glutes",
@@ -11097,7 +11146,12 @@
       "stripe_link_id": "plink_1UiT5XLJVU4oTPuXXRnHzMay",
       "stripe_price_cents": 9499,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "cats_curador": "2026-12-03",
+      "fixed_cats": [
+        "mujer/pantalones-cortos"
+      ],
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10f6b916e64a4db80491fe",
@@ -11170,11 +11224,11 @@
         "https://images-api.printify.com/mockup/6b10f6b916e64a4db80491fe/400176/145436/tough-bitch-glutes-and-glory-6-biker-shorts.jpg?camera_label=front-right-leg",
         "https://images-api.printify.com/mockup/6b10f6b916e64a4db80491fe/400176/145440/tough-bitch-glutes-and-glory-6-biker-shorts.jpg?camera_label=back"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 94.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.06,
       "rank": 113,
       "badge": "new",
@@ -12001,8 +12055,7 @@
       "supplier_id": "6b10e8a09168ead97510ad60",
       "source_title": "Immortal Warrior Outwork Everyone 3 Windbreaker",
       "categories": [
-        "hombre/abrigo-chaqueta-sueter",
-        "mujer/chaqueta-sudadera-sueter"
+        "hombre/abrigo-chaqueta-sueter"
       ],
       "cost_usd": 49.31,
       "sizes": [
@@ -12073,18 +12126,18 @@
       "images_model": [],
       "visual_verified": false,
       "display_images": [
+        "https://images-api.printify.com/mockup/6b10e8a09168ead97510ad60/221410/146242/immortal-warrior-outwork-everyone-3-windbreaker.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b10e8a09168ead97510ad60/221410/146240/immortal-warrior-outwork-everyone-3-windbreaker.jpg?camera_label=left-chest",
         "https://images-api.printify.com/mockup/6b10e8a09168ead97510ad60/221410/146241/immortal-warrior-outwork-everyone-3-windbreaker.jpg?camera_label=right-chest",
-        "https://images-api.printify.com/mockup/6b10e8a09168ead97510ad60/221410/146242/immortal-warrior-outwork-everyone-3-windbreaker.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b10e8a09168ead97510ad60/221410/146243/immortal-warrior-outwork-everyone-3-windbreaker.jpg?camera_label=left-sleeve"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 79.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.05,
-      "rank": 121,
+      "rank": 60,
       "badge": "new",
       "ai_priority": true,
       "fam": "immortal-warrior-outwork",
@@ -12111,7 +12164,12 @@
       "stripe_link_id": "plink_1UiT5fLJVU4oTPuXGfRLeQv3",
       "stripe_price_cents": 7999,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "cats_curador": "2026-12-03",
+      "fixed_cats": [
+        "hombre/abrigo-chaqueta-sueter"
+      ],
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10e8b32f092f163c08a0b1",
@@ -12188,13 +12246,13 @@
         "https://images-api.printify.com/mockup/6b10e8b32f092f163c08a0b1/84654/53177/tough-bitch-no-pain-no-gain-5-leggings.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b10e8b32f092f163c08a0b1/84654/53178/tough-bitch-no-pain-no-gain-5-leggings.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 60.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.05,
-      "rank": 122,
+      "rank": 29,
       "badge": "new",
       "fam": "tough-bitch-no",
       "cg": "printify-6b10e8b32f092f163c08a0b1",
@@ -12218,7 +12276,8 @@
       "stripe_link_id": "plink_1UiT5gLJVU4oTPuXIZWB1nmS",
       "stripe_price_cents": 6099,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10f6aa60d166c9390b47d8",
@@ -12303,11 +12362,11 @@
         "https://images-api.printify.com/mockup/6b10f6aa60d166c9390b47d8/221410/146242/immortal-warrior-outwork-everyone-3-windbreaker.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b10f6aa60d166c9390b47d8/221410/146243/immortal-warrior-outwork-everyone-3-windbreaker.jpg?camera_label=left-sleeve"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 79.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.05,
       "rank": 123,
       "badge": "new",
@@ -12413,11 +12472,11 @@
         "https://images-api.printify.com/mockup/6b10f6bc60d166c9390b4822/84654/53177/tough-bitch-no-pain-no-gain-5-leggings.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b10f6bc60d166c9390b4822/84654/53178/tough-bitch-no-pain-no-gain-5-leggings.jpg?camera_label=back"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 60.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.05,
       "rank": 124,
       "badge": "new",
@@ -13030,8 +13089,7 @@
       "supplier_id": "6b10e89bb0080b8f790d3359",
       "source_title": "Immortal Warrior Outwork Everyone 3 Zip Jacket",
       "categories": [
-        "hombre/abrigo-chaqueta-sueter",
-        "mujer/chaqueta-sudadera-sueter"
+        "hombre/abrigo-chaqueta-sueter"
       ],
       "cost_usd": 59.95,
       "sizes": [
@@ -13099,18 +13157,18 @@
       "images_model": [],
       "visual_verified": false,
       "display_images": [
+        "https://images-api.printify.com/mockup/6b10e89bb0080b8f790d3359/205022/140513/immortal-warrior-outwork-everyone-3-zip-jacket.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b10e89bb0080b8f790d3359/205022/140509/immortal-warrior-outwork-everyone-3-zip-jacket.jpg?camera_label=left-chest",
         "https://images-api.printify.com/mockup/6b10e89bb0080b8f790d3359/205022/140511/immortal-warrior-outwork-everyone-3-zip-jacket.jpg?camera_label=right-chest",
-        "https://images-api.printify.com/mockup/6b10e89bb0080b8f790d3359/205022/140513/immortal-warrior-outwork-everyone-3-zip-jacket.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b10e89bb0080b8f790d3359/205022/140515/immortal-warrior-outwork-everyone-3-zip-jacket.jpg?camera_label=left-sleeve"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 93.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.03,
-      "rank": 130,
+      "rank": 61,
       "badge": "new",
       "ai_priority": true,
       "fam": "immortal-warrior-outwork",
@@ -13136,7 +13194,12 @@
       "stripe_link_id": "plink_1UiT5mLJVU4oTPuXT1LJKpIN",
       "stripe_price_cents": 9399,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "cats_curador": "2026-12-03",
+      "fixed_cats": [
+        "hombre/abrigo-chaqueta-sueter"
+      ],
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10f6a460d166c9390b47b9",
@@ -13218,11 +13281,11 @@
         "https://images-api.printify.com/mockup/6b10f6a460d166c9390b47b9/205022/140513/immortal-warrior-outwork-everyone-3-zip-jacket.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b10f6a460d166c9390b47b9/205022/140515/immortal-warrior-outwork-everyone-3-zip-jacket.jpg?camera_label=left-sleeve"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 93.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.03,
       "rank": 131,
       "badge": "new",
@@ -13431,7 +13494,7 @@
       },
       "hidden": false,
       "score": 22.87,
-      "rank": 57,
+      "rank": 62,
       "badge": "new",
       "img_checked": "2026-12-02",
       "fam": "emblem-train-insane",
@@ -16194,7 +16257,7 @@
       },
       "hidden": false,
       "score": 21.8,
-      "rank": 68,
+      "rank": 74,
       "img_checked": "2026-11-30",
       "fam": "mono-yoga-tough",
       "cg": "t-mono-de-yoga-tough-bitch-violeta",
@@ -17176,7 +17239,7 @@
       },
       "hidden": false,
       "score": 21.61,
-      "rank": 278,
+      "rank": 63,
       "badge": "new",
       "img_checked": "2026-12-02",
       "fam": "emblem-train-insane",
@@ -18096,7 +18159,7 @@
       },
       "hidden": false,
       "score": 21.56,
-      "rank": 19,
+      "rank": 20,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-02",
@@ -18866,7 +18929,7 @@
       },
       "hidden": false,
       "score": 21.56,
-      "rank": 311,
+      "rank": 77,
       "badge": "new",
       "img_checked": "2026-12-02",
       "fam": "emblem-unstoppable-grace",
@@ -21300,7 +21363,7 @@
       },
       "hidden": false,
       "score": 21.37,
-      "rank": 58,
+      "rank": 64,
       "img_checked": "2026-12-01",
       "fam": "immortal-warrior-discipline",
       "cg": "printify-6b0e1b22dbdcca7fb107d1ed",
@@ -25416,7 +25479,7 @@
       },
       "hidden": false,
       "score": 20.73,
-      "rank": 31,
+      "rank": 32,
       "ai_priority": true,
       "img_checked": "2026-12-01",
       "fam": "immortal-warrior-no",
@@ -27308,7 +27371,7 @@
       },
       "hidden": false,
       "score": 20.44,
-      "rank": 59,
+      "rank": 65,
       "img_checked": "2026-12-01",
       "fam": "tough-bitch-no",
       "cg": "printify-6b0e607d44de4bac060a0eb8",
@@ -28765,7 +28828,7 @@
       },
       "hidden": false,
       "score": 20.16,
-      "rank": 69,
+      "rank": 75,
       "img_checked": "2026-12-01",
       "fam": "tough-bitch-strong",
       "cg": "printify-6b0e1b82187006c1f3072f78",
@@ -29315,7 +29378,7 @@
       "stripe_price_cents": 5699,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e3717509affb3c900516a",
@@ -29417,7 +29480,7 @@
       "stripe_price_cents": 5699,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e44c980cca87b9300c0a0",
@@ -29519,7 +29582,7 @@
       "stripe_price_cents": 5699,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e1b1fdbdcca7fb107d1ea-black",
@@ -29587,7 +29650,7 @@
       },
       "hidden": false,
       "score": 20.11,
-      "rank": 60,
+      "rank": 66,
       "img_checked": "2026-12-01",
       "fam": "immortal-warrior-discipline",
       "cg": "printify-6b0e1b1fdbdcca7fb107d1ea",
@@ -29856,7 +29919,7 @@
       "stripe_price_cents": 4799,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e371f52de3f08940e1879-black",
@@ -30025,7 +30088,7 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
       "img_checked": "2026-12-01",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e44d1a0fe8901c6061bf5-black",
@@ -30194,7 +30257,7 @@
       "page": false,
       "img_checked": "2026-12-01",
       "badge": "new",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e1b5752de3f08940dee39",
@@ -30618,7 +30681,7 @@
       "fixed_cats": [
         "mujer/chaqueta-sudadera-sueter"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e299ff8e856821b0803dc",
@@ -30734,7 +30797,7 @@
       "fixed_cats": [
         "mujer/camisetas-deportivas"
       ],
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e3747bc030354dd076efb",
@@ -30888,7 +30951,7 @@
       "fixed_cats": [
         "mujer/chaqueta-sudadera-sueter"
       ],
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e375301e50265350d8118",
@@ -31004,7 +31067,7 @@
       "fixed_cats": [
         "mujer/camisetas-deportivas"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e44f4065c1d56f00b6ed4",
@@ -31158,7 +31221,7 @@
       "fixed_cats": [
         "mujer/chaqueta-sudadera-sueter"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e44fd9376fbc4db0a1ef2",
@@ -31274,7 +31337,7 @@
       "fixed_cats": [
         "mujer/camisetas-deportivas"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e1aeff8e856821b07ec96",
@@ -31348,7 +31411,7 @@
       },
       "hidden": false,
       "score": 20.06,
-      "rank": 71,
+      "rank": 78,
       "fam": "emblem-glutes-glory",
       "cg": "printify-6b0e1aeff8e856821b07ec96",
       "look": [
@@ -32320,7 +32383,7 @@
       "fixed_cats": [
         "calzado-hombre/zapatillas-hombre"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e2948065c1d56f00b40ce-white",
@@ -32490,7 +32553,7 @@
       "fixed_cats": [
         "calzado-hombre/zapatillas-hombre"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e295bb3dbee1317090f12-black",
@@ -32660,7 +32723,7 @@
       "fixed_cats": [
         "calzado-hombre/zapatillas-hombre"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e295bb3dbee1317090f12-white",
@@ -32830,7 +32893,7 @@
       "fixed_cats": [
         "calzado-hombre/zapatillas-hombre"
       ],
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e36f7b3dbee131709235c",
@@ -33098,7 +33161,7 @@
       "fixed_cats": [
         "calzado-hombre/zapatillas-hombre"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e36fd01e50265350d807e-white",
@@ -33268,7 +33331,7 @@
       "fixed_cats": [
         "calzado-hombre/zapatillas-hombre"
       ],
-      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e3710a0fe8901c606052a-black",
@@ -33438,7 +33501,7 @@
       "fixed_cats": [
         "calzado-hombre/zapatillas-hombre"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e3710a0fe8901c606052a-white",
@@ -33608,7 +33671,7 @@
       "fixed_cats": [
         "calzado-hombre/zapatillas-hombre"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e44afb3dbee13170939c6",
@@ -33876,7 +33939,7 @@
       "fixed_cats": [
         "calzado-hombre/zapatillas-hombre"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e44b45271e393210e6cda-white",
@@ -34046,7 +34109,7 @@
       "fixed_cats": [
         "calzado-hombre/zapatillas-hombre"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e44c3214056452001f845-black",
@@ -34216,7 +34279,7 @@
       "fixed_cats": [
         "calzado-hombre/zapatillas-hombre"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e44c3214056452001f845-white",
@@ -34386,7 +34449,7 @@
       "fixed_cats": [
         "calzado-hombre/zapatillas-hombre"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e1afbf8e856821b07ecac",
@@ -35127,7 +35190,7 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
       "img_checked": "2026-12-01",
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e2983dcfb7a0e5808c942-black",
@@ -35244,7 +35307,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "men",
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e2983dcfb7a0e5808c942-dark-smoke-grey",
@@ -35379,7 +35442,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e2983dcfb7a0e5808c942-true-red",
@@ -35494,7 +35557,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e2983dcfb7a0e5808c942-white",
@@ -35633,7 +35696,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e3702f8e856821b0818ee",
@@ -35744,7 +35807,7 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
       "img_checked": "2026-12-01",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e37365271e393210e5755-black",
@@ -35861,7 +35924,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "men",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e37365271e393210e5755-dark-smoke-grey",
@@ -35996,7 +36059,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e37365271e393210e5755-true-red",
@@ -36111,7 +36174,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e37365271e393210e5755-white",
@@ -36250,7 +36313,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e44b89376fbc4db0a1e89",
@@ -36361,7 +36424,7 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
       "img_checked": "2026-12-01",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e44e6a0fe8901c6061c33-black",
@@ -36478,7 +36541,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "men",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e44e6a0fe8901c6061c33-dark-smoke-grey",
@@ -36613,7 +36676,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e44e6a0fe8901c6061c33-true-red",
@@ -36728,7 +36791,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e44e6a0fe8901c6061c33-white",
@@ -36867,7 +36930,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e1aebf8e856821b07ec88",
@@ -37151,7 +37214,7 @@
       "fixed_cats": [
         "hombre/abrigo-chaqueta-sueter"
       ],
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e36f2dcb95b6fad010fc3",
@@ -37293,7 +37356,7 @@
       "fixed_cats": [
         "hombre/abrigo-chaqueta-sueter"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e44ab065c1d56f00b6e24",
@@ -37435,7 +37498,7 @@
       "fixed_cats": [
         "hombre/abrigo-chaqueta-sueter"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e1b3f3e54c7dbe7059f44-true-royal",
@@ -37699,7 +37762,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e37365271e393210e5755-true-royal",
@@ -37830,7 +37893,7 @@
       "ai_done": true,
       "img_checked": "2026-12-01",
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e44e6a0fe8901c6061c33-true-royal",
@@ -37961,7 +38024,7 @@
       "ai_done": true,
       "img_checked": "2026-12-01",
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e1afe3e54c7dbe7059ed4",
@@ -38181,7 +38244,7 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
       "img_checked": "2026-12-01",
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e3705693dc3d55a0491c5",
@@ -38291,7 +38354,7 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
       "img_checked": "2026-12-01",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e44bb435c93069a0a1117",
@@ -38401,7 +38464,7 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
       "img_checked": "2026-12-01",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e1ae8f8e856821b07ec7e",
@@ -38675,7 +38738,7 @@
       "fixed_cats": [
         "hombre/abrigo-chaqueta-sueter"
       ],
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e293adbdcca7fb107e8b1",
@@ -38949,7 +39012,7 @@
       "fixed_cats": [
         "hombre/abrigo-chaqueta-sueter"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e36efbdb11ce0cd008efd",
@@ -39223,7 +39286,7 @@
       "fixed_cats": [
         "hombre/abrigo-chaqueta-sueter"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e44a8a0fe8901c6061b9a",
@@ -39492,7 +39555,7 @@
       "ai_done": true,
       "img_checked": "2026-12-01",
       "gender": "men",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0da3d27d7e816e11029990",
@@ -40862,7 +40925,7 @@
       "fixed_cats": [
         "hombre/camiseta"
       ],
-      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0cc74078a4245a520e49a5",
@@ -41617,7 +41680,7 @@
       "page": false,
       "gender": "women",
       "blueprint_id": 1262,
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0daf62c5d5ba9094063349",
@@ -41768,7 +41831,7 @@
       "page": false,
       "gender": "women",
       "blueprint_id": 1262,
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0dc6b4bc236a6adb00a058",
@@ -43031,16 +43094,16 @@
         "https://images-api.printify.com/mockup/6b0daf5cf8e9f21d2b07342e/250949/172572/bunny-violet-gear-gym-towel.jpg?camera_label=top-right",
         "https://images-api.printify.com/mockup/6b0daf5cf8e9f21d2b07342e/250949/172574/bunny-violet-gear-gym-towel.jpg?camera_label=middle-left"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-30": 32.99,
         "2026-12-01": 32.99,
         "2026-12-02": 32.99,
         "2026-12-03": 32.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 19.4,
-      "rank": 42,
+      "rank": 43,
       "badge": "new",
       "art_score": 3,
       "art_note": "Flat mockup renders lacking realistic texture and depth, presenting a basic digital appearance.",
@@ -43098,7 +43161,8 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
       "gender": "unisex",
-      "blueprint_id": 5589
+      "blueprint_id": 5589,
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0db8c725fae169a1093002",
@@ -45290,7 +45354,7 @@
       },
       "hidden": false,
       "score": 19.28,
-      "rank": 43,
+      "rank": 44,
       "ai_priority": true,
       "img_checked": "2026-11-30",
       "fam": "tough-bitch-bunny",
@@ -45509,7 +45573,7 @@
       "fixed_cats": [
         "mujer/camisetas-deportivas"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0de39cec79e9c1cb0d702f",
@@ -45659,7 +45723,7 @@
       "fixed_cats": [
         "mujer/camisetas-deportivas"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0df1817d7e816e110309c8",
@@ -45810,7 +45874,7 @@
       "fixed_cats": [
         "mujer/camisetas-deportivas"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0dffa752de3f08940dc461",
@@ -45960,7 +46024,7 @@
       "fixed_cats": [
         "mujer/camisetas-deportivas"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e0a37d3674341e90e4bce",
@@ -46110,7 +46174,7 @@
       "fixed_cats": [
         "mujer/camisetas-deportivas"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e0dc2ec79e9c1cb0da83a",
@@ -46260,7 +46324,7 @@
       "fixed_cats": [
         "mujer/camisetas-deportivas"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0cc74d00d0f805430645bb-gold",
@@ -48358,7 +48422,7 @@
       "page": false,
       "gender": "unisex",
       "blueprint_id": 2765,
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0daf5f2140564520011b41-hunter",
@@ -48468,7 +48532,7 @@
       "page": false,
       "gender": "unisex",
       "blueprint_id": 2765,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0daf5f2140564520011b41-maroon",
@@ -48578,7 +48642,7 @@
       "page": false,
       "gender": "unisex",
       "blueprint_id": 2765,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0daf5f2140564520011b41-navy",
@@ -48688,7 +48752,7 @@
       "page": false,
       "gender": "unisex",
       "blueprint_id": 2765,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0daf5f2140564520011b41-red",
@@ -48798,7 +48862,7 @@
       "page": false,
       "gender": "unisex",
       "blueprint_id": 2765,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0daf5f2140564520011b41-royal",
@@ -48908,7 +48972,7 @@
       "page": false,
       "gender": "unisex",
       "blueprint_id": 2765,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0db8c465d44e4fdb0b4e7c",
@@ -49210,7 +49274,7 @@
       },
       "hidden": false,
       "score": 19.23,
-      "rank": 20,
+      "rank": 21,
       "art_score": 6,
       "art_note": "Clean studio product shots on invisible mannequin, lacks lifestyle context.",
       "needs_studio": true,
@@ -49507,7 +49571,7 @@
       },
       "hidden": false,
       "score": 18.97,
-      "rank": 61,
+      "rank": 67,
       "img_checked": "2026-11-30",
       "fam": "bunny-violet-skirt",
       "cg": "printify-6b0db89a8d4172f518002e1b",
@@ -52325,7 +52389,7 @@
       },
       "hidden": false,
       "score": 18.66,
-      "rank": 70,
+      "rank": 76,
       "img_checked": "2026-11-30",
       "fam": "tough-bitch-bunny",
       "cg": "printify-6b0dd580dbdcca7fb1076e64",
@@ -52460,7 +52524,7 @@
       "fixed_cats": [
         "mujer/camisetas-deportivas"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0de3a0ec79e9c1cb0d7036",
@@ -52567,7 +52631,7 @@
       "fixed_cats": [
         "mujer/camisetas-deportivas"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0df185bf4144e0b407b6cd",
@@ -52674,7 +52738,7 @@
       "fixed_cats": [
         "mujer/camisetas-deportivas"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0dffab97debc985c0dc099",
@@ -52781,7 +52845,7 @@
       "fixed_cats": [
         "mujer/camisetas-deportivas"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e0a3b52de3f08940dd466",
@@ -52888,7 +52952,7 @@
       "fixed_cats": [
         "mujer/camisetas-deportivas"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0e0dc5bf4144e0b407de1c",
@@ -52995,7 +53059,7 @@
       "fixed_cats": [
         "mujer/camisetas-deportivas"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0cc7331f8ab9ae6d07fef5",
@@ -53193,7 +53257,7 @@
       },
       "hidden": false,
       "score": 18.64,
-      "rank": 21,
+      "rank": 22,
       "art_score": 6,
       "art_note": "Clean studio product photography against a plain background, standard e-commerce presentation without lifestyle context.",
       "needs_studio": true,
@@ -53486,7 +53550,7 @@
       },
       "hidden": false,
       "score": 18.64,
-      "rank": 22,
+      "rank": 23,
       "art_score": 6,
       "art_note": "Clean studio flat-lay product shots, but lacks dynamic model lifestyle imagery for a top-tier sportswear campaign feel.",
       "needs_studio": true,
@@ -54924,7 +54988,7 @@
       },
       "hidden": false,
       "score": 18.59,
-      "rank": 33,
+      "rank": 34,
       "art_score": 5,
       "art_note": "Clean studio product photography, but the lifestyle shot feels composited and marketplace-oriented.",
       "needs_studio": true,
@@ -55046,7 +55110,7 @@
       },
       "hidden": false,
       "score": 18.59,
-      "rank": 44,
+      "rank": 45,
       "art_score": 3,
       "art_note": "Mockup style photography reduces brand prestige.",
       "needs_studio": true,
@@ -55688,14 +55752,14 @@
         "https://images-api.printify.com/mockup/6b0da3b3c5d5ba909406227d/149563/120834/dpf-emblem-lift-heavy-training-sneakers.jpg?camera_label=left-shoe-inside",
         "https://images-api.printify.com/mockup/6b0da3b3c5d5ba909406227d/149563/120827/dpf-emblem-lift-heavy-training-sneakers.jpg?camera_label=right-shoe-inside"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-30": 51.99,
         "2026-12-01": 51.99,
         "2026-12-02": 51.99,
         "2026-12-03": 51.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 18.58,
       "rank": 27,
       "art_score": 6,
@@ -55772,8 +55836,7 @@
       ],
       "gender": "unisex",
       "blueprint_id": 2768,
-      "badge": "new",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "badge": "new"
     },
     {
       "id": "printify-6b0da3b3c5d5ba909406227d-white",
@@ -56890,7 +56953,7 @@
       "page": false,
       "gender": "women",
       "blueprint_id": 1185,
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0daf67cc2dd86855068864",
@@ -56974,7 +57037,7 @@
       },
       "hidden": false,
       "score": 18.58,
-      "rank": 46,
+      "rank": 47,
       "art_score": 3,
       "art_note": "Flat-looking digital mockup composite on a mannequin and model, lacking true campaign depth.",
       "needs_studio": true,
@@ -57138,7 +57201,7 @@
       },
       "hidden": false,
       "score": 18.58,
-      "rank": 62,
+      "rank": 68,
       "ai_priority": true,
       "img_checked": "2026-11-30",
       "fam": "tiger-training-sneakers",
@@ -61066,7 +61129,7 @@
       "page": false,
       "gender": "women",
       "blueprint_id": 3460,
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0da3aeefc40294550ce54e-true-royal",
@@ -62323,7 +62386,7 @@
       "gender": "women",
       "img_checked": "2026-11-30",
       "blueprint_id": 3934,
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0db8d12f74cb416d0e2890",
@@ -62414,7 +62477,7 @@
       "fixed_cats": [
         "hombre/camiseta"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0db8e5ec79e9c1cb0d3209",
@@ -62491,7 +62554,7 @@
       },
       "hidden": false,
       "score": 18.51,
-      "rank": 64,
+      "rank": 70,
       "ai_priority": true,
       "img_checked": "2026-11-30",
       "fam": "immortal-warrior-tiger",
@@ -62670,7 +62733,7 @@
       },
       "hidden": false,
       "score": 18.5,
-      "rank": 35,
+      "rank": 36,
       "art_score": 4,
       "art_note": "Flat mockup renders lack campaign depth and dynamic styling.",
       "needs_studio": true,
@@ -63575,7 +63638,7 @@
         "mujer/camisetas-deportivas"
       ],
       "blueprint_id": 88,
-      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0dc6a9f8e9f21d2b0757ef",
@@ -64538,7 +64601,7 @@
       "page": false,
       "gender": "men",
       "blueprint_id": 39,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0c849d45fbfa325208e593",
@@ -64738,7 +64801,7 @@
       "page": false,
       "gender": "men",
       "blueprint_id": 39,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0c8561ad1e50676208a7ab",
@@ -64979,7 +65042,7 @@
       "fixed_cats": [
         "hombre/camiseta"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0c861ec472ba26ef0fc661",
@@ -65179,7 +65242,7 @@
       "page": false,
       "gender": "men",
       "blueprint_id": 39,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0c86dddbfd1f3d4f0a3fbc",
@@ -65384,7 +65447,7 @@
       "fixed_cats": [
         "hombre/camiseta"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0c8c6678a4245a520df64f",
@@ -65589,7 +65652,7 @@
         "hombre/camiseta"
       ],
       "badge": "new",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0ca139dbfd1f3d4f0a64fc",
@@ -65825,7 +65888,7 @@
       "page": false,
       "gender": "men",
       "blueprint_id": 39,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0ca35e082f56f43a0f7e20",
@@ -66061,7 +66124,7 @@
       "page": false,
       "gender": "men",
       "blueprint_id": 39,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0ca94dd27742f229010fb2",
@@ -66466,7 +66529,7 @@
         "https://images-api.printify.com/mockup/6b0c83deef831803ba051ff6/84650/110580/dpf-tiger-gold-trucker-cap.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b0c83deef831803ba051ff6/84650/110579/dpf-tiger-gold-trucker-cap.jpg?camera_label=side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-29": 34.99,
         "2026-11-30": 34.99,
@@ -66474,7 +66537,7 @@
         "2026-12-02": 34.99,
         "2026-12-03": 34.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 17.93,
       "rank": 1,
       "art_score": 5,
@@ -66544,7 +66607,8 @@
       "blueprint_id": 1128,
       "missing_days": 1,
       "missing_last": "2026-12-03",
-      "badge": "new"
+      "badge": "new",
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0c848ea1a9e69c940967d0",
@@ -66817,7 +66881,7 @@
       ],
       "missing_days": 1,
       "missing_last": "2026-12-03",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0c8553981a4f08b00f0cea",
@@ -66953,7 +67017,7 @@
       "blueprint_id": 1128,
       "missing_days": 1,
       "missing_last": "2026-12-03",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0c86116203dbabd50fc9db",
@@ -67841,7 +67905,7 @@
       },
       "hidden": false,
       "score": 17.89,
-      "rank": 47,
+      "rank": 48,
       "art_score": 3,
       "art_note": "Flat vector mockup renders lacking dimensional depth and high-end studio lighting.",
       "needs_studio": true,
@@ -68346,7 +68410,7 @@
       },
       "hidden": false,
       "score": 17.89,
-      "rank": 52,
+      "rank": 53,
       "art_score": 2,
       "art_note": "The image is a flat, generic digital vector mockup rather than a professional product photograph.",
       "needs_studio": true,
@@ -69060,7 +69124,7 @@
       },
       "hidden": false,
       "score": 17.89,
-      "rank": 53,
+      "rank": 54,
       "art_score": 2,
       "art_note": "Flat vector mockup style image lacking photographic depth or realistic texture.",
       "needs_studio": true,
@@ -71915,7 +71979,7 @@
       },
       "hidden": false,
       "score": 17.47,
-      "rank": 34,
+      "rank": 35,
       "art_score": 5,
       "art_note": "Standard 3D mockups lacking high-end campaign atmosphere.",
       "needs_studio": true,
@@ -74197,7 +74261,7 @@
       },
       "hidden": false,
       "score": 17.16,
-      "rank": 23,
+      "rank": 24,
       "art_score": 6,
       "art_note": "Clean studio product renders against a pure white background, showcasing the branding clearly.",
       "needs_studio": true,
@@ -77853,7 +77917,7 @@
       },
       "hidden": false,
       "score": 17.1,
-      "rank": 48,
+      "rank": 49,
       "art_score": 3,
       "art_note": "Flat vector-style product sketches rather than real professional photography.",
       "needs_studio": true,
@@ -86352,7 +86416,7 @@
       },
       "hidden": false,
       "score": 17.03,
-      "rank": 45,
+      "rank": 46,
       "art_score": 3,
       "art_note": "Flat vector-style mockups lacking realistic lighting, texture, and depth.",
       "needs_studio": true,
@@ -88431,7 +88495,7 @@
       },
       "hidden": false,
       "score": 16.11,
-      "rank": 29,
+      "rank": 30,
       "art_score": 6,
       "art_note": "Clean product render on dark background, but lacks high-end campaign lighting and depth.",
       "needs_studio": true,
@@ -88529,7 +88593,7 @@
       },
       "hidden": false,
       "score": 16.05,
-      "rank": 49,
+      "rank": 50,
       "art_score": 3,
       "art_note": "The image appears as a basic digital render with a generic composited product design against a flat black background.",
       "needs_studio": true,
@@ -88864,7 +88928,7 @@
       },
       "hidden": false,
       "score": 15.64,
-      "rank": 30,
+      "rank": 31,
       "art_score": 6,
       "art_note": "Clean studio product shot on a dark background, simple vector-style rendering.",
       "needs_studio": true,
@@ -90689,7 +90753,7 @@
       },
       "hidden": false,
       "score": 14.96,
-      "rank": 36,
+      "rank": 37,
       "img_checked": "2026-11-25",
       "fam": "women-s-crop",
       "cg": "t-design-women-s-crop-rugby-jersey",
@@ -93310,7 +93374,7 @@
       },
       "hidden": false,
       "score": 14.89,
-      "rank": 37,
+      "rank": 38,
       "art_score": 4,
       "art_note": "Flat vector product mockups lacking realistic photography standards.",
       "needs_studio": true,
@@ -94119,7 +94183,7 @@
       },
       "hidden": false,
       "score": 14.81,
-      "rank": 41,
+      "rank": 42,
       "fam": "premium-fit-immortal",
       "cg": "t-daz-premium-fit-immortal-warrior-classic-camiseta-sin-mangas-de-hombre",
       "look": [
@@ -100200,7 +100264,7 @@
       },
       "hidden": false,
       "score": 14.6,
-      "rank": 24,
+      "rank": 25,
       "ai_priority": true,
       "fam": "yoga-top-yj053",
       "cg": "t-design-yoga-top-yj053",
@@ -121530,7 +121594,7 @@
       },
       "hidden": false,
       "score": 14.17,
-      "rank": 50,
+      "rank": 51,
       "ai_priority": true,
       "img_checked": "2026-11-25",
       "fam": "sudadera-cuello-redondo",
@@ -127743,7 +127807,7 @@
         "assets/products/shop/ec94c7cf337b9bf64c88.jpg",
         "assets/products/shop/7cd5b7d407e558052613.jpg"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-25": 35.99,
         "2026-11-26": 35.99,
@@ -127755,7 +127819,7 @@
         "2026-12-02": 35.99,
         "2026-12-03": 35.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 14.09,
       "rank": 174,
       "fam": "descarga-cross-back",
@@ -127828,8 +127892,7 @@
       "ai_done": true,
       "gender": "women",
       "audited": "2026-11-27",
-      "badge": "new",
-      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
+      "badge": "new"
     },
     {
       "id": "interestprint-descarga-43-all-over-print-high-waist-leggings-with-pockets-modell56",
@@ -133020,7 +133083,7 @@
       },
       "hidden": false,
       "score": 14.02,
-      "rank": 39,
+      "rank": 40,
       "img_checked": "2026-11-25",
       "fam": "sudadera-capucha-mujer",
       "cg": "printful-484206291",
@@ -135524,7 +135587,7 @@
       },
       "hidden": false,
       "score": 13.49,
-      "rank": 38,
+      "rank": 39,
       "art_score": 4,
       "art_note": "Flat supplier mockup images lack lifestyle depth and professional lighting.",
       "needs_studio": true,
@@ -136236,7 +136299,7 @@
       },
       "hidden": false,
       "score": 13.23,
-      "rank": 51,
+      "rank": 52,
       "art_score": 2,
       "art_note": "The images are flat supplier mockups rather than professional campaign or studio shots.",
       "needs_studio": true,
@@ -137817,7 +137880,7 @@
       },
       "hidden": false,
       "score": 12.58,
-      "rank": 32,
+      "rank": 33,
       "art_score": 5,
       "art_note": "Clean studio product shots with flat graphic placement, standard e-commerce presentation.",
       "needs_studio": true,
@@ -138050,7 +138113,7 @@
       },
       "hidden": false,
       "score": 12.57,
-      "rank": 26,
+      "rank": 27,
       "art_score": 6,
       "art_note": "Clean studio product shots, but lacks model imagery and features flat mockup styling.",
       "needs_studio": true,
@@ -140034,7 +140097,7 @@
       },
       "hidden": false,
       "score": 12.54,
-      "rank": 27,
+      "rank": 28,
       "art_score": 6,
       "art_note": "Clean studio product photography and styled flat-lay, maintaining a balanced presentation.",
       "needs_studio": true,
@@ -141032,7 +141095,7 @@
       },
       "hidden": false,
       "score": 12.5,
-      "rank": 25,
+      "rank": 26,
       "art_score": 6,
       "art_note": "Clean studio product shots with accurate garment representation, though standard flat lay display lacks dynamic model imagery.",
       "needs_studio": true,
@@ -141169,7 +141232,7 @@
       },
       "hidden": false,
       "score": 12.0,
-      "rank": 40,
+      "rank": 41,
       "fam": "advanced-whey-protein",
       "cg": "t-advanced-whey-protein-chocolate",
       "look": [
