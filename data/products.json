@@ -7491,8 +7491,7 @@
       "supplier_id": "6b11043f7f90fedd960aa34f",
       "source_title": "Immortal Warrior Discipline Over Motivation 4 Compression Tights",
       "categories": [
-        "hombre/mallas",
-        "mujer/leggings"
+        "hombre/mallas-leggings"
       ],
       "cost_usd": 25.73,
       "sizes": [
@@ -7559,13 +7558,13 @@
         "https://images-api.printify.com/mockup/6b11043f7f90fedd960aa34f/45665/478/immortal-warrior-discipline-over-motivation-4-compression-tights.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b11043f7f90fedd960aa34f/45665/545/immortal-warrior-discipline-over-motivation-4-compression-tights.jpg?camera_label=back-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 43.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.09,
-      "rank": 77,
+      "rank": 53,
       "badge": "new",
       "ai_priority": true,
       "fam": "immortal-warrior-discipline",
@@ -7589,7 +7588,12 @@
       "stripe_link_id": "plink_1UiT54LJVU4oTPuXXvBsy0XB",
       "stripe_price_cents": 4399,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "cats_curador": "2026-12-03",
+      "fixed_cats": [
+        "hombre/mallas-leggings"
+      ],
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b110443880d9c08ef0b763d",
@@ -7665,11 +7669,11 @@
         "https://images-api.printify.com/mockup/6b110443880d9c08ef0b763d/45665/478/immortal-warrior-discipline-over-motivation-5-compression-tights.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b110443880d9c08ef0b763d/45665/545/immortal-warrior-discipline-over-motivation-5-compression-tights.jpg?camera_label=back-side"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 43.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.09,
       "rank": 78,
       "badge": "new",
@@ -14783,12 +14787,12 @@
         "https://images-api.printify.com/mockup/6b0f7d2b15fe14053105976b/72432/8384/immortal-warrior-born-to-fight-2-compression-tights.jpg?camera_label=left-side",
         "https://images-api.printify.com/mockup/6b0f7d2b15fe14053105976b/72432/8385/immortal-warrior-born-to-fight-2-compression-tights.jpg?camera_label=right-side"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-02": 67.99,
         "2026-12-03": 67.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 22.71,
       "rank": 141,
       "badge": "new",
@@ -14860,8 +14864,7 @@
       "cats_curador": "2026-12-02",
       "fixed_cats": [
         "hombre/mallas-leggings"
-      ],
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      ]
     },
     {
       "id": "printify-6b0f7d57ab3469c587020a21-black-stitching",
@@ -37840,13 +37843,13 @@
         "https://images-api.printify.com/mockup/6b0e2983dcfb7a0e5808c942/157169/118869/immortal-warrior-no-excuses-2-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b0e2983dcfb7a0e5808c942/157169/118870/immortal-warrior-no-excuses-2-compression-top.jpg?camera_label=back-side"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-01": 86.99,
         "2026-12-02": 86.99,
         "2026-12-03": 86.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 20.02,
       "rank": 321,
       "badge": "new",
@@ -37903,8 +37906,7 @@
       "details_en": "· Made to order\n· Worldwide shipping",
       "ai_copy": true,
       "ai_done": true,
-      "gender": "unisex",
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "gender": "unisex"
     },
     {
       "id": "printify-6b0e37365271e393210e5755-true-royal",
