@@ -4,7 +4,8 @@
     "2026-12-01-17",
     "2026-12-02-1",
     "2026-12-02-17",
-    "2026-12-03-1"
+    "2026-12-03-1",
+    "2026-12-03-17"
   ],
   "used": [
     "printify-6b0c85743537f93c80067751",
@@ -21,7 +22,10 @@
     "printify-6b0daf67cc2dd86855068864",
     "printify-6b0c8613981a4f08b00f0df5",
     "printify-6b0c856d6203dbabd50fc8e2",
-    "printify-6b0db8e5ec79e9c1cb0d3209"
+    "printify-6b0db8e5ec79e9c1cb0d3209",
+    "printify-6b0f948dd44f481a6a0d575f",
+    "productifi-wish4-2564",
+    "interestprint-design-all-over-print-tank-top-bkrev1"
   ],
   "log": [
     {
@@ -74,8 +78,18 @@
       "reel_error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '1135457755948366' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph A",
       "instagram": "18408021466205484",
       "facebook": "1491111907418427_122101793739566119"
+    },
+    {
+      "slot": "2026-12-03-17",
+      "ids": [
+        "printify-6b0f948dd44f481a6a0d575f",
+        "productifi-wish4-2564",
+        "interestprint-design-all-over-print-tank-top-bkrev1"
+      ],
+      "instagram": "18652544179026845",
+      "facebook": "1491111907418427_122102303283566119"
     }
   ],
-  "last_ts": 1796285631.9434245,
-  "last_err": "reel_error: {\"error\":{\"message\":\"Unsupported get request. Object with ID '1135457755948366' does not exist, cannot be loaded due to missing permissions, or does n"
+  "last_ts": 1796335243.4402297,
+  "last_err": ""
 }
