@@ -7271,8 +7271,7 @@
       "supplier_id": "6b10f694880d9c08ef0b5b36",
       "source_title": "Immortal Warrior Discipline Over Motivation 4 Compression Tights",
       "categories": [
-        "hombre/mallas",
-        "mujer/leggings"
+        "hombre/mallas-leggings"
       ],
       "cost_usd": 25.73,
       "sizes": [
@@ -7339,13 +7338,13 @@
         "https://images-api.printify.com/mockup/6b10f694880d9c08ef0b5b36/45665/478/immortal-warrior-discipline-over-motivation-4-compression-tights.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b10f694880d9c08ef0b5b36/45665/545/immortal-warrior-discipline-over-motivation-4-compression-tights.jpg?camera_label=back-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 43.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.09,
-      "rank": 75,
+      "rank": 53,
       "badge": "new",
       "ai_priority": true,
       "fam": "immortal-warrior-discipline",
@@ -7369,7 +7368,12 @@
       "stripe_link_id": "plink_1UiT53LJVU4oTPuXzW7YIk1v",
       "stripe_price_cents": 4399,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "cats_curador": "2026-12-03",
+      "fixed_cats": [
+        "hombre/mallas-leggings"
+      ],
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b10f69760d166c9390b476b",
@@ -7445,11 +7449,11 @@
         "https://images-api.printify.com/mockup/6b10f69760d166c9390b476b/45665/478/immortal-warrior-discipline-over-motivation-5-compression-tights.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b10f69760d166c9390b476b/45665/545/immortal-warrior-discipline-over-motivation-5-compression-tights.jpg?camera_label=back-side"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 43.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.09,
       "rank": 76,
       "badge": "new",
@@ -38027,7 +38031,7 @@
       "ai_done": true,
       "img_checked": "2026-12-01",
       "gender": "unisex",
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "hidden_reason": "calidad: esperando tu sí en Telegram"
     },
     {
       "id": "printify-6b0e44e6a0fe8901c6061c33-true-royal",
@@ -38158,7 +38162,7 @@
       "ai_done": true,
       "img_checked": "2026-12-01",
       "gender": "unisex",
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
       "id": "printify-6b0e1afe3e54c7dbe7059ed4",
