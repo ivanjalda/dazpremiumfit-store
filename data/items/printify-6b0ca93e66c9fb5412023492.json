@@ -12,7 +12,6 @@
  "art_note": "Standard e-commerce mockups with digital print placement.",
  "art_score": 5,
  "available": true,
- "badge": "new",
  "blueprint_id": 1128,
  "categories": [
   "hombre/gorro-bufanda",
@@ -27,8 +26,8 @@
  "details_es": "· Made to order\n· Worldwide shipping",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0ca93e66c9fb5412023492/84650/110578/dpf-essential-trucker-cap.jpg?camera_label=front",
-  "https://images-api.printify.com/mockup/6b0ca93e66c9fb5412023492/84650/110579/dpf-essential-trucker-cap.jpg?camera_label=side",
-  "https://images-api.printify.com/mockup/6b0ca93e66c9fb5412023492/84650/110580/dpf-essential-trucker-cap.jpg?camera_label=back"
+  "https://images-api.printify.com/mockup/6b0ca93e66c9fb5412023492/84650/110580/dpf-essential-trucker-cap.jpg?camera_label=back",
+  "https://images-api.printify.com/mockup/6b0ca93e66c9fb5412023492/84650/110579/dpf-essential-trucker-cap.jpg?camera_label=side"
  ],
  "draft": false,
  "fam": "essential-trucker-cap",
@@ -47,9 +46,9 @@
  "name_es": "Gorra Trucker Essential DPF",
  "needs_review": false,
  "needs_studio": true,
- "page": false,
+ "page": true,
  "price_usd": 34.99,
- "rank": 397,
+ "rank": 4,
  "shipping_usd": 7.79,
  "shipping_worst_usd": 15.49,
  "shop_category": "",
