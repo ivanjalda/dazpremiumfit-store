@@ -27948,7 +27948,7 @@
       "fixed_cats": [
         "hombre/mallas-leggings"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
     },
     {
       "id": "printify-6b0e44ef065c1d56f00b6ec7-black-stitching",
@@ -37405,7 +37405,7 @@
       "fixed_cats": [
         "calzado-hombre/zapatillas-hombre"
       ],
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "hidden_reason": "calidad: foto no pasa la revisión: Mockup digital limpio y correcto, pero el estampado de rayas es tan sutil que casi no se aprecia."
     },
     {
       "id": "printify-6b0e295bb3dbee1317090f12-black",
@@ -85152,7 +85152,7 @@
         "https://images-api.printify.com/mockup/6b0ca3707b9582003b0564c0/215030/126219/bunny-gold-skirt-sport-skort.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b0ca3707b9582003b0564c0/215030/126220/bunny-gold-skirt-sport-skort.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-29": 53.99,
         "2026-11-30": 53.99,
@@ -85161,7 +85161,7 @@
         "2026-12-03": 53.99,
         "2026-12-04": 53.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 15.6,
       "rank": 44,
       "badge": "new",
@@ -85220,7 +85220,8 @@
       "page": false,
       "gender": "women",
       "img_checked": "2026-11-30",
-      "blueprint_id": 3949
+      "blueprint_id": 3949,
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0ca3707b9582003b0564c0-white",
@@ -87000,7 +87001,7 @@
       "fixed_cats": [
         "hombre/chandal-sudaderas"
       ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0c86e25593bee60b0bb47e",
@@ -87072,7 +87073,7 @@
         "https://images-api.printify.com/mockup/6b0c86e25593bee60b0bb47e/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b0c86e25593bee60b0bb47e/72716/16575/beast-mode-red-cropped-hoodie.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-29": 61.99,
         "2026-11-30": 61.99,
@@ -87081,7 +87082,7 @@
         "2026-12-03": 61.99,
         "2026-12-04": 61.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 15.56,
       "rank": 2,
       "art_score": 5,
@@ -87147,7 +87148,8 @@
       "fixed_cats": [
         "hombre/chandal-sudaderas"
       ],
-      "badge": "new"
+      "badge": "new",
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0c8c6bef831803ba052d0d",
@@ -87219,7 +87221,7 @@
         "https://images-api.printify.com/mockup/6b0c8c6bef831803ba052d0d/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b0c8c6bef831803ba052d0d/72716/16575/beast-mode-red-cropped-hoodie.jpg?camera_label=back"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-29": 61.99,
         "2026-11-30": 61.99,
@@ -87228,7 +87230,7 @@
         "2026-12-03": 61.99,
         "2026-12-04": 61.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 15.56,
       "rank": 3,
       "art_score": 5,
@@ -87294,8 +87296,7 @@
       "fixed_cats": [
         "hombre/chandal-sudaderas"
       ],
-      "badge": "new",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "badge": "new"
     },
     {
       "id": "printify-6b0ca13e5593bee60b0bd9dd",
