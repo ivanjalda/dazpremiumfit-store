@@ -1,14 +1,14 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-04 01:54 UTC",
+  "updated": "2026-12-04 15:55 UTC",
   "totals": {
-    "catalogo": 1136,
+    "catalogo": 1148,
     "a_la_vista": 1040,
     "disenos_a_la_vista": 848,
-    "ocultos": 96,
+    "ocultos": 108,
     "ia_revisados": 832,
-    "ia_pendientes": 304,
+    "ia_pendientes": 316,
     "con_boton_de_pago": 1040,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 53,
@@ -17,6 +17,7 @@
     "fotos_de_campana": 0
   },
   "reasons": {
+    "Vigilante": 12,
     "Esperando la IA": 14,
     "Ya no está en el proveedor": 82
   },
@@ -27,7 +28,7 @@
     },
     "Printify": {
       "visibles": 758,
-      "ocultos": 45
+      "ocultos": 57
     },
     "InterestPrint": {
       "visibles": 67,
@@ -129,8 +130,21 @@
     },
     {
       "date": "2026-12-04",
-      "n": 0,
-      "fixes": []
+      "n": 12,
+      "fixes": [
+        "Termo Emblem Die Water · Negro: oculto: repetido de printify-6b10be3f12c8b0f54f1070e8",
+        "Termo Emblem Die Water · Negro: oculto: repetido de printify-6b10cc44b0080b8f790d0e05",
+        "Termo Emblem Die Water · Negro: oculto: repetido de printify-6b10da559168ead975109a21",
+        "Termo Emblem Die Water · Negro: oculto: repetido de printify-6b10e87db39962257a101496",
+        "Termo Emblem Die Water · Negro: oculto: repetido de printify-6b10f687e8cc31330f009b0c",
+        "Termo Emblem Die Water · Negro: oculto: repetido de printify-6b110430ee38dcdf870482b3",
+        "Termo Emblem Train Insane · Negro: oculto: repetido de printify-6b0f6b74ab3469c58701ef7d",
+        "Termo Emblem Train Insane · Negro: oculto: repetido de printify-6b0f7d1b57d40efe1c0f357c",
+        "Termo Immortal Warrior Discipline · Negro: oculto: repetido de printify-6b0e1b1fdbdcca7fb107d1ea",
+        "Termo Immortal Warrior Discipline · Negro: oculto: repetido de printify-6b0e296b3e54c7dbe705b62b",
+        "Termo Immortal Warrior Discipline · Negro: oculto: repetido de printify-6b0e371f52de3f08940e1879",
+        "Termo Immortal Warrior Discipline · Negro: oculto: repetido de printify-6b0e44d1a0fe8901c6061bf5"
+      ]
     }
   ],
   "top_sales": [],
@@ -562,6 +576,114 @@
     }
   ],
   "hidden": [
+    {
+      "id": "printify-6b10be3f12c8b0f54f1070e8-black",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10be3f12c8b0f54f1070e8/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Vigilante: repetido de printify-6b10be3f12c8b0f54f1070e8"
+    },
+    {
+      "id": "printify-6b10cc44b0080b8f790d0e05-black",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10cc44b0080b8f790d0e05/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Vigilante: repetido de printify-6b10cc44b0080b8f790d0e05"
+    },
+    {
+      "id": "printify-6b10da559168ead975109a21-black",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10da559168ead975109a21/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Vigilante: repetido de printify-6b10da559168ead975109a21"
+    },
+    {
+      "id": "printify-6b10e87db39962257a101496-black",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Vigilante: repetido de printify-6b10e87db39962257a101496"
+    },
+    {
+      "id": "printify-6b10f687e8cc31330f009b0c-black",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10f687e8cc31330f009b0c/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Vigilante: repetido de printify-6b10f687e8cc31330f009b0c"
+    },
+    {
+      "id": "printify-6b110430ee38dcdf870482b3-black",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b110430ee38dcdf870482b3/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Vigilante: repetido de printify-6b110430ee38dcdf870482b3"
+    },
+    {
+      "id": "printify-6b0f6b74ab3469c58701ef7d-black",
+      "n": "Termo Emblem Train Insane · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Vigilante: repetido de printify-6b0f6b74ab3469c58701ef7d"
+    },
+    {
+      "id": "printify-6b0f7d1b57d40efe1c0f357c-black",
+      "n": "Termo Emblem Train Insane · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0f7d1b57d40efe1c0f357c/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Vigilante: repetido de printify-6b0f7d1b57d40efe1c0f357c"
+    },
+    {
+      "id": "printify-6b0e1b1fdbdcca7fb107d1ea-black",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e1b1fdbdcca7fb107d1ea/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Vigilante: repetido de printify-6b0e1b1fdbdcca7fb107d1ea"
+    },
+    {
+      "id": "printify-6b0e296b3e54c7dbe705b62b-black",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e296b3e54c7dbe705b62b/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Vigilante: repetido de printify-6b0e296b3e54c7dbe705b62b"
+    },
+    {
+      "id": "printify-6b0e371f52de3f08940e1879-black",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e371f52de3f08940e1879/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Vigilante: repetido de printify-6b0e371f52de3f08940e1879"
+    },
+    {
+      "id": "printify-6b0e44d1a0fe8901c6061bf5-black",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e44d1a0fe8901c6061bf5/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Vigilante: repetido de printify-6b0e44d1a0fe8901c6061bf5"
+    },
     {
       "id": "printify-6b120e3304085129d102fb66",
       "n": "Pieza Emblem Sweat Slay",
@@ -1428,65 +1550,40 @@
     }
   ],
   "log": [
-    "Productos en catálogo: 1136 · a la vista: 1040 · archivados: 82",
+    "Dirección de la tienda: https://dazpremiumfit.com",
+    "CSV leído: interestprint_dpf.csv",
+    "CSV leído: shopify_productos.csv",
+    "CSV leído: telegram.csv",
+    "CSV leído: wish4.csv",
+    "Printify: 760 piezas leídas",
+    "Printful: 18 piezas (0 actualizadas ahora)",
+    "⏱ lectura de proveedores: 55 s",
+    "Productos en catálogo: 1148 · a la vista: 1052 · archivados: 82",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
     "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
     "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
-    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 304",
-    "⏱ revisión con IA: 128 s",
-    "⏱ vigilante: 31 s",
-    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
-    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
+    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 316",
+    "⏱ revisión con IA: 71 s",
+    "Vigilante: 12 correcciones en esta hora",
+    "⏱ vigilante: 8 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: enlace normal listo para printify-6b120e8d2c8516006e0c13ff",
-    "Stripe: enlace normal listo para printify-6b121d47dece4750ce02bd3e",
-    "Stripe: enlace normal listo para printify-6b120e5f48746bfff90598a0",
-    "Stripe: enlace normal listo para printify-6b121d208c1671313205af1b",
-    "Stripe: enlace normal listo para printify-6b120e436ea8b3de3d0e818e",
-    "Stripe: enlace normal listo para printify-6b121d063b25fed3a30c4f07",
-    "Stripe: enlace normal listo para printify-6b120e3c8c16713132059e73",
-    "Stripe: enlace normal listo para printify-6b120e7d48746bfff90598db",
-    "Stripe: enlace normal listo para printify-6b121cff89019b9a830bc6de",
-    "Stripe: enlace normal listo para printify-6b121d3d6ea8b3de3d0e92f3",
-    "Stripe: enlace normal listo para printify-6b120e67d3f3b93a9d0a53a9",
-    "Stripe: enlace normal listo para printify-6b120e6ddece4750ce02ac7d",
-    "Stripe: enlace normal listo para printify-6b120e786a412cc10e0dd717",
-    "Stripe: enlace normal listo para printify-6b121d28900acbea3a10cd2c",
-    "Stripe: enlace normal listo para printify-6b121d306ea8b3de3d0e92dc",
-    "Stripe: enlace normal listo para printify-6b121d38dece4750ce02bd22",
-    "Stripe: enlace normal listo para printify-6b120e6348746bfff90598a3-black",
-    "Stripe: enlace normal listo para printify-6b120e6348746bfff90598a3-dark-smoke-grey",
-    "Stripe: enlace normal listo para printify-6b120e6348746bfff90598a3-true-red",
-    "Stripe: enlace normal listo para printify-6b120e6348746bfff90598a3-true-royal",
-    "Stripe: enlace normal listo para printify-6b120e6348746bfff90598a3-white",
-    "Stripe: enlace normal listo para printify-6b121d2407f3ab9944053c4e-black",
-    "Stripe: enlace normal listo para printify-6b121d2407f3ab9944053c4e-dark-smoke-grey",
-    "Stripe: enlace normal listo para printify-6b121d2407f3ab9944053c4e-true-red",
-    "Stripe: enlace normal listo para printify-6b121d2407f3ab9944053c4e-true-royal",
-    "Stripe: enlace normal listo para printify-6b121d2407f3ab9944053c4e-white",
-    "Stripe: enlace normal listo para printify-6b120e916ea8b3de3d0e81d0",
-    "Stripe: enlace normal listo para printify-6b121d4b89019b9a830bc72b",
-    "Stripe: enlace normal listo para printify-6b120e5328a6626e000863eb-deep-red",
-    "Stripe: enlace normal listo para printify-6b120e5328a6626e000863eb-heather-grey",
-    "Stripe: enlace normal listo para printify-6b120e5328a6626e000863eb-true-navy",
-    "Stripe: enlace normal listo para printify-6b120e5328a6626e000863eb-true-royal",
-    "Stripe: enlace normal listo para printify-6b121d1567b110e6ff0ed7f2-deep-red",
-    "Stripe: enlace normal listo para printify-6b121d1567b110e6ff0ed7f2-heather-grey",
-    "Stripe: enlace normal listo para printify-6b121d1567b110e6ff0ed7f2-true-navy",
-    "Stripe: enlace normal listo para printify-6b121d1567b110e6ff0ed7f2-true-royal",
-    "Stripe: enlace normal listo para printify-6b120e982c8516006e0c140d",
-    "Stripe: enlace normal listo para printify-6b121d51900acbea3a10cd5b",
-    "Stripe: enlace normal listo para printify-6b120e4ddece4750ce02ac65-black",
-    "Stripe: enlace normal listo para printify-6b120e4ddece4750ce02ac65-ink-blue",
-    "Stripe: enlace normal listo para printify-6b121d0f9c0517ef5809c919-black",
-    "Stripe: enlace normal listo para printify-6b121d0f9c0517ef5809c919-ink-blue",
-    "Stripe: enlace normal listo para printify-6b120e3304085129d102fb66",
-    "Stripe: enlace normal listo para printify-6b121cf924573cbcb50671bb",
-    "Stripe: 44 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 35 s",
-    "Cambio actualizado: 1 USD = 0.9236 EUR",
+    "Stripe: enlace normal listo para printify-6b0e1b1fdbdcca7fb107d1ea",
+    "Stripe: enlace normal listo para printify-6b0e296b3e54c7dbe705b62b",
+    "Stripe: enlace normal listo para printify-6b0e371f52de3f08940e1879",
+    "Stripe: enlace normal listo para printify-6b0e44d1a0fe8901c6061bf5",
+    "Stripe: enlace normal listo para printify-6b0f6b74ab3469c58701ef7d",
+    "Stripe: enlace normal listo para printify-6b0f7d1b57d40efe1c0f357c",
+    "Stripe: enlace normal listo para printify-6b10be3f12c8b0f54f1070e8",
+    "Stripe: enlace normal listo para printify-6b10cc44b0080b8f790d0e05",
+    "Stripe: enlace normal listo para printify-6b10da559168ead975109a21",
+    "Stripe: enlace normal listo para printify-6b10e87db39962257a101496",
+    "Stripe: enlace normal listo para printify-6b10f687e8cc31330f009b0c",
+    "Stripe: enlace normal listo para printify-6b110430ee38dcdf870482b3",
+    "Stripe: 12 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 8 s",
+    "Cambio actualizado: 1 USD = 0.9258 EUR",
     "Listo."
   ]
 }
