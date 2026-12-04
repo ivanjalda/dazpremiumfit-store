@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "repo": "dazpremiumfit-store",
+  "url": "https://ivanjalda.github.io/dazpremiumfit-store/",
+  "nombre": "DAZ Premium Fit",
+  "marca": {
+    "nombre": "DAZ Premium Fit",
+    "logo": "assets/brand/dpf-hex.png",
+    "colores": [
+      "#000000"
+    ]
+  },
+  "tipo": "tienda",
+  "descripcion": "Vende ropa deportiva técnica americana y suplementos esenciales para entusiastas del bodybuilding, fitness y CrossFit.",
+  "productos": [],
+  "enlaces_pago": [],
+  "idiomas": [
+    "es",
+    "en"
+  ],
+  "paises": [
+    "US"
+  ],
+  "publico": "Atletas y entusiastas del bodybuilding, fitness y CrossFit",
+  "llamada_a_la_accion": "",
+  "objetivo_mensual_eur": null,
+  "stripe": {
+    "productos": [],
+    "palabras": [
+      "dazpremiumfit-store"
+    ]
+  },
+  "autonomia": {
+    "mejora_diaria": true,
+    "arreglos_automaticos": true,
+    "cambios_grandes": "pedir_permiso",
+    "publicar_redes": "pedir_permiso"
+  },
+  "motores_propios": [
+    "bot-telegram.yml",
+    "conectar-tiktok.yml",
+    "dpf-diario.yml",
+    "medico-y-mejora.yml",
+    "motor-diario.yml",
+    "publicar-redes.yml",
+    "publicar-web.yml",
+    "recordatorio-ordenador.yml",
+    "tienda-cada-hora.yml"
+  ],
+  "creada": "2026-12-04",
+  "revisada_por_dueno": false
+}
