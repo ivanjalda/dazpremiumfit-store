@@ -1461,17 +1461,17 @@
       "visual_verified": false,
       "display_images": [
         "https://images-api.printify.com/mockup/6b110430ee38dcdf870482b3/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b110430ee38dcdf870482b3/248813/128125/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=left",
         "https://images-api.printify.com/mockup/6b110430ee38dcdf870482b3/248813/128126/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=back",
+        "https://images-api.printify.com/mockup/6b110430ee38dcdf870482b3/248813/128125/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=left",
         "https://images-api.printify.com/mockup/6b110430ee38dcdf870482b3/248813/128127/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=right"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-04": 47.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.11,
-      "rank": 17,
+      "rank": 48,
       "badge": "new",
       "img_checked": "2026-12-04",
       "fam": "emblem-pr-or",
@@ -1487,7 +1487,8 @@
       "stripe_link_id": "plink_1Uiys3LJVU4oTPuXXNHBKtrq",
       "stripe_price_cents": 4799,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
     },
     {
       "id": "printify-6b120e436ea8b3de3d0e818e",
@@ -11071,7 +11072,7 @@
       "missing_days": 1,
       "missing_last": "2026-12-04",
       "hide_reason": "repetido de printify-6b110430ee38dcdf870482b3",
-      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
+      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
       "id": "printify-6b110430ee38dcdf870482b3-white",
@@ -29054,14 +29055,14 @@
         "https://images-api.printify.com/mockup/6b0e44ef065c1d56f00b6ec7/112132/8384/immortal-warrior-train-insane-3-compression-tights.jpg?camera_label=left-side",
         "https://images-api.printify.com/mockup/6b0e44ef065c1d56f00b6ec7/112132/8385/immortal-warrior-train-insane-3-compression-tights.jpg?camera_label=right-side"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-01": 67.99,
         "2026-12-02": 67.99,
         "2026-12-03": 67.99,
         "2026-12-04": 67.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 19.71,
       "rank": 267,
       "badge": "new",
@@ -29133,8 +29134,7 @@
       "cats_curador": "2026-12-02",
       "fixed_cats": [
         "hombre/mallas-leggings"
-      ],
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      ]
     },
     {
       "id": "printify-6b0e44ef065c1d56f00b6ec7-seam-thread-color-automatically-matched-to-design",
