@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-03 21:53 UTC",
+  "updated": "2026-12-04 01:54 UTC",
   "totals": {
-    "catalogo": 1092,
-    "a_la_vista": 998,
-    "disenos_a_la_vista": 822,
-    "ocultos": 94,
+    "catalogo": 1136,
+    "a_la_vista": 1040,
+    "disenos_a_la_vista": 848,
+    "ocultos": 96,
     "ia_revisados": 832,
-    "ia_pendientes": 260,
-    "con_boton_de_pago": 998,
+    "ia_pendientes": 304,
+    "con_boton_de_pago": 1040,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 53,
     "ventas_30_dias": 0,
@@ -17,7 +17,7 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Esperando la IA": 12,
+    "Esperando la IA": 14,
     "Ya no está en el proveedor": 82
   },
   "suppliers": {
@@ -26,8 +26,8 @@
       "ocultos": 0
     },
     "Printify": {
-      "visibles": 716,
-      "ocultos": 43
+      "visibles": 758,
+      "ocultos": 45
     },
     "InterestPrint": {
       "visibles": 67,
@@ -39,16 +39,6 @@
     }
   },
   "guard": [
-    {
-      "date": "2026-11-27",
-      "n": 4,
-      "fixes": [
-        "Bolsa de deporte esencial DPF · Oro: inspección IA: era bag (unisex) → hombre/bolsos-carteras, mujer/bolsos-carteras",
-        "Bolsa de deporte esencial DPF · Maroon: inspección IA: era bag (unisex) → hombre/bolsos-carteras, mujer/bolsos-carteras",
-        "Bolsa de deporte esencial DPF · Royal: inspección IA: era bag (unisex) → hombre/bolsos-carteras, mujer/bolsos-carteras",
-        "Pantalón de Chándal DPF Élan: inspección IA: era sweatpants (unisex) → hombre/pantalones, mujer/pantalones"
-      ]
-    },
     {
       "date": "2026-11-28",
       "n": 2,
@@ -134,6 +124,11 @@
     },
     {
       "date": "2026-12-03",
+      "n": 0,
+      "fixes": []
+    },
+    {
+      "date": "2026-12-04",
       "n": 0,
       "fixes": []
     }
@@ -567,6 +562,24 @@
     }
   ],
   "hidden": [
+    {
+      "id": "printify-6b120e3304085129d102fb66",
+      "n": "Pieza Emblem Sweat Slay",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b120e3304085129d102fb66/74936/20992/dpf-emblem-sweat-slay-repeat-10-training-mat.jpg?camera_label=lifestyle",
+      "c": "hombre/camiseta",
+      "pr": 110.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
+    {
+      "id": "printify-6b121cf924573cbcb50671bb",
+      "n": "Pieza Emblem Sweat Slay",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b121cf924573cbcb50671bb/74936/20992/dpf-emblem-sweat-slay-repeat-10-training-mat.jpg?camera_label=lifestyle",
+      "c": "hombre/camiseta",
+      "pr": 110.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
     {
       "id": "printify-6b10be4bb3077906f80efe15",
       "n": "Pieza Emblem Sweat Slay",
@@ -1415,27 +1428,64 @@
     }
   ],
   "log": [
-    "Dirección de la tienda: https://dazpremiumfit.com",
-    "CSV leído: interestprint_dpf.csv",
-    "CSV leído: shopify_productos.csv",
-    "CSV leído: telegram.csv",
-    "CSV leído: wish4.csv",
-    "Printify: 728 piezas leídas",
-    "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 50 s",
-    "Productos en catálogo: 1092 · a la vista: 998 · archivados: 82",
+    "Productos en catálogo: 1136 · a la vista: 1040 · archivados: 82",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
     "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
     "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
-    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 260",
-    "⏱ revisión con IA: 126 s",
-    "⏱ vigilante: 5 s",
+    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 304",
+    "⏱ revisión con IA: 128 s",
+    "⏱ vigilante: 31 s",
+    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
+    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: enlace normal listo para productifi-wish4-1745",
-    "Stripe: 1 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: enlace normal listo para printify-6b120e8d2c8516006e0c13ff",
+    "Stripe: enlace normal listo para printify-6b121d47dece4750ce02bd3e",
+    "Stripe: enlace normal listo para printify-6b120e5f48746bfff90598a0",
+    "Stripe: enlace normal listo para printify-6b121d208c1671313205af1b",
+    "Stripe: enlace normal listo para printify-6b120e436ea8b3de3d0e818e",
+    "Stripe: enlace normal listo para printify-6b121d063b25fed3a30c4f07",
+    "Stripe: enlace normal listo para printify-6b120e3c8c16713132059e73",
+    "Stripe: enlace normal listo para printify-6b120e7d48746bfff90598db",
+    "Stripe: enlace normal listo para printify-6b121cff89019b9a830bc6de",
+    "Stripe: enlace normal listo para printify-6b121d3d6ea8b3de3d0e92f3",
+    "Stripe: enlace normal listo para printify-6b120e67d3f3b93a9d0a53a9",
+    "Stripe: enlace normal listo para printify-6b120e6ddece4750ce02ac7d",
+    "Stripe: enlace normal listo para printify-6b120e786a412cc10e0dd717",
+    "Stripe: enlace normal listo para printify-6b121d28900acbea3a10cd2c",
+    "Stripe: enlace normal listo para printify-6b121d306ea8b3de3d0e92dc",
+    "Stripe: enlace normal listo para printify-6b121d38dece4750ce02bd22",
+    "Stripe: enlace normal listo para printify-6b120e6348746bfff90598a3-black",
+    "Stripe: enlace normal listo para printify-6b120e6348746bfff90598a3-dark-smoke-grey",
+    "Stripe: enlace normal listo para printify-6b120e6348746bfff90598a3-true-red",
+    "Stripe: enlace normal listo para printify-6b120e6348746bfff90598a3-true-royal",
+    "Stripe: enlace normal listo para printify-6b120e6348746bfff90598a3-white",
+    "Stripe: enlace normal listo para printify-6b121d2407f3ab9944053c4e-black",
+    "Stripe: enlace normal listo para printify-6b121d2407f3ab9944053c4e-dark-smoke-grey",
+    "Stripe: enlace normal listo para printify-6b121d2407f3ab9944053c4e-true-red",
+    "Stripe: enlace normal listo para printify-6b121d2407f3ab9944053c4e-true-royal",
+    "Stripe: enlace normal listo para printify-6b121d2407f3ab9944053c4e-white",
+    "Stripe: enlace normal listo para printify-6b120e916ea8b3de3d0e81d0",
+    "Stripe: enlace normal listo para printify-6b121d4b89019b9a830bc72b",
+    "Stripe: enlace normal listo para printify-6b120e5328a6626e000863eb-deep-red",
+    "Stripe: enlace normal listo para printify-6b120e5328a6626e000863eb-heather-grey",
+    "Stripe: enlace normal listo para printify-6b120e5328a6626e000863eb-true-navy",
+    "Stripe: enlace normal listo para printify-6b120e5328a6626e000863eb-true-royal",
+    "Stripe: enlace normal listo para printify-6b121d1567b110e6ff0ed7f2-deep-red",
+    "Stripe: enlace normal listo para printify-6b121d1567b110e6ff0ed7f2-heather-grey",
+    "Stripe: enlace normal listo para printify-6b121d1567b110e6ff0ed7f2-true-navy",
+    "Stripe: enlace normal listo para printify-6b121d1567b110e6ff0ed7f2-true-royal",
+    "Stripe: enlace normal listo para printify-6b120e982c8516006e0c140d",
+    "Stripe: enlace normal listo para printify-6b121d51900acbea3a10cd5b",
+    "Stripe: enlace normal listo para printify-6b120e4ddece4750ce02ac65-black",
+    "Stripe: enlace normal listo para printify-6b120e4ddece4750ce02ac65-ink-blue",
+    "Stripe: enlace normal listo para printify-6b121d0f9c0517ef5809c919-black",
+    "Stripe: enlace normal listo para printify-6b121d0f9c0517ef5809c919-ink-blue",
+    "Stripe: enlace normal listo para printify-6b120e3304085129d102fb66",
+    "Stripe: enlace normal listo para printify-6b121cf924573cbcb50671bb",
+    "Stripe: 44 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 35 s",
     "Cambio actualizado: 1 USD = 0.9236 EUR",
     "Listo."
   ]
