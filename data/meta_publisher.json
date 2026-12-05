@@ -8,7 +8,8 @@
     "2026-12-03-17",
     "2026-12-04-1",
     "2026-12-04-17",
-    "2026-12-05-1"
+    "2026-12-05-1",
+    "2026-12-05-17"
   ],
   "used": [
     "printify-6b0c85743537f93c80067751",
@@ -37,7 +38,10 @@
     "printify-6b0ca148f353bdbec60e5d47-iron-grey",
     "printify-6b0daefac5d5ba90940632a2",
     "interestprint-purple-stars-womens-high-waist-pockets-yoga-leggings",
-    "printify-6b0c84af3537f93c800675c6"
+    "printify-6b0c84af3537f93c800675c6",
+    "printify-6b0c8315981a4f08b00f09ee",
+    "printify-6b0f6b74ab3469c58701ef7d",
+    "printify-6b10be4424970dfabc07180c"
   ],
   "log": [
     {
@@ -132,8 +136,18 @@
       "reel_error": "Instagram no pudo procesar el vídeo",
       "instagram": "18151063363571552",
       "facebook": "1491111907418427_122103667161566119"
+    },
+    {
+      "slot": "2026-12-05-17",
+      "ids": [
+        "printify-6b0c8315981a4f08b00f09ee",
+        "printify-6b0f6b74ab3469c58701ef7d",
+        "printify-6b10be4424970dfabc07180c"
+      ],
+      "instagram": "18479482720187302",
+      "facebook": "1491111907418427_122104276329566119"
     }
   ],
-  "last_ts": 1796461016.2163901,
-  "last_err": "reel_error: Instagram no pudo procesar el vídeo"
+  "last_ts": 1796507861.2877686,
+  "last_err": ""
 }
