@@ -1348,8 +1348,7 @@
       "supplier_id": "6b13672f7d5c933dc90b3e97-black",
       "source_title": "Immortal Warrior Discipline Over Motivation 6 Compression Top",
       "categories": [
-        "hombre/mallas",
-        "mujer/leggings"
+        "hombre/mallas-leggings"
       ],
       "cost_usd": 47.82,
       "sizes": [
@@ -1407,13 +1406,13 @@
         "https://images-api.printify.com/mockup/6b13672f7d5c933dc90b3e97/157967/146413/immortal-warrior-discipline-over-motivation-6-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b13672f7d5c933dc90b3e97/157967/146414/immortal-warrior-discipline-over-motivation-6-compression-top.jpg?camera_label=back-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-05": 70.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 23.07,
-      "rank": 14,
+      "rank": 62,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-05",
@@ -1437,7 +1436,12 @@
       "stripe_link_id": "plink_1Uj7k3LJVU4oTPuXg3b4TX9J",
       "stripe_price_cents": 7099,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false
+      "page": false,
+      "cats_curador": "2026-12-05",
+      "fixed_cats": [
+        "hombre/mallas-leggings"
+      ],
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b13672f7d5c933dc90b3e97-dark-smoke-grey",
@@ -1663,7 +1667,7 @@
       "fixed_cats": [
         "hombre/mallas-leggings"
       ],
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b13672f7d5c933dc90b3e97-true-royal",
@@ -1760,7 +1764,7 @@
       "fixed_cats": [
         "hombre/mallas-leggings"
       ],
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b13672f7d5c933dc90b3e97-white",
@@ -2285,7 +2289,7 @@
       "stripe_price_cents": 4399,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b135f5afd363f7a470a7fa5",
@@ -3889,7 +3893,7 @@
       "fixed_cats": [
         "hombre/mallas-leggings"
       ],
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b136733e4aa8b799703feb5-black",
@@ -4111,7 +4115,7 @@
       "fixed_cats": [
         "hombre/mallas-leggings"
       ],
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b120e8d2c8516006e0c13ff",
@@ -4401,7 +4405,7 @@
       },
       "hidden": false,
       "score": 21.63,
-      "rank": 277,
+      "rank": 54,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-04",
@@ -10678,7 +10682,7 @@
       },
       "hidden": false,
       "score": 20.78,
-      "rank": 54,
+      "rank": 55,
       "ai_priority": true,
       "img_checked": "2026-12-03",
       "fam": "emblem-sweat-slay",
@@ -23456,7 +23460,7 @@
       },
       "hidden": false,
       "score": 19.87,
-      "rank": 55,
+      "rank": 56,
       "img_checked": "2026-12-02",
       "fam": "emblem-train-insane",
       "cg": "printify-6b0f6b787432ec888f0448f7",
@@ -26262,7 +26266,7 @@
       },
       "hidden": false,
       "score": 18.8,
-      "rank": 62,
+      "rank": 63,
       "img_checked": "2026-11-30",
       "fam": "mono-yoga-tough",
       "cg": "t-mono-de-yoga-tough-bitch-violeta",
@@ -28987,7 +28991,7 @@
       },
       "hidden": false,
       "score": 18.56,
-      "rank": 65,
+      "rank": 66,
       "img_checked": "2026-12-02",
       "fam": "emblem-unstoppable-grace",
       "cg": "printify-6b0f948dd44f481a6a0d575f",
@@ -31462,7 +31466,7 @@
       },
       "hidden": false,
       "score": 18.37,
-      "rank": 56,
+      "rank": 57,
       "img_checked": "2026-12-01",
       "fam": "immortal-warrior-discipline",
       "cg": "printify-6b0e1b22dbdcca7fb107d1ed",
@@ -37544,7 +37548,7 @@
       },
       "hidden": false,
       "score": 17.44,
-      "rank": 57,
+      "rank": 58,
       "img_checked": "2026-12-01",
       "fam": "tough-bitch-no",
       "cg": "printify-6b0e607d44de4bac060a0eb8",
@@ -39029,7 +39033,7 @@
       },
       "hidden": false,
       "score": 17.16,
-      "rank": 63,
+      "rank": 64,
       "img_checked": "2026-12-01",
       "fam": "tough-bitch-strong",
       "cg": "printify-6b0e1b82187006c1f3072f78",
@@ -41685,7 +41689,7 @@
       },
       "hidden": false,
       "score": 17.06,
-      "rank": 66,
+      "rank": 67,
       "fam": "emblem-glutes-glory",
       "cg": "printify-6b0e1aeff8e856821b07ec96",
       "look": [
@@ -60098,7 +60102,7 @@
       },
       "hidden": false,
       "score": 15.97,
-      "rank": 58,
+      "rank": 59,
       "img_checked": "2026-11-30",
       "fam": "bunny-violet-skirt",
       "cg": "printify-6b0db89a8d4172f518002e1b",
@@ -62957,7 +62961,7 @@
       },
       "hidden": false,
       "score": 15.66,
-      "rank": 64,
+      "rank": 65,
       "img_checked": "2026-11-30",
       "fam": "tough-bitch-bunny",
       "cg": "printify-6b0dd580dbdcca7fb1076e64",
@@ -67831,7 +67835,7 @@
       },
       "hidden": false,
       "score": 15.58,
-      "rank": 59,
+      "rank": 60,
       "ai_priority": true,
       "img_checked": "2026-11-30",
       "fam": "tiger-training-sneakers",
@@ -73260,7 +73264,7 @@
       },
       "hidden": false,
       "score": 15.51,
-      "rank": 60,
+      "rank": 61,
       "ai_priority": true,
       "img_checked": "2026-11-30",
       "fam": "immortal-warrior-tiger",
@@ -78498,7 +78502,7 @@
         "https://images-api.printify.com/mockup/6b0ca93e66c9fb5412023492/84650/110579/dpf-essential-trucker-cap.jpg?camera_label=side",
         "https://images-api.printify.com/mockup/6b0ca93e66c9fb5412023492/84650/110580/dpf-essential-trucker-cap.jpg?camera_label=back"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-29": 34.99,
         "2026-11-30": 34.99,
@@ -78508,7 +78512,7 @@
         "2026-12-04": 34.99,
         "2026-12-05": 34.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 14.93,
       "rank": 624,
       "art_score": 5,
@@ -78571,8 +78575,7 @@
       "page": false,
       "gender": "unisex",
       "blueprint_id": 1128,
-      "badge": "new",
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "badge": "new"
     },
     {
       "id": "printify-6b0b79e4dd73b80fc2039f3b",
@@ -79103,7 +79106,7 @@
       ],
       "gender": "women",
       "blueprint_id": 1326,
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
     },
     {
       "id": "printify-6b0c83e05593bee60b0baf85",
@@ -79153,7 +79156,7 @@
       "display_images": [
         "https://images-api.printify.com/mockup/6b0c83e05593bee60b0baf85/254054/127490/dpf-tiger-gold-beanie.jpg?camera_label=front"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-29": 38.99,
         "2026-11-30": 38.99,
@@ -79163,7 +79166,7 @@
         "2026-12-04": 38.99,
         "2026-12-05": 38.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 14.89,
       "rank": 266,
       "art_score": 2,
@@ -79215,8 +79218,7 @@
       ],
       "gender": "unisex",
       "blueprint_id": 5665,
-      "badge": "new",
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "badge": "new"
     },
     {
       "id": "printify-6b0c84915593bee60b0bb099",
@@ -79466,7 +79468,7 @@
       "fixed_cats": [
         "hombre/camiseta"
       ],
-      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
+      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
       "id": "printify-6b0c84af3537f93c800675c6",
@@ -79516,7 +79518,7 @@
       "display_images": [
         "https://images-api.printify.com/mockup/6b0c84af3537f93c800675c6/254054/127490/dpf-tiger-gold-beanie.jpg?camera_label=front"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-29": 38.99,
         "2026-11-30": 38.99,
@@ -79526,9 +79528,9 @@
         "2026-12-04": 38.99,
         "2026-12-05": 38.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 14.89,
-      "rank": 632,
+      "rank": 51,
       "badge": "new",
       "art_score": 2,
       "art_note": "The image is a flat, generic digital vector mockup rather than a real product photography or campaign shot.",
@@ -79578,7 +79580,8 @@
       "cats_curador": "2026-12-02",
       "fixed_cats": [
         "hombre/gorro-bufanda"
-      ]
+      ],
+      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
       "id": "printify-6b0c8555c7f6f7cf930368cf",
@@ -99615,7 +99618,7 @@
       },
       "hidden": false,
       "score": 13.05,
-      "rank": 49,
+      "rank": 48,
       "art_score": 3,
       "art_note": "The image appears as a basic digital render with a generic composited product design against a flat black background.",
       "needs_studio": true,
@@ -133043,7 +133046,7 @@
       },
       "hidden": false,
       "score": 11.17,
-      "rank": 50,
+      "rank": 49,
       "ai_priority": true,
       "img_checked": "2026-12-03",
       "fam": "sudadera-cuello-redondo",
@@ -147940,7 +147943,7 @@
       },
       "hidden": false,
       "score": 10.23,
-      "rank": 51,
+      "rank": 50,
       "art_score": 2,
       "art_note": "The images are flat supplier mockups rather than professional campaign or studio shots.",
       "needs_studio": true,
