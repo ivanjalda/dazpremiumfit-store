@@ -1920,7 +1920,7 @@
       "fixed_cats": [
         "hombre/mallas-leggings"
       ],
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: foto no pasa la revisión: Diseño en parche cuadrado mal integrado sobre camiseta azul lisa"
     },
     {
       "id": "printify-6b13672f7d5c933dc90b3e97-white",
@@ -34092,7 +34092,7 @@
         "https://images-api.printify.com/mockup/6b0e297c5271e393210e4213/125356/120169/immortal-warrior-no-days-off-2-tank-top.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b0e297c5271e393210e4213/125356/120170/immortal-warrior-no-days-off-2-tank-top.jpg?camera_label=back"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-01": 35.99,
         "2026-12-02": 35.99,
@@ -34100,7 +34100,7 @@
         "2026-12-04": 35.99,
         "2026-12-05": 35.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 18.02,
       "rank": 310,
       "badge": "new",
@@ -73598,7 +73598,7 @@
       },
       "hidden": false,
       "score": 15.5,
-      "rank": 32,
+      "rank": 31,
       "art_score": 4,
       "art_note": "Flat mockup renders lack campaign depth and dynamic styling.",
       "needs_studio": true,
@@ -98195,7 +98195,7 @@
         "https://images-api.printify.com/mockup/6b0ca368981a4f08b00f37fb/195328/148595/bunny-gold-joggers-womens-joggers.jpg?camera_label=back-left-leg",
         "https://images-api.printify.com/mockup/6b0ca368981a4f08b00f37fb/195328/148597/bunny-gold-joggers-womens-joggers.jpg?camera_label=back-right-leg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-29": 70.99,
         "2026-11-30": 70.99,
@@ -98205,9 +98205,9 @@
         "2026-12-04": 70.99,
         "2026-12-05": 70.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 14.03,
-      "rank": 748,
+      "rank": 40,
       "badge": "new",
       "art_score": 3,
       "art_note": "Flat vector-style technical mockups lacking realistic studio lighting and depth.",
@@ -98274,7 +98274,8 @@
       "page": false,
       "gender": "women",
       "img_checked": "2026-11-30",
-      "blueprint_id": 3460
+      "blueprint_id": 3460,
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b0ca955f353bdbec60e690b",
@@ -98351,7 +98352,7 @@
         "https://images-api.printify.com/mockup/6b0ca955f353bdbec60e690b/195328/148595/bunny-gold-joggers-womens-joggers.jpg?camera_label=back-left-leg",
         "https://images-api.printify.com/mockup/6b0ca955f353bdbec60e690b/195328/148597/bunny-gold-joggers-womens-joggers.jpg?camera_label=back-right-leg"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-29": 70.99,
         "2026-11-30": 70.99,
@@ -98361,7 +98362,7 @@
         "2026-12-04": 70.99,
         "2026-12-05": 70.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 14.03,
       "rank": 749,
       "badge": "new",
@@ -104620,7 +104621,7 @@
       },
       "hidden": false,
       "score": 11.89,
-      "rank": 33,
+      "rank": 32,
       "art_score": 4,
       "art_note": "Flat vector product mockups lacking realistic photography standards.",
       "needs_studio": true,
@@ -147411,7 +147412,7 @@
       },
       "hidden": false,
       "score": 10.49,
-      "rank": 34,
+      "rank": 33,
       "art_score": 4,
       "art_note": "Flat supplier mockup images lack lifestyle depth and professional lighting.",
       "needs_studio": true,
@@ -164046,8 +164047,7 @@
       "supplier_id": "6b089b3b155f8bb8d10801be",
       "source_title": "Immortal Warrior No Days Off Tank Top",
       "categories": [
-        "hombre/camiseta",
-        "mujer/camisetas-blusas-tops"
+        "hombre/camiseta"
       ],
       "cost_usd": 16.44,
       "sizes": [
@@ -164201,7 +164201,7 @@
         "https://images.printify.com/mockup/6b089b3b155f8bb8d10801be/24639/101889/immortal-warrior-no-days-off-tank-top.jpg?camera_label=front",
         "https://images.printify.com/mockup/6b089b3b155f8bb8d10801be/24639/101892/immortal-warrior-no-days-off-tank-top.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-26": 33.99,
         "2026-11-27": 33.99,
@@ -164214,9 +164214,9 @@
         "2026-12-04": 33.99,
         "2026-12-05": 33.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 10.67,
-      "rank": 1185,
+      "rank": 34,
       "badge": "new",
       "art_score": 4,
       "art_note": "Flat mockup presentation lacks high-end campaign atmosphere and depth.",
@@ -164276,7 +164276,12 @@
       "missing_days": 9,
       "missing_last": "2026-12-05",
       "audited": "2026-11-28",
-      "archived": "proveedor"
+      "archived": "proveedor",
+      "cats_curador": "2026-12-05",
+      "fixed_cats": [
+        "hombre/camiseta"
+      ],
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
       "id": "printify-6b089b42c9d405a5820236ee",
