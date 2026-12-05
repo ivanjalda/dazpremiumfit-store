@@ -9,33 +9,36 @@
  "ai_gender": "unisex",
  "ai_type": "tank top",
  "ai_ver": 2,
- "art_note": "Clean digital product mockups with a clear presentation, but lacking dynamic lifestyle or model context.",
+ "art_note": "Clean studio product shots on a neutral background, but lacks dynamic model imagery.",
  "art_score": 6,
- "audited": "2026-11-28",
+ "audited": "2026-11-29",
  "available": true,
  "badge": "new",
  "blueprint_id": 39,
  "categories": [
-  "hombre/camiseta",
-  "mujer/camisetas-blusas-tops"
+  "hombre/camiseta"
  ],
- "cg": "printify-6b0892576d0e8a542403d39d",
+ "cats_curador": "2026-11-29",
+ "cg": "printify-6b0c8315981a4f08b00f09ee",
  "color": "Black",
- "created": "2026-11-26",
- "desc_en": "Engineered for those who pursue excellence in every training session. This silhouette delivers an imposing presence and distraction-free performance. Refined lines follow the natural movement of the body. Made-to-order piece with worldwide shipping. A statement of timeless strength.",
- "desc_es": "Diseñado para quienes buscan la excelencia en cada entrenamiento. Esta silueta ofrece una presencia imponente y un rendimiento sin distracciones. Líneas depuradas que acompañan el movimiento natural del cuerpo. Pieza elaborada bajo pedido con distribución global. Una declaración de fuerza atemporal.",
+ "created": "2026-11-29",
+ "desc_en": "Engineered for the intensity of daily training. This piece merges refined aesthetics with absolute functionality. The silhouette offers unrestricted movement without compromise. The front graphic delivers a distinct and understated character. Made to order to reduce overproduction. Worldwide shipping available.",
+ "desc_es": "Diseñada para la intensidad del entrenamiento diario. Esta pieza combina una estética depurada con una funcionalidad absoluta. La silueta ofrece total libertad de movimiento sin concesiones. El diseño frontal aporta un carácter distintivo y sobrio. Confección bajo demanda para reducir el exceso de producción. Envios disponibles a todo el mundo.",
  "details_en": "· Made to order\n· Worldwide shipping",
- "details_es": "· Made to order\n· Worldwide shipping",
+ "details_es": "· Hecho a pedido\n· Envío a todo el mundo",
  "display_images": [
-  "https://images.printify.com/mockup/6b0892576d0e8a542403d39d/24639/101889/immortal-warrior-gold-tank-top.jpg?camera_label=front",
-  "https://images.printify.com/mockup/6b0892576d0e8a542403d39d/24639/101892/immortal-warrior-gold-tank-top.jpg?camera_label=back"
+  "https://images-api.printify.com/mockup/6b0c8315981a4f08b00f09ee/24639/101889/immortal-warrior-gold-tiger-tank-top.jpg?camera_label=front",
+  "https://images-api.printify.com/mockup/6b0c8315981a4f08b00f09ee/24639/101892/immortal-warrior-gold-tiger-tank-top.jpg?camera_label=back"
  ],
  "draft": false,
- "fam": "immortal-warrior-tank",
+ "fam": "immortal-warrior-tiger",
+ "fixed_cats": [
+  "hombre/camiseta"
+ ],
  "gender": "unisex",
  "hidden": false,
- "id": "printify-6b0892576d0e8a542403d39d",
- "img_checked": "2026-12-04",
+ "id": "printify-6b0c8315981a4f08b00f09ee",
+ "img_checked": "2026-11-29",
  "look": [
   "printify-6b135f730248b45b7c0503b2-black",
   "printify-6b135f5afd363f7a470a7fa5",
@@ -43,13 +46,13 @@
   "interestprint-interestprint-dpf-sport-polo-tiger-gold"
  ],
  "material": "",
- "name_en": "Immortal Warrior Tank Top",
- "name_es": "Camiseta sin mangas Immortal Warrior",
+ "name_en": "Immortal Warrior Gold Tiger Tank Top",
+ "name_es": "Camiseta de Tirantes Immortal Warrior Gold Tiger",
  "needs_review": false,
  "needs_studio": true,
- "page": false,
+ "page": true,
  "price_usd": 33.99,
- "rank": 1062,
+ "rank": 145,
  "shipping_usd": 4.95,
  "shipping_worst_usd": 13.49,
  "shop_category": "",
@@ -158,7 +161,7 @@
   "unit": "inches / centimeters"
  },
  "size_guide": [
-  "https://images.printify.com/mockup/6b0892576d0e8a542403d39d/24639/119051/immortal-warrior-gold-tank-top.jpg?camera_label=size-chart"
+  "https://images-api.printify.com/mockup/6b0c8315981a4f08b00f09ee/24639/119051/immortal-warrior-gold-tiger-tank-top.jpg?camera_label=size-chart"
  ],
  "sizes": [
   "L",
@@ -167,14 +170,14 @@
   "XS"
  ],
  "skus": [
-  "33281901874184901353",
-  "23377109189476795535",
-  "19452485661621460894",
-  "23662613360970247182"
+  "33638585856939741312",
+  "19591361597497844484",
+  "12466187315656745753",
+  "21483257517358607397"
  ],
- "source_title": "Immortal Warrior Gold Tank Top",
- "stripe_payment_link": "https://buy.stripe.com/5kQeVe0EIeT20I64ai1h109",
+ "source_title": "Immortal Warrior Gold Tiger Tank Top",
+ "stripe_payment_link": "https://buy.stripe.com/bJeeVe736h1a9eCcGO1h00N",
  "supplier": "Printify",
- "supplier_id": "6b0892576d0e8a542403d39d",
+ "supplier_id": "6b0c8315981a4f08b00f09ee",
  "visual_verified": false
 }
