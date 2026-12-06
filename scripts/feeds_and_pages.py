@@ -84,6 +84,11 @@ def visible(products):
 
 
 # ------------------------------------------------------------ página de cada pieza
+def usd(v):
+    """Precio exacto, igual que en Stripe y en el catálogo de Google: $28.99 o $29."""
+    return f"${v:,.0f}" if abs(v - round(v)) < 0.005 else f"${v:,.2f}"
+
+
 def product_page(p, site, cat_names):
     name_es, name_en = p.get("name_es", ""), p.get("name_en", "")
     price = (p.get("offer") or {}).get("price_usd", p["price_usd"])
@@ -100,16 +105,16 @@ def product_page(p, site, cat_names):
     sizes = " · ".join(esc(s) for s in p.get("sizes", []))
     buy = (p.get("offer") or {}).get("payment_link") or p.get("stripe_payment_link") or ""
     return f"""<!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{esc(name_es)} — DAZ Premium Fit</title>
-<meta name="description" content="{esc(p.get('desc_es', '')[:155])}">
+<title>{esc(name_en or name_es)} — DAZ Premium Fit</title>
+<meta name="description" content="{esc((p.get('desc_en') or p.get('desc_es', ''))[:155])}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="product">
-<meta property="og:title" content="{esc(name_es)} — DAZ Premium Fit">
-<meta property="og:description" content="{esc(p.get('desc_es', '')[:155])}">
+<meta property="og:title" content="{esc(name_en or name_es)} — DAZ Premium Fit">
+<meta property="og:description" content="{esc((p.get('desc_en') or p.get('desc_es', ''))[:155])}">
 <meta property="og:image" content="{esc(imgs[0] if imgs else '')}">
 <meta property="og:url" content="{url}">
 <meta property="product:price:amount" content="{price:.2f}">
@@ -136,11 +141,11 @@ def product_page(p, site, cat_names):
 </header>
 <nav class="mainnav" id="mainNav"></nav><div class="megamenu" id="megaMenu" hidden></div>
 <main id="app" tabindex="-1">
-  <section class="section"><div class="pdp"><div class="gallery">{''.join(f'<div class="shot"><img src="{esc(u)}" alt="{esc(name_es)}"></div>' for u in imgs[:6])}</div>
-  <div class="pdp-info"><p class="crumbs">{esc(cat[0])}</p><h1>{esc(name_es)}</h1><div class="pdp-price">{price:,.0f} $</div>
-  <p class="note">{sizes}</p>{f'<a class="btn btn-solid btn-block" href="{esc(buy)}">Comprar ahora</a>' if buy else ''}
-  <p class="muted" style="margin-top:20px;white-space:pre-line">{esc(p.get('desc_es', ''))}</p>
-  <p class="muted" style="margin-top:20px">{esc(name_en)} — {esc(p.get('desc_en', '').split(chr(10))[0])}</p></div></div></section>
+  <section class="section"><div class="pdp"><div class="gallery">{''.join(f'<div class="shot"><img src="{esc(u)}" alt="{esc(name_en or name_es)}"></div>' for u in imgs[:6])}</div>
+  <div class="pdp-info"><p class="crumbs">{esc(cat[1] or cat[0])}</p><h1>{esc(name_en or name_es)}</h1><div class="pdp-price">{usd(price)}</div>
+  <p class="note">{sizes}</p>{f'<a class="btn btn-solid btn-block" href="{esc(buy)}">Buy now · Comprar</a>' if buy else ''}<p class="note" style="margin-top:12px">Free shipping to the USA · Made to order in 2–7 business days · Free replacement or refund if it arrives damaged · Secure checkout by Stripe</p>
+  <p class="muted" style="margin-top:20px;white-space:pre-line">{esc(p.get('desc_en', ''))}</p>
+  <p class="muted" lang="es" style="margin-top:20px">{esc(name_es)} — {esc(p.get('desc_es', '').split(chr(10))[0])}</p></div></div></section>
 </main>
 <section class="subscribe" id="subscribe"><p class="eyebrow" data-i18n="sub_eyebrow"></p><h2 data-i18n="sub_title"></h2><p class="muted" data-i18n="sub_text"></p>
 <form id="subForm" class="sub-form"><input type="email" name="EMAIL" required autocomplete="email" data-i18n-ph="sub_ph"><button type="submit" class="btn" data-i18n="sub_btn"></button></form>
@@ -415,7 +420,13 @@ def main():
         with open(os.path.join(ROOT, "feeds", f"catalogo-{lang}.xml"), "w", encoding="utf-8") as f:
             f.write(xml)
 
-    urls = [f"{site}/"] + policy_pages(cfg, site) + [f"{site}/p/{p['id']}/" for p in show]
+    try:  # páginas de búsqueda EN/ES (captación en EE. UU.) con los productos reales de hoy
+        from landing_pages import build as build_landings
+        landing_urls = build_landings(show, site)
+    except Exception as e:
+        landing_urls = []
+        print(f"aviso páginas de búsqueda: {e}")
+    urls = [f"{site}/"] + landing_urls + policy_pages(cfg, site) + [f"{site}/p/{p['id']}/" for p in show]
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                 + "\n".join(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls) + "\n</urlset>\n")
