@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-05 23:45 UTC",
+  "updated": "2026-12-06 00:45 UTC",
   "totals": {
-    "catalogo": 1190,
-    "a_la_vista": 1080,
-    "disenos_a_la_vista": 868,
-    "ocultos": 110,
+    "catalogo": 1208,
+    "a_la_vista": 1086,
+    "disenos_a_la_vista": 878,
+    "ocultos": 122,
     "ia_revisados": 848,
-    "ia_pendientes": 342,
-    "con_boton_de_pago": 1080,
+    "ia_pendientes": 336,
+    "con_boton_de_pago": 1086,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 53,
     "ventas_30_dias": 0,
@@ -17,14 +17,13 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Vigilante": 12,
     "Esperando la IA": 16,
-    "Ya no está en el proveedor": 82
+    "Ya no está en el proveedor": 106
   },
   "suppliers": {
     "Printify": {
-      "visibles": 798,
-      "ocultos": 59
+      "visibles": 804,
+      "ocultos": 71
     },
     "Productifi": {
       "visibles": 197,
@@ -40,66 +39,6 @@
     }
   },
   "guard": [
-    {
-      "date": "2026-11-29",
-      "n": 54,
-      "fixes": [
-        "The Blueprint Series Nutritional Foundation: inspección IA: era t-shirt (women) → mujer/camisetas-blusas-tops",
-        "The Prestige Protocol Biometric Mastery: inspección IA: era jacket (men) → hombre/abrigo-chaqueta-sueter",
-        "Pantalón Corto Deportivo Omni-Sport: oculto: no tiene ninguna foto",
-        "Camiseta Rash Guard Shield Elite: oculto: no tiene ninguna foto",
-        "Calcetines Crew Step into Art: oculto: no tiene ninguna foto",
-        "Calcetines Performance Lady Art: oculto: no tiene ninguna foto",
-        "Calcetines Polka Emerald: oculto: no tiene ninguna foto",
-        "Calcetines Celestial Equine: oculto: no tiene ninguna foto",
-        "Calcetines Mosaic Masterpiece: oculto: no tiene ninguna foto",
-        "Calcetines Crimson Heritage Art: oculto: no tiene ninguna foto",
-        "Calcetines Zesty Lemon Art Premium: oculto: no tiene ninguna foto",
-        "Calcetines Emerald Lights: oculto: no tiene ninguna foto",
-        "Calcetines Chocolate Bar Art: oculto: no tiene ninguna foto",
-        "Mallas Capri Crimson Plaid: oculto: no tiene ninguna foto",
-        "Mallas Capri Prism Zen: oculto: no tiene ninguna foto",
-        "Mallas Capri Geometric Sunrise: oculto: no tiene ninguna foto",
-        "Leggings Capri Bohemian Tapestry: oculto: no tiene ninguna foto",
-        "Leggings Acampanados Retro Groove: oculto: no tiene ninguna foto",
-        "Leggings de corte acampanado Infinite Love: oculto: no tiene ninguna foto",
-        "Leggings de corte acampanado Amethyst Bloom: oculto: no tiene ninguna foto",
-        "Sostén Deportivo Abstract Motion: oculto: no tiene ninguna foto",
-        "Sujetador Deportivo Equine: oculto: no tiene ninguna foto",
-        "Sujetador Deportivo Celestial Gold: oculto: no tiene ninguna foto",
-        "Sujetador Deportivo Camouflage Art: oculto: no tiene ninguna foto",
-        "Sujetador Deportivo Girls Rule: oculto: no tiene ninguna foto",
-        "Sostén Deportivo Aeterna Flow Sovereign: oculto: no tiene ninguna foto",
-        "Shorts Deportivos Solar Gold: oculto: no tiene ninguna foto",
-        "Shorts deportivos Camo Emerald: oculto: no tiene ninguna foto",
-        "Shorts deportivos Night Camo: oculto: no tiene ninguna foto",
-        "Shorts Deportivos Golden Grain: oculto: no tiene ninguna foto",
-        "Jersey Apex Vanguard: oculto: no tiene ninguna foto",
-        "Camiseta de Baloncesto Neon Velocity: oculto: no tiene ninguna foto",
-        "Camiseta de baloncesto Monochrome Dynasty: oculto: no tiene ninguna foto",
-        "Leggings Crimson Prestige para Hombre: oculto: no tiene ninguna foto",
-        "Mallas Shadow Eclipse: oculto: no tiene ninguna foto",
-        "Mallas Olive Vanguard: oculto: no tiene ninguna foto",
-        "Mallas Cobalt Pulse: oculto: no tiene ninguna foto",
-        "Leggings Emerald Tartan: oculto: no tiene ninguna foto",
-        "Mallas Monochrome Splatter: oculto: no tiene ninguna foto",
-        "Mallas Terracotta Ember: oculto: no tiene ninguna foto",
-        "Leggings Jungle Camo: oculto: no tiene ninguna foto",
-        "Mallas Amber Swirl: oculto: no tiene ninguna foto",
-        "Mallas Scripture Calligraphy: oculto: no tiene ninguna foto",
-        "Jersey de Punto Clásico: oculto: no tiene ninguna foto",
-        "Mallas Estampadas DAZ Luxury: oculto: no tiene ninguna foto",
-        "Leggings All-Over Print DAZ: oculto: no tiene ninguna foto",
-        "Leggings Capri Estampados DAZ: oculto: no tiene ninguna foto",
-        "Leggings All-Over Print: oculto: no tiene ninguna foto",
-        "Jersey de Punto Recto DAZ Luxury: oculto: no tiene ninguna foto",
-        "Jersey de Punto Cuello Redondo: oculto: no tiene ninguna foto",
-        "Camiseta de Fútbol Boxy: oculto: no tiene ninguna foto",
-        "Camiseta sin mangas Beast Mode: inspección IA: era tank top (men) → hombre/camiseta",
-        "Camiseta sin mangas Beast Mode: inspección IA: era tank top (men) → hombre/camiseta",
-        "Camiseta sin mangas Beast Mode: inspección IA: era tank top (men) → hombre/camiseta"
-      ]
-    },
     {
       "date": "2026-11-30",
       "n": 0,
@@ -140,6 +79,11 @@
     },
     {
       "date": "2026-12-05",
+      "n": 0,
+      "fixes": []
+    },
+    {
+      "date": "2026-12-06",
       "n": 0,
       "fixes": []
     }
@@ -574,114 +518,6 @@
   ],
   "hidden": [
     {
-      "id": "printify-6b10be3f12c8b0f54f1070e8-black",
-      "n": "Termo Emblem Die Water · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10be3f12c8b0f54f1070e8/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b10be3f12c8b0f54f1070e8"
-    },
-    {
-      "id": "printify-6b10cc44b0080b8f790d0e05-black",
-      "n": "Termo Emblem Die Water · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10cc44b0080b8f790d0e05/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b10cc44b0080b8f790d0e05"
-    },
-    {
-      "id": "printify-6b10da559168ead975109a21-black",
-      "n": "Termo Emblem Die Water · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10da559168ead975109a21/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b10da559168ead975109a21"
-    },
-    {
-      "id": "printify-6b10e87db39962257a101496-black",
-      "n": "Termo Emblem Die Water · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b10e87db39962257a101496"
-    },
-    {
-      "id": "printify-6b10f687e8cc31330f009b0c-black",
-      "n": "Termo Emblem Die Water · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10f687e8cc31330f009b0c/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b10f687e8cc31330f009b0c"
-    },
-    {
-      "id": "printify-6b110430ee38dcdf870482b3-black",
-      "n": "Termo Emblem Die Water · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b110430ee38dcdf870482b3/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b110430ee38dcdf870482b3"
-    },
-    {
-      "id": "printify-6b0f6b74ab3469c58701ef7d-black",
-      "n": "Termo Emblem Train Insane · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b0f6b74ab3469c58701ef7d"
-    },
-    {
-      "id": "printify-6b0f7d1b57d40efe1c0f357c-black",
-      "n": "Termo Emblem Train Insane · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0f7d1b57d40efe1c0f357c/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b0f7d1b57d40efe1c0f357c"
-    },
-    {
-      "id": "printify-6b0e1b1fdbdcca7fb107d1ea-black",
-      "n": "Termo Immortal Warrior Discipline · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e1b1fdbdcca7fb107d1ea/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b0e1b1fdbdcca7fb107d1ea"
-    },
-    {
-      "id": "printify-6b0e296b3e54c7dbe705b62b-black",
-      "n": "Termo Immortal Warrior Discipline · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e296b3e54c7dbe705b62b/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b0e296b3e54c7dbe705b62b"
-    },
-    {
-      "id": "printify-6b0e371f52de3f08940e1879-black",
-      "n": "Termo Immortal Warrior Discipline · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e371f52de3f08940e1879/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b0e371f52de3f08940e1879"
-    },
-    {
-      "id": "printify-6b0e44d1a0fe8901c6061bf5-black",
-      "n": "Termo Immortal Warrior Discipline · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e44d1a0fe8901c6061bf5/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b0e44d1a0fe8901c6061bf5"
-    },
-    {
       "id": "printify-6b135f89bd6cc083700b3e58",
       "n": "Pieza Tough Bitch Built",
       "s": "Printify",
@@ -772,6 +608,150 @@
       "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
     },
     {
+      "id": "printify-6b10be3f12c8b0f54f1070e8-black",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10be3f12c8b0f54f1070e8/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10be3f12c8b0f54f1070e8-white",
+      "n": "Termo Emblem Die Water · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10be3f12c8b0f54f1070e8/248812/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10cc44b0080b8f790d0e05-black",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10cc44b0080b8f790d0e05/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10cc44b0080b8f790d0e05-white",
+      "n": "Termo Emblem Die Water · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10cc44b0080b8f790d0e05/248812/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10da559168ead975109a21-black",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10da559168ead975109a21/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10da559168ead975109a21-white",
+      "n": "Termo Emblem Die Water · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10da559168ead975109a21/248812/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10e87db39962257a101496-black",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10e87db39962257a101496-white",
+      "n": "Termo Emblem Die Water · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248812/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10f687e8cc31330f009b0c-black",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10f687e8cc31330f009b0c/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10f687e8cc31330f009b0c-white",
+      "n": "Termo Emblem Die Water · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10f687e8cc31330f009b0c/248812/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b110430ee38dcdf870482b3-black",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b110430ee38dcdf870482b3/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b110430ee38dcdf870482b3-white",
+      "n": "Termo Emblem Die Water · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b110430ee38dcdf870482b3/248812/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0f6b74ab3469c58701ef7d-black",
+      "n": "Termo Emblem Train Insane · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0f6b74ab3469c58701ef7d-white",
+      "n": "Termo Emblem Train Insane · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248812/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0f7d1b57d40efe1c0f357c-black",
+      "n": "Termo Emblem Train Insane · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0f7d1b57d40efe1c0f357c/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0f7d1b57d40efe1c0f357c-white",
+      "n": "Termo Emblem Train Insane · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0f7d1b57d40efe1c0f357c/248812/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
       "id": "printify-6b0f6bda57d40efe1c0f1a71",
       "n": "Pieza Tough Bitch Queen",
       "s": "Printify",
@@ -788,6 +768,78 @@
       "c": "hombre/camiseta",
       "pr": 97.99,
       "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
+    {
+      "id": "printify-6b0e1b1fdbdcca7fb107d1ea-black",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e1b1fdbdcca7fb107d1ea/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e1b1fdbdcca7fb107d1ea-white",
+      "n": "Termo Immortal Warrior Discipline · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e1b1fdbdcca7fb107d1ea/248812/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e296b3e54c7dbe705b62b-black",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e296b3e54c7dbe705b62b/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e296b3e54c7dbe705b62b-white",
+      "n": "Termo Immortal Warrior Discipline · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e296b3e54c7dbe705b62b/248812/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e371f52de3f08940e1879-black",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e371f52de3f08940e1879/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e371f52de3f08940e1879-white",
+      "n": "Termo Immortal Warrior Discipline · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e371f52de3f08940e1879/248812/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e44d1a0fe8901c6061bf5-black",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e44d1a0fe8901c6061bf5/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e44d1a0fe8901c6061bf5-white",
+      "n": "Termo Immortal Warrior Discipline · Blanco",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e44d1a0fe8901c6061bf5/248812/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "printify-6b0e1b5d693dc3d55a046719",
@@ -1570,20 +1622,41 @@
     "CSV leído: shopify_productos.csv",
     "CSV leído: telegram.csv",
     "CSV leído: wish4.csv",
-    "Printify: 802 piezas leídas",
+    "Printify: 820 piezas leídas",
     "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 57 s",
-    "Productos en catálogo: 1190 · a la vista: 1092 · archivados: 82",
+    "⏱ lectura de proveedores: 56 s",
+    "Productos en catálogo: 1208 · a la vista: 1086 · archivados: 106",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
     "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
     "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
-    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 342",
-    "⏱ revisión con IA: 126 s",
-    "⏱ vigilante: 0 s",
+    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 336",
+    "⏱ revisión con IA: 127 s",
+    "⏱ vigilante: 25 s",
+    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
+    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
     "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: enlace normal listo para printify-6b14b00a181163dae20b574c",
+    "Stripe: enlace normal listo para printify-6b14afe9cc995ef4ff062392",
+    "Stripe: enlace normal listo para printify-6b14afee956796e797046de4-true-red",
+    "Stripe: enlace normal listo para printify-6b14aff2d1aef8d80203668c",
+    "Stripe: enlace normal listo para printify-6b14b022ab3cebe7290edca0",
+    "Stripe: enlace normal listo para printify-6b14afee956796e797046de4-true-royal",
+    "Stripe: enlace normal listo para printify-6b14afee956796e797046de4-white",
+    "Stripe: enlace normal listo para printify-6b14b010181163dae20b5763-black",
+    "Stripe: enlace normal listo para printify-6b14b010181163dae20b5763-white",
+    "Stripe: enlace normal listo para printify-6b14afee956796e797046de4-black",
+    "Stripe: enlace normal listo para printify-6b14afee956796e797046de4-dark-smoke-grey",
+    "Stripe: enlace normal listo para printify-6b14affe181163dae20b5738",
+    "Stripe: enlace normal listo para printify-6b14afda56ec1994e306db8b-deep-red",
+    "Stripe: enlace normal listo para printify-6b14afda56ec1994e306db8b-heather-grey",
+    "Stripe: enlace normal listo para printify-6b14afda56ec1994e306db8b-true-navy",
+    "Stripe: enlace normal listo para printify-6b14afda56ec1994e306db8b-true-royal",
+    "Stripe: enlace normal listo para printify-6b14afde56ec1994e306db99",
+    "Stripe: enlace normal listo para printify-6b14affa181163dae20b572e",
+    "Stripe: 18 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 17 s",
     "Cambio actualizado: 1 USD = 0.9258 EUR",
     "Listo."
   ]

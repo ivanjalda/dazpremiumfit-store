@@ -1152,56 +1152,61 @@
     "v": 2
   },
   "compresion-hombre": {
-    "blueprint_id": 2867,
-    "blueprint": "Women's Rashguard Tee",
-    "provider_id": 99,
-    "provider": "Printify Choice",
+    "blueprint_id": 2929,
+    "blueprint": "Long Sleeve Rashguard Tee",
+    "provider_id": 52,
+    "provider": "Stakes Manufacturing",
     "variant_ids": [
-      157939,
-      157940,
-      157941,
-      157942,
-      157943,
-      157946,
-      157947,
-      157949,
-      157950,
-      157951,
-      157952,
-      157954,
-      157956,
-      157957,
-      157958,
-      157959,
-      157960,
-      157961,
-      157962,
-      157964,
-      157965,
-      157966,
-      157967,
-      157968,
-      157969,
-      157971,
-      157972,
-      157973,
-      157974,
-      157975,
-      157976
+      157176,
+      157178,
+      157179,
+      157183,
+      157185,
+      157186,
+      157188,
+      157189,
+      157192,
+      157193,
+      157194,
+      157195,
+      157196,
+      157198,
+      157203,
+      157204,
+      157205,
+      157206,
+      157207,
+      157208,
+      157209,
+      157210,
+      157212,
+      157213,
+      157214,
+      157215
     ],
     "position": "front",
     "positions": [
       "front",
-      "back"
+      "back",
+      "left_sleeve_dtf",
+      "right_sleeve_dtf"
     ],
     "areas": {
       "front": [
-        2516,
-        2862
+        3425,
+        3882
       ],
       "back": [
-        2516,
-        2862
+        3425,
+        3882
+      ],
+      "left_sleeve_dtf": [
+        1181,
+        4134
+      ],
+      "right_sleeve_dtf": [
+        1181,
+        4134
       ]
     },
     "v": 2
@@ -1329,23 +1334,17 @@
     "v": 2
   },
   "mallas-hombre": {
-    "blueprint_id": 10910,
-    "blueprint": "Women's Active Leggings",
+    "blueprint_id": 10847,
+    "blueprint": "Women's Active Mid Leggings",
     "provider_id": 217,
     "provider": "Fulfill Engine",
     "variant_ids": [
-      402531,
-      402532,
-      402533,
-      402534,
-      402535,
-      402536,
-      402537,
-      402538,
-      402539,
-      402540,
-      402541,
-      402542
+      401791,
+      401792,
+      401793,
+      401794,
+      401795,
+      401796
     ],
     "position": "front_left_leg_dtf",
     "positions": [
@@ -2639,28 +2638,41 @@
     "v": 2
   },
   "manga-larga|Black": {
-    "blueprint_id": 41,
-    "blueprint": "Unisex Jersey Long Sleeve Tee",
-    "provider_id": 3,
-    "provider": "Marco Fine Arts",
+    "blueprint_id": 5952,
+    "blueprint": "Unisex Fine Jersey Long Sleeve Tee",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
     "variant_ids": [
-      24998,
-      24999,
-      25000
+      261645,
+      261653,
+      261656,
+      261673,
+      261677,
+      261696
     ],
-    "position": "front",
+    "position": "front_dtf",
     "positions": [
-      "front",
-      "back"
+      "front_dtf",
+      "back_dtf",
+      "left_sleeve_dtf",
+      "right_sleeve_dtf"
     ],
     "areas": {
-      "front": [
-        2976,
-        3398
+      "front_dtf": [
+        3600,
+        4200
       ],
-      "back": [
-        2976,
-        3398
+      "back_dtf": [
+        3600,
+        4200
+      ],
+      "left_sleeve_dtf": [
+        1050,
+        4200
+      ],
+      "right_sleeve_dtf": [
+        1050,
+        4200
       ]
     },
     "v": 2
@@ -3354,6 +3366,31 @@
     ],
     "areas": {
       "front_left_dtf": [
+        750,
+        705
+      ]
+    },
+    "v": 2
+  },
+  "gorra-snapback|Red": {
+    "blueprint_id": 7433,
+    "blueprint": "Surge Snapback Cap",
+    "provider_id": 217,
+    "provider": "Fulfill Engine",
+    "variant_ids": [
+      317213
+    ],
+    "position": "front_left_dtf",
+    "positions": [
+      "front_left_dtf",
+      "front_right_dtf"
+    ],
+    "areas": {
+      "front_left_dtf": [
+        750,
+        705
+      ],
+      "front_right_dtf": [
         750,
         705
       ]
