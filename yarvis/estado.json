@@ -1,0 +1,114 @@
+{
+ "negocio": "DAZ Premium Fit",
+ "repo": "dazpremiumfit-store",
+ "director": "comun",
+ "director_version": 1,
+ "actualizado": "2026-12-06T20:16:15+00:00",
+ "dominio": null,
+ "web": {
+  "responde": true,
+  "codigo": 200,
+  "boton_cobro_en_portada": false,
+  "redes_enlazadas": {
+   "instagram": true,
+   "facebook": false,
+   "tiktok": true,
+   "youtube": false,
+   "pinterest": false,
+   "threads": false
+  },
+  "url": "https://ivanjalda.github.io/dazpremiumfit-store/"
+ },
+ "canales": {
+  "stripe": true,
+  "meta": true,
+  "threads": true,
+  "tiktok": true,
+  "youtube": false,
+  "pinterest": false,
+  "bing": false,
+  "amazon": false,
+  "google_merchant": false,
+  "correo": true,
+  "telegram": true
+ },
+ "automatizaciones": {
+  "bot-telegram.yml": [
+   "*/30 * * * *"
+  ],
+  "conectar-tiktok.yml": [],
+  "director-yarvis.yml": [
+   "11 */3 * * *"
+  ],
+  "dpf-diario.yml": [],
+  "medico-y-mejora.yml": [
+   "56 * * * *"
+  ],
+  "motor-diario.yml": [
+   "17 5 * * *"
+  ],
+  "publicar-redes.yml": [
+   "5 17 * * *",
+   "5 1 * * *",
+   "35 * * * *"
+  ],
+  "publicar-web.yml": [],
+  "recordatorio-ordenador.yml": [
+   "0 8 * * 1,4"
+  ],
+  "tienda-cada-hora.yml": [
+   "41 * * * *"
+  ]
+ },
+ "ejecuciones": {
+  "publicar-redes.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T19:55:10Z",
+   "fallos_recientes": 0
+  },
+  "tienda-cada-hora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T19:56:57Z",
+   "fallos_recientes": 0
+  },
+  "bot-telegram.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T19:53:47Z",
+   "fallos_recientes": 0
+  },
+  "medico-y-mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T19:46:35Z",
+   "fallos_recientes": 0
+  },
+  "motor-diario.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T14:31:25Z",
+   "fallos_recientes": 0
+  },
+  "publicar-web.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T10:12:09Z",
+   "fallos_recientes": 0
+  }
+ },
+ "problemas": [],
+ "pendientes": [
+  {
+   "codigo": "dominio",
+   "texto": "Falta dominio propio"
+  },
+  {
+   "codigo": "youtube",
+   "texto": "Falta publicación automática en YouTube"
+  },
+  {
+   "codigo": "pinterest",
+   "texto": "Falta publicación automática en Pinterest"
+  },
+  {
+   "codigo": "bing",
+   "texto": "Falta publicación automática en Bing"
+  }
+ ]
+}
