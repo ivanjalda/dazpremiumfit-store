@@ -9,8 +9,10 @@ DAZ Premium Fit — Pedidos automáticos (solo Python estándar). Se ejecuta cad
        - InterestPrint → crea el pedido con su API (si están sus 3 llaves), solo.
        - POPCUSTOMS, Inkpod y otros → te manda a Telegram todos los datos
          para que lo pidas tú en su web en 1 minuto.
-  3. Marca la compra en Stripe como "enviada" para no repetirla nunca.
-  4. Te avisa de cada venta por Telegram.
+  3. Marca la compra en Stripe como "enviada" para no repetirla nunca (y la apunta también en
+     data/pedidos_procesados.json, sin datos personales, por si Stripe fallara al marcarla).
+  4. Manda al cliente un correo de confirmación (español o inglés) con Brevo, si está su llave.
+  5. Te avisa de cada venta por Telegram.
 
 PRIVACIDAD: el repositorio es público. Nada de nombres, correos ni direcciones se escribe en
 los registros ni en archivos: solo viajan de Stripe al taller y a tu Telegram privado.
@@ -24,6 +26,61 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dz_common import NOW, env, load_json, notify, printful, printify, printify_shop_id, save_json, stripe  # noqa: E402
 
 FLAG = "dpf_enviado"
+REGISTRO = "pedidos_procesados.json"  # solo huellas (hash) de la referencia de Stripe: nada personal
+
+
+def huella(ref):
+    import hashlib
+    return hashlib.sha256(str(ref).encode()).hexdigest()[:24]
+
+
+def ya_procesado(reg, ref):
+    return huella(ref) in reg.get("pedidos", {})
+
+
+def apuntar(reg, ref, result, correo=None):
+    e = reg.setdefault("pedidos", {}).setdefault(huella(ref), {})
+    e["resultado"] = result
+    e.setdefault("fecha", NOW.strftime("%Y-%m-%d %H:%M"))
+    if correo is not None:
+        e["correo"] = correo
+    save_json(REGISTRO, reg)
+
+
+def correo_cliente(a, name_es, name_en, size, qty, ref, lang, cfg):
+    """Correo de confirmación al cliente (Brevo). Devuelve "enviado", "sin-llave", "sin-correo" o "error: ...".
+    No promete plazos: solo confirma el pedido y avisa de que llegará el seguimiento."""
+    from dz_common import brevo
+    if not env("BREVO_API_KEY"):
+        return "sin-llave"
+    if not a.get("email"):
+        return "sin-correo"
+    nl = cfg.get("newsletter") or {}
+    contacto = cfg.get("contact_email") or nl.get("sender_email") or "info@dazpremiumfit.com"
+    tienda = cfg.get("store_name") or "DAZ Premium Fit"
+    web = (cfg.get("site_url") or "https://dazpremiumfit.com").rstrip("/")
+    first = (a.get("first") or "").strip()
+    talla = size or "-"
+    if (lang or "").lower().startswith("es"):
+        asunto = f"{tienda}: hemos recibido tu pedido ({ref[-8:]})"
+        cuerpo = (f"<p>Hola{(' ' + first) if first else ''}:</p><p>¡Gracias por tu compra! Hemos recibido tu pago y tu pedido ya "
+                  f"está en preparación.</p><p><b>{name_es}</b><br>Talla: {talla} · Cantidad: {qty}<br>Referencia: {ref[-12:]}</p>"
+                  f"<p>Cuando salga hacia tu dirección te mandaremos el número de seguimiento.</p>"
+                  f"<p>¿Alguna duda? Responde a este correo o escríbenos a {contacto}.</p><p>{tienda} · <a href=\"{web}\">{web}</a></p>")
+    else:
+        asunto = f"{tienda}: we've received your order ({ref[-8:]})"
+        cuerpo = (f"<p>Hi{(' ' + first) if first else ''},</p><p>Thank you for your purchase! Your payment is confirmed and your "
+                  f"order is now being prepared.</p><p><b>{name_en or name_es}</b><br>Size: {talla} · Quantity: {qty}<br>"
+                  f"Reference: {ref[-12:]}</p><p>We'll send you the tracking number as soon as it ships.</p>"
+                  f"<p>Any questions? Just reply to this email or write to {contacto}.</p><p>{tienda} · <a href=\"{web}\">{web}</a></p>")
+    try:
+        brevo("/smtp/email", {"sender": {"name": nl.get("sender_name") or tienda, "email": nl.get("sender_email") or contacto},
+                              "to": [{"email": a["email"], "name": a.get("name") or a["email"]}],
+                              "replyTo": {"email": contacto}, "subject": asunto, "htmlContent": cuerpo,
+                              "tags": ["pedido-confirmacion"]})
+        return "enviado"
+    except Exception as e:  # noqa: BLE001
+        return f"error: {str(e)[:150]}"
 
 
 def log(msg):
@@ -174,6 +231,7 @@ def main():
         if not data.get("has_more") or not data.get("data"):
             break
         after = data["data"][-1]["id"]
+    reg = load_json(REGISTRO, {"pedidos": {}})
     done = errors = 0
     for s in sessions:
         if s.get("payment_status") != "paid" or not s.get("payment_intent"):
@@ -181,6 +239,12 @@ def main():
         pi_id = s["payment_intent"] if isinstance(s["payment_intent"], str) else s["payment_intent"]["id"]
         pi = stripe(f"/payment_intents/{pi_id}")
         if (pi.get("metadata") or {}).get(FLAG):
+            continue
+        if ya_procesado(reg, s["id"]):  # ya se mandó al taller pero Stripe no quedó marcado: solo se marca
+            try:
+                stripe(f"/payment_intents/{pi_id}", {f"metadata[{FLAG}]": reg["pedidos"][huella(s["id"])].get("resultado", "hecho")})
+            except Exception as e:  # noqa: BLE001
+                log(f"No pude marcar en Stripe un pedido ya enviado: {str(e)[:150]}")
             continue
         full = stripe(f"/checkout/sessions/{s['id']}?expand[]=line_items")
         pid = (full.get("metadata") or {}).get("dpf_id")
@@ -222,9 +286,17 @@ def main():
                                     size, qty, a, ref)
             else:
                 result = manual(p, head, size, qty, a, ref)
+            apuntar(reg, ref, result)  # primero en el registro: así nunca se pide dos veces al taller
+            c = correo_cliente(a, name, p.get("name_en", ""), size, qty, ref, full.get("locale") or "", cfg)
+            apuntar(reg, ref, result, c)
+            if c != "enviado":
+                notify(f"✉️ Correo de confirmación al cliente (referencia {ref[-12:]}): {c}")
             stripe(f"/payment_intents/{pi_id}", {f"metadata[{FLAG}]": result})
             done += 1
         except Exception as e:
+            if ya_procesado(reg, ref):  # el taller ya lo tiene; solo falló marcarlo en Stripe: se reintenta la próxima hora
+                log(f"Pedido ya enviado, falta marcarlo en Stripe: {str(e)[:150]}")
+                continue
             errors += 1
             if p and any(w in str(e).lower() for w in ("out of stock", "discontinued", "not available", "unavailable", "disabled")):
                 flags = load_json("manual_flags.json", {"archive": [], "restore": []})

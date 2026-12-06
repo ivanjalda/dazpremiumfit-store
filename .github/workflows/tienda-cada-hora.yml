@@ -36,6 +36,7 @@ jobs:
       INTERESTPRINT_APPKEY: ${{ secrets.INTERESTPRINT_APPKEY }}
       INTERESTPRINT_APPSECRET: ${{ secrets.INTERESTPRINT_APPSECRET }}
       INTERESTPRINT_STOREID: ${{ secrets.INTERESTPRINT_STOREID }}
+      BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
