@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:14:15Z",
+  "updated": "2026-12-06T01:44:06Z",
   "products": [
     {
       "id": "printify-6b14b00a181163dae20b574c",
@@ -35,7 +35,7 @@
       "shop_verified": false,
       "size_guide": [],
       "size_chart": null,
-      "source_text": "Tough Bitch Built Different 11 Snapback Red DAZ Premium Fit — Tough Bitch Built Different 11. Made to order.",
+      "source_text": "Tough Bitch Built Different 11 Snapback Snapback Red DAZ Premium Fit — Tough Bitch Built Different 11. Made to order.",
       "name_es": "Gorra Snapback Built Different",
       "name_en": "Built Different Snapback Cap",
       "desc_es": "Una silueta diseñada para definir el carácter en cada entrenamiento. Esta gorra snapback combina estructura y actitud con un diseño limpio en tono rojo intenso. Pensada para quienes buscan funcionalidad y presencia fuera y dentro del gimnasio. Los detalles gráficos frontales aportan identidad sin sacrificar la elegancia técnica que define a la marca. Cada pieza se confecciona bajo pedido para garantizar exclusividad absoluta en cada entrega. Disponible con envío internacional.",
@@ -118,6 +118,7 @@
       "details_en": "· Made to order",
       "ai_copy": true,
       "ai_done": true,
+      "gender": "unisex",
       "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
@@ -126,7 +127,8 @@
       "supplier_id": "6b14afe9cc995ef4ff062392",
       "source_title": "Immortal Warrior Daz Gold Standard 4 Long Sleeve Tee",
       "categories": [
-        "hombre/camiseta"
+        "hombre/camiseta",
+        "mujer/camisetas-blusas-tops"
       ],
       "cost_usd": 27.22,
       "sizes": [
@@ -169,10 +171,10 @@
       "size_guide": [],
       "size_chart": null,
       "source_text": "Immortal Warrior Daz Gold Standard 4 Long Sleeve Tee Black DAZ Premium Fit — Immortal Warrior Daz Gold Standard 4. Made to order.",
-      "name_es": "Camiseta Immortal Warrior Daz · Negro",
-      "name_en": "Immortal Warrior Daz Tee · Black",
-      "desc_es": "Diseño DPF para el gimnasio y para la calle. Cada unidad se fabrica solo cuando la pides.",
-      "desc_en": "Freedom of movement and attitude. A DAZ Premium Fit piece for bodybuilding, fitness and CrossFit.",
+      "name_es": "Camiseta Manga Larga Immortal Warrior",
+      "name_en": "Immortal Warrior Long Sleeve Tee",
+      "desc_es": "Una prenda técnica esencial diseñada para la disciplina y el enfoque riguroso. La camiseta de manga larga Immortal Warrior presenta una estructura sobria en negro absoluto, con gráficos frontales de identidad definida y carácter atlético. Su silueta limpia equilibra rendimiento físico y presencia visual equilibrada. Diseñada para acompañar el movimiento constante sin distracciones innecesarias. Cada unidad se elabora bajo pedido con dedicación exclusiva. Disponible con servicio de envío internacional.",
+      "desc_en": "A refined athletic staple engineered for discipline and focus. The Immortal Warrior Long Sleeve Tee presents a stark black profile defined by bold front graphics and clean proportions. Crafted to bridge technical sportswear presence with understated luxury, it offers a confident aesthetic for training and movement. Modern, direct, and uncompromising. Every piece is made to order to ensure exceptional precision and reduced waste. Complete with worldwide shipping.",
       "price_usd": 45.99,
       "margin_pct": 23.9,
       "shipping_usd": 5.39,
@@ -193,7 +195,7 @@
       },
       "hidden": true,
       "score": 23.39,
-      "rank": 317,
+      "rank": 2,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-06",
@@ -223,6 +225,36 @@
         "hombre/camiseta"
       ],
       "page": false,
+      "art_score": 5,
+      "art_note": "Clean isolated catalog product views with drop shadows. Clear graphics, but strictly standard digital packshots lacking editorial depth.",
+      "needs_studio": true,
+      "ai_ver": 2,
+      "ai_images": {
+        "keep": [
+          {
+            "u": "https://images-api.printify.com/mockup/6b14afe9cc995ef4ff062392/261677/160248/immortal-warrior-daz-gold-standard-4-long-sleeve-tee.jpg?camera_label=front",
+            "k": "product",
+            "q": "ok"
+          },
+          {
+            "u": "https://images-api.printify.com/mockup/6b14afe9cc995ef4ff062392/261677/160249/immortal-warrior-daz-gold-standard-4-long-sleeve-tee.jpg?camera_label=back",
+            "k": "product",
+            "q": "ok"
+          }
+        ],
+        "guides": []
+      },
+      "ai_type": "long sleeve t-shirt",
+      "ai_gender": "unisex",
+      "ai_color": "Black",
+      "ai_cats": [
+        "hombre/camiseta",
+        "mujer/camisetas-blusas-tops"
+      ],
+      "details_es": "· Confección bajo pedido\n· Envío internacional disponible",
+      "details_en": "· Made to order\n· Worldwide shipping",
+      "ai_copy": true,
+      "ai_done": true,
       "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
     },
     {
@@ -286,7 +318,7 @@
       },
       "hidden": true,
       "score": 23.1,
-      "rank": 318,
+      "rank": 317,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-06",
@@ -707,7 +739,7 @@
       },
       "hidden": true,
       "score": 23.06,
-      "rank": 319,
+      "rank": 318,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-06",
@@ -1232,7 +1264,7 @@
       },
       "hidden": true,
       "score": 23.03,
-      "rank": 320,
+      "rank": 319,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-06",
@@ -9302,7 +9334,7 @@
       },
       "hidden": true,
       "score": 20.07,
-      "rank": 321,
+      "rank": 320,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-04",
@@ -9737,7 +9769,7 @@
       },
       "hidden": true,
       "score": 20.07,
-      "rank": 322,
+      "rank": 321,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-04",
@@ -14441,7 +14473,7 @@
       },
       "hidden": true,
       "score": 18.82,
-      "rank": 323,
+      "rank": 322,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-03",
@@ -18867,7 +18899,7 @@
       },
       "hidden": true,
       "score": 18.57,
-      "rank": 324,
+      "rank": 323,
       "badge": "new",
       "ai_priority": true,
       "fam": "immortal-warrior-no",
@@ -19306,7 +19338,7 @@
       },
       "hidden": true,
       "score": 18.57,
-      "rank": 325,
+      "rank": 324,
       "badge": "new",
       "ai_priority": true,
       "fam": "immortal-warrior-no",
@@ -26971,7 +27003,7 @@
       },
       "hidden": true,
       "score": 17.63,
-      "rank": 343,
+      "rank": 342,
       "badge": "new",
       "img_checked": "2026-11-30",
       "fam": "conjunto-yoga-tough",
@@ -27778,7 +27810,7 @@
       },
       "hidden": false,
       "score": 17.3,
-      "rank": 86,
+      "rank": 325,
       "img_checked": "2026-11-30",
       "fam": "mono-yoga-tough",
       "cg": "t-mono-de-yoga-tough-bitch-violeta",
@@ -28372,7 +28404,7 @@
       },
       "hidden": true,
       "score": 17.16,
-      "rank": 327,
+      "rank": 326,
       "badge": "new",
       "img_checked": "2026-12-02",
       "fam": "emblem-strength-meets",
@@ -28588,7 +28620,7 @@
       },
       "hidden": true,
       "score": 17.12,
-      "rank": 328,
+      "rank": 327,
       "badge": "new",
       "img_checked": "2026-12-02",
       "fam": "immortal-warrior-train",
@@ -30169,7 +30201,7 @@
       },
       "hidden": false,
       "score": 17.06,
-      "rank": 91,
+      "rank": 343,
       "img_checked": "2026-12-02",
       "fam": "emblem-unstoppable-grace",
       "cg": "printify-6b0f948dd44f481a6a0d575f",
@@ -31312,7 +31344,7 @@
       },
       "hidden": true,
       "score": 17.05,
-      "rank": 329,
+      "rank": 328,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-02",
@@ -31618,7 +31650,7 @@
       },
       "hidden": true,
       "score": 17.05,
-      "rank": 330,
+      "rank": 329,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-02",
@@ -31832,7 +31864,7 @@
       },
       "hidden": true,
       "score": 17.03,
-      "rank": 331,
+      "rank": 330,
       "badge": "new",
       "img_checked": "2026-12-02",
       "fam": "immortal-warrior-lift",
@@ -32241,7 +32273,7 @@
       },
       "hidden": true,
       "score": 17.01,
-      "rank": 332,
+      "rank": 331,
       "badge": "new",
       "img_checked": "2026-12-02",
       "fam": "tough-bitch-golden",
@@ -39224,7 +39256,7 @@
       },
       "hidden": true,
       "score": 15.88,
-      "rank": 333,
+      "rank": 332,
       "badge": "new",
       "img_checked": "2026-12-01",
       "fam": "tough-bitch-strong",
@@ -40051,7 +40083,7 @@
       },
       "hidden": true,
       "score": 15.78,
-      "rank": 334,
+      "rank": 333,
       "badge": "new",
       "img_checked": "2026-12-01",
       "fam": "immortal-warrior-earn",
@@ -40292,7 +40324,7 @@
       },
       "hidden": false,
       "score": 15.66,
-      "rank": 88,
+      "rank": 334,
       "img_checked": "2026-12-01",
       "fam": "tough-bitch-strong",
       "cg": "printify-6b0e1b82187006c1f3072f78",
@@ -40727,7 +40759,7 @@
       },
       "hidden": true,
       "score": 15.62,
-      "rank": 336,
+      "rank": 335,
       "badge": "new",
       "img_checked": "2026-12-01",
       "fam": "immortal-warrior-built",
@@ -42248,7 +42280,7 @@
       },
       "hidden": false,
       "score": 15.56,
-      "rank": 92,
+      "rank": 344,
       "fam": "emblem-glutes-glory",
       "cg": "printify-6b0e1aeff8e856821b07ec96",
       "look": [
@@ -49089,7 +49121,7 @@
       },
       "hidden": true,
       "score": 15.51,
-      "rank": 337,
+      "rank": 336,
       "badge": "new",
       "fam": "emblem-lift-like",
       "cg": "printify-6b0e1afe3e54c7dbe7059ed4",
@@ -60256,7 +60288,7 @@
       },
       "hidden": true,
       "score": 14.74,
-      "rank": 338,
+      "rank": 337,
       "badge": "new",
       "img_checked": "2026-11-30",
       "fam": "immortal-tiger-gear",
@@ -60339,7 +60371,7 @@
       },
       "hidden": true,
       "score": 14.74,
-      "rank": 339,
+      "rank": 338,
       "badge": "new",
       "img_checked": "2026-11-30",
       "fam": "tiger-gear-gym",
@@ -63170,6 +63202,8 @@
       "page": false,
       "gender": "unisex",
       "blueprint_id": 892,
+      "missing_days": 1,
+      "missing_last": "2026-12-06",
       "hidden_reason": "calidad: foto no pasa la revisión: Mockup digital estándar, botella mayormente blanca sin cubrir completamente."
     },
     {
@@ -63301,7 +63335,9 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
       "gender": "unisex",
-      "blueprint_id": 892
+      "blueprint_id": 892,
+      "missing_days": 1,
+      "missing_last": "2026-12-06"
     },
     {
       "id": "printify-6b0daf402140564520011b19",
@@ -63430,6 +63466,8 @@
       "page": false,
       "gender": "unisex",
       "blueprint_id": 892,
+      "missing_days": 1,
+      "missing_last": "2026-12-06",
       "hidden_reason": "calidad: foto no pasa la revisión: Es una botella y no una prenda, diseño impreso en un rectángulo y no cubre todo el producto."
     },
     {
@@ -63519,6 +63557,8 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
       "blueprint_id": 892,
+      "missing_days": 1,
+      "missing_last": "2026-12-06",
       "hidden_reason": "calidad: foto no pasa la revisión: El producto es una botella y no una prenda, con un diseño limitado a un recuadro central y gran parte de la superficie b"
     },
     {
@@ -63608,6 +63648,8 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
       "blueprint_id": 892,
+      "missing_days": 1,
+      "missing_last": "2026-12-06",
       "hidden_reason": "calidad: foto no pasa la revisión: El diseño es correcto y está centrado, pero la botella es blanca y no está cubierta por completo de estampado."
     },
     {
@@ -63689,7 +63731,7 @@
       },
       "hidden": false,
       "score": 14.16,
-      "rank": 89,
+      "rank": 339,
       "img_checked": "2026-11-30",
       "fam": "tough-bitch-bunny",
       "cg": "printify-6b0dd580dbdcca7fb1076e64",
@@ -73383,7 +73425,7 @@
       },
       "hidden": true,
       "score": 14.02,
-      "rank": 341,
+      "rank": 340,
       "badge": "new",
       "img_checked": "2026-11-30",
       "fam": "bunny-violet-skirt",
@@ -73721,7 +73763,7 @@
       },
       "hidden": true,
       "score": 14.02,
-      "rank": 342,
+      "rank": 341,
       "badge": "new",
       "img_checked": "2026-11-30",
       "fam": "bunny-violet-skirt",
@@ -85926,6 +85968,8 @@
       "img_checked": "2026-11-30",
       "blueprint_id": 892,
       "badge": "new",
+      "missing_days": 1,
+      "missing_last": "2026-12-06",
       "hidden_reason": "calidad: foto no pasa la revisión: El diseño está centrado y es legible, pero es un mockup digital y la botella tiene exceso de espacio blanco."
     },
     {
@@ -86056,6 +86100,8 @@
       "img_checked": "2026-11-30",
       "blueprint_id": 892,
       "badge": "new",
+      "missing_days": 1,
+      "missing_last": "2026-12-06",
       "hidden_reason": "calidad: foto no pasa la revisión: La botella es blanca de fondo sin cubrir totalmente, pero el logo principal está bien centrado y es legible."
     },
     {
@@ -86186,6 +86232,8 @@
       "gender": "unisex",
       "img_checked": "2026-11-30",
       "blueprint_id": 892,
+      "missing_days": 1,
+      "missing_last": "2026-12-06",
       "hidden_reason": "calidad: foto no pasa la revisión: es un mockup digital básico y la botella no tiene el estampado entero"
     },
     {
@@ -86316,6 +86364,8 @@
       "gender": "unisex",
       "img_checked": "2026-11-30",
       "blueprint_id": 892,
+      "missing_days": 1,
+      "missing_last": "2026-12-06",
       "hidden_reason": "calidad: foto no pasa la revisión: Mockup digital limpio pero el texto inferior es un poco pequeño."
     },
     {
@@ -86446,6 +86496,8 @@
       "gender": "unisex",
       "img_checked": "2026-11-30",
       "blueprint_id": 892,
+      "missing_days": 1,
+      "missing_last": "2026-12-06",
       "hidden_reason": "calidad: foto no pasa la revisión: Mockup digital simple con botella blanca y texto pequeño abajo."
     },
     {
@@ -86576,6 +86628,8 @@
       "gender": "unisex",
       "img_checked": "2026-11-30",
       "blueprint_id": 892,
+      "missing_days": 1,
+      "missing_last": "2026-12-06",
       "hidden_reason": "calidad: foto no pasa la revisión: la botella es blanca y el diseño es pequeño, no es una prenda totalmente estampada"
     },
     {
@@ -86706,6 +86760,8 @@
       "gender": "unisex",
       "img_checked": "2026-11-30",
       "blueprint_id": 892,
+      "missing_days": 1,
+      "missing_last": "2026-12-06",
       "hidden_reason": "calidad: foto no pasa la revisión: Mockup digital limpio y bien centrado, pero la botella es blanca sin estampado total"
     },
     {
@@ -86836,6 +86892,8 @@
       "gender": "unisex",
       "img_checked": "2026-11-30",
       "blueprint_id": 892,
+      "missing_days": 1,
+      "missing_last": "2026-12-06",
       "hidden_reason": "calidad: foto no pasa la revisión: Botella tipo mock-up digital con logo centrado pero con demasiado espacio blanco."
     },
     {
@@ -86966,6 +87024,8 @@
       "gender": "unisex",
       "img_checked": "2026-11-30",
       "blueprint_id": 892,
+      "missing_days": 1,
+      "missing_last": "2026-12-06",
       "hidden_reason": "calidad: foto no pasa la revisión: La botella es mayormente blanca y el diseño está limitado a una sección central."
     },
     {
