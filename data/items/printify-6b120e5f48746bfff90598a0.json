@@ -1,17 +1,32 @@
 {
+ "ai_cats": [
+  "hombre/camiseta",
+  "mujer/camisetas-blusas-tops"
+ ],
+ "ai_color": "True Royal",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "Long Sleeve Tee",
+ "ai_ver": 2,
+ "art_note": "Flat vector technical illustrations lack realistic garment texture and studio photography depth.",
+ "art_score": 5,
  "available": true,
  "badge": "new",
  "blueprint_id": 3180,
  "categories": [
-  "hombre/camiseta"
+  "hombre/camiseta",
+  "mujer/camisetas-blusas-tops"
  ],
  "cats_curador": "2026-12-04",
  "cg": "printify-6b120e5f48746bfff90598a0",
  "color": "True Royal",
  "created": "2026-12-04",
- "desc_en": "Built to train hard. Made to order, comfortable and durable for every session.",
- "desc_es": "Libertad de movimiento y actitud. Una prenda DAZ Premium Fit para culturismo, fitness y CrossFit.",
+ "desc_en": "This long sleeve garment redefines performance wear with commanding presence. The design unites clean lines with a bold and resolute aesthetic. Each piece is crafted upon order to ensure maximum exclusivity and precision. The vibrant blue color infuses energy into any training routine. Construction prioritizes comfort without sacrificing the athletic silhouette. Built for those who demand excellence in every movement. Available with worldwide shipping.",
+ "desc_es": "Esta prenda de manga larga redefine la indumentaria de rendimiento con una presencia imponente. El diseño combina líneas limpias con una estética audaz y decidida. Cada pieza se confecciona bajo pedido para garantizar la máxima exclusividad y precisión. El color azul vibrante aporta energía a cualquier rutina de entrenamiento. La construcción prioriza la comodidad sin sacrificar la silueta atlética. Diseñado para quienes exigen excelencia en cada movimiento. Disponible con envío a todo el mundo.",
+ "details_en": "· Made to order",
+ "details_es": "· Hecho a pedido",
  "display_images": [
   "https://images-api.printify.com/mockup/6b120e5f48746bfff90598a0/182638/123471/immortal-warrior-power-never-rests-3-long-sleeve-tee.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b120e5f48746bfff90598a0/182638/123479/immortal-warrior-power-never-rests-3-long-sleeve-tee.jpg?camera_label=back",
@@ -30,15 +45,16 @@
   "printify-6b14afee956796e797046de4-true-red",
   "printify-6b14affe181163dae20b5738",
   "printify-6b14afda56ec1994e306db8b-deep-red",
-  "interestprint-interestprint-dpf-sport-polo-tiger-gold"
+  "printify-6b136733e4aa8b799703feb5-ink-blue"
  ],
  "material": "",
  "name_en": "Immortal Warrior Power Tee",
  "name_es": "Camiseta Immortal Warrior Power",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 50.99,
- "rank": 71,
+ "rank": 161,
  "shipping_usd": 5.39,
  "shipping_worst_usd": 13.49,
  "shop_category": "",
