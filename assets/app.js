@@ -35,7 +35,7 @@
       shoes_cta: 'Ver calzado', featured: 'Lo más vendido',
       sub_eyebrow: 'Club DPF', sub_title: 'Acceso anticipado a lanzamientos exclusivos',
       sub_text: 'Recibe lanzamientos, ofertas y consejos de entrenamiento antes que nadie.', sub_ph: 'Tu correo electrónico', sub_btn: 'Unirme',
-      sub_ok: 'Gracias. Ya formas parte del Club DPF.', sub_soon: 'La suscripción estará disponible muy pronto.',
+      sub_ok: 'Gracias. Ya formas parte del Club DPF.', sub_free: 'GRATIS · Club DPF', sub_prem: 'PREMIUM · Suscripción de suplementos', sub_prem_text: 'Tus suplementos DPF cada mes con un 10 % de descuento. Se cancela cuando quieras.', sub_prem_btn: 'Ver suplementos', sub_soon: 'La suscripción estará disponible muy pronto.',
       f_house: 'La marca', f_identity: 'La Identidad', f_campaigns: 'Campañas y Publicidad', f_decor: 'Accesorios y suplementos',
       f_help: 'Ayuda', f_account: 'Mi cuenta', f_legal: 'Legal',
       l_aviso: 'Aviso legal', l_privacidad: 'Privacidad', l_terminos: 'Términos y condiciones', l_cookies: 'Cookies',
@@ -87,7 +87,7 @@
       shoes_eyebrow: 'Footwear', shoes_title: 'Training footwear',
       shoes_text: 'Sneakers produced to order for men and women, with original DPF design.',
       shoes_cta: 'Shop footwear', featured: 'Best sellers',
-      sub_eyebrow: 'The DPF Club', sub_title: 'Early access to exclusive releases',
+      sub_eyebrow: 'The DPF Club', sub_free: 'FREE · DPF Club', sub_prem: 'PREMIUM · Supplement subscription', sub_prem_text: 'Your DPF supplements every month at 10% off. Cancel anytime.', sub_prem_btn: 'See supplements', sub_title: 'Early access to exclusive releases',
       sub_text: 'Get launches, offers and training tips before anyone else.', sub_ph: 'Your email address', sub_btn: 'Join',
       sub_ok: 'Thank you. You are now part of the DPF Club.', sub_soon: 'Subscriptions will open very soon.',
       f_house: 'The brand', f_identity: 'Our Identity', f_campaigns: 'Campaigns & Advertising', f_decor: 'Gear & Supplements',
@@ -241,8 +241,9 @@
     const c = S.camp.active && S.camp[S.lang];
     $('#topMsg').innerHTML = c ? `<a href="#/campana">${esc(c.eyebrow)} · ${esc(c.title)}</a>` : esc(t('topbar'));
     const so = S.cfg.social || {};
-    $('#social').innerHTML = [['Instagram', so.instagram, '@dazpremiumfit'], ['TikTok', so.tiktok, '@dazpremiumfit.com'], ['Threads', so.threads, '@dazpremiumfit']]
-      .filter(x => x[1]).map(x => `<a href="${esc(x[1])}" target="_blank" rel="noopener me">${x[0]}<small>${x[2]}</small></a>`).join('');
+    const handle = u => { const m = String(u || '').replace(/\/+$/, '').match(/([^/]+)$/); return m ? (m[1].startsWith('@') ? m[1] : '@' + m[1]) : ''; };
+    $('#social').innerHTML = [['Instagram', so.instagram], ['Facebook', so.facebook, 'DAZ Premium Fit'], ['TikTok', so.tiktok], ['Threads', so.threads], ['Pinterest', so.pinterest], ['YouTube', so.youtube]]
+      .filter(x => x[1]).map(x => `<a href="${esc(x[1])}" target="_blank" rel="noopener me">${x[0]}<small>${esc(x[2] || handle(x[1]))}</small></a>`).join('');
     const y = new Date().getFullYear();
     $('#copyright').textContent = `© ${y} DAZ Premium Fit · ${S.cfg.company || ''} · ${S.lang === 'es' ? 'Todos los derechos reservados' : 'All rights reserved'}.`;
   }
