@@ -9,9 +9,11 @@
   "default_currency": "USD",
   "hero_image": "",
   "social": {
-    "instagram": "",
+    "instagram": "https://www.instagram.com/dpf_dazpremiumfit",
     "tiktok": "",
-    "threads": ""
+    "threads": "https://www.threads.net/@dpf_dazpremiumfit",
+    "facebook": "https://www.facebook.com/1491111907418427",
+    "pinterest": "https://www.pinterest.com/dazpremiumfit"
   },
   "fx": {
     "base": "USD",
@@ -181,11 +183,12 @@
   "newsletter": {
     "brevo_form_url_es": "",
     "brevo_form_url_en": "",
-    "brevo_list_id_es": 7,
-    "brevo_list_id_en": 8,
+    "brevo_list_id_es": 0,
+    "brevo_list_id_en": 0,
     "sender_name": "DAZ Premium Fit",
     "sender_email": "info@dazpremiumfit.com",
-    "products_per_email": 6
+    "products_per_email": 6,
+    "_nota": "Las listas 7 y 8 de Brevo son de DAZMOND: no se usan aquí. Poner las listas propias de DPF cuando existan."
   },
   "social_factory": {
     "products_per_day": 4,
