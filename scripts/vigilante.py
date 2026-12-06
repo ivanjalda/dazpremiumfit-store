@@ -319,10 +319,12 @@ def main():
     save_json("vigilante.json", st)
     log(f"Revisados {len(products)} productos · {len(fixes)} correcciones · {broken} fotos rotas · {nvis} visibles")
     if fixes:
-        txt = "🛡️ Vigilante DPF · he corregido solo:\n" + "\n".join("• " + f for f in fixes[:15])
-        if len(fixes) > 15:
-            txt += f"\n… y {len(fixes) - 15} más."
-        notify(txt)
+        # Las correcciones automáticas no se avisan una a una: se suman al día y salen en el informe diario.
+        hoy = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        dia = st.get("dia") if (st.get("dia") or {}).get("fecha") == hoy else {"fecha": hoy, "correcciones": 0}
+        dia["correcciones"] = dia.get("correcciones", 0) + len(fixes)
+        st["dia"] = dia
+        save_json("vigilante.json", st)
     if alerts:
         notify("⚠️ Vigilante DPF · revisar: " + "; ".join(alerts))
     return 0
