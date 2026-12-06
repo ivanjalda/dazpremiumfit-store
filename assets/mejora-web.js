@@ -6,6 +6,8 @@
 (function () {
   'use strict';
   var T = null, P = [], LANG = 'es';
+  /* el idioma lo manda la tienda (botón ES | EN), no el navegador */
+  var curLang = function () { var l = (document.documentElement.lang || '').slice(0, 2); if (l === 'es' || l === 'en') LANG = l; return LANG; };
   try {
     var q = new URLSearchParams(location.search).get('lang');
     LANG = q === 'en' || q === 'es' ? q : ((navigator.language || 'es').toLowerCase().indexOf('es') === 0 ? 'es' : 'en');
@@ -55,6 +57,7 @@
     if (!T) return;
     var app = document.getElementById('app');
     if (!app) return;
+    curLang();
     var h = location.hash || '';
     // barra superior (solo si no hay campaña activa, que manda)
     var top = document.getElementById('topMsg');

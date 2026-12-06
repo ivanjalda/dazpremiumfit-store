@@ -16,7 +16,7 @@
       hero_eyebrow: 'Marca deportiva americana · Registrada en EE. UU.',
       tr1_t: 'Envío gratis', tr1_d: 'En todos los pedidos, a todo el mundo',
       tr2_t: 'Hecho para rendir', tr2_d: 'Prendas técnicas producidas bajo pedido',
-      tr3_t: 'Pago seguro', tr3_d: 'Tarjeta, Apple Pay, Google Pay o a plazos',
+      tr3_t: 'Pago seguro', tr3_d: 'Tarjeta, Apple Pay o Google Pay, con Stripe',
       tr4_t: 'Marca registrada ®', tr4_d: 'DAZ Premium Fit · Marca registrada en EE. UU.',
       hero_title: 'DAZ Premium Fit',
       hero_text: 'Ropa deportiva de culturismo, fitness y CrossFit con diseño propio, y suplementos esenciales para entrenar mejor.',
@@ -32,7 +32,7 @@
       pt2_t: 'Predicciones deportivas', pt2_d: 'SportEVLab: análisis y pronósticos de fútbol, NBA y más deportes.', pt2_c: 'Ver predicciones',
       shoes_eyebrow: 'Calzado', shoes_title: 'Calzado para entrenar',
       shoes_text: 'Zapatillas producidas bajo pedido para hombre y mujer, con diseño propio DPF.',
-      shoes_cta: 'Ver calzado', featured: 'Lo más vendido',
+      shoes_cta: 'Ver calzado', featured: 'Lo más vendido', featured_new: 'Novedades', from_price: 'Ropa de entreno desde {p} · Envío gratis', l_contact: 'Contacto',
       sub_eyebrow: 'Club DPF', sub_title: 'Acceso anticipado a lanzamientos exclusivos',
       sub_text: 'Recibe lanzamientos, ofertas y consejos de entrenamiento antes que nadie.', sub_ph: 'Tu correo electrónico', sub_btn: 'Unirme',
       sub_ok: 'Gracias. Ya formas parte del Club DPF.', sub_free: 'GRATIS · Club DPF', sub_prem: 'PREMIUM · Suscripción de suplementos', sub_prem_text: 'Tus suplementos DPF cada mes con un 10 % de descuento. Se cancela cuando quieras.', sub_prem_btn: 'Ver suplementos', sub_soon: 'La suscripción estará disponible muy pronto.',
@@ -70,7 +70,7 @@
       hero_eyebrow: 'American sportswear brand · Registered in the USA',
       tr1_t: 'Free shipping', tr1_d: 'On every order, worldwide',
       tr2_t: 'Built to perform', tr2_d: 'Technical apparel made to order',
-      tr3_t: 'Secure checkout', tr3_d: 'Card, Apple Pay, Google Pay or pay later',
+      tr3_t: 'Secure checkout', tr3_d: 'Card, Apple Pay or Google Pay, powered by Stripe',
       tr4_t: 'Registered trademark ®', tr4_d: 'DAZ Premium Fit · Registered in the U.S.',
       hero_title: 'DAZ Premium Fit',
       hero_text: 'Bodybuilding, fitness and CrossFit apparel with original designs, plus the essential supplements to train better.',
@@ -86,7 +86,7 @@
       pt2_t: 'Sports predictions', pt2_d: 'SportEVLab: analysis and picks for soccer, NBA and more.', pt2_c: 'See predictions',
       shoes_eyebrow: 'Footwear', shoes_title: 'Training footwear',
       shoes_text: 'Sneakers produced to order for men and women, with original DPF design.',
-      shoes_cta: 'Shop footwear', featured: 'Best sellers',
+      shoes_cta: 'Shop footwear', featured: 'Best sellers', featured_new: 'New arrivals', from_price: 'Training apparel from {p} · Free shipping', l_contact: 'Contact',
       sub_eyebrow: 'The DPF Club', sub_free: 'FREE · DPF Club', sub_prem: 'PREMIUM · Supplement subscription', sub_prem_text: 'Your DPF supplements every month at 10% off. Cancel anytime.', sub_prem_btn: 'See supplements', sub_title: 'Early access to exclusive releases',
       sub_text: 'Get launches, offers and training tips before anyone else.', sub_ph: 'Your email address', sub_btn: 'Join',
       sub_ok: 'Thank you. You are now part of the DPF Club.', sub_soon: 'Subscriptions will open very soon.',
@@ -398,6 +398,9 @@
     const top = S.products.filter(p => p.available !== false)
       .map((p, i) => [p, i, ((i * 7919 + day * 104729) % 997)])
       .sort((a, b) => ((b[0].art_score || 5) - (a[0].art_score || 5)) || a[2] - b[2]).map(x => x[0]);
+    /* precio real más bajo de la ropa a la venta (sin suplementos) para decir "desde" en la portada */
+    const ropa = top.map(priceNow).filter((v, i) => v > 0 && !/^productifi-/.test(top[i].id));
+    const fromP = ropa.length ? money(Math.ceil(Math.min(...ropa) * rate()) / rate()) : '';
     let hero = S.cfg.hero_image ? `<img src="${esc(abs(S.cfg.hero_image))}" alt="">` : '';
     if (!hero) {  /* escaparate: las 5 mejores piezas (sin repetir diseño) detrás del nombre de la casa */
       const seen = new Set(), win = [];
@@ -418,7 +421,7 @@
       <div class="hero-bg">${hero}</div>
       ${c ? `<p class="eyebrow">${esc(c.eyebrow)}</p><p class="camp">${esc(c.title)}</p>` : `<p class="eyebrow">${t('hero_eyebrow')}</p>`}
       <h1>DAZ <i>Premium</i> Fit</h1>
-      <p class="lead">${c ? esc(c.text) : t('hero_text')}</p>
+      <p class="lead">${c ? esc(c.text) : t('hero_text')}</p>${fromP ? `<p class="from-price" style="margin:6px 0 18px;font-weight:600;letter-spacing:.02em">${t('from_price').replace('{p}', fromP)}</p>` : ''}
       <div class="ctas">${c ? `<a class="btn" href="#/campana">${esc(c.cta)}</a>` : ''}<a class="btn${c ? '' : ' btn-solid'}" href="#/c/mujer">${t('hero_cta')}</a></div>
     </section>
     <section class="trust">
@@ -447,20 +450,20 @@
         <div class="pillar"><div class="num">III.</div><h3>${t('p3_t')}</h3><p>${t('p3_d')}</p></div>
       </div>
     </section>
-    <section class="partners">
+    ${S.cfg.show_partners ? `<section class="partners">
       <div class="section-head"><p class="eyebrow">${t('pt_eyebrow')}</p><h2>${t('pt_title')}</h2><div class="rule"></div></div>
       <div class="partner-grid">
         <a class="partner" href="https://dazperformance.com/?utm_source=dpf&utm_medium=web&utm_campaign=home" target="_blank" rel="noopener"><b>DAZ Performance</b><h3>${t('pt1_t')}</h3><p>${t('pt1_d')}</p><span class="btn btn-solid">${t('pt1_c')}</span></a>
         <a class="partner" href="https://sportevlab.com/?utm_source=dpf&utm_medium=web&utm_campaign=home" target="_blank" rel="noopener"><b>SportEVLab</b><h3>${t('pt2_t')}</h3><p>${t('pt2_d')}</p><span class="btn">${t('pt2_c')}</span></a>
       </div>
-    </section>
+    </section>` : ''}
     <section class="feature">
       <div class="art">${shoe ? `<img src="${esc(imgs(shoe)[0])}" alt="" loading="lazy">` : '&amp;'}</div>
       <div class="txt"><p class="eyebrow">${t('shoes_eyebrow')}</p><h2>${t('shoes_title')}</h2><p>${t('shoes_text')}</p>
       <div><a class="btn" href="#/c/calzado">${t('shoes_cta')}</a></div></div>
     </section>
     <section class="section">
-      <div class="section-head"><h2>${t('featured')}</h2><div class="rule"></div></div>
+      <div class="section-head"><h2>${t(S.products.some(p => p.badge === 'top1' || p.badge === 'bestseller') ? 'featured' : 'featured_new')}</h2><div class="rule"></div></div>
       <div class="runway">${grid(varied(top.filter(p => !used.has(p.cg || p.id)), 10))}</div>
     </section>`;
   }

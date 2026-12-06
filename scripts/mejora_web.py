@@ -112,10 +112,26 @@ def fallback(ok, hist):
         return {"date": TODAY, "spotlight": [], "complete_look": True, "why": "rotación automática"}
     i = len(hist) % len(big)
     pick = big[i:i + 2] or big[:2]
+    names = cat_names()
     nice = lambda c: c.split("/")[-1].replace("-", " ").capitalize()
+    nm = lambda c, l: names.get(c, {}).get(l) or nice(c)
     return {"date": TODAY, "complete_look": True, "why": "rotación automática (la IA no respondió)",
             "spotlight": [{"cat": c, "eyebrow_es": "Selección del día", "eyebrow_en": "Today's edit",
-                           "title_es": nice(c), "title_en": nice(c)} for c in pick]}
+                           "title_es": nm(c, "es"), "title_en": nm(c, "en")} for c in pick]}
+
+
+def cat_names():
+    """Nombres ES/EN de cada sección tal como salen en el menú (data/catalog.json)."""
+    out = {}
+    try:
+        for m in load_json("catalog.json", {}).get("menus", []):
+            out[m["id"]] = {"es": m.get("es"), "en": m.get("en")}
+            for g in m.get("groups", []):
+                for it in g.get("items", []):
+                    out[g["id"] + "/" + it["id"]] = {"es": it.get("es"), "en": it.get("en")}
+    except Exception:
+        pass
+    return out
 
 
 def main():
