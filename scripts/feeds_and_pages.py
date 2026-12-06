@@ -155,6 +155,7 @@ def product_page(p, site, cat_names):
 <div class="backdrop" id="backdrop" hidden></div>
 <div class="lightbox" id="lightbox" hidden><button class="close" id="lbClose">✕</button><img id="lbImg" alt=""></div>
 <script src="../../assets/app.js" defer></script>
+<script src="../../assets/chat.js" defer></script>
 </body>
 </html>
 """
@@ -320,6 +321,7 @@ def policy_pages(cfg, site):
 <footer class="footer"><div class="footer-logo">DAZ <span>Premium</span> Fit</div>
 <p class="muted" style="text-align:center">{nav}</p>
 <p class="copyright">© {NOW.year} DAZ Premium Fit&reg; · {co} · {addr} · {mail}</p></footer>
+<script src="/assets/chat.js" defer></script>
 </body>
 </html>
 """

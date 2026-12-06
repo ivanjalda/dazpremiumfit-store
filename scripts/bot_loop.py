@@ -113,9 +113,43 @@ def on_post_button(data, msg, me, text):
     telegram("sendMessage", {"chat_id": me, "text": text})
 
 
+def on_customer(m, me):
+    """Mensaje de un cliente (no del dueño): respuesta al momento y, si hace falta, aviso al dueño."""
+    import atencion_cliente as ac
+    chat = (m.get("chat") or {})
+    if chat.get("type") != "private":
+        return
+    text = (m.get("text") or m.get("caption") or "").strip()
+    user = m.get("from") or {}
+    lang = user.get("language_code") or ""
+    if not text and (m.get("photo") or m.get("document")):
+        text = "(foto/archivo)"
+    answer, al_dueno = ac.responder(text, lang)
+    telegram("sendMessage", {"chat_id": chat.get("id"), "text": answer, "disable_web_page_preview": "true"})
+    if al_dueno:
+        name = " ".join(x for x in (user.get("first_name"), user.get("last_name")) if x)
+        motivo = "Pide revisar un pedido / devolución / reembolso" if any(
+            k in ac.temas(text) for k in ("devolucion", "pedido")) else "El asistente no supo contestar"
+        telegram("sendMessage", {"chat_id": me, "text": ac.aviso_dueno(chat.get("id"), name, text, motivo)})
+        if m.get("photo") or m.get("document"):
+            try:
+                telegram("forwardMessage", {"chat_id": me, "from_chat_id": chat.get("id"), "message_id": m.get("message_id")})
+            except Exception:
+                pass
+
+
 def on_message(m, me):
     if str((m.get("chat") or {}).get("id")) != me:
+        on_customer(m, me)
         return
+    rep = (m.get("reply_to_message") or {}).get("text") or ""
+    if rep:
+        import atencion_cliente as ac
+        dest = ac.destino_de_respuesta(rep)
+        if dest and (m.get("text") or "").strip():
+            telegram("sendMessage", {"chat_id": dest, "text": m["text"].strip()})
+            telegram("sendMessage", {"chat_id": me, "text": "✅ Enviado al cliente."})
+            return
     if m.get("photo") or m.get("document") or m.get("video"):
         q = load_json("tg_cola.json", {"mensajes": []})
         q["mensajes"].append(m)
