@@ -255,7 +255,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: foto no pasa la revisión: diseño descentrado, logo pequeño o foto no real"
+      "hidden_reason": "calidad: esperando tu sí en Telegram"
     },
     {
       "id": "printify-6b14afee956796e797046de4-true-red",
@@ -36872,7 +36872,7 @@
         "https://images-api.printify.com/mockup/6b0e1b3b187006c1f3072f01/24996/137438/immortal-warrior-no-excuses-2-long-sleeve-tee.jpg?camera_label=left-sleeve",
         "https://images-api.printify.com/mockup/6b0e1b3b187006c1f3072f01/24996/137439/immortal-warrior-no-excuses-2-long-sleeve-tee.jpg?camera_label=right-sleeve"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-01": 40.99,
         "2026-12-02": 40.99,
@@ -36881,7 +36881,7 @@
         "2026-12-05": 40.99,
         "2026-12-06": 40.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 16.23,
       "rank": 27,
       "ai_priority": true,
@@ -36952,7 +36952,8 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "badge": "new"
+      "badge": "new",
+      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
     },
     {
       "id": "printify-6b0e2980509affb3c9003cd5",
@@ -37086,7 +37087,7 @@
         "https://images-api.printify.com/mockup/6b0e2980509affb3c9003cd5/24996/137438/immortal-warrior-no-excuses-2-long-sleeve-tee.jpg?camera_label=left-sleeve",
         "https://images-api.printify.com/mockup/6b0e2980509affb3c9003cd5/24996/137439/immortal-warrior-no-excuses-2-long-sleeve-tee.jpg?camera_label=right-sleeve"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-01": 40.99,
         "2026-12-02": 40.99,
@@ -37095,7 +37096,7 @@
         "2026-12-05": 40.99,
         "2026-12-06": 40.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 16.23,
       "rank": 324,
       "badge": "new",
