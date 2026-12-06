@@ -13,7 +13,7 @@
 2. **Productos de POPCUSTOMS, Inkpod e InterestPrint** → al bot: todas las fotos (también la guía de tallas) + texto `PRODUCTO`, `Proveedor:` y `Coste:`. El resto lo lee la IA.
 3. **Mudanza de todos tus productos de Shopify** → mandar al bot la exportación CSV de Shopify.
 3. **Pedidos de POPCUSTOMS, Inkpod e InterestPrint** → el bot te manda todos los datos y tú lo pides en su web.
-4. **Redes** → publicas el vídeo y las fotos que te llegan al bot.
+4. **Redes** → se publican solas. Cada publicación pasa antes una revisión automática y te llega al bot con el botón «🚫 No publicar». Si no lo pulsas, sale sola a las 2 horas; si lo pulsas, se cancela para siempre. Después te llega el aviso con los enlaces.
 
 ## Las claves (van en GitHub → Settings → Secrets and variables → Actions → New repository secret)
 

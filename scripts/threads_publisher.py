@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Threads de DAZ Premium Fit (@dpf_dazpremiumfit): publica lo mismo que acaba de salir en Facebook/Instagram.
 
-- Se ejecuta después de meta_publisher.py (mismo turno ya aprobado por Telegram).
+- Se ejecuta después de meta_publisher.py y publica el mismo turno, que ya pasó la revisión automática y las
+  2 horas sin que pulsaras «🚫 No publicar» en Telegram. Un turno cancelado o parado por la revisión no sale aquí.
+- Al publicar deja el enlace para el aviso de Telegram (te llega junto con el de Instagram y Facebook).
 - La llave de Threads dura 60 días, pero aquí se RENUEVA SOLA cada semana: la nueva se guarda cifrada en
   data/threads_token.enc (cifrada con una clave sacada de los secretos; nadie puede leerla desde la web).
   Así nunca caduca y no hay que volver a ponerla.
@@ -107,6 +109,10 @@ def main():
     if slot in st.get("done", []):
         log("este turno ya está en Threads")
         return 0
+    import aprobacion
+    if not aprobacion.puede_publicar(slot):
+        log("este turno no está liberado (revisión no superada o «No publicar»)")
+        return 0
     import meta_publisher as m
     cfg = load_json("config.json", {})
     site = (cfg.get("site_url") or "https://dazpremiumfit.com").rstrip("/")
@@ -115,7 +121,7 @@ def main():
     if not items:
         return 0
     urls = [u for u in (m.image_url(p, site, ig=True) for p in items) if u][:10]
-    text = m.caption(items, site)[:490]
+    text = m.textos(items, site)["threads"]  # el mismo texto que pasó la revisión
     try:
         if len(urls) > 1:
             kids = [call("me/threads", {"media_type": "IMAGE", "image_url": u, "is_carousel_item": "true",
@@ -134,6 +140,12 @@ def main():
         st["log"] = st["log"][-100:]
         save_json("threads.json", st)
         log(f"publicado en Threads: {r.get('id')}")
+        try:
+            link = call(str(r.get("id")), {"fields": "permalink", "access_token": tok}, "GET").get("permalink")
+        except Exception:
+            link = ""
+        aprobacion.anotar_publicado(slot, "Threads", link or "https://www.threads.net/@dpf_dazpremiumfit",
+                                    ", ".join(p.get("name_es", p["id"]) for p in items))
     except Exception as e:
         log(f"Threads falló: {e}")
         if st.get("last_err") != str(e)[:120]:
