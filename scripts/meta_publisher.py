@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
 """
-DAZMOND — Publicación automática en Instagram (@dazmondco) y en la página de Facebook.
+DAZ Premium Fit — Publicación automática en Instagram y en la página de Facebook (y deja el turno listo para
+Threads y TikTok, que publican lo mismo).
 
-Se ejecuta cada hora junto a la tienda, pero solo publica en las horas elegidas
-(por defecto 2 veces al día, a mediodía y por la noche de Estados Unidos).
-En cada turno:
-  - Instagram: un carrusel con 3 productos distintos (o una foto si solo hay una).
-  - Facebook: una publicación con la foto y el enlace directo al producto en dazmond.com.
-Rota los productos para no repetir y prioriza novedades y diseños propios.
-
+Regla de publicación (desde diciembre de 2026):
+  1. En cada turno (2 al día, a mediodía y por la noche de Estados Unidos) elige 3 productos distintos y prepara
+     las piezas con el logo de DAZ Premium Fit y los textos en español e inglés.
+  2. REVISIÓN AUTOMÁTICA (revision_redes.py): fotos de la tienda que cargan, logo, español e inglés, solo enlaces a
+     dazpremiumfit.com, ninguna otra marca tuya, nada repetido en 14 días, largo correcto, precios reales y sin
+     frases médicas. Si algo falla, no se publica y te llega el motivo a Telegram.
+  3. Si pasa, te llega la vista previa con el botón «🚫 No publicar». A las 2 horas sin pulsarlo, se publica sola
+     (la siguiente vuelta de cada hora la publica). Si lo pulsas, se cancela para siempre.
+  4. Al publicar te llega un aviso corto con los enlaces.
 Necesita el secreto META_PAGE_TOKEN (token permanente de la página). Sin él no hace nada.
 Guarda lo publicado en data/meta_publisher.json.
 """
@@ -36,6 +39,8 @@ DEFAULTS = {
 }
 TAGS = "#DAZPremiumFit #GymWear #Bodybuilding #CrossFit"
 BRAND = "dpf"   # estilo de las piezas: dazmond (lujo) · dpf (deporte)
+TAGLINE = "Built to train. Hecho para entrenar."   # cada texto va en inglés y en español
+TIKTOK_TAGS = "#gym #fitness #gymwear #bodybuilding #crossfit #training #DAZPremiumFit"
 
 
 def log(m):
@@ -99,7 +104,7 @@ def caption(items, site):
     names = [p.get("name_en") or "DAZMOND" for p in items]
     head = names[0] if len(names) == 1 else " · ".join(names[:3])
     if BRAND == "dpf":
-        return f"{head}\n\nBuilt to train. DAZ Premium Fit.\n{site.replace('https://', '')}\n\n{TAGS}"
+        return f"{head}\n\n{TAGLINE}\nDAZ Premium Fit · {site.replace('https://', '')}\n\n{TAGS}"
     if BRAND == "valmont":
         return (f"{head}\n\nAprende a invertir con método · Learn to invest with a method.\n"
                 f"Valmont & Co. · {site.replace('https://', '')}\n\n{TAGS}")
@@ -278,12 +283,27 @@ def page_token(page, token):
     return token
 
 
+def fb_message(p, site):
+    link = f"{site}/p/{p['id']}/?lang=en&cur=USD"
+    return f"{p.get('name_en') or p.get('name_es') or 'DAZ Premium Fit'}\n\n{TAGLINE}\nDAZ Premium Fit\n{link}"
+
+
+def titulo_tiktok(items):
+    name = items[0].get("name_en") or items[0].get("title") or "DAZ Premium Fit"
+    return f"{name} 🔥 {TAGLINE} Shop / Tienda: dazpremiumfit.com {TIKTOK_TAGS}"
+
+
+def textos(items, site):
+    """Todos los textos de la publicación, uno por red (son los que pasan la revisión automática)."""
+    cap = caption(items, site)
+    return {"instagram": cap, "reel": caption(items[:2], site), "facebook": fb_message(items[0], site),
+            "threads": cap[:490], "tiktok": titulo_tiktok(items)}
+
+
 def publish_facebook(page, token, p, site, card_jpg=None):
     token = page_token(page, token)
     link = f"{site}/p/{p['id']}/?lang=en&cur=USD"
-    name = p.get("name_en", "DAZMOND")
-    sign = "DAZ Premium Fit" if BRAND == "dpf" else "DAZMOND — American Luxury House"
-    msg = f"{name}\n\n{sign}\n{link}"
+    msg = fb_message(p, site)
     if card_jpg:
         r = upload_photo(page, token, card_jpg, published=True, message=msg)
         return r.get("post_id") or r.get("id")
@@ -328,11 +348,48 @@ def discover(conf, token):
     return conf
 
 
+def foto_por_producto(items, site):
+    return {p["id"]: image_url(p, site, ig=True) or image_url(p, site) or "" for p in items}
+
+
+def revisar_turno(items, products, state, cfg, site, cards=None):
+    """Revisión automática (revision_redes.py) de todo lo que va a salir en las 4 redes."""
+    import aprobacion
+    import revision_redes
+    extra_hosts = (cfg.get("revision_redes") or {}).get("hosts_fotos") or []
+    byid = {p["id"]: p for p in products}
+    logo_ok = bool(cards) and len(cards) == len(items) and os.path.exists(revision_redes.LOGO)
+    fotos = foto_por_producto(items, site)
+    loaded = {fotos.get(p["id"]) for p, _ in cards or []}  # estas ya se descargaron para hacer la pieza con el logo
+    return revision_redes.revisar(items, textos(items, site), byid, aprobacion.historial(state.get("log", [])),
+                                  fotos, logo_ok=logo_ok, extra_photo_hosts=extra_hosts,
+                                  url_ok=lambda u: u in loaded or revision_redes.url_loads(u))
+
+
+def preview_file(cards):
+    """Guarda la primera pieza (con el logo) para enseñártela en Telegram."""
+    if not cards:
+        return None
+    import tempfile
+    path = os.path.join(tempfile.mkdtemp(), "vista_previa.jpg")
+    with open(path, "wb") as f:
+        f.write(cards[0][1])
+    return path
+
+
+def permalink_ig(media_id, token):
+    try:
+        return api(str(media_id), {"fields": "permalink", "access_token": token}, "GET").get("permalink") or ""
+    except Exception:
+        return "https://www.instagram.com/"
+
+
 def main():
     token = os.environ.get("META_PAGE_TOKEN", "").strip()
     if not token:
         log("Falta el secreto META_PAGE_TOKEN: hoy no publico.")
         return 0
+    import aprobacion
     cfg = auto_setup(load_json("config.json", {}))
     conf = {**DEFAULTS, **{k: v for k, v in cfg.get("meta_publisher", {}).items() if v not in ("", None)}}
     if not conf.get("enabled", True):
@@ -341,89 +398,150 @@ def main():
     now = datetime.now(timezone.utc)
     today = f"{now:%Y-%m-%d}"
     state = load_json("meta_publisher.json", {"done": [], "used": [], "log": []})
-    # Turno que toca: la última hora elegida que ya pasó hoy (si una ejecución se salta la hora exacta, publica en la siguiente)
+    products = load_json("products.json", {"products": []}).get("products", [])
+    byid = {p["id"]: p for p in products}
+    aprobacion.reintentar_vistas(byid)
+
+    # 1) Lo que ya pasó la revisión y las 2 horas sin «🚫 No publicar» → se publica ahora
+    for slot in aprobacion.listos():
+        if slot in state["done"]:
+            aprobacion.marcar(slot, "publicada")
+            continue
+        return publicar_turno(slot, token, conf, cfg, site, state, products)
+
+    # 2) Turno nuevo: la última hora elegida que ya pasó hoy (si una ejecución se salta la hora exacta, sirve la siguiente)
     passed = [h for h in sorted(conf["slots_utc"]) if h <= now.hour]
     if not passed:
         log(f"No toca publicar ahora (hora UTC {now.hour}).")
         return 0
     slot = f"{today}-{passed[-1]}"
     if slot in state["done"]:
-        log("Este turno ya está publicado.")
+        log("Este turno ya está hecho.")
         return 0
+    est = aprobacion.estado_post(slot)
+    if est == "en_espera":
+        log("Este turno ya pasó la revisión: espera las 2 horas por si pulsas «No publicar».")
+        return 0
+    if est in ("cancelada", "fallida", "publicada"):
+        log(f"Este turno ya está cerrado ({est}).")
+        return close_slot(state, slot, (aprobacion.post(slot) or {}).get("ids", []))
     today_posts = [x for x in state.get("log", []) if str(x.get("slot", "")).startswith(today)]
     if len(today_posts) >= conf.get("max_per_day", 2):
         log("Ya se hicieron las publicaciones de hoy.")
         return 0
-    last = state.get("last_ts", 0)
-    if time.time() - last < conf.get("min_gap_hours", 5) * 3600:
+    if time.time() - state.get("last_ts", 0) < conf.get("min_gap_hours", 5) * 3600:
         log("La última publicación fue hace poco; espero al siguiente turno.")
         return 0
-    products = load_json("products.json", {"products": []}).get("products", [])
-    seed = slot
-    try:  # si rechazaste la propuesta anterior, se eligen otros productos
-        import aprobacion
-        prev = aprobacion.load()["posts"].get(slot)
-        if prev and prev.get("estado") == "no":
-            state["used"] = state.get("used", []) + prev.get("ids", [])
-            seed = f"{slot}-{prev.get('rechazadas', 0) + 1}"
-    except Exception:
-        aprobacion = None
-    rng = random.Random(seed)
-    items = pick(products, state, conf["products_per_post"], rng)
+    items = pick(products, state, conf["products_per_post"], random.Random(slot))
     if not items:
         log("No hay productos con foto para publicar.")
         return 0
-    if aprobacion and conf.get("aprobar", True):  # antes de publicar, te llega a Telegram: ✅ Publicar / ❌ Otra
-        ids = aprobacion.post_gate(slot, items, None, caption(items, site))
-        if ids is None:
-            log("Propuesta enviada a Telegram: espero tu «sí» (si no contestas en 4 h, se publica sola).")
-            return 0
-        byid = {p["id"]: p for p in products}
-        items = [byid[i] for i in ids if i in byid] or items
+    cards = []
+    try:
+        cards = campaign_cards(items, site)
+    except Exception as e:
+        log(f"No pude preparar las piezas con el logo: {str(e)[:150]}")
+    motivos = revisar_turno(items, products, state, cfg, site, cards)
+    import revision_redes
+    txt = textos(items, site)
+    res = aprobacion.proponer(slot, items, motivos, txt["instagram"], preview_file(cards),
+                              huella=revision_redes.huella([p["id"] for p in items]),
+                              texto_h=revision_redes.huella_texto(txt["instagram"]))
+    if res == "fallida":
+        log(f"La revisión automática paró la publicación: {'; '.join(motivos)}")
+        close_slot(state, slot, items)
+    else:
+        log("Publicación revisada y enviada a Telegram: sale sola en 2 horas si no pulsas «No publicar».")
+    return 0
+
+
+def close_slot(state, slot, items):
+    """Turno cerrado sin publicar (revisión no superada o «No publicar»): no se vuelve a proponer
+    y esos productos esperan a otro día."""
+    state["done"] = (state["done"] + [slot])[-200:]
+    state["used"] = (state.get("used", []) + [p["id"] if isinstance(p, dict) else p for p in items])[-600:]
+    save_json("meta_publisher.json", state)
+    return 0
+
+
+def publicar_turno(slot, token, conf, cfg, site, state, products):
+    """Publica un turno revisado cuyas 2 horas ya pasaron sin «🚫 No publicar»."""
+    import aprobacion
+    rec = aprobacion.post(slot) or {}
+    if aprobacion.vetada_en_github(slot):
+        aprobacion.marcar(slot, "cancelada")
+        log("Pulsaste «No publicar» hace un momento: cancelada.")
+        return close_slot(state, slot, rec.get("ids", []))
+    byid = {p["id"]: p for p in products}
+    items = [byid[i] for i in rec.get("ids", []) if i in byid]
+    cards = []
+    if items:
+        try:
+            cards = campaign_cards(items, site)
+        except Exception as e:
+            log(f"No pude preparar las piezas con el logo: {str(e)[:150]}")
+    # se vuelve a revisar justo antes de publicar (por si algo cambió en estas 2 horas)
+    motivos = revisar_turno(items, products, state, cfg, site, cards) if items else ["los productos ya no están en la tienda"]
+    if motivos:
+        aprobacion.marcar(slot, "fallida", motivos=motivos[:5])
+        notify(f"🔎 La revisión automática ha parado una publicación de redes justo antes de salir.\n"
+               f"Motivo: {motivos[0]}.\nEn el próximo turno preparo otra nueva.")
+        return close_slot(state, slot, rec.get("ids", []))
     result = {"slot": slot, "ids": [p["id"] for p in items]}
     conf = discover(conf, token)
     ptoken = page_token(conf["page_id"], token)
+    links = []
     if not conf.get("ig_user_id"):
         log("La página aún no tiene Instagram conectado: hoy publico solo en Facebook.")
-    if passed[-1] == conf.get("reel_slot_utc", 1) and conf.get("reels", True) and conf.get("ig_user_id"):
+    hour = int(slot.rsplit("-", 1)[1])
+    if hour == conf.get("reel_slot_utc", 1) and conf.get("reels", True) and conf.get("ig_user_id"):
         try:
             r = publish_reel(conf["page_id"], conf["ig_user_id"], token, ptoken, items, site, slot)
             result.update({"reel": True, "instagram": r.get("instagram"), "facebook": r.get("facebook_video")})
             log(f"Vídeo publicado: {r}")
-            return finish(state, slot, result, items)
+            links = [("Instagram", permalink_ig(r.get("instagram"), token)),
+                     ("Facebook", f"https://www.facebook.com/{r.get('facebook_video')}")]
+            return finish(state, slot, result, items, links)
         except Exception as e:
             log(f"El vídeo falló, publico fotos en su lugar: {str(e)[:200]}")
             result["reel_error"] = str(e)[:200]
-    cards, urls = [], None
+    urls = None
     try:
-        cards = campaign_cards(items, site)
-        urls = card_urls(conf["page_id"], ptoken, cards) if cards else None
+        urls = card_urls(conf["page_id"], ptoken, cards) or None
     except Exception as e:
-        log(f"Piezas de campaña no disponibles, uso las fotos normales: {str(e)[:150]}")
+        log(f"No pude subir las piezas con el logo: {str(e)[:150]}")
     try:
         if not conf.get("ig_user_id"):
             raise RuntimeError("sin Instagram conectado a la página")
+        if not urls:  # solo se publican las piezas con el logo, nunca la foto suelta
+            raise RuntimeError("no pude subir las fotos con el logo")
         result["instagram"] = publish_instagram(conf["ig_user_id"], token, items, site, urls)
         log(f"Instagram publicado: {result['instagram']}")
+        links.append(("Instagram", permalink_ig(result["instagram"], token)))
     except Exception as e:
         result["instagram_error"] = str(e)[:300]
         log(f"Instagram falló: {e}")
     try:
-        result["facebook"] = publish_facebook(conf["page_id"], token, items[0], site,
-                                              cards[0][1] if cards else None)
+        result["facebook"] = publish_facebook(conf["page_id"], token, items[0], site, cards[0][1])
         log(f"Facebook publicado: {result['facebook']}")
+        links.append(("Facebook", f"https://www.facebook.com/{result['facebook']}"))
     except Exception as e:
         result["facebook_error"] = str(e)[:300]
         log(f"Facebook falló: {e}")
-    return finish(state, slot, result, items)
+    return finish(state, slot, result, items, links)
 
 
-def finish(state, slot, result, items):
+def finish(state, slot, result, items, links=()):
+    import aprobacion
     state["done"] = (state["done"] + [slot])[-200:]
     state["last_ts"] = time.time()
     state["used"] = (state.get("used", []) + result["ids"])[-600:]
     state["log"] = (state.get("log", []) + [result])[-100:]
     save_json("meta_publisher.json", state)
+    aprobacion.marcar(slot, "publicada")  # Threads y TikTok publican después este mismo turno
+    names = ", ".join(p.get("name_es", p["id"]) for p in items)
+    for red, link in links:
+        aprobacion.anotar_publicado(slot, red, link, names)
     errs = "; ".join(f"{k}: {v[:150]}" for k, v in result.items() if k.endswith("_error"))
     if errs and errs == state.get("last_err"):
         pass  # mismo fallo que la vez anterior: no repito el aviso
@@ -434,8 +552,6 @@ def finish(state, slot, result, items):
     else:
         state["last_err"] = ""
         save_json("meta_publisher.json", state)
-        kind = "vídeo" if result.get("reel") else "fotos"
-        notify(f"✦ Publicado ({kind}) en Instagram y Facebook: {', '.join(p.get('name_es', p['id']) for p in items)}")
     return 0
 
 

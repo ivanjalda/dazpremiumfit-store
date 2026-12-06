@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""TikTok de DAZ Premium Fit: publica un vídeo vertical de marca con los productos del turno ya aprobado.
+"""TikTok de DAZ Premium Fit: publica un vídeo vertical de marca (con el logo) con los productos del turno.
 
-- Se ejecuta después de meta_publisher.py (mismo turno que ya diste por bueno en Telegram), una vez al día.
+- Se ejecuta después de meta_publisher.py, una vez al día, con el mismo turno que ya pasó la revisión automática
+  y las 2 horas sin que pulsaras «🚫 No publicar» en Telegram. Un turno cancelado o parado no sale aquí.
+- Al publicar deja el enlace para el aviso de Telegram.
 - Conexión: la página https://dazpremiumfit.com/tiktok/ da un código de un solo uso; se pega UNA vez como
   secreto TIKTOK_AUTH_CODE y el flujo "Conectar TikTok" lo cambia por la llave de larga duración.
 - La llave de TikTok dura 1 día y la de renovación 1 año, pero aquí se RENUEVA SOLA en cada uso y se guarda
@@ -194,6 +196,10 @@ def main():
     last = (mp.get("log") or [None])[-1]
     if not last or not last.get("ids") or last["slot"] in st.get("done", []):
         return 0
+    import aprobacion
+    if not aprobacion.puede_publicar(last["slot"]):
+        log("este turno no está liberado (revisión no superada o «No publicar»)")
+        return 0
     import meta_publisher as m
     from brand_reel import make_reel
     cfg = load_json("config.json", {})
@@ -211,9 +217,7 @@ def main():
                 log(f"sin foto para el vídeo ({p.get('id')}): {str(e)[:80]}")
         out = os.path.join(tempfile.mkdtemp(), "tiktok.mp4")
         make_reel("dpf", pics, out, seed=int(time.time()) // 86400)
-        tags = "#gym #fitness #gymwear #bodybuilding #crossfit #training #DAZPremiumFit"
-        name = items[0].get("name_en") or items[0].get("title") or "DAZ Premium Fit"
-        title = f"{name} 🔥 Shop: dazpremiumfit.com {tags}"
+        title = m.textos(items, site)["tiktok"]  # el mismo texto que pasó la revisión (español e inglés)
         pid, privacy, status = publish_video(tok, out, title)
         st["done"] = (st.get("done", []) + [last["slot"]])[-200:]
         st["last_post"] = time.time()
@@ -223,6 +227,11 @@ def main():
         st.pop("last_err", None)
         save_json("tiktok.json", st)
         log(f"publicado en TikTok ({privacy}, {status}): {pid}")
+        acc = st.get("account")
+        link = f"https://www.tiktok.com/@{acc}" if acc else "https://www.tiktok.com/"
+        if privacy != "PUBLIC_TO_EVERYONE":
+            link += " (de momento en privado, hasta que TikTok apruebe la app)"
+        aprobacion.anotar_publicado(last["slot"], "TikTok", link, ", ".join(p.get("name_es", p["id"]) for p in items))
     except Exception as e:
         log(f"TikTok falló: {e}")
         if st.get("last_err") != str(e)[:120]:

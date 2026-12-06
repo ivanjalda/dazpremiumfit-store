@@ -2,8 +2,10 @@
 """
 BOT DE TELEGRAM SIEMPRE ESCUCHANDO (unos 50 minutos por vuelta; al terminar se vuelve a lanzar solo).
 
-- Botones ✅ / ❌ de productos y publicaciones → guarda tu decisión al momento y te contesta.
-  «Publicar» lanza la publicación en redes en ese mismo minuto.
+- Botones ✅ / ❌ de productos nuevos → guarda tu decisión al momento y te contesta.
+- Botón «🚫 No publicar» de las publicaciones de redes → la cancela para siempre, cambia el mensaje a «Cancelada»
+  y lo guarda en GitHub en ese mismo momento. Si no lo pulsas, la publicación sale sola a las 2 horas
+  (después de pasar la revisión automática).
 - Mensajes de texto → el asistente te entiende y hace lo que pides (ocultar, mostrar, mover, diseños nuevos…).
 - Fotos y archivos → se dejan en cola para el buzón de la tienda (diseños, productos, exportaciones).
 Cada pocos minutos guarda los cambios en GitHub.
@@ -73,6 +75,9 @@ def on_button(q, me):
     except Exception:
         pass
     msg = q.get("message") or {}
+    if ":post:" in data:  # publicaciones de redes: botón «🚫 No publicar» (y botones antiguos)
+        on_post_button(data, msg, me, text)
+        return
     try:  # quita los botones y deja escrita la decisión
         mark = "✅ APROBADO" if data.startswith("si") else "❌ DESCARTADO"
         if msg.get("caption") is not None:
@@ -83,8 +88,28 @@ def on_button(q, me):
                                          "text": (mark + "\n\n" + msg.get("text", ""))[:4000]})
     except Exception:
         pass
-    if ":post:" in data:
-        dispatch("publicar-redes.yml")  # publica (o prepara otra propuesta) en este mismo minuto
+    telegram("sendMessage", {"chat_id": me, "text": text})
+
+
+def on_post_button(data, msg, me, text):
+    """«🚫 No publicar»: el mensaje pasa a «Cancelada» y se guarda ya en GitHub (para que no salga)."""
+    import aprobacion
+    slot = data.split(":", 2)[2]
+    est = aprobacion.estado_post(slot)
+    mark = {"cancelada": "🚫 Cancelada", "fallida": "🚫 Cancelada",
+            "publicada": "✅ Ya publicada"}.get(est)
+    if mark:
+        try:  # quita el botón y deja escrito cómo quedó
+            if msg.get("caption") is not None:
+                telegram("editMessageCaption", {"chat_id": me, "message_id": msg.get("message_id"),
+                                                "caption": (mark + "\n\n" + msg.get("caption", ""))[:1000]})
+            else:
+                telegram("editMessageText", {"chat_id": me, "message_id": msg.get("message_id"),
+                                             "text": (mark + "\n\n" + msg.get("text", ""))[:4000]})
+        except Exception:
+            pass
+    if est == "cancelada":
+        git_save("Bot de Telegram: publicación cancelada con «No publicar»")
     telegram("sendMessage", {"chat_id": me, "text": text})
 
 

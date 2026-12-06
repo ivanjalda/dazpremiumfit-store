@@ -1,10 +1,14 @@
 name: Publicar en redes (Facebook, Instagram, Threads y TikTok)
 
+# Regla: cada publicación pasa una revisión automática. Si falla, no sale y te llega el motivo a Telegram.
+# Si pasa, te llega la vista previa con «🚫 No publicar» y sale sola a las 2 horas si no lo pulsas.
+# Al publicar te llega un aviso corto con los enlaces.
+
 on:
   schedule:
-    - cron: "5 17 * * *"   # 18:05 en España (mediodía en Nueva York)
-    - cron: "5 1 * * *"    # 02:05 en España (tarde-noche en Nueva York)
-    - cron: "35 * * * *"   # repaso cada hora: publica lo que ya aprobaste por Telegram
+    - cron: "5 17 * * *"   # 18:05 en España (mediodía en Nueva York): prepara, revisa y te enseña la publicación
+    - cron: "5 1 * * *"    # 02:05 en España (tarde-noche en Nueva York): prepara, revisa y te enseña la publicación
+    - cron: "35 * * * *"   # repaso cada hora: publica lo revisado cuyas 2 horas pasaron sin «No publicar»
   workflow_dispatch:
 
 permissions:
@@ -35,12 +39,14 @@ jobs:
         run: |
           pip install -q pillow
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
-      - name: Publicar en Facebook e Instagram de DAZ Premium Fit
+      - name: Revisar y publicar en Facebook e Instagram de DAZ Premium Fit
         run: python scripts/meta_publisher.py
       - name: Publicar en Threads de DAZ Premium Fit (la llave se renueva sola)
         run: python scripts/threads_publisher.py || true
       - name: Publicar en TikTok de DAZ Premium Fit (un vídeo al día, la llave se renueva sola)
         run: python scripts/tiktok_publisher.py || true
+      - name: Avisarte por Telegram de lo publicado (con los enlaces, todo junto)
+        run: python scripts/aprobacion.py --avisos || true
       - name: Guardar lo publicado
         run: |
           git config user.name "dpf-bot"
