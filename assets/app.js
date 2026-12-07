@@ -62,6 +62,19 @@
       back: 'Volver a la tienda',
       b_top1: 'Nº 1 en Ventas', b_bestseller: 'Más vendido', b_lowstock: 'Edición Limitada · Últimas unidades', b_hot: 'Alta demanda', b_new: 'Novedad',
       secure: 'Pago 100 % seguro', more: 'Ver más productos', sub_gift: 'Únete y recibe un {n} % de regalo en tu primera compra.', cookie_t: 'Usamos analítica para entender qué piezas gustan más y mejorar la tienda. ¿Nos lo permites?', accept: 'Aceptar', reject: 'Rechazar', until: 'Hasta el', gifts: 'Selección de regalos', offers_t: 'La selección de la campaña', view_all: 'Ver toda la selección', men_cta: 'Descubrir Hombre', women_cta: 'Descubrir Mujer',
+      sg_bust: 'Busto', sg_chest: 'Pecho', sg_waist: 'Cintura', sg_hip: 'Cadera', sg_under: 'Bajo el busto', sg_foot: 'Largo del pie', sg_m: 'hombre', sg_w: 'mujer', sg_shoe: 'Calzado', sg_one: 'Talla única',
+      sg_how: 'Cómo medirte', sg_how_tip: '¿Entre dos tallas? Elige la mayor si te gusta holgado y la menor si lo prefieres ceñido. Mide con cinta métrica flexible, sin apretar.',
+      sg_how_chest: 'Pecho: rodea la parte más ancha del pecho, bajo las axilas, con la cinta recta y paralela al suelo.',
+      sg_how_bust: 'Busto: rodea la parte más llena del busto con la cinta recta y paralela al suelo.',
+      sg_how_under: 'Bajo el busto: rodea el cuerpo justo debajo del busto, con la cinta ajustada.',
+      sg_how_waist: 'Cintura: mide la parte más estrecha del torso, por encima del ombligo, sin meter tripa.',
+      sg_how_hip: 'Cadera: rodea la parte más ancha de glúteos y caderas, con los pies juntos.',
+      sg_how_inseam: 'Entrepierna: desde la ingle hasta el hueso del tobillo, por el interior de la pierna.',
+      sg_how_foot: 'Largo del pie: apoya el talón en una pared sobre un papel, marca la punta del dedo más largo y mide hasta la pared. Mide los dos pies y usa el mayor, mejor por la tarde.',
+      sg_approx: 'Guía orientativa.', sg_approx_b: 'Medidas estándar del cuerpo en tallaje de EE. UU.; cada prenda puede variar un poco.', sg_approx_u: 'Prenda unisex: sigue el tallaje de hombre (las mujeres suelen elegir una talla menos).', sg_approx_shoe: 'Equivalencias estándar entre tallas US y EU, y largo del pie.',
+      sg_own: 'Medidas de la propia prenda (tabla del fabricante), no del cuerpo.',
+      sg_find: 'Encuentra tu talla', sg_profile: 'Perfil', sg_height: 'Altura', sg_weight: 'Peso', sg_fit: 'Cómo te gusta el ajuste', sg_fit_fitted: 'Ceñido', sg_fit_regular: 'Normal', sg_fit_relaxed: 'Holgado',
+      sg_calc: 'Calcular mi talla', sg_need: 'Escribe tu altura y tu peso para calcularla.', sg_need_foot: 'Escribe el largo de tu pie para calcularlo.', sg_rec: 'Talla recomendada:', sg_edge: 'Tu medida queda fuera de las tallas disponibles; es la más cercana.', sg_disc: 'Recomendación orientativa; revisa la tabla.', sg_use: 'Usar esta talla',
       d_make: 'Detalles de confección', d_guide: 'Guía de tallas', d_ship: 'Envío y devoluciones', d_ship_t: 'Confección en 2–7 días laborables y envío internacional con seguimiento en 5–15 días laborables. Devolución o reposición gratuita si la pieza llega defectuosa.', d_material: 'Material', d_color: 'Color', d_made: 'Confeccionada bajo demanda, solo para ti.', zoom: 'Toca la imagen para ampliarla', camp_off: 'Ahora no hay ninguna campaña activa.'
     },
     en: {
@@ -116,6 +129,19 @@
       back: 'Back to the store',
       b_top1: 'No. 1 Best Seller', b_bestseller: 'Best Seller', b_lowstock: 'Limited Edition · Last units', b_hot: 'In high demand', b_new: 'New',
       secure: '100% secure payment', more: 'Show more gear', sub_gift: 'Join and get {n}% off your first order.', cookie_t: 'We use analytics to understand which pieces you love and improve the store. May we?', accept: 'Accept', reject: 'Decline', until: 'Until', gifts: 'The gift selection', offers_t: 'The campaign selection', view_all: 'View the full selection', men_cta: 'Discover Men', women_cta: 'Discover Women',
+      sg_bust: 'Bust', sg_chest: 'Chest', sg_waist: 'Waist', sg_hip: 'Hips', sg_under: 'Underbust', sg_foot: 'Foot length', sg_m: 'men', sg_w: 'women', sg_shoe: 'Shoe', sg_one: 'One size',
+      sg_how: 'How to measure', sg_how_tip: 'Between two sizes? Take the larger for a relaxed fit, the smaller for a fitted one. Use a soft tape measure and keep it snug, not tight.',
+      sg_how_chest: 'Chest: wrap the tape around the fullest part of your chest, under the armpits, keeping it level with the floor.',
+      sg_how_bust: 'Bust: wrap the tape around the fullest part of your bust, keeping it level with the floor.',
+      sg_how_under: 'Underbust: wrap the tape around your ribcage right below the bust, snug.',
+      sg_how_waist: 'Waist: measure the narrowest part of your torso, above the belly button, without sucking in.',
+      sg_how_hip: 'Hips: wrap the tape around the widest part of your hips and glutes, feet together.',
+      sg_how_inseam: 'Inseam: from the crotch down the inside of the leg to the ankle bone.',
+      sg_how_foot: 'Foot length: stand with your heel against a wall on a sheet of paper, mark the longest toe and measure to the wall. Measure both feet, use the larger, ideally in the evening.',
+      sg_approx: 'Approximate guide.', sg_approx_b: 'Standard US body measurements; each piece can vary slightly.', sg_approx_u: 'Unisex piece: follows men’s sizing (many women choose one size down).', sg_approx_shoe: 'Standard US/EU size equivalents and foot length.',
+      sg_own: 'Measurements of the garment itself (manufacturer chart), not of the body.',
+      sg_find: 'Find my size', sg_profile: 'Profile', sg_height: 'Height', sg_weight: 'Weight', sg_fit: 'Preferred fit', sg_fit_fitted: 'Fitted', sg_fit_regular: 'Regular', sg_fit_relaxed: 'Relaxed',
+      sg_calc: 'Calculate my size', sg_need: 'Enter your height and weight to calculate.', sg_need_foot: 'Enter your foot length to calculate.', sg_rec: 'Recommended size:', sg_edge: 'Your measurements fall outside the available sizes; this is the closest.', sg_disc: 'Approximate recommendation; please check the table.', sg_use: 'Use this size',
       d_make: 'Product details', d_guide: 'Size guide', d_ship: 'Shipping & returns', d_ship_t: 'Made in 2–7 business days and shipped internationally with tracking in 5–15 business days. Free replacement or refund if your piece arrives defective.', d_material: 'Material', d_color: 'Colour', d_made: 'Made to order, just for you.', zoom: 'Tap the image to zoom in', camp_off: 'There is no active campaign right now.'
     }
   };
@@ -554,6 +580,249 @@
     return p;
   }
 
+  /* ---------- Guía de tallas + recomendador de talla (ficha de prenda) ---------- */
+  const SG_ORDER = ['2XS', 'XS', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL', '5XL'];
+  /* normaliza una talla: «XXL» → «2XL», «2XL / XXL» → «2XL», «xs» → «XS» */
+  const sgCanon = s => {
+    let x = String(s == null ? '' : s).split('/')[0].trim().toUpperCase().replace(/\s+/g, '');
+    x = x.replace(/^(X{2,})S$/, (m, a) => a.length + 'XS').replace(/^(X{2,})L$/, (m, a) => a.length + 'XL');
+    return x;
+  };
+  const sgNum = v => { const m = String(v == null ? '' : v).replace(',', '.').match(/\d+(\.\d+)?/); return m ? parseFloat(m[0]) : null; };
+  const sgFmt = n => String(Math.round(n * 10) / 10);
+  const sgRange = a => a.map(x => x.split('-').map(Number));
+
+  /* Tablas genéricas de tallaje de EE. UU. (medidas del CUERPO en pulgadas, [mín, máx]); orientativas */
+  const SG_GEN = {
+    m_top: { sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL', '5XL'], cols: {
+      bust: sgRange(['32-34', '35-37', '38-40', '41-43', '44-46', '47-49', '50-52', '53-55', '56-58']),
+      waist: sgRange(['26-28', '29-31', '32-34', '35-37', '38-40', '41-43', '44-46', '47-49', '50-52']) } },
+    m_bottom: { sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL', '5XL'], cols: {
+      waist: sgRange(['26-28', '29-31', '32-34', '35-37', '38-40', '41-43', '44-46', '47-49', '50-52']),
+      hip: sgRange(['32-34', '35-37', '38-40', '41-43', '44-46', '47-49', '50-52', '53-55', '56-58']) } },
+    w_top: { sizes: SG_ORDER, cols: {
+      bust: sgRange(['29-30', '31-32', '33-34', '35-36', '37-39', '40-42', '43-45', '46-48', '49-51', '52-54']),
+      waist: sgRange(['22-23', '24-25', '26-27', '28-29', '30-32', '33-35', '36-38', '39-41', '42-44', '45-47']),
+      hip: sgRange(['32-33', '34-35', '36-37', '38-39', '40-42', '43-45', '46-48', '49-51', '52-54', '55-57']) } },
+    bra: { sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL'], cols: {
+      bust: sgRange(['30-32', '33-35', '36-38', '39-41', '42-44', '45-47']),
+      under: sgRange(['24-26', '27-29', '30-32', '33-35', '36-38', '39-41']) } }
+  };
+  /* Calzado: EU → US hombre (el US mujer = hombre + 1,5); largo del pie ≈ EU / 1,5 − 1,5 cm */
+  const SG_SHOE = { 35: 3.5, 36: 4, 37: 5, 38: 5.5, 39: 6.5, 40: 7, 41: 8, 42: 8.5, 43: 9.5, 44: 10, 45: 11, 46: 12, 47: 12.5, 48: 13.5 };
+  const sgFoot = eu => Math.round((eu / 1.5 - 1.5) * 10) / 10;
+
+  /* tipo de prenda según ai_type, categorías y nombre; null = no es ropa/calzado con talla */
+  function sgKind(p) {
+    const x = [p.ai_type, p.name_en, ...(p.categories || [])].join(' ').toLowerCase();
+    if (/\bsocks?\b|calcetin/.test(x)) return 'sock';
+    if (/sack|\bbags?\b|backpack|bottle|shaker|supplement|protein|creatine|electrolyte|whey|towel|\bmat\b|accessor/.test(x)) return null;
+    if (/sneaker|\bshoes?\b|calzado|zapatill|footwear/.test(x)) return 'shoe';
+    if (/\bbra\b|sujetador/.test(x)) return 'bra';
+    if (/dress|vestido|romper|jumpsuit|\bmono|\bpeto/.test(x)) return 'dress';
+    if (/skirt|falda/.test(x)) return 'skirt';
+    if (/legging|tights|jogger|\bshorts\b|\bpants\b|trouser|mallas|capri/.test(x)) return 'bottom';
+    if (/\btees?\b|t-?shirt|\btank|shirt|hoodie|sweat|crewneck|jacket|jersey|\btops?\b|camiseta|chaqueta|chandal|crop|pullover|sudadera|abrigo|sueter|blusa/.test(x)) return 'top';
+    return null;
+  }
+  /* línea de la prenda: 'm' hombre, 'w' mujer, 'u' unisex (usa tallaje de hombre; el cliente elige su perfil) */
+  function sgGender(p) {
+    const cats = (p.categories || []).join(' ');
+    const hasM = /(^|\s)hombre|calzado-hombre/.test(cats), hasW = /mujer/.test(cats), ai = String(p.ai_gender || '').toLowerCase();
+    if (hasM && !hasW) return ai === 'unisex' ? 'u' : 'm';
+    if (hasW && !hasM) return ai === 'unisex' ? 'u' : 'w';
+    if (ai === 'men') return 'm';
+    if (ai === 'women') return 'w';
+    if (hasM && hasW) return 'u';
+    return /tough bitch|women|lift like a girl|bunny/i.test(p.name_en || '') ? 'w' : 'u';
+  }
+  /* tabla propia del proveedor → { sizes, cols:[{key,en,vals:{talla:{v,u}}}] } (soporta las 3 formas que hay en los datos) */
+  function sgNormChart(sc) {
+    const hdr = sc.headers || [], rows = sc.rows || [];
+    const dflt = /^\s*cm/i.test(sc.unit || '') ? 'cm' : 'in';
+    const unitOf = (txt, d) => /\bcm\b|metric|centim/i.test(txt) ? 'cm' : (/\bin\b|imperial|inch|\(in\)/i.test(txt) ? 'in' : d);
+    const clean = h => String(h).split('/')[0].replace(/\(\s*(in|cm|inch(es)?)\s*\)/ig, '').replace(/\([A-Za-z]\)/g, '').replace(/\b(imperial|metric)\b/ig, '').replace(/\s+[A-C]$/, '').replace(/\s+/g, ' ').trim();
+    const cols = new Map(), sizes = [];
+    const add = (size, label, raw, u) => {
+      const v = sgNum(raw), key = clean(label).toLowerCase();
+      if (!SG_ORDER.includes(size) || v == null || !key) return;
+      if (!sizes.includes(size)) sizes.push(size);
+      if (!cols.has(key)) cols.set(key, { key, en: clean(label), vals: {} });
+      if (!cols.get(key).vals[size]) cols.get(key).vals[size] = { v, u };
+    };
+    const rest = hdr.slice(1);
+    const isSz = h => SG_ORDER.includes(sgCanon(h));
+    if (rest.length && rest.every(isSz)) {                      // B: columnas = tallas, filas = medidas
+      rows.forEach(r => { const u = unitOf(String(r[0]), dflt); rest.forEach((h, j) => add(sgCanon(h), r[0], String(r[j + 1] == null ? '' : r[j + 1]).split('/')[0], u)); });
+    } else if (rest.length && rest.every(h => /\s/.test(String(h).trim()) && isSz(String(h).trim().split(/\s+/)[0]))) {   // C: «XS Width»
+      rows.forEach(r => { const u = unitOf(String(r[0]), dflt); rest.forEach((h, j) => { const t0 = String(h).trim().split(/\s+/); add(sgCanon(t0[0]), t0.slice(1).join(' '), r[j + 1], u); }); });
+    } else {                                                    // A: filas = tallas, columnas = medidas
+      rows.forEach(r => { const size = sgCanon(r[0]); rest.forEach((h, j) => add(size, h, r[j + 1], unitOf(String(h), dflt))); });
+    }
+    sizes.sort((a, b) => SG_ORDER.indexOf(a) - SG_ORDER.indexOf(b));
+    return { sizes, cols: [...cols.values()] };
+  }
+  const SG_ES = { length: 'Largo', width: 'Ancho', chest: 'Pecho', 'chest width': 'Ancho de pecho', hip: 'Cadera', hips: 'Cadera', waist: 'Cintura', sleeve: 'Manga', 'sleeve length': 'Largo de manga', inseam: 'Entrepierna', shoulder: 'Hombro' };
+
+  function sizeGuide(p) {
+    const kind = sgKind(p);
+    if (!kind) return null;
+    const gg = sgGender(p), es = () => S.lang === 'es';
+    const avail = (p.sizes || []).map(s => ({ raw: String(s), c: sgCanon(s) }));
+    const st = Object.assign({ u: es() ? 'cm' : 'in', g: gg === 'w' ? 'w' : 'm', h: null, w: null, fit: 'regular', foot: null }, store.get('dpf_size_prefs', {}));
+    if (gg === 'm' || gg === 'w') st.g = gg;   // el perfil guardado solo cuenta en prendas unisex
+    else if (st.g !== 'm' && st.g !== 'w') st.g = 'm';
+    if (st.u !== 'cm' && st.u !== 'in') st.u = 'in';
+    const sc = p.size_chart;
+    const own = sc && sc.rows && sc.rows.length ? sgNormChart(sc) : null;
+    const ownOk = own && own.sizes.length && own.cols.length;
+    /* tabla genérica según tipo y línea */
+    const gkey = kind === 'bra' ? 'bra' : kind === 'top' ? (gg === 'w' ? 'w_top' : 'm_top') : kind === 'bottom' ? (gg === 'w' ? 'w_top' : 'm_bottom') : 'w_top';
+    const useCols = { top: ['bust', 'waist'], bottom: ['waist', 'hip'], skirt: ['waist', 'hip'], dress: ['bust', 'waist', 'hip'], bra: ['bust'] }[kind] || [];
+    /* nombre de cada medida (hombre: pecho; mujer/sujetador/vestido: busto) */
+    const colName = k => ({ bust: gg === 'w' || kind === 'bra' || kind === 'dress' ? 'sg_bust' : 'sg_chest', waist: 'sg_waist', hip: 'sg_hip', under: 'sg_under' }[k]);
+    const showCols = kind === 'bra' ? ['bust', 'under'] : useCols;
+    const gtab = SG_GEN[gkey];
+
+    /* una tabla = { head:[texto], rows:[{key, cells:[texto]}] } en la unidad elegida */
+    function tableFor(u) {
+      const unit = u === 'cm' ? 'cm' : 'in';
+      if (kind === 'shoe') {
+        const ctx = /calzado-mujer/.test((p.categories || []).join(' ')) ? 'w' : 'm';
+        const eu = sz => { const m = /EU\s*(\d+(\.\d+)?)/i.exec(sz); if (m) return Math.round(parseFloat(m[1])); const n = sgNum(sz); if (n == null) return null; let best = null, bd = 99;
+          Object.keys(SG_SHOE).forEach(e => { const us = SG_SHOE[e] + (ctx === 'w' ? 1.5 : 0), d = Math.abs(us - n); if (d <= bd) { bd = d; best = +e; } }); return best; };
+        const list = avail.map(a => ({ raw: a.raw, eu: eu(a.raw) })).filter(a => a.eu && SG_SHOE[a.eu] != null);
+        const base = list.length ? list : Object.keys(SG_SHOE).map(e => ({ raw: 'EU ' + e, eu: +e }));
+        const ft = a => unit === 'cm' ? sgFmt(sgFoot(a.eu)) : sgFmt(sgFoot(a.eu) / 2.54);
+        /* si la ficha ya usa tallas US, no repetimos columnas US: solo EU aproximado y largo del pie */
+        if (avail.some(a => /^US/i.test(a.raw))) return { head: [t('size'), 'EU (≈)', t('sg_foot') + ' (' + unit + ')'], rows: base.map(a => ({ key: a.raw, cells: [a.raw, a.eu, ft(a)] })) };
+        return { head: [t('size'), 'US ' + t('sg_m'), 'US ' + t('sg_w'), 'EU', t('sg_foot') + ' (' + unit + ')'],
+          rows: base.map(a => ({ key: a.raw, cells: [a.raw, sgFmt(SG_SHOE[a.eu]), sgFmt(SG_SHOE[a.eu] + 1.5), a.eu, ft(a)] })) };
+      }
+      if (kind === 'sock') {
+        const one = !avail.length || avail.every(a => !['S', 'M', 'L', 'XL'].includes(a.c));
+        const rows = one ? [['One size', 'EU 38–46', 'US 5–12']] : [['S', 'EU 35–38', 'US 3–6'], ['M', 'EU 39–42', 'US 6–9'], ['L', 'EU 43–46', 'US 9–12'], ['XL', 'EU 47–49', 'US 12–15']].filter(r => avail.some(a => a.c === r[0]));
+        return { head: [t('size'), t('sg_shoe') + ' EU', t('sg_shoe') + ' US'], rows: rows.map(r => ({ key: r[0], cells: [one ? t('sg_one') : r[0], r[1].slice(3), r[2].slice(3)] })) };
+      }
+      if (ownOk) {
+        const keep = own.sizes.filter(s => avail.some(a => a.c === s));
+        const sizes = keep.length ? keep : own.sizes;
+        const cols = own.cols.filter(c => sizes.some(s => c.vals[s]));
+        const conv = o => !o ? '—' : sgFmt(o.u === unit ? o.v : (unit === 'cm' ? o.v * 2.54 : o.v / 2.54));
+        return { head: [t('size')].concat(cols.map(c => (es() ? (SG_ES[c.key] || c.en) : c.en.charAt(0).toUpperCase() + c.en.slice(1).toLowerCase()) + ' (' + unit + ')')),
+          rows: sizes.map(s => ({ key: s, cells: [s].concat(cols.map(c => conv(c.vals[s]))) })) };
+      }
+      const keep = gtab.sizes.filter(s => avail.some(a => a.c === s));
+      const sizes = keep.length ? keep : gtab.sizes;
+      const rng = (k, i) => { const r = gtab.cols[k][i]; return unit === 'in' ? r[0] + '–' + r[1] : Math.round(r[0] * 2.54) + '–' + Math.round(r[1] * 2.54); };
+      return { head: [t('size')].concat(showCols.map(k => t(colName(k)) + ' (' + unit + ')')),
+        rows: sizes.map(s => { const i = gtab.sizes.indexOf(s); return { key: s, cells: [s].concat(showCols.map(k => rng(k, i))) }; }) };
+    }
+
+    /* estimación del cuerpo en pulgadas a partir de altura (cm) y peso (kg) */
+    function body(g, h, w, fit) {
+      const bmi = Math.min(45, Math.max(15, w / Math.pow(h / 100, 2)));
+      const c = g === 'm' ? { bust: 92 + 2.0 * (bmi - 22.5) + 0.15 * (h - 175), waist: 80 + 2.3 * (bmi - 22.5) + 0.1 * (h - 175), hip: 94 + 1.7 * (bmi - 22.5) }
+        : { bust: 86 + 1.8 * (bmi - 22) + 0.1 * (h - 165), waist: 67 + 2.2 * (bmi - 22), hip: 93 + 2.0 * (bmi - 22) + 0.1 * (h - 165) };
+      const low = kind === 'bottom' || kind === 'skirt';
+      const shift = fit === 'fitted' ? (low ? -1 : -1.5) : fit === 'relaxed' ? (low ? 1.5 : 2) : 0;
+      const o = {}; Object.keys(c).forEach(k => { o[k] = c[k] / 2.54 + shift; }); o.under = o.bust - 6; return o;
+    }
+    /* devuelve { size (texto del botón), est:[…], exact, over } o null */
+    function recommend() {
+      if (kind === 'shoe') {
+        if (!st.foot) return null;
+        const target = (st.foot + 1.5) * 1.5, tab = tableFor('cm').rows.map(r => ({ r, eu: +r.cells[r.cells.length === 3 ? 1 : 3] })).sort((a, b) => a.eu - b.eu);
+        if (!tab.length) return null;
+        const hit = tab.find(x => x.eu >= target - 0.35) || tab[tab.length - 1];
+        return { size: hit.r.key, est: [t('sg_foot') + ' ≈ ' + sgFmt(st.foot) + ' cm / ' + sgFmt(st.foot / 2.54) + ' in', 'EU ≈ ' + sgFmt(target)], over: hit.eu < target - 0.35 };
+      }
+      if (!st.h || !st.w || !gtab) return null;
+      const b = body(st.g, st.h, st.w, st.fit), cols = useCols.filter(k => gtab.cols[k]);
+      let idx = 0;
+      cols.forEach(k => { const arr = gtab.cols[k]; let i = arr.findIndex(r => b[k] <= r[1] + 0.5); if (i < 0) i = arr.length - 1; idx = Math.max(idx, i); });
+      const order = gtab.sizes, ok = avail.filter(a => order.includes(a.c)).sort((a, b2) => order.indexOf(a.c) - order.indexOf(b2.c));
+      if (!ok.length) return null;
+      const hit = ok.find(a => order.indexOf(a.c) >= idx) || ok[ok.length - 1];
+      const nm = k => t(k === 'bust' && st.g === 'w' ? 'sg_bust' : colName(k)).toLowerCase();
+      return { size: hit.raw, est: cols.map(k => nm(k) + ' ≈ ' + sgFmt(b[k]) + ' in / ' + Math.round(b[k] * 2.54) + ' cm'), over: order.indexOf(hit.c) < idx };
+    }
+
+    const howKeys = { top: ['chest', 'waist'], bottom: ['waist', 'hip', 'inseam'], skirt: ['waist', 'hip'], dress: ['bust', 'waist', 'hip'], bra: ['bust', 'under'], shoe: ['foot'], sock: ['foot'] }[kind];
+    const canRec = kind !== 'sock' && (kind === 'shoe' ? tableFor('cm').rows.length : (gtab && avail.some(a => gtab.sizes.includes(a.c))));
+    const raw = !ownOk && sc && sc.rows && sc.rows.length && kind !== 'shoe' && kind !== 'sock' ? 1 : 0;
+    const guideImgs = (sc && sc.rows && sc.rows.length ? [] : (p.size_guide || [])).map(u => `<img src="${esc(abs(u))}" alt="${t('d_guide')}" loading="lazy" class="guide-img">`).join('');
+    const tblHTML = () => {
+      const tb = tableFor(st.u), hl = st.hit;
+      return `<table><thead><tr>${tb.head.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${tb.rows.map(r => `<tr class="${hl && r.key === hl ? 'sg-hit' : ''}">${r.cells.map((c, i) => i ? `<td>${esc(c)}</td>` : `<th scope="row">${esc(c)}</th>`).join('')}</tr>`).join('')}</tbody></table>`;
+    };
+    const imp = () => st.u === 'in';
+    /* los campos se muestran en la unidad elegida, pero se guardan siempre en cm y kg */
+    const inp = (id, label, val, extra) => `<label class="sg-f"><span>${esc(label)}</span><input id="${id}" type="number" inputmode="decimal" step="any" min="0" value="${esc(val)}" ${extra || ''}></label>`;
+    const fitBtns = ['fitted', 'regular', 'relaxed'].map(f => `<button type="button" data-fit="${f}" class="${st.fit === f ? 'sel' : ''}">${t('sg_fit_' + f)}</button>`).join('');
+    const recHTML = () => { if (!canRec) return ''; const I = imp();
+      const hv = st.h ? (I ? Math.floor(st.h / 2.54 / 12) : Math.round(st.h)) : '', hi = st.h && I ? Math.round(st.h / 2.54 - Math.floor(st.h / 2.54 / 12) * 12) : '';
+      const wv = st.w ? Math.round(I ? st.w * 2.20462 : st.w) : '', fv = st.foot ? sgFmt(I ? st.foot / 2.54 : st.foot) : '';
+      return `<form class="sg-rec" id="sgForm" novalidate>
+        <p class="eyebrow">${t('sg_find')}</p>
+        ${gg === 'u' && kind !== 'shoe' ? `<div class="options sg-opts" id="sgG" role="group" aria-label="${t('sg_profile')}"><button type="button" data-g="m" class="${st.g === 'm' ? 'sel' : ''}">${t('men')}</button><button type="button" data-g="w" class="${st.g === 'w' ? 'sel' : ''}">${t('women')}</button></div>` : ''}
+        <div class="sg-grid">${kind === 'shoe' ? inp('sgFoot', t('sg_foot') + ' (' + st.u + ')', fv, 'placeholder="' + (I ? '10' : '26') + '"')
+          : (I ? inp('sgFt', t('sg_height') + ' (ft)', hv, 'placeholder="5"') + inp('sgIn', t('sg_height') + ' (in)', hi, 'placeholder="10"') : inp('sgH', t('sg_height') + ' (cm)', hv, 'placeholder="178"')) + inp('sgW', t('sg_weight') + ' (' + (I ? 'lb' : 'kg') + ')', wv, 'placeholder="' + (I ? '176' : '80') + '"')}</div>
+        ${kind !== 'shoe' ? `<p class="eyebrow sg-sub">${t('sg_fit')}</p><div class="options sg-opts" id="sgFit">${fitBtns}</div>` : ''}
+        <button class="btn btn-block" type="submit">${t('sg_calc')}</button>
+        <div class="sg-out" id="sgOut" role="status" aria-live="polite"></div>
+      </form>`; };
+    const how = howKeys.map(k => `<li>${t('sg_how_' + k)}</li>`).join('');
+    const flag = kind === 'sock' ? '' : ownOk ? `<p class="note sg-flag">${t('sg_own')}</p>` : `<p class="note sg-flag"><strong>${t('sg_approx')}</strong> ${t(kind === 'shoe' ? 'sg_approx_shoe' : gg === 'u' && kind !== 'bra' ? 'sg_approx_u' : 'sg_approx_b')}</p>`;
+    const vend = sc && ((es() ? sc.notes_es : sc.notes_en)) ? `<p class="note">${esc(es() ? sc.notes_es : sc.notes_en)}</p>` : '';
+    const rawTable = raw ? `<div class="size-table"><table><thead><tr>${((es() && sc.headers_es) || sc.headers || []).map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${sc.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : '';
+    const html = () => `<div class="sg-head"><p class="eyebrow">${t('d_guide')}</p><div class="sg-units" role="group" aria-label="cm / in"><button type="button" data-u="cm" class="${st.u === 'cm' ? 'on' : ''}">cm</button><button type="button" data-u="in" class="${st.u === 'in' ? 'on' : ''}">in</button></div></div>
+      ${raw ? rawTable : `<div class="size-table" id="sgTable">${tblHTML()}</div>`}${flag}${vend}${guideImgs}
+      <details class="sg-how"><summary>${t('sg_how')}</summary><ul>${how}</ul><p class="note">${t('sg_how_tip')}</p></details>${recHTML()}`;
+    return {
+      html: `<section class="sg" id="sg" aria-label="${t('d_guide')}">${html()}</section>`,
+      bind() {
+        const root = $('#sg'); if (!root) return;
+        const save = () => store.set('dpf_size_prefs', { u: st.u, g: gg === 'u' ? st.g : (store.get('dpf_size_prefs', {}).g || 'm'), h: st.h, w: st.w, fit: st.fit, foot: st.foot });
+        const repaint = () => { root.innerHTML = html(); wire(); };
+        const val = id => { const e = $('#' + id); const v = e ? parseFloat(String(e.value).replace(',', '.')) : NaN; return isFinite(v) && v > 0 ? v : null; };
+        const wire = () => {
+          $$('.sg-units button', root).forEach(b => { b.onclick = () => { st.u = b.dataset.u; st.hit = null; save(); repaint(); }; });
+          $$('#sgG button', root).forEach(b => { b.onclick = () => { st.g = b.dataset.g; st.hit = null; save(); repaint(); }; });
+          $$('#sgFit button', root).forEach(b => { b.onclick = () => { st.fit = b.dataset.fit; save(); $$('#sgFit button', root).forEach(x => x.classList.toggle('sel', x === b)); }; });
+          const f = $('#sgForm', root); if (!f) return;
+          /* lee los campos y los guarda siempre en cm y kg */
+          const read = () => {
+            if (kind === 'shoe') { const v = val('sgFoot'); st.foot = v ? (imp0() ? v * 2.54 : v) : null; }
+            else {
+              const w = val('sgW'); st.w = w ? (imp0() ? w / 2.20462 : w) : null;
+              if (imp0()) { const ft = val('sgFt'), ins = parseFloat(($('#sgIn') || {}).value) || 0; st.h = ft ? (ft * 12 + ins) * 2.54 : null; } else st.h = val('sgH');
+            }
+            save();
+          };
+          const imp0 = imp;
+          f.oninput = read;
+          f.onsubmit = e => {
+            e.preventDefault(); read();
+            const out = $('#sgOut', root), r = recommend();
+            if (!r) { out.innerHTML = `<p class="note">${t(kind === 'shoe' ? 'sg_need_foot' : 'sg_need')}</p>`; return; }
+            st.hit = null;
+            out.innerHTML = `<p class="sg-res">${t('sg_rec')} <b>${esc(r.size)}</b></p><p class="note">${esc(r.est.join(' · '))}</p>${r.over ? `<p class="note">${t('sg_edge')}</p>` : ''}<p class="note">${t('sg_disc')}</p><button type="button" class="btn btn-solid btn-block" id="sgUse">${t('sg_use')}</button>`;
+            /* resalta la fila en la tabla sin repintar (para no perder lo escrito) */
+            const tb = $('#sgTable', root);
+            if (tb) { const k2 = kind === 'shoe' ? r.size : sgCanon(r.size); $$('tbody tr', tb).forEach(tr => { const c0 = tr.firstElementChild.textContent; tr.classList.toggle('sg-hit', kind === 'shoe' ? c0 === r.size : sgCanon(c0) === k2); }); }
+            $('#sgUse', root).onclick = () => {
+              /* mismo comportamiento que el clic en el botón de talla */
+              const btn = $$('#sizes button').find(x => x.dataset.size === r.size);
+              if (btn) { btn.click(); const n = $('#sizePayNote'); if (n && !n.hidden) n.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } else toast(t('choose_size'));
+            };
+          };
+        };
+        wire();
+      }
+    };
+  }
+
   /* ---------- Ficha de producto ---------- */
   async function productView(id) {
     if (!S.byId[id]) { homeView(); return; }
@@ -581,6 +850,7 @@
     /* la tabla propia, con el estilo de la casa; la imagen del proveedor solo si no se pudo leer */
     const guideImgs = (sc && sc.rows && sc.rows.length ? [] : (p.size_guide || [])).map(u => `<img src="${esc(abs(u))}" alt="${t('d_guide')}" loading="lazy" class="guide-img">`).join('');
     const guide = guideTable || guideImgs ? `<details><summary>${t('d_guide')}</summary><div class="body" style="white-space:normal">${guideTable}${guideImgs}</div></details>` : '';
+    const sg = sizeGuide(p);   // guía de tallas visible + recomendador (null si no es ropa)
     app.innerHTML = `<section>
       <div class="pdp">
         <div><div class="gallery" id="gallery">${shots}</div>
@@ -596,6 +866,7 @@
             <div class="swatches">${siblings(p).map(q => `<a href="${plink(q)}" class="${q.id === p.id ? 'sel' : ''}" title="${esc(q.color || '')}" aria-label="${esc(q.color || q.name_en)}">${q.img ? `<img src="${esc(abs(q.img))}" alt="" loading="lazy">` : '<span>' + esc((q.color || '·').slice(0, 2)) + '</span>'}</a>`).join('')}</div>` : ''}
           ${p.sizes && p.sizes.length ? `<p class="eyebrow" style="margin-top:26px">${t('size')}</p>
             <div class="options" id="sizes">${p.sizes.map(s => `<button type="button" data-size="${esc(s)}">${esc(s)}</button>`).join('')}</div>` : '<div style="height:22px"></div>'}
+          ${sg ? sg.html : ''}
           <div class="actions">
             ${canBuy && p.stripe_sub_link && p.sub_price_usd ? `<div class="sub-box"><p class="sub-title">${S.lang === 'es' ? 'Suscríbete y ahorra 10 %' : 'Subscribe & save 10%'}</p>
               <p class="sub-price">${money(p.sub_price_usd)} <span>${S.lang === 'es' ? '/ mes' : '/ month'}</span></p>
@@ -609,7 +880,7 @@
           <p class="note" style="margin-top:14px;text-align:center">${t('zoom')}</p>
           <div class="acc">
             <details open><summary>${S.lang === 'es' ? 'Descripción' : 'Description'}</summary><div class="body">${esc(p['desc_' + S.lang] || p.desc_en || '')}</div></details>
-            ${guide}
+            ${sg ? '' : guide}
             <details><summary>${t('d_make')}</summary><div class="body">${esc(details)}</div></details>
             <details><summary>${t('d_ship')}</summary><div class="body">${t('d_ship_t')}</div></details>
           </div>
@@ -620,6 +891,7 @@
     </section>`;
     bindZoom();
     track('views', p.id);
+    if (sg) sg.bind();
     $$('#sizes button').forEach(b => { b.onclick = () => { size = b.dataset.size; $$('#sizes button').forEach(x => x.classList.toggle('sel', x === b));
       const n = $('#sizePayNote'); if (n) { n.textContent = t('size_pay').split('{s}').join(size); n.hidden = false; } }; });
     const needSize = () => p.sizes && p.sizes.length && !size;
