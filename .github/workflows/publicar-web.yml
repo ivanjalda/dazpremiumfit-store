@@ -35,6 +35,9 @@ jobs:
             --exclude '*.py' --exclude 'out'
           du -sh _site
 
+      - name: IndexNow (antes de publicar)
+        run: python3 scripts/indexnow.py antes || true
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v4
@@ -52,3 +55,7 @@ jobs:
       - id: deploy2
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
+
+      - name: IndexNow — avisar a Bing de las páginas nuevas (gratis)
+        if: steps.deploy.outcome == 'success' || steps.deploy2.outcome == 'success'
+        run: python3 scripts/indexnow.py despues || true
