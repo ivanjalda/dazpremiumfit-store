@@ -45,7 +45,7 @@
       multi_note: 'Cada prenda se paga en su propia página segura de Stripe.',
       fx_note: 'El cobro se realiza en USD. El importe en EUR es orientativo.',
       add: 'Añadir a mi selección', buy: 'Comprar ahora', added: 'Añadido a tu selección',
-      size: 'Talla', choose_size: 'Elige tu talla', soon: 'Disponible muy pronto',
+      size: 'Talla', choose_size: 'Elige tu talla', size_pay: 'Has elegido la talla {s}. En la página de pago segura de Stripe, marca {s} en «Talla / Size»: la fabricamos tal cual la elijas.', soon: 'Disponible muy pronto',
       look: 'Completa el Look', all: 'Ver todo', availability: 'Disponibilidad', any: 'Todas',
       instock: 'Disponible', price: 'Precio', min: 'Mín.', max: 'Máx.', sort: 'Ordenar por',
       s_featured: 'Destacados', s_low: 'Precio: menor a mayor', s_high: 'Precio: mayor a menor', s_new: 'Novedades',
@@ -99,7 +99,7 @@
       multi_note: 'Each item is paid on its own secure Stripe page.',
       fx_note: 'You are charged in USD. EUR amounts are approximate.',
       add: 'Add to my selection', buy: 'Buy now', added: 'Added to your selection',
-      size: 'Size', choose_size: 'Choose your size', soon: 'Available very soon',
+      size: 'Size', choose_size: 'Choose your size', size_pay: 'You picked size {s}. On the secure Stripe checkout page, select {s} under “Talla / Size”: we make it exactly as you choose.', soon: 'Available very soon',
       look: 'Complete the Look', all: 'View all', availability: 'Availability', any: 'All',
       instock: 'In stock', price: 'Price', min: 'Min', max: 'Max', sort: 'Sort by',
       s_featured: 'Featured', s_low: 'Price: low to high', s_high: 'Price: high to low', s_new: 'Newest',
@@ -602,7 +602,8 @@
               <p class="sub-note">${S.lang === 'es' ? 'Te llega cada mes a casa. Sin permanencia: cancelas cuando quieras.' : 'Delivered every month. No commitment: cancel anytime.'}</p>
               <button class="btn btn-block sub-btn" id="subBtn">${S.lang === 'es' ? 'Suscribirme cada mes' : 'Subscribe monthly'}</button></div>` : ''}
             ${canBuy ? `<button class="btn btn-solid btn-block" id="buyBtn">${t('buy')}</button>
-            <button class="btn btn-block" id="addBtn">${t('add')}</button>` : `<p class="muted">${t('soon')}</p>`}
+            <button class="btn btn-block" id="addBtn">${t('add')}</button>
+            <p class="note" id="sizePayNote" role="status" hidden style="margin:2px 0 0;text-align:center;color:var(--gold)"></p>` : `<p class="muted">${t('soon')}</p>`}
             <button class="btn btn-block" data-fav="${p.id}" style="border-color:var(--line2)">${S.favs.includes(p.id) ? '♥' : '♡'} ${t('favs')}</button>
           </div>
           <p class="note" style="margin-top:14px;text-align:center">${t('zoom')}</p>
@@ -619,7 +620,8 @@
     </section>`;
     bindZoom();
     track('views', p.id);
-    $$('#sizes button').forEach(b => { b.onclick = () => { size = b.dataset.size; $$('#sizes button').forEach(x => x.classList.toggle('sel', x === b)); }; });
+    $$('#sizes button').forEach(b => { b.onclick = () => { size = b.dataset.size; $$('#sizes button').forEach(x => x.classList.toggle('sel', x === b));
+      const n = $('#sizePayNote'); if (n) { n.textContent = t('size_pay').split('{s}').join(size); n.hidden = false; } }; });
     const needSize = () => p.sizes && p.sizes.length && !size;
     if ($('#addBtn')) $('#addBtn').onclick = () => { if (needSize()) { toast(t('choose_size')); return; } addToCart(p.id, size); };
     if ($('#subBtn')) $('#subBtn').onclick = () => {
@@ -690,7 +692,7 @@
     }).join('');
     $('#cartFoot').innerHTML = `<div class="total"><span>${t('total')}</span><span>${money(total)}</span></div>
       ${S.cur === 'EUR' ? `<p class="note">${t('fx_note')}</p>` : ''}
-      ${lines.length === 1 ? `<button class="btn btn-solid btn-block" data-pay="${lines[0].id}">${t('checkout')}</button>` : `<p class="note">${t('multi_note')}</p>`}`;
+      ${lines.length === 1 ? `<button class="btn btn-solid btn-block" data-pay="${lines[0].id}">${t('checkout')}</button>${lines[0].size ? `<p class="note" style="margin-top:10px">${esc(t('size_pay').split('{s}').join(lines[0].size))}</p>` : ''}` : `<p class="note">${t('multi_note')}</p>`}`;
     $$('[data-q]').forEach(b => { b.onclick = () => {
       const l = lines[+b.dataset.q]; l.qty += +b.dataset.d;
       if (l.qty <= 0) S.cart = S.cart.filter(x => x !== l);
