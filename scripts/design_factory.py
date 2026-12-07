@@ -221,7 +221,29 @@ def pick_color(key, tpl, registry):
     used = registry.setdefault("color_count", {}).setdefault(key, {})
     opts = [tpl["color"]] + [c for c in (tpl.get("colores") or DARK_COLORS) if c != tpl["color"]]
     free = [c for c in opts if used.get(c, 0) < 2 and c not in registry.get("color_missing", {}).get(key, [])]
-    return sorted(free, key=lambda c: used.get(c, 0))[0] if free else "LLENO"
+    # Tendencias (data/tendencias.json, solo si tiene menos de 3 días): a igualdad de uso se prefiere el color en alza.
+    # Sin archivo, v es None y el orden es EXACTAMENTE el de antes. Los límites (2 por color) no cambian.
+    v = _tendencias()
+    return sorted(free, key=lambda c: (used.get(c, 0), -_afinidad(c, v)))[0] if free else "LLENO"
+
+
+def _tendencias():
+    """Tendencias vigentes (abstractas, sin marcas ajenas) o None. Nunca da error."""
+    try:
+        import tendencias
+        return tendencias.vigentes()
+    except Exception:
+        return None
+
+
+def _afinidad(color, v):
+    if not v:
+        return 0
+    try:
+        import tendencias
+        return tendencias.afinidad_color(color, v)
+    except Exception:
+        return 0
 
 
 def areas_of_product(prod, memo):

@@ -27,6 +27,7 @@ jobs:
       BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -35,6 +36,14 @@ jobs:
 
       - name: 1. Motor autónomo (productos, precios, campañas, cupones, orden, etiquetas)
         run: python scripts/autonomous_store_engine.py
+
+      - name: 1a. Tendencias de moda deportiva (una vez al día; orienta los diseños nuevos; nunca rompe la vuelta)
+        continue-on-error: true
+        run: python scripts/tendencias.py || true
+
+      - name: 1a2. Retirada de productos que no venden (propone con «No retirar»; a las 48 h oculta sin borrar)
+        continue-on-error: true
+        run: python scripts/retirada.py || true
 
       - name: 1b. Páginas de producto y catálogos para Google, Bing, Pinterest, Meta y TikTok
         run: python scripts/feeds_and_pages.py

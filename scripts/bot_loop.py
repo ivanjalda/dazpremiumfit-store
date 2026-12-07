@@ -3,6 +3,7 @@
 BOT DE TELEGRAM SIEMPRE ESCUCHANDO (unos 50 minutos por vuelta; al terminar se vuelve a lanzar solo).
 
 - Botones ✅ / ❌ de productos nuevos → guarda tu decisión al momento y te contesta.
+- Botón «🚫 No retirar» de los productos que no venden → el producto se queda (si no lo pulsas, a las 48 h se oculta).
 - Botón «🚫 No publicar» de las publicaciones de redes → la cancela para siempre, cambia el mensaje a «Cancelada»
   y lo guarda en GitHub en ese mismo momento. Si no lo pulsas, la publicación sale sola a las 2 horas
   (después de pasar la revisión automática).
@@ -69,6 +70,9 @@ def on_button(q, me):
     data = q.get("data") or ""
     if str((q.get("from") or {}).get("id")) != me:
         return
+    if data.startswith("veto:ret:"):  # botón «🚫 No retirar» de productos que no venden
+        on_retirada_button(data, q.get("message") or {}, me, q)
+        return
     text = aprobacion.decide(data)
     try:
         telegram("answerCallbackQuery", {"callback_query_id": q["id"], "text": text[:190]})
@@ -88,6 +92,27 @@ def on_button(q, me):
                                          "text": (mark + "\n\n" + msg.get("text", ""))[:4000]})
     except Exception:
         pass
+    telegram("sendMessage", {"chat_id": me, "text": text})
+
+
+def on_retirada_button(data, msg, me, q):
+    """«🚫 No retirar»: el producto se queda en la tienda; se guarda ya en GitHub para que el motor diario lo respete."""
+    import retirada
+    text = retirada.decide(data)
+    try:
+        telegram("answerCallbackQuery", {"callback_query_id": q["id"], "text": text[:190]})
+    except Exception:
+        pass
+    est = retirada.estado_de(data.split(":", 2)[2])
+    mark = {"vetada": "🚫 No se retira", "retirada": "Ya estaba oculto"}.get(est)
+    if mark:
+        try:  # quita el botón y deja escrito cómo quedó
+            telegram("editMessageCaption", {"chat_id": me, "message_id": msg.get("message_id"),
+                                            "caption": (mark + "\n\n" + msg.get("caption", ""))[:1000]})
+        except Exception:
+            pass
+    if est == "vetada":
+        git_save("Bot de Telegram: producto que se queda con «No retirar»")
     telegram("sendMessage", {"chat_id": me, "text": text})
 
 
