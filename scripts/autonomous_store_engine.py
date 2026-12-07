@@ -1824,7 +1824,9 @@ def main():
         days = (NOW.date() - datetime.strptime(p["created"], "%Y-%m-%d").date()).days
         p["score"] = round(s["sales_30d"] * 12 + s["sales_today"] * 20 + s["clicks"] * 0.6 + s["views"] * 0.05
                            + (p.get("margin_pct") or 0) * 0.1 + max(0, 14 - days) * 1.5
-                           + (3 if p.get("visual_verified") else 0), 2)
+                           + (3 if p.get("visual_verified") else 0)
+                           # los más atractivos primero (nota 1-10 del motor de calidad; 0 si aún no se ha revisado)
+                           + ((p.get("atractivo") or {}).get("nota") or 0) * 1.0, 2)
 
     # Ajuste suave de lo que peor rinde (solo si activas "auto_price_adjust": true en config)
     if cfg.get("pricing", {}).get("auto_price_adjust"):
