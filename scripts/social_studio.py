@@ -68,10 +68,17 @@ def cutout(img, bg_guess=None):
     uniform = all(sum(abs(a - b) for a, b in zip(c[:3], px[:3])) < 30 for c in corners)
     if not uniform or px[3] < 10:
         return img, uniform or px[3] < 10
+    # Solo se quita el fondo que toca los bordes (relleno desde las esquinas): los blancos DENTRO de la prenda
+    # (suelas, cordones, letras) se quedan. Después se recorta 2 px el borde para que no quede un halo claro.
+    from PIL import ImageDraw
     gray = ImageOps.grayscale(img)
-    ref = sum(px[:3]) / 3
-    mask = gray.point(lambda v: 0 if abs(v - ref) < 10 else 255).filter(ImageFilter.MedianFilter(5))
-    mask = mask.filter(ImageFilter.GaussianBlur(1.2))
+    mark = gray.copy()
+    for c in [(0, 0), (img.width - 1, 0), (0, img.height - 1), (img.width - 1, img.height - 1)]:
+        if mark.getpixel(c) != 1:
+            ImageDraw.floodfill(mark, c, 1, thresh=28)
+    mask = mark.point(lambda v: 0 if v == 1 else 255)
+    mask = mask.filter(ImageFilter.MedianFilter(5)).filter(ImageFilter.MinFilter(5))
+    mask = mask.filter(ImageFilter.GaussianBlur(1.0))
     img.putalpha(mask)
     return img, True
 
