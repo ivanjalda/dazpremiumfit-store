@@ -179,6 +179,11 @@ def feed(lang, products, site, cat_names, rate):
         gender = GENDER.get(group, "unisex")
         if p.get("gender") in ("men", "women"):
             gender = "male" if p["gender"] == "men" else "female"
+        _n = (p.get("name_en") or "").lower()
+        if "immortal warrior" in _n:      # la línea manda: Immortal Warrior es de hombre y Tough Bitch de mujer
+            gender = "male"
+        elif "tough bitch" in _n:
+            gender = "female"
         o = p.get("offer")
         sizes = list(dict.fromkeys(p.get("sizes") or [""]))
         for s in sizes:
@@ -415,7 +420,9 @@ def main():
     os.makedirs(os.path.join(ROOT, "feeds"), exist_ok=True)
     rate = cfg.get("fx", {}).get("EUR", 0.92)
     for lang in ("es", "en"):
-        xml = feed(lang, show, site, cat_names, rate)
+        # la auditoría externa (scripts/auditoria_externa.py) saca del catálogo lo que no está perfecto
+        _excl = set((load_json("auditoria.json", {}) or {}).get("excluir", []))
+        xml = feed(lang, [p for p in show if p["id"] not in _excl], site, cat_names, rate)
         check_feed(xml, lang)
         with open(os.path.join(ROOT, "feeds", f"catalogo-{lang}.xml"), "w", encoding="utf-8") as f:
             f.write(xml)

@@ -52,6 +52,9 @@ jobs:
       - name: 2c. Informe diario por Telegram (a partir de las 21:00)
         run: python scripts/informe_diario.py
 
+      - name: 2d. Auditoría de lo publicado fuera (Google, Bing, Pinterest y redes; saca del catálogo lo que no esté perfecto)
+        run: python scripts/auditoria_externa.py || true
+
       - name: 3. Guardar cambios
         id: guardar
         run: |
