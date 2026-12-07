@@ -126,6 +126,10 @@ def on_customer(m, me):
         text = "(foto/archivo)"
     answer, al_dueno = ac.responder(text, lang)
     telegram("sendMessage", {"chat_id": chat.get("id"), "text": answer, "disable_web_page_preview": "true"})
+    if text.lower().startswith("/start club"):  # nueva suscripción: el dueño quiere saberlo
+        name = " ".join(x for x in (user.get("first_name"), user.get("last_name")) if x)
+        telegram("sendMessage", {"chat_id": me, "text": f"🎉 Nuevo miembro del Club DPF (Telegram): {name or 'sin nombre'}"})
+        return
     if al_dueno:
         name = " ".join(x for x in (user.get("first_name"), user.get("last_name")) if x)
         motivo = "Pide revisar un pedido / devolución / reembolso" if any(

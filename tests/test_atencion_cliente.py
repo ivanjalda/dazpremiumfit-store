@@ -82,3 +82,10 @@ class Test(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_club_da_codigo_real_y_no_molesta_al_dueno():
+    r, al = ac.responder("/start club", "en")
+    assert "DPF Club" in r and "CIRCULO10" in r and al is False
+    r, al = ac.responder("/start club", "es")
+    assert "Club DPF" in r and "CIRCULO10" in r and al is False

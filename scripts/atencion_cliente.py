@@ -10,6 +10,8 @@
 - No se guarda ningún dato del cliente en el repositorio (es público): el número de chat va solo dentro
   del propio mensaje de Telegram que recibe el dueño.
 """
+import json
+import os
 import re
 
 EMAIL = "info@dazpremiumfit.com"
@@ -100,10 +102,29 @@ def bienvenida(lang):
             "or your order status. If needed, a person from the team will answer you right here.")
 
 
+def club(lang):
+    """Alta en el Club DPF desde la web (t.me/DAZPremiumFitBot?start=club): código real del club."""
+    code, pct = "", 10
+    try:
+        cfg = json.load(open(os.path.join(os.path.dirname(__file__), "..", "data", "config.json"), encoding="utf-8"))
+        cc = next((x for x in cfg.get("coupons", []) if x.get("for") == "subscribers" and x.get("created")), None)
+        if cc:
+            code, pct = cc.get("code", ""), cc.get("percent_off", 10)
+    except Exception:
+        pass
+    if lang == "es":
+        base = "🎉 ¡Bienvenido al Club DPF! Aquí te avisamos antes que a nadie de lanzamientos y ofertas."
+        return base + (f"\n\nTu código: {code} → {pct} % en tu primer pedido en dazpremiumfit.com (escríbelo al pagar)." if code else "")
+    base = "🎉 Welcome to the DPF Club! You'll hear about new drops and offers here before anyone else."
+    return base + (f"\n\nYour code: {code} → {pct}% off your first order at dazpremiumfit.com (enter it at checkout)." if code else "")
+
+
 def responder(text, lang_code=""):
     """Devuelve (respuesta_para_el_cliente, pasar_al_dueño: bool)."""
     lang = idioma(text, lang_code)
     t = (text or "").strip()
+    if t.lower().startswith("/start club"):
+        return club(lang), False
     if t.lower().startswith("/start"):
         return bienvenida(lang), False
     found = temas(t)

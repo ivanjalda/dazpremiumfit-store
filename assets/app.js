@@ -11,7 +11,7 @@
   /* ---------- Textos ES / EN ---------- */
   const T = {
     es: {
-      topbar: 'Envíos a todo el mundo · Ropa deportiva y suplementos · Pago seguro',
+      topbar: 'Envío gratis a EE. UU. y a todo el mundo · Hecho bajo pedido · Pago seguro',
       colors: 'colores', color: 'Color',
       hero_eyebrow: 'Marca deportiva americana · Registrada en EE. UU.',
       tr1_t: 'Envío gratis', tr1_d: 'En todos los pedidos, a todo el mundo',
@@ -65,7 +65,7 @@
       d_make: 'Detalles de confección', d_guide: 'Guía de tallas', d_ship: 'Envío y devoluciones', d_ship_t: 'Confección en 2–7 días laborables y envío internacional con seguimiento en 5–15 días laborables. Devolución o reposición gratuita si la pieza llega defectuosa.', d_material: 'Material', d_color: 'Color', d_made: 'Confeccionada bajo demanda, solo para ti.', zoom: 'Toca la imagen para ampliarla', camp_off: 'Ahora no hay ninguna campaña activa.'
     },
     en: {
-      topbar: 'Worldwide shipping · Sportswear & supplements · Secure checkout',
+      topbar: 'Free shipping to the USA · Made to order · Secure checkout',
       colors: 'colours', color: 'Colour',
       hero_eyebrow: 'American sportswear brand · Registered in the USA',
       tr1_t: 'Free shipping', tr1_d: 'On every order, worldwide',
@@ -142,7 +142,7 @@
   function money(usd) {
     const v = usd * rate();
     return new Intl.NumberFormat(S.cur === 'USD' ? 'en-US' : (S.lang === 'es' ? 'es-ES' : 'en-IE'),
-      { style: 'currency', currency: S.cur, maximumFractionDigits: 0 }).format(Math.round(v));
+      { style: 'currency', currency: S.cur, minimumFractionDigits: 0, maximumFractionDigits: 2 }).format(Math.round(v * 100) / 100);  // el mismo precio exacto que cobra Stripe y que ve Google
   }
 
   const imgs = p => (p.display_images || p.images || (p.img ? [p.img] : [])).map(abs);
@@ -224,7 +224,7 @@
       if (['es', 'en'].includes(q.get('lang'))) S.lang = q.get('lang');
       if (['USD', 'EUR'].includes(q.get('cur'))) S.cur = q.get('cur');
     } catch (e) {}
-    if (!S.lang) S.lang = (navigator.language || 'es').toLowerCase().startsWith('es') ? 'es' : (cfg.default_lang || 'en');
+    if (!S.lang) S.lang = (navigator.language || 'en').toLowerCase().startsWith('es') ? 'es' : (cfg.default_lang || 'en');
     if (!S.cur) S.cur = S.lang === 'es' && /^es|^fr|^de|^it|^pt|^nl/.test((navigator.language || '').toLowerCase()) ? 'EUR' : (cfg.default_currency || 'USD');
     bindUI(); applyStatic(); renderNav(); route(); updateCounts(); initFirebase(); initAnalytics();
   }
@@ -906,7 +906,16 @@
   function subscribe(e) {
     e.preventDefault();
     const form = e.target, url = (S.cfg.newsletter || {})['brevo_form_url_' + S.lang];
-    if (!url) { $('#subMsg').textContent = t('sub_soon'); return; }
+    if (!url) {  // sin lista de correo todavía: el cliente recibe al momento el código real del club (Stripe lo acepta al pagar)
+      const cc = (S.cfg.coupons || []).find(x => x.for === 'subscribers' && x.created);
+      const tg = 'https://t.me/DAZPremiumFitBot?start=club';
+      $('#subMsg').innerHTML = cc
+        ? (S.lang === 'es'
+          ? `¡Bienvenido al Club DPF! Tu código <b>${esc(cc.code)}</b>: ${cc.percent_off} % en tu primer pedido (escríbelo al pagar). Novedades al momento en <a href="${tg}" target="_blank" rel="noopener">Telegram</a>.`
+          : `Welcome to the DPF Club! Your code <b>${esc(cc.code)}</b>: ${cc.percent_off}% off your first order (enter it at checkout). Get new drops first on <a href="${tg}" target="_blank" rel="noopener">Telegram</a>.`)
+        : t('sub_soon');
+      form.reset(); return;
+    }
     form.action = url; form.method = 'POST'; form.target = 'subFrame';
     form.submit(); form.reset();
     $('#subMsg').textContent = t('sub_ok');
