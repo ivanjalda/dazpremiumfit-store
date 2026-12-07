@@ -27,6 +27,9 @@ from datetime import datetime, timezone
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import tendencias  # noqa: E402  (solo lectura de data/tendencias.json; sin archivo no cambia nada)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "disenos")
 STATE = os.path.join(ROOT, "data", "design_studio.json")
@@ -337,6 +340,36 @@ COLLECTIONS = {"men": "Immortal Warrior", "women": "Tough Bitch", "emblem": "DPF
 WEEK = {}  # frases decididas en la reunión semanal (config.json → design_studio.slogans_semana)
 
 
+TREND = None  # tendencias vigentes (data/tendencias.json, menos de 3 días). None = todo como siempre.
+
+# color abstracto de tendencia → tono de acento (solo tonos que se leen bien sobre prendas oscuras)
+TREND_RGB = {"red": (228, 0, 43), "burgundy": (190, 40, 70), "pink": (255, 120, 170), "purple": (170, 120, 230),
+             "orange": (255, 130, 40), "yellow": (250, 210, 60), "green": (110, 200, 120), "teal": (60, 200, 190),
+             "blue": (90, 160, 255), "beige": (225, 205, 170), "grey": (150, 150, 150), "neon": (190, 255, 60)}
+
+
+def trend_pool(pool, v):
+    """Frases que encajan con los temas en alza (si hay); si ninguna encaja, el mismo grupo de siempre.
+    Las frases siguen siendo SOLO las de la marca DPF: la tendencia solo elige entre ellas."""
+    words = set()
+    for t in tendencias.nombres(v, "temas", 30):
+        words.update(t.split())
+    if "performance" in words:
+        words |= {"lift", "train", "iron", "beast", "outwork", "hungry", "built", "strong"}
+    if "dark" in words:
+        words |= {"immortal", "warrior", "tough"}
+    if "bold" in words:
+        words |= {"insane", "unstoppable", "queen"}
+    hits = [s for s in pool if any(w.lower() in s.lower() for w in words if len(w) > 2)]
+    return hits or pool
+
+
+def trend_palettes(v):
+    """Paletas de siempre + una paleta (blanco + acento de moda) por cada color en alza que se lea bien."""
+    extra = [(WHITE, TREND_RGB[c]) for c in tendencias.nombres(v, "colores", 50) if c in TREND_RGB][:2]
+    return PALETTES + extra * 2 if extra else PALETTES
+
+
 def make(rng, n, used, gender=None):
     gender = gender or ("women" if n % 2 else "men")
     pool = WOMEN if gender == "women" else MEN
@@ -344,9 +377,11 @@ def make(rng, n, used, gender=None):
     if fresh:
         pool = fresh
     free = [s for s in pool if s not in used] or pool
+    if TREND:
+        free = trend_pool(free, TREND)
     slogan = rng.choice(free)
     style = STYLES[(n // 2) % len(STYLES)]
-    pal = rng.choice(PALETTES)
+    pal = rng.choice(trend_palettes(TREND) if TREND else PALETTES)
     art = {"bloque": style_bloque, "velocidad": style_velocidad, "eco": style_eco, "marca": style_marca,
            "atletico": style_atletico, "escudo": style_escudo}[style](rng, slogan, pal)
     bb = art.getbbox()
@@ -369,6 +404,12 @@ def main():
         print("[estudio] Desactivado en config.json")
         return 0
     WEEK.update(conf.get("slogans_semana") or {})
+    global TREND
+    TREND = tendencias.vigentes() if conf.get("tendencias", True) is not False else None
+    extra = set(tendencias.secciones_en_alza(TREND, [x[0] for x in PLAN])) if TREND else set()
+    if TREND:
+        print(f"[estudio] Orientado por tendencias de hoy: colores {tendencias.nombres(TREND, 'colores')[:3]}, "
+              f"temas {tendencias.nombres(TREND, 'temas')[:3]}, un diseño más en {sorted(extra) or 'ninguna sección'}")
     state = load(STATE, {"made": [], "days": {}})
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     plan_done = state.setdefault("plan", {}).setdefault(today, {})
@@ -376,7 +417,7 @@ def main():
     used = {x.get("slogan") for x in state["made"][-40:]}  # no repetir las frases de los últimos días
     made = 0
     for sec, gender, tpls, per_day in PLAN:
-        while plan_done.get(sec, 0) < per_day:
+        while plan_done.get(sec, 0) < per_day + (1 if sec in extra else 0):
             n = len(state["made"])
             rng = random.Random(f"dpf-sport-{n}-{today}-{sec}")
             slogan, style, gender_d, art = make(rng, n, used, gender)
