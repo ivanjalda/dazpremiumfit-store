@@ -84,6 +84,12 @@ def main():
         mejoras.append(f"Curador: {cur.get('secciones', 0)} prendas cambiadas a su sección correcta, "
                        f"{cur.get('duplicados', 0)} duplicados quitados, {cur.get('collages', 0)} fotos collage al fondo, "
                        f"{cur.get('deporte_a_dpf', 0)} prendas deportivas pasadas a DAZ Premium Fit")
+    vig = load_json("vigilante.json", {})
+    _desde = (datetime.strptime(TODAY, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
+    n_vig = sum(int((vig.get(k) or {}).get("correcciones", 0)) for k in ("ayer", "dia")
+                if (vig.get(k) or {}).get("fecha", "") >= _desde)
+    if n_vig:
+        mejoras.append(f"Vigilante: {n_vig} fichas corregidas solas (desde ayer)")
     if reu.get("last") == TODAY:
         mejoras.append("Reunión semanal de dirección hecha (acta enviada)")
     fixes = sum(h.get("fixes", 0) for h in med)

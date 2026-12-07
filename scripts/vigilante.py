@@ -321,6 +321,8 @@ def main():
     if fixes:
         # Las correcciones automáticas no se avisan una a una: se suman al día y salen en el informe diario.
         hoy = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        if (st.get("dia") or {}).get("fecha") not in (None, hoy):
+            st["ayer"] = st["dia"]  # se guarda el día anterior para el informe diario
         dia = st.get("dia") if (st.get("dia") or {}).get("fecha") == hoy else {"fecha": hoy, "correcciones": 0}
         dia["correcciones"] = dia.get("correcciones", 0) + len(fixes)
         st["dia"] = dia
