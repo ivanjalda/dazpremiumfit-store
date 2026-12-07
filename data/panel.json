@@ -1,7 +1,7 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-07 13:42 UTC",
+  "updated": "2026-12-07 16:45 UTC",
   "totals": {
     "catalogo": 1246,
     "a_la_vista": 1124,
@@ -1624,7 +1624,7 @@
     "CSV leído: wish4.csv",
     "Printify: 852 piezas leídas",
     "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 75 s",
+    "⏱ lectura de proveedores: 39 s",
     "Productos en catálogo: 1246 · a la vista: 1124 · archivados: 106",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
@@ -1632,8 +1632,8 @@
     "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
     "IA: fallo con printify-6b160358cde078f56810798c-true-royal: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
     "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
-    "IA: 6 productos revisados (fotos, guía de tallas y textos) · quedan 335",
-    "⏱ revisión con IA: 212 s",
+    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 335",
+    "⏱ revisión con IA: 78 s",
     "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
     "Stripe: enlace normal listo para printify-6b0cc745f353bdbec60e9285",
@@ -1643,7 +1643,7 @@
     "Stripe: enlace normal listo para printify-6b090882c87e8df47b09862a",
     "Stripe: 5 productos con enlace de pago nuevo en esta hora",
     "⏱ enlaces de pago: 4 s",
-    "Cambio actualizado: 1 USD = 0.9258 EUR",
+    "Cambio actualizado: 1 USD = 0.9204 EUR",
     "Listo."
   ]
 }
