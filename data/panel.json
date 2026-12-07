@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-07 06:54 UTC",
+  "updated": "2026-12-07 10:09 UTC",
   "totals": {
-    "catalogo": 1240,
-    "a_la_vista": 1118,
-    "disenos_a_la_vista": 898,
+    "catalogo": 1246,
+    "a_la_vista": 1124,
+    "disenos_a_la_vista": 904,
     "ocultos": 122,
-    "ia_revisados": 879,
-    "ia_pendientes": 337,
-    "con_boton_de_pago": 1118,
+    "ia_revisados": 881,
+    "ia_pendientes": 341,
+    "con_boton_de_pago": 1124,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 53,
     "ventas_30_dias": 0,
@@ -21,17 +21,17 @@
     "Ya no está en el proveedor": 106
   },
   "suppliers": {
+    "InterestPrint": {
+      "visibles": 71,
+      "ocultos": 0
+    },
+    "Productifi": {
+      "visibles": 199,
+      "ocultos": 0
+    },
     "Printify": {
       "visibles": 836,
       "ocultos": 71
-    },
-    "Productifi": {
-      "visibles": 197,
-      "ocultos": 0
-    },
-    "InterestPrint": {
-      "visibles": 67,
-      "ocultos": 0
     },
     "Printful": {
       "visibles": 18,
@@ -1624,18 +1624,25 @@
     "CSV leído: wish4.csv",
     "Printify: 852 piezas leídas",
     "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 66 s",
-    "Productos en catálogo: 1240 · a la vista: 1118 · archivados: 106",
+    "⏱ lectura de proveedores: 61 s",
+    "Productos en catálogo: 1246 · a la vista: 1124 · archivados: 106",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
     "Campaña activa: gala-invierno · 0 ofertas · 24 regalos",
     "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
-    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 337",
-    "⏱ revisión con IA: 125 s",
-    "⏱ vigilante: 0 s",
+    "IA: 2 productos revisados (fotos, guía de tallas y textos) · quedan 341",
+    "⏱ revisión con IA: 39 s",
+    "⏱ vigilante: 1 s",
     "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: enlace normal listo para interestprint-interestprint-dpf-basketball-suit-tiger-red",
+    "Stripe: enlace normal listo para interestprint-interestprint-dpf-rugby-long-sleeve-tiger-gold",
+    "Stripe: enlace normal listo para productifi-wish4-2645",
+    "Stripe: enlace normal listo para interestprint-interestprint-dpf-yoga-top-bra-pad-bunny-pink",
+    "Stripe: enlace normal listo para interestprint-interestprint-dpf-yoga-set-yj052-bunny-violet",
+    "Stripe: enlace normal listo para productifi-wish4-2644",
+    "Stripe: 6 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 4 s",
     "Cambio actualizado: 1 USD = 0.9258 EUR",
     "Listo."
   ]
