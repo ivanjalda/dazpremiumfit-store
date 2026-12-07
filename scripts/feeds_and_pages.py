@@ -431,7 +431,9 @@ def main():
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                 + "\n".join(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls) + "\n</urlset>\n")
     with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8") as f:
-        f.write(f"User-agent: *\nAllow: /\nDisallow: /scripts/\nDisallow: /data/suppliers/\nSitemap: {site}/sitemap.xml\n")
+        f.write("User-agent: Googlebot\nAllow: /\n\nUser-agent: Googlebot-Image\nAllow: /\n\n"  # Merchant Center los pide por nombre
+                "User-agent: AdsBot-Google\nAllow: /\n\nUser-agent: Storebot-Google\nAllow: /\n\nUser-agent: bingbot\nAllow: /\n\n"
+                f"User-agent: *\nAllow: /\nDisallow: /scripts/\nDisallow: /data/suppliers/\n\nSitemap: {site}/sitemap.xml\n")
     print(f"[escaparates] {len(show)} páginas de producto y 2 catálogos listos ({site}/feeds/catalogo-es.xml)")
     return 0
 
