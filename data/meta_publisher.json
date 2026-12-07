@@ -11,7 +11,8 @@
     "2026-12-05-1",
     "2026-12-05-17",
     "2026-12-06-1",
-    "2026-12-06-17"
+    "2026-12-06-17",
+    "2026-12-07-1"
   ],
   "used": [
     "printify-6b0c85743537f93c80067751",
@@ -49,7 +50,10 @@
     "printify-6b0dd580dbdcca7fb1076e64",
     "printify-6b0da3b3c5d5ba909406227d-black",
     "printify-6b0e1b1fdbdcca7fb107d1ea",
-    "printify-6b0894fcba427acd12096c87"
+    "printify-6b0894fcba427acd12096c87",
+    "printify-6b0db89a8d4172f518002e1b",
+    "printify-6b0e1b22dbdcca7fb107d1ed",
+    "productifi-wish4-2562"
   ],
   "log": [
     {
@@ -175,8 +179,19 @@
       ],
       "instagram": "17968787460229448",
       "facebook": "1491111907418427_122105242533566119"
+    },
+    {
+      "slot": "2026-12-07-1",
+      "ids": [
+        "printify-6b0db89a8d4172f518002e1b",
+        "printify-6b0e1b22dbdcca7fb107d1ed",
+        "productifi-wish4-2562"
+      ],
+      "reel_error": "Instagram no pudo procesar el vídeo",
+      "instagram": "17980165989176830",
+      "facebook": "1491111907418427_122105485869566119"
     }
   ],
-  "last_ts": 1796590260.0418577,
-  "last_err": ""
+  "last_ts": 1796619926.5006506,
+  "last_err": "reel_error: Instagram no pudo procesar el vídeo"
 }
