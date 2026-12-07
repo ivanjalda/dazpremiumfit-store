@@ -163,27 +163,39 @@
     },
     "2026-12-07": {
       "apartados": {
-        "foto no pasa la revisión": 548,
-        "repetido": 76,
-        "en espera": 43,
-        "esperando tu sí": 4
+        "repetido": 425,
+        "en espera": 127,
+        "esperando tu sí": 82
       },
-      "a_la_vista": 107,
+      "a_la_vista": 145,
       "ejemplos": [
-        "Conjunto Baloncesto Immortal → foto no pasa la revisión: El diseño está bien posicionado, pero es un render generado por IA de baja calidad visual para una marca de lujo.",
-        "Conjunto Tough Bitch → foto no pasa la revisión: Mockup digital evidente con logo demasiado pequeño y aspecto de baja calidad.",
-        "Gorra Snapback Sweat Slay Repeat → foto no pasa la revisión: Es un mockup digital plano, el diseño está desplazado hacia la derecha en lugar de centrado y es demasiado pequeño.",
-        "Gorra Snapback Sweat Slay Repeat → foto no pasa la revisión: Es un dibujo digital plano sin diseño ni logotipo visible.",
-        "Leggings Tough Bitch Limitless · Blanco → foto no pasa la revisión: diseño caótico, tipografías superpuestas sin sentido y aspecto de maqueta digital barata",
-        "Leggings Tough Bitch Limitless · Blanco → foto no pasa la revisión: diseño caótico y superpuesto sin estética profesional",
-        "Top de Compresión Immortal Warrior · True Red → foto no pasa la revisión: El diseño central está recortado en un recuadro negro que no cubre toda la prenda, dando aspecto de aficionado.",
-        "Camiseta de Compresión Immortal Warrior · True Red → foto no pasa la revisión: El diseño central cuadrado parece un parche pegado de baja calidad en lugar de una impresión integrada profesional.",
-        "Top de Compresión Immortal Warrior · True Royal → foto no pasa la revisión: Diseño con caja central y parches mal integrados, parece un mockup amateur.",
-        "Top de Compresión Immortal Warrior · Blanco → foto no pasa la revisión: Diseño cuadrado pegado de forma amateur, parece un mockup básico de baja calidad.",
-        "Shorts Tough Bitch Defined · Negro → foto no pasa la revisión: Diseño duplicado de forma extraña que se corta en el centro y no cumple estándares de calidad.",
-        "Shorts Tough Bitch Defined · Blanco → foto no pasa la revisión: El diseño está duplicado y cortado de forma extraña en el centro, no cumple estándares de calidad."
+        "Gorra Snapback Sweat Slay Repeat → repetido: mismo diseño en la misma prenda",
+        "Leggings Tough Bitch Limitless · Blanco → repetido: mismo diseño en la misma prenda",
+        "Camiseta Manga Larga Immortal Warrior → repetido: mismo diseño en la misma prenda",
+        "Top de Compresión Immortal Warrior · True Red → repetido: mismo diseño en la misma prenda",
+        "Top de Compresión Immortal Warrior · True Royal → repetido: mismo diseño en la misma prenda",
+        "Top de Compresión Immortal Warrior · Blanco → repetido: mismo diseño en la misma prenda",
+        "Camiseta de Compresión Immortal Warrior · True Roy → repetido: mismo diseño en la misma prenda",
+        "Camiseta de Compresión Immortal Warrior · Blanco → repetido: mismo diseño en la misma prenda",
+        "Top de Compresión Immortal Warrior · Negro → repetido: mismo diseño en la misma prenda",
+        "Camiseta de Compresión Immortal Warrior · Negro → repetido: mismo diseño en la misma prenda",
+        "Top de Compresión Immortal Warrior · Dark Smoke Gr → repetido: mismo diseño en la misma prenda",
+        "Camiseta de Compresión Immortal Warrior · Dark Smo → repetido: mismo diseño en la misma prenda"
       ]
     }
   },
-  "last_report": "2026-12-06"
+  "last_report": "2026-12-06",
+  "atractivo": {
+    "version": 3,
+    "fecha": "2026-12-07",
+    "nota_minima": 7.0,
+    "revisados": 1,
+    "de": 726,
+    "pendientes": 725,
+    "vueltas_que_faltan": 7,
+    "nota_media": 5.3,
+    "ocultos_por_atractivo": 0,
+    "frenados": 0,
+    "sin_poder_mirar": 726
+  }
 }

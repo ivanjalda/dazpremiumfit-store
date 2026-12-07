@@ -3455,6 +3455,21 @@
     "v2|https://cdn.sdspod.com/out/2538/202612/b716a894bfd13bdc29ed6b063629bfd3.jpg|0|0": [
       false,
       "Mockup digital evidente con logo demasiado pequeño y aspecto de baja calidad."
-    ]
+    ],
+    "v3|https://cdn.sdspod.com/out/2538/202612/9b9b197a0cdc19a66985db9daa6a64e9.jpg|0|0|0": {
+      "ok": false,
+      "motivo": "es un mock-up digital obvio con baja calidad de integración y aspecto de mercadillo",
+      "nota": 5.3,
+      "criterios": {
+        "composicion": 6.0,
+        "nitidez": 7.0,
+        "sin_distorsion": 5.0,
+        "encuadre": 6.0,
+        "armonia_color": 5.0,
+        "modelo": 4.0,
+        "llamativo": 4.0
+      },
+      "fecha": "2026-12-07"
+    }
   }
 }
