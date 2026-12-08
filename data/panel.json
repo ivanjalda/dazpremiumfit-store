@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-08 08:34 UTC",
+  "updated": "2026-12-08 13:51 UTC",
   "totals": {
     "catalogo": 1296,
-    "a_la_vista": 1174,
+    "a_la_vista": 1186,
     "disenos_a_la_vista": 939,
-    "ocultos": 122,
-    "ia_revisados": 1024,
-    "ia_pendientes": 248,
-    "con_boton_de_pago": 1174,
+    "ocultos": 110,
+    "ia_revisados": 1026,
+    "ia_pendientes": 270,
+    "con_boton_de_pago": 1186,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 53,
     "ventas_30_dias": 0,
@@ -17,8 +17,9 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Ya no está en el proveedor": 106,
-    "Esperando la IA": 16
+    "Vigilante": 12,
+    "Esperando la IA": 16,
+    "Ya no está en el proveedor": 82
   },
   "suppliers": {
     "InterestPrint": {
@@ -26,8 +27,8 @@
       "ocultos": 0
     },
     "Printify": {
-      "visibles": 881,
-      "ocultos": 71
+      "visibles": 893,
+      "ocultos": 59
     },
     "Productifi": {
       "visibles": 201,
@@ -524,7 +525,7 @@
       "img": "https://images-api.printify.com/mockup/6b10be3f12c8b0f54f1070e8/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
       "c": "decor",
       "pr": 47.99,
-      "why": "Ya no está en el proveedor"
+      "why": "Vigilante: repetido de printify-6b10be3f12c8b0f54f1070e8"
     },
     {
       "id": "printify-6b10f687e8cc31330f009b0c-black",
@@ -533,7 +534,7 @@
       "img": "https://images-api.printify.com/mockup/6b10f687e8cc31330f009b0c/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
       "c": "decor",
       "pr": 47.99,
-      "why": "Ya no está en el proveedor"
+      "why": "Vigilante: repetido de printify-6b10f687e8cc31330f009b0c"
     },
     {
       "id": "printify-6b10e87db39962257a101496-black",
@@ -542,7 +543,7 @@
       "img": "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
       "c": "decor",
       "pr": 47.99,
-      "why": "Ya no está en el proveedor"
+      "why": "Vigilante: repetido de printify-6b10e87db39962257a101496"
     },
     {
       "id": "printify-6b110430ee38dcdf870482b3-black",
@@ -551,7 +552,7 @@
       "img": "https://images-api.printify.com/mockup/6b110430ee38dcdf870482b3/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
       "c": "decor",
       "pr": 47.99,
-      "why": "Ya no está en el proveedor"
+      "why": "Vigilante: repetido de printify-6b110430ee38dcdf870482b3"
     },
     {
       "id": "printify-6b10cc44b0080b8f790d0e05-black",
@@ -560,7 +561,7 @@
       "img": "https://images-api.printify.com/mockup/6b10cc44b0080b8f790d0e05/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
       "c": "decor",
       "pr": 47.99,
-      "why": "Ya no está en el proveedor"
+      "why": "Vigilante: repetido de printify-6b10cc44b0080b8f790d0e05"
     },
     {
       "id": "printify-6b10da559168ead975109a21-black",
@@ -569,7 +570,7 @@
       "img": "https://images-api.printify.com/mockup/6b10da559168ead975109a21/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
       "c": "decor",
       "pr": 47.99,
-      "why": "Ya no está en el proveedor"
+      "why": "Vigilante: repetido de printify-6b10da559168ead975109a21"
     },
     {
       "id": "printify-6b0f7d1b57d40efe1c0f357c-black",
@@ -578,7 +579,52 @@
       "img": "https://images-api.printify.com/mockup/6b0f7d1b57d40efe1c0f357c/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
       "c": "decor",
       "pr": 47.99,
-      "why": "Ya no está en el proveedor"
+      "why": "Vigilante: repetido de printify-6b0f7d1b57d40efe1c0f357c"
+    },
+    {
+      "id": "printify-6b0e371f52de3f08940e1879-black",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e371f52de3f08940e1879/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Vigilante: repetido de printify-6b0e371f52de3f08940e1879"
+    },
+    {
+      "id": "printify-6b0e1b1fdbdcca7fb107d1ea-black",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e1b1fdbdcca7fb107d1ea/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Vigilante: repetido de printify-6b0e1b1fdbdcca7fb107d1ea"
+    },
+    {
+      "id": "printify-6b0e44d1a0fe8901c6061bf5-black",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e44d1a0fe8901c6061bf5/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Vigilante: repetido de printify-6b0e44d1a0fe8901c6061bf5"
+    },
+    {
+      "id": "printify-6b0e296b3e54c7dbe705b62b-black",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e296b3e54c7dbe705b62b/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Vigilante: repetido de printify-6b0e296b3e54c7dbe705b62b"
+    },
+    {
+      "id": "printify-6b0f6b74ab3469c58701ef7d-black",
+      "n": "Termo Emblem Train Insane · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Vigilante: repetido de printify-6b0f6b74ab3469c58701ef7d"
     },
     {
       "id": "printify-6b135f89bd6cc083700b3e58",
@@ -599,24 +645,6 @@
       "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
     },
     {
-      "id": "printify-6b0e371f52de3f08940e1879-black",
-      "n": "Termo Immortal Warrior Discipline · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e371f52de3f08940e1879/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0e1b1fdbdcca7fb107d1ea-black",
-      "n": "Termo Immortal Warrior Discipline · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e1b1fdbdcca7fb107d1ea/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
       "id": "printify-6b120e3304085129d102fb66",
       "n": "Pieza Emblem Sweat Slay",
       "s": "Printify",
@@ -633,24 +661,6 @@
       "c": "hombre/camiseta",
       "pr": 110.99,
       "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
-    },
-    {
-      "id": "printify-6b0e44d1a0fe8901c6061bf5-black",
-      "n": "Termo Immortal Warrior Discipline · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e44d1a0fe8901c6061bf5/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0e296b3e54c7dbe705b62b-black",
-      "n": "Termo Immortal Warrior Discipline · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e296b3e54c7dbe705b62b/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
     },
     {
       "id": "printify-6b10be4bb3077906f80efe15",
@@ -707,87 +717,6 @@
       "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
     },
     {
-      "id": "printify-6b10be3f12c8b0f54f1070e8-white",
-      "n": "Termo Emblem Die Water · Blanco",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10be3f12c8b0f54f1070e8/248812/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b10cc44b0080b8f790d0e05-white",
-      "n": "Termo Emblem Die Water · Blanco",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10cc44b0080b8f790d0e05/248812/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b10da559168ead975109a21-white",
-      "n": "Termo Emblem Die Water · Blanco",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10da559168ead975109a21/248812/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b10e87db39962257a101496-white",
-      "n": "Termo Emblem Die Water · Blanco",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248812/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b10f687e8cc31330f009b0c-white",
-      "n": "Termo Emblem Die Water · Blanco",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10f687e8cc31330f009b0c/248812/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b110430ee38dcdf870482b3-white",
-      "n": "Termo Emblem Die Water · Blanco",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b110430ee38dcdf870482b3/248812/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0f6b74ab3469c58701ef7d-black",
-      "n": "Termo Emblem Train Insane · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0f6b74ab3469c58701ef7d-white",
-      "n": "Termo Emblem Train Insane · Blanco",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248812/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0f7d1b57d40efe1c0f357c-white",
-      "n": "Termo Emblem Train Insane · Blanco",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0f7d1b57d40efe1c0f357c/248812/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
       "id": "printify-6b0f6bda57d40efe1c0f1a71",
       "n": "Pieza Tough Bitch Queen",
       "s": "Printify",
@@ -804,42 +733,6 @@
       "c": "hombre/camiseta",
       "pr": 97.99,
       "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
-    },
-    {
-      "id": "printify-6b0e1b1fdbdcca7fb107d1ea-white",
-      "n": "Termo Immortal Warrior Discipline · Blanco",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e1b1fdbdcca7fb107d1ea/248812/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0e296b3e54c7dbe705b62b-white",
-      "n": "Termo Immortal Warrior Discipline · Blanco",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e296b3e54c7dbe705b62b/248812/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0e371f52de3f08940e1879-white",
-      "n": "Termo Immortal Warrior Discipline · Blanco",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e371f52de3f08940e1879/248812/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0e44d1a0fe8901c6061bf5-white",
-      "n": "Termo Immortal Warrior Discipline · Blanco",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e44d1a0fe8901c6061bf5/248812/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
     },
     {
       "id": "printify-6b0e1b5d693dc3d55a046719",
@@ -1622,20 +1515,21 @@
     "CSV leído: shopify_productos.csv",
     "CSV leído: telegram.csv",
     "CSV leído: wish4.csv",
-    "Printify: 891 piezas leídas",
+    "Printify: 903 piezas leídas",
     "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 59 s",
-    "Productos en catálogo: 1296 · a la vista: 1174 · archivados: 106",
+    "⏱ lectura de proveedores: 57 s",
+    "Productos en catálogo: 1296 · a la vista: 1198 · archivados: 82",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
     "Campaña activa: gala-invierno · 16 ofertas · 24 regalos",
-    "IA: fallo con printify-6b10da6d4c73e0ae9304e1af: ",
-    "IA: fallo con printify-6b10e894b0080b8f790d3348: ",
-    "IA: tiempo de esta hora agotado; sigo en la próxima.",
-    "IA: 134 productos revisados (fotos, guía de tallas y textos) · quedan 248",
-    "⏱ revisión con IA: 1265 s",
-    "⏱ vigilante: 256 s",
+    "IA: fallo con printify-6b10e894b0080b8f790d3348: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
+    "IA: fallo con printify-6b10f6a04c73e0ae93050eda-true-red: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
+    "IA: fallo con printify-6b11046f759fe43270062eac: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
+    "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
+    "IA: 2 productos revisados (fotos, guía de tallas y textos) · quedan 270",
+    "⏱ revisión con IA: 339 s",
+    "⏱ vigilante: 17 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9204 EUR",
