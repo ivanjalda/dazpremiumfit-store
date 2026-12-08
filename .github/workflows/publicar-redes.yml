@@ -45,6 +45,8 @@ jobs:
         run: python scripts/threads_publisher.py || true
       - name: Publicar en TikTok de DAZ Premium Fit (un vídeo al día, la llave se renueva sola)
         run: python scripts/tiktok_publisher.py || true
+      - name: Motor de viralidad (mide y aprende; no hace nada si "viralidad.activo" es false)
+        run: python scripts/viralidad.py || true
       - name: Avisarte por Telegram de lo publicado (con los enlaces, todo junto)
         run: python scripts/aprobacion.py --avisos || true
       - name: Guardar lo publicado

@@ -99,11 +99,44 @@ def pick(products, state, n, rng):
     return out
 
 
+def gancho_viral(items):
+    """Frase de arranque del motor de viralidad (viralidad.py). Vacía si está apagado o falla: texto de siempre."""
+    try:
+        import viralidad
+        return viralidad.gancho_texto(items)
+    except Exception:
+        return ""
+
+
+def horarios(conf):
+    """(horas de publicación, hora del vídeo). Con el motor de viralidad apagado son las de siempre."""
+    slots, reel = list(conf["slots_utc"]), conf.get("reel_slot_utc", 1)
+    try:
+        import viralidad
+        return viralidad.ajustar_slots(slots, reel)
+    except Exception:
+        return slots, reel
+
+
+def formato_turno(n, hour, conf):
+    """(número de productos, ¿vídeo?). Con el motor de viralidad apagado es lo de siempre."""
+    reels = bool(conf.get("reels", True))
+    reel_slot = horarios(conf)[1]
+    try:
+        import viralidad
+        return viralidad.formato_publicacion(n, hour, reel_slot, reels)
+    except Exception:
+        return n, reels and hour == reel_slot
+
+
 def caption(items, site):
     """Texto sobrio, como las grandes casas: el nombre, la firma y la web. Sin precios ni emojis."""
     names = [p.get("name_en") or "DAZMOND" for p in items]
     head = names[0] if len(names) == 1 else " · ".join(names[:3])
     if BRAND == "dpf":
+        gancho = gancho_viral(items)  # solo con el motor de viralidad encendido; si no, vacío
+        if gancho:
+            head = f"{gancho}\n\n{head}"
         return f"{head}\n\n{TAGLINE}\nDAZ Premium Fit · {site.replace('https://', '')}\n\n{TAGS}"
     if BRAND == "valmont":
         return (f"{head}\n\nAprende a invertir con método · Learn to invest with a method.\n"
@@ -410,7 +443,7 @@ def main():
         return publicar_turno(slot, token, conf, cfg, site, state, products)
 
     # 2) Turno nuevo: la última hora elegida que ya pasó hoy (si una ejecución se salta la hora exacta, sirve la siguiente)
-    passed = [h for h in sorted(conf["slots_utc"]) if h <= now.hour]
+    passed = [h for h in sorted(horarios(conf)[0]) if h <= now.hour]
     if not passed:
         log(f"No toca publicar ahora (hora UTC {now.hour}).")
         return 0
@@ -432,7 +465,8 @@ def main():
     if time.time() - state.get("last_ts", 0) < conf.get("min_gap_hours", 5) * 3600:
         log("La última publicación fue hace poco; espero al siguiente turno.")
         return 0
-    items = pick(products, state, conf["products_per_post"], random.Random(slot))
+    n_prod = formato_turno(conf["products_per_post"], passed[-1], conf)[0]
+    items = pick(products, state, n_prod, random.Random(slot))
     if not items:
         log("No hay productos con foto para publicar.")
         return 0
@@ -494,10 +528,12 @@ def publicar_turno(slot, token, conf, cfg, site, state, products):
     if not conf.get("ig_user_id"):
         log("La página aún no tiene Instagram conectado: hoy publico solo en Facebook.")
     hour = int(slot.rsplit("-", 1)[1])
-    if hour == conf.get("reel_slot_utc", 1) and conf.get("reels", True) and conf.get("ig_user_id"):
+    usa_reel = formato_turno(len(items), hour, conf)[1]
+    if usa_reel and conf.get("ig_user_id"):
         try:
             r = publish_reel(conf["page_id"], conf["ig_user_id"], token, ptoken, items, site, slot)
             result.update({"reel": True, "instagram": r.get("instagram"), "facebook": r.get("facebook_video")})
+            anotar_viral(result, items, slot, site, "reel")
             log(f"Vídeo publicado: {r}")
             links = [("Instagram", permalink_ig(r.get("instagram"), token)),
                      ("Facebook", f"https://www.facebook.com/{r.get('facebook_video')}")]
@@ -505,6 +541,7 @@ def publicar_turno(slot, token, conf, cfg, site, state, products):
         except Exception as e:
             log(f"El vídeo falló, publico fotos en su lugar: {str(e)[:200]}")
             result["reel_error"] = str(e)[:200]
+    anotar_viral(result, items, slot, site, "carrusel" if len(items) > 1 else "foto")
     urls = None
     try:
         urls = card_urls(conf["page_id"], ptoken, cards) or None
@@ -529,6 +566,17 @@ def publicar_turno(slot, token, conf, cfg, site, state, products):
         result["facebook_error"] = str(e)[:300]
         log(f"Facebook falló: {e}")
     return finish(state, slot, result, items, links)
+
+
+def anotar_viral(result, items, slot, site, formato):
+    """Guarda los rasgos de la publicación (gancho, formato, línea, prenda, hora) para que el motor de
+    viralidad aprenda de ella. Solo si el motor está encendido; apagado no cambia nada."""
+    try:
+        import viralidad
+        if viralidad.activo():
+            result["viral"] = viralidad.rasgos(items, textos(items, site)["instagram"], slot, formato)
+    except Exception as e:
+        log(f"viralidad: no pude anotar los rasgos ({str(e)[:80]})")
 
 
 def finish(state, slot, result, items, links=()):

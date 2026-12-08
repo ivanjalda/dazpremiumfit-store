@@ -365,5 +365,12 @@
     "dias_producto_nuevo": 14,
     "alerta_precio_pct": 30,
     "timeout_s": 10
+  },
+  "viralidad": {
+    "activo": false,
+    "dias": 30,
+    "min_publicaciones": 10,
+    "explorar": true,
+    "horas_permitidas_utc": [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 0, 1, 2]
   }
 }
