@@ -3,6 +3,12 @@ name: Publicar la web
 on:
   push:
     branches: [main]
+    # Los guardados internos del bot de Telegram no cambian nada de lo que ve el cliente:
+    # no hace falta volver a publicar la web por ellos.
+    paths-ignore:
+      - "data/bot_loop.json"
+      - "data/telegram_state.json"
+      - "data/tg_cola.json"
   workflow_dispatch:
   workflow_call:
 
