@@ -133,6 +133,9 @@ def product_page(p, site, cat_names):
 <title>{esc(name_en or name_es)} — DAZ Premium Fit</title>
 <meta name="description" content="{esc((p.get('desc_en') or p.get('desc_es', ''))[:155])}">
 <link rel="canonical" href="{url}">
+<link rel="alternate" hreflang="en" href="{url}?lang=en">
+<link rel="alternate" hreflang="es" href="{url}?lang=es">
+<link rel="alternate" hreflang="x-default" href="{url}">
 <meta property="og:type" content="product">
 <meta property="og:title" content="{esc(name_en or name_es)} — DAZ Premium Fit">
 <meta property="og:description" content="{esc((p.get('desc_en') or p.get('desc_es', ''))[:155])}">
@@ -335,6 +338,9 @@ def policy_pages(cfg, site):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} — DAZ Premium Fit</title>
 <link rel="canonical" href="{site}/{path}/">
+<link rel="alternate" hreflang="en" href="{site}/{path}/?lang=en">
+<link rel="alternate" hreflang="es" href="{site}/{path}/?lang=es">
+<link rel="alternate" hreflang="x-default" href="{site}/{path}/">
 <meta name="theme-color" content="#000000">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{up}assets/style.css">
