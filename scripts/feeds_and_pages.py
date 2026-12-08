@@ -76,6 +76,27 @@ def names(catalog):
     return out
 
 
+_COLORES = {"black": "Black", "negro": "Black", "white": "White", "blanco": "White", "gold": "Gold", "oro": "Gold",
+            "dorado": "Gold", "violet": "Violet", "violeta": "Violet", "purple": "Purple", "morado": "Purple",
+            "red": "Red", "rojo": "Red", "blue": "Blue", "azul": "Blue", "navy": "Navy", "grey": "Grey",
+            "gray": "Grey", "gris": "Grey", "pink": "Pink", "rosa": "Pink", "green": "Green", "verde": "Green",
+            "yellow": "Yellow", "amarillo": "Yellow", "orange": "Orange", "naranja": "Orange", "brown": "Brown",
+            "marron": "Brown", "silver": "Silver", "plata": "Silver", "beige": "Beige", "cream": "Cream"}
+
+
+def feed_color(p):
+    """Color de la pieza. Google exige color en toda la ropa de EE. UU.: primero el dato de la ficha, después
+    el color de la IA y, si falta, el color que ya dice el propio nombre (p. ej. «… · Gold»). Nunca se inventa."""
+    c = (p.get("color") or p.get("ai_color") or "").strip()
+    if c:
+        return c
+    for texto in (p.get("name_en"), p.get("source_title"), p.get("name_es")):
+        for w in re.findall(r"[a-záéíóú]+", (texto or "").lower()):
+            if w in _COLORES:
+                return _COLORES[w]
+    return ""
+
+
 def visible(products):
     # Solo lo que está a la vista en la tienda: lo oculto (calidad, repetido, DAZMOND, esperando tu sí...)
     # no puede salir en Google, Pinterest, Bing ni Meta.
@@ -203,8 +224,8 @@ def feed(lang, products, site, cat_names, rate):
                 f"<g:gender>{gender}</g:gender>",
             ]
             parts.append(f"<g:google_product_category>{google_cat(p)}</g:google_product_category>")
-            if p.get("color"):
-                parts.append(f"<g:color>{esc(p['color'])}</g:color>")
+            if feed_color(p):
+                parts.append(f"<g:color>{esc(feed_color(p))}</g:color>")
             if s:
                 parts.append(f"<g:size>{esc(s)}</g:size>")
             if o:
@@ -365,6 +386,23 @@ def check_feed(xml, lang):
     dimg = sum(1 for it in items if len(set(_imgs(it))) < len(_imgs(it)))
     if dimg:
         problems.append(f"{dimg} con fotos repetidas")
+    # Meta Commerce Manager (id, title, description, availability, condition, price, link, image_link, brand)
+    # y Pinterest (id, title, description, link, image_link, price, availability, item_group_id): todo obligatorio presente.
+    _t = lambda it, tag: html.unescape((_re.search(rf"<{tag}>(.*?)</{tag}>", it, _re.S) or [None, ""])[1]).strip()
+    for tag in ("g:id", "title", "description", "g:availability", "g:condition", "g:price", "link", "g:image_link",
+                "g:brand", "g:item_group_id"):
+        falta = sum(1 for it in items if not _t(it, tag))
+        if falta:
+            problems.append(f"{falta} sin {tag.replace('g:', '')} (obligatorio en Meta/Pinterest)")
+    sincolor = sum(1 for it in items if _t(it, "g:size") and not _t(it, "g:color"))
+    if sincolor:
+        problems.append(f"{sincolor} prendas sin color (Google lo exige en ropa de EE. UU.)")
+    grupos = {_t(it, "g:item_group_id") for it in items}
+    if set(ids) & grupos:
+        problems.append(f"{len(set(ids) & grupos)} ids iguales a un item_group_id (Meta lo rechaza)")
+    igual = sum(1 for it in items if _t(it, "title") == _t(it, "description"))
+    if igual:
+        problems.append(f"{igual} con descripción igual al título (Meta pide que sea distinta)")
     print(f"[escaparates] catálogo {lang}: {len(items)} artículos · " + ("; ".join(problems) if problems else "sin problemas"))
     if problems:
         try:

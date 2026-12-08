@@ -1,0 +1,110 @@
+{
+  "a_la_venta": 97,
+  "fecha": "2026-12-08",
+  "fuera_reglas_generales": {
+    "menos de 3 fotos": 59
+  },
+  "plataformas": {
+    "amazon": {
+      "filas": 158,
+      "fuera": {
+        "beneficio <= 0 con la comisión más alta": 13,
+        "menos de 3 fotos": 59,
+        "nombre con marca de otra empresa": 0
+      },
+      "ids_fuera_por_beneficio": [
+        "printify-6b09087f1d99e97edf0dc891-blue-jean",
+        "printify-6b0c831f78a4245a520de9c3-blue-jean",
+        "printify-6b0da3ab8423b620e0065202",
+        "printify-6b0daf147d7e816e1102aa0b",
+        "printify-6b0daf44cc2dd86855068835",
+        "printify-6b0db89a8d4172f518002e1b",
+        "printify-6b0dd57c52de3f08940d8c42",
+        "printify-6b0e1b22dbdcca7fb107d1ed",
+        "printify-6b0f6b787432ec888f0448f7",
+        "printify-6b0f7d2b15fe14053105976b-seam-thread-color-automatically-matched-to-design",
+        "printify-6b120e5f48746bfff90598a0",
+        "printify-6b136721810e52639207af70-ink-blue",
+        "printify-6b16034b9bb796f5b0086407"
+      ],
+      "piezas": 21
+    },
+    "ebay": {
+      "filas": 167,
+      "fuera": {
+        "beneficio <= 0 con la comisión más alta": 11,
+        "menos de 3 fotos": 59,
+        "nombre con marca de otra empresa": 0
+      },
+      "ids_fuera_por_beneficio": [
+        "printify-6b09087f1d99e97edf0dc891-blue-jean",
+        "printify-6b0c831f78a4245a520de9c3-blue-jean",
+        "printify-6b0da3ab8423b620e0065202",
+        "printify-6b0daf147d7e816e1102aa0b",
+        "printify-6b0daf44cc2dd86855068835",
+        "printify-6b0db89a8d4172f518002e1b",
+        "printify-6b0dd57c52de3f08940d8c42",
+        "printify-6b0e1b22dbdcca7fb107d1ed",
+        "printify-6b0f6b787432ec888f0448f7",
+        "printify-6b0f7d2b15fe14053105976b-seam-thread-color-automatically-matched-to-design",
+        "printify-6b120e5f48746bfff90598a0"
+      ],
+      "piezas": 23
+    },
+    "target": {
+      "filas": 148,
+      "fuera": {
+        "beneficio <= 0 con la comisión más alta": 11,
+        "menos de 3 fotos": 59,
+        "nombre con marca de otra empresa": 0
+      },
+      "ids_fuera_por_beneficio": [
+        "printify-6b09087f1d99e97edf0dc891-blue-jean",
+        "printify-6b0c831f78a4245a520de9c3-blue-jean",
+        "printify-6b0da3ab8423b620e0065202",
+        "printify-6b0daf147d7e816e1102aa0b",
+        "printify-6b0daf44cc2dd86855068835",
+        "printify-6b0db89a8d4172f518002e1b",
+        "printify-6b0dd57c52de3f08940d8c42",
+        "printify-6b0e1b22dbdcca7fb107d1ed",
+        "printify-6b0f6b787432ec888f0448f7",
+        "printify-6b0f7d2b15fe14053105976b-seam-thread-color-automatically-matched-to-design",
+        "printify-6b120e5f48746bfff90598a0"
+      ],
+      "piezas": 23
+    },
+    "tiktok_shop": {
+      "filas": 198,
+      "fuera": {
+        "beneficio <= 0 con la comisión más alta": 0,
+        "menos de 3 fotos": 59,
+        "nombre con marca de otra empresa": 0
+      },
+      "ids_fuera_por_beneficio": [],
+      "piezas": 34
+    },
+    "walmart": {
+      "filas": 148,
+      "fuera": {
+        "beneficio <= 0 con la comisión más alta": 11,
+        "menos de 3 fotos": 59,
+        "nombre con marca de otra empresa": 0
+      },
+      "ids_fuera_por_beneficio": [
+        "printify-6b09087f1d99e97edf0dc891-blue-jean",
+        "printify-6b0c831f78a4245a520de9c3-blue-jean",
+        "printify-6b0da3ab8423b620e0065202",
+        "printify-6b0daf147d7e816e1102aa0b",
+        "printify-6b0daf44cc2dd86855068835",
+        "printify-6b0db89a8d4172f518002e1b",
+        "printify-6b0dd57c52de3f08940d8c42",
+        "printify-6b0e1b22dbdcca7fb107d1ed",
+        "printify-6b0f6b787432ec888f0448f7",
+        "printify-6b0f7d2b15fe14053105976b-seam-thread-color-automatically-matched-to-design",
+        "printify-6b120e5f48746bfff90598a0"
+      ],
+      "piezas": 23
+    }
+  },
+  "suplementos_aparte": 4
+}
