@@ -12,6 +12,20 @@
  "ai_ver": 2,
  "art_note": "Flat vector technical illustrations lack realistic garment texture and studio photography depth.",
  "art_score": 5,
+ "atractivo": {
+  "criterios": {
+   "armonia_color": 4.0,
+   "composicion": 3.0,
+   "encuadre": 8.0,
+   "llamativo": 2.0,
+   "nitidez": 8.0,
+   "sin_distorsion": 9.0
+  },
+  "fecha": "2026-12-08",
+  "foto": "https://images-api.printify.com/mockup/6b120e5f48746bfff90598a0/182638/123471/immortal-warrior-power-never-rests-3-long-sleeve-tee.jpg?camera_label=front",
+  "nota": 5.9,
+  "v": 3
+ },
  "available": true,
  "badge": "new",
  "blueprint_id": 3180,
@@ -54,7 +68,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 50.99,
- "rank": 52,
+ "rank": 165,
  "shipping_usd": 5.39,
  "shipping_worst_usd": 13.49,
  "shop_category": "",
