@@ -22,7 +22,7 @@ import os
 import sys
 import traceback
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dz_common import DATA, NOW, ROOT, load_json, notify, save_json  # noqa: E402
@@ -208,15 +208,29 @@ def _last_error(run_id):
     return "", ""
 
 
-# motor → (archivo, horas máximas sin un trabajo bueno)
-ENGINES = {"Tienda cada hora": ("tienda-cada-hora.yml", 3), "Motor diario (contenido de redes)": ("motor-diario.yml", 26)}
+# motor → (archivo, horas máximas sin un trabajo bueno, hora UTC de su vuelta diaria o None)
+# GitHub retrasa o se salta a veces las vueltas programadas: un motor diario que a las 3 h de su hora
+# no ha trabajado hoy se lanza solo (antes esperaba 26 h y se perdía el día entero).
+ENGINES = {"Tienda cada hora": ("tienda-cada-hora.yml", 3, None),
+           "Motor diario (contenido de redes, tendencias, retirada)": ("motor-diario.yml", 26, 5),
+           "Director (informa a YARVIS)": ("director-yarvis.yml", 5, None),
+           "Publicación en redes con veto": ("publicar-redes.yml", 3, None),
+           "Bot de Telegram (clientes y botones)": ("bot-telegram.yml", 2, None)}
+
+
+def _late_daily(last_ok_h, hour_utc):
+    """True si hoy ya pasaron 3 h desde la hora del motor diario y no ha trabajado bien desde entonces."""
+    slot = NOW.replace(hour=hour_utc, minute=17, second=0, microsecond=0)
+    if NOW < slot + timedelta(hours=3):
+        return False
+    return last_ok_h > (NOW - slot).total_seconds() / 3600
 
 
 def guard_engines():
     if not os.environ.get("GITHUB_TOKEN"):
         return
     st = load_json("guardian.json", {"rerun": [], "dispatch": {}})
-    for name, (wf, max_h) in ENGINES.items():
+    for name, (wf, max_h, daily) in ENGINES.items():
         try:
             runs = _gh(f"/actions/workflows/{wf}/runs?per_page=6").get("workflow_runs", [])
         except Exception as e:
@@ -239,7 +253,7 @@ def guard_engines():
             except Exception as e:
                 PROBLEMS.append(f"{name} falló en «{step}»: {err} (relanzar: {str(e)[:80]})")
             continue
-        if last_ok_h > max_h:
+        if last_ok_h > max_h or (daily is not None and _late_daily(last_ok_h, daily)):
             hour_key = NOW.strftime("%Y-%m-%d %H")
             if st["dispatch"].get(wf) != hour_key:
                 try:
