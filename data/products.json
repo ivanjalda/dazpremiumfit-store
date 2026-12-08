@@ -6061,7 +6061,7 @@
         "fecha": "2026-12-08",
         "foto": "https://images-api.printify.com/mockup/6b16001fce1e5950f70fcf37/157210/118874/immortal-warrior-never-outworked-compression-top.jpg?camera_label=front-side"
       },
-      "hidden_reason": "calidad: esperando tu sí en Telegram"
+      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
       "id": "printify-6b16003243ee0bea97018090",
@@ -22892,12 +22892,12 @@
         "https://images-api.printify.com/mockup/6b160358cde078f56810798c/157206/118874/immortal-warrior-never-outworked-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b160358cde078f56810798c/157206/118875/immortal-warrior-never-outworked-compression-top.jpg?camera_label=back-side"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-07": 84.99,
         "2026-12-08": 84.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 21.55,
       "rank": 70,
       "ai_priority": true,
@@ -22958,7 +22958,20 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "atractivo": {
+        "nota": 6.7,
+        "criterios": {
+          "composicion": 5.0,
+          "nitidez": 8.0,
+          "sin_distorsion": 9.0,
+          "encuadre": 7.0,
+          "armonia_color": 6.0,
+          "llamativo": 4.0
+        },
+        "v": 3,
+        "fecha": "2026-12-08",
+        "foto": "https://images-api.printify.com/mockup/6b160358cde078f56810798c/157206/118874/immortal-warrior-never-outworked-compression-top.jpg?camera_label=front-side"
+      }
     },
     {
       "id": "printify-6b16035b9bfb2923a00d1936",
@@ -91666,7 +91679,7 @@
         "https://images-api.printify.com/mockup/6b0da3aeefc40294550ce54e/157166/118869/dpf-emblem-immortal-warrior-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b0da3aeefc40294550ce54e/157166/118870/dpf-emblem-immortal-warrior-compression-top.jpg?camera_label=back-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-30": 89.99,
         "2026-12-01": 89.99,
@@ -91678,7 +91691,7 @@
         "2026-12-07": 89.99,
         "2026-12-08": 89.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 11.05,
       "rank": 53,
       "art_score": 6,
@@ -91732,7 +91745,8 @@
       "page": true,
       "gender": "unisex",
       "blueprint_id": 2928,
-      "badge": "new"
+      "badge": "new",
+      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
     },
     {
       "id": "printify-6b0da3aeefc40294550ce54e-dark-smoke-grey",
