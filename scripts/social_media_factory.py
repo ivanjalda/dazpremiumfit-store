@@ -253,6 +253,15 @@ def captions(lang, items, camp, cfg):
     else:
         heads = ("=== TIKTOK · video only ===", "=== INSTAGRAM · video and photos ===",
                  "=== THREADS · video and photos with the first post of the thread ===")
+    # Motor de viralidad (solo si está encendido en config.json): frase de arranque ganadora en el texto de Instagram
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import viralidad
+        gancho = viralidad.gancho_texto(items, cfg)
+        if gancho:
+            insta = f"{gancho}\n\n{insta}"
+    except Exception:
+        pass
     text = (f"{heads[0]}\n{tiktok}\n\n{heads[1]}\n{insta}\n\n{heads[2]}\n"
             + "\n\n".join(f"{i + 1}/{len(thread)} {t}" for i, t in enumerate(thread)))
     path = os.path.join(OUT, f"textos_{lang}.txt")
