@@ -25,6 +25,7 @@ jobs:
       PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
       PRINTFUL_STORE_ID: ${{ secrets.PRINTFUL_STORE_ID }}
       BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+      ANALITICA_TOKEN: ${{ secrets.ANALITICA_TOKEN }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -44,6 +45,10 @@ jobs:
       - name: 1a2. Retirada de productos que no venden (propone con «No retirar»; a las 48 h oculta sin borrar)
         continue-on-error: true
         run: python scripts/retirada.py || true
+
+      - name: 1a3. Analítica propia con permiso (apagada hasta que el dueño la encienda en config.json; nunca rompe la vuelta)
+        continue-on-error: true
+        run: python scripts/analitica.py || true
 
       - name: 1b. Páginas de producto y catálogos para Google, Bing, Pinterest, Meta y TikTok
         run: python scripts/feeds_and_pages.py

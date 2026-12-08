@@ -287,9 +287,11 @@ def policy_pages(cfg, site):
 <li>Newsletter: your email is stored in Brevo only if you subscribe; you can unsubscribe in every email.</li>
 <li>Shipping: we share your name and address only with the workshop that makes and ships your order.</li>
 <li>We do not sell your personal data.</li></ul>
+<p><b>Anonymous analytics (only with your permission):</b> if you click “Accept” on the cookie notice, we count which pages and pieces are viewed and whether the buy button, the cart and the assistant are used, with our own counter. It uses no cookies and no third parties, we do not store your IP address, and it contains no personal data: only a random session code that is deleted when you close the tab. If you click “Decline”, nothing is measured. You can change your mind by clearing this site’s data in your browser.</p>
 <p>You can request access, correction or deletion of your data by writing to {m}.</p>
 <h2>Privacidad</h2>
-<p>Responsable: {co}, {addr}. Los pagos los procesa Stripe; tu cuenta se guarda en Google Firebase (EE. UU.); el boletín en Brevo solo si te suscribes; tu dirección solo se comparte con el taller que fabrica y envía tu pedido. No vendemos tus datos. Para acceder, corregir o borrar tus datos escribe a {m}.</p>"""),
+<p>Responsable: {co}, {addr}. Los pagos los procesa Stripe; tu cuenta se guarda en Google Firebase (EE. UU.); el boletín en Brevo solo si te suscribes; tu dirección solo se comparte con el taller que fabrica y envía tu pedido. No vendemos tus datos. Para acceder, corregir o borrar tus datos escribe a {m}.</p>
+<p><b>Analítica anónima (solo con tu permiso):</b> si pulsas «Aceptar» en el aviso de cookies, contamos con un contador propio qué páginas y piezas se ven y si se usan el botón de comprar, el carrito y el asistente. No usa cookies ni terceros, no guardamos tu dirección IP y no contiene datos personales: solo un código de sesión al azar que se borra al cerrar la pestaña. Si pulsas «Rechazar», no se mide nada. Puedes cambiar de opinión borrando los datos de esta web en tu navegador.</p>"""),
         "policies/terms": ("Terms of Service · Condiciones", f"""
 <h2>Terms of Service</h2>
 <p>This store, dazpremiumfit.com, and the DAZ Premium Fit brand are operated by {co}, {addr}.</p>

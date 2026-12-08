@@ -243,6 +243,10 @@
     "cloudflare_token": "",
     "ga4_id": ""
   },
+  "analitica": {
+    "activo": false,
+    "url": ""
+  },
   "orders": {
     "auto_send_to_production": true,
     "check_every_hours": 1
