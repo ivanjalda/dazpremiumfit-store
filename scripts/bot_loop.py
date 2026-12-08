@@ -24,6 +24,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dz_common import ROOT, env, load_json, save_json, telegram, tg_ready  # noqa: E402
 
 RUN_SECONDS = int(os.environ.get("BOT_SEGUNDOS", "3000"))
+LATIDO_SEGUNDOS = 600  # menos que los 900 s que espera telegram_inbox.py
 
 
 def log(m):
@@ -212,6 +213,7 @@ def main():
         pass
     state = load_json("telegram_state.json", {"offset": 0})
     end, last_save = time.time() + RUN_SECONDS, time.time()
+    last_beat = time.time()
     heartbeat()
     while time.time() < end:
         try:
@@ -231,8 +233,14 @@ def main():
                     on_message(u["message"], me)
             except Exception:
                 log(traceback.format_exc()[-400:])
-        if time.time() - last_save > 150:
+        # El latido («sigo vivo») solo se renueva cada 10 min: telegram_inbox.py lo da por bueno 15 min.
+        # Antes se guardaba cada 2,5 min aunque no hubiera nada nuevo: ~24 commits por hora y,
+        # con cada uno, la web entera se volvía a publicar. Tus botones y mensajes se siguen
+        # guardando al momento (cada 2,5 min como mucho), porque esos sí cambian los datos.
+        if time.time() - last_beat > LATIDO_SEGUNDOS:
             heartbeat()
+            last_beat = time.time()
+        if time.time() - last_save > 150:
             git_save("Bot de Telegram: tus decisiones y mensajes")
             last_save = time.time()
     heartbeat()
