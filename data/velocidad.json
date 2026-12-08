@@ -1,0 +1,40 @@
+{
+  "fecha": "2026-12-08",
+  "presupuesto_kb": {
+    "codigo": 350,
+    "fotos_entrada": 1500
+  },
+  "paginas": {
+    "portada": {
+      "codigo_kb": 184.7,
+      "fotos_entrada_kb": 28.2
+    },
+    "ficha": {
+      "codigo_kb": 184.2,
+      "fotos_entrada_kb": 0.0
+    },
+    "busqueda_en": {
+      "codigo_kb": 82.2,
+      "fotos_entrada_kb": 0.0
+    },
+    "busqueda_es": {
+      "codigo_kb": 83.1,
+      "fotos_entrada_kb": 0.0
+    },
+    "politica": {
+      "codigo_kb": 76.4,
+      "fotos_entrada_kb": 0.0
+    }
+  },
+  "avisos": [],
+  "historico": [
+    {
+      "fecha": "2026-12-08",
+      "portada": 184.7,
+      "ficha": 184.2,
+      "busqueda_en": 82.2,
+      "busqueda_es": 83.1,
+      "politica": 76.4
+    }
+  ]
+}
