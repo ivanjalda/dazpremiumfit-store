@@ -22,6 +22,7 @@
       hero_text: 'Ropa deportiva de culturismo, fitness y CrossFit con diseño propio, y suplementos esenciales para entrenar mejor.',
       hero_cta: 'Ver la colección',
       private_eyebrow: 'Immortal Warrior · Tough Bitch', private_title: 'Dos líneas, una disciplina',
+      eta: 'Recíbelo entre el {a} y el {b}', eta_steps: 'Pagas → Se confecciona para ti (2–7 días) → Envío con seguimiento (5–15 días)', ship_free: 'Envío gratis sin mínimo · Precio final, sin sorpresas', guarantee: '¿Llega defectuosa? Te la reponemos o devolvemos gratis',
       men: 'Hombre', women: 'Mujer', explore: 'Explorar',
       couture_eyebrow: 'Rendimiento', couture_title: 'Diseñado para entrenar duro',
       p1_t: 'Bajo Demanda', p1_d: 'Cada prenda se produce solo cuando la pides. Sin excedentes y con acabados cuidados.',
@@ -89,6 +90,7 @@
       hero_text: 'Bodybuilding, fitness and CrossFit apparel with original designs, plus the essential supplements to train better.',
       hero_cta: 'Shop the collection',
       private_eyebrow: 'Immortal Warrior · Tough Bitch', private_title: 'Two lines, one discipline',
+      eta: 'Get it between {a} and {b}', eta_steps: 'You order → Made for you (2–7 days) → Tracked shipping (5–15 days)', ship_free: 'Free shipping, no minimum · Final price, no surprises', guarantee: 'Arrives defective? We replace or refund it free',
       men: 'Men', women: 'Women', explore: 'Explore',
       couture_eyebrow: 'Performance', couture_title: 'Built to train hard',
       p1_t: 'Made to Order', p1_d: 'Every item is produced only when you order it. No overstock, quality finishes.',
@@ -415,6 +417,22 @@
   const only = (p, g) => (p.categories || []).every(c => c.startsWith(g + '/') || c.startsWith('calzado-' + g));
 
   /* ---------- Portada ---------- */
+  /* Fecha de entrega estimada: hoy + días laborables reales (confección 2–7 + envío 5–15 = 7–22 laborables) */
+  function addBizDays(d, n) { const x = new Date(d); while (n > 0) { x.setDate(x.getDate() + 1); const w = x.getDay(); if (w && w < 6) n--; } return x; }
+  function etaText() {
+    const f = d => d.toLocaleDateString(S.lang === 'es' ? 'es-ES' : 'en-US', { month: 'short', day: 'numeric' });
+    const now = new Date();
+    return t('eta').replace('{a}', f(addBizDays(now, 7))).replace('{b}', f(addBizDays(now, 22)));
+  }
+  /* Bloque de confianza junto al botón de compra: entrega, envío gratis, garantía y formas de pago */
+  function assureHTML(withSteps) {
+    const pays = ($('.payments') || {}).innerHTML || '';
+    return `<div class="assure"><p class="assure-eta"><b>${esc(etaText())}</b></p>
+      ${withSteps ? `<p class="assure-steps">${t('eta_steps')}</p>` : ''}
+      <p>✓ ${t('ship_free')}</p><p>✓ ${t('guarantee')}</p>
+      ${pays ? `<div class="assure-pay" aria-hidden="true">${pays}</div>` : ''}</div>`;
+  }
+
   function homeView() {
     document.title = 'DAZ Premium Fit — Sportswear & Supplements';
     const c = S.camp.active && S.camp[S.lang];
@@ -459,8 +477,8 @@
     <section>
       <div class="section-head" style="padding:80px 16px 0"><p class="eyebrow">${t('private_eyebrow')}</p><h2>${t('private_title')}</h2><div class="rule"></div></div>
       <div class="duo" style="margin-top:50px">
-        <a href="#/c/hombre" data-mono="H">${men ? `<img src="${esc(imgs(men)[0])}" alt="" loading="lazy">` : ''}<div class="in"><h3>${t('men')}</h3><span class="link-u">${t('men_cta')}</span></div></a>
-        <a href="#/c/mujer" data-mono="M">${women ? `<img src="${esc(imgs(women)[0])}" alt="" loading="lazy">` : ''}<div class="in"><h3>${t('women')}</h3><span class="link-u">${t('women_cta')}</span></div></a>
+        <a href="#/c/hombre" data-mono="H">${men ? `<img src="${esc(imgs(men)[0])}" alt="" loading="lazy">` : ''}<div class="in"><p class="eyebrow" style="margin:0 0 6px">Immortal Warrior</p><h3>${t('men')}</h3><span class="link-u">${t('men_cta')}</span></div></a>
+        <a href="#/c/mujer" data-mono="M">${women ? `<img src="${esc(imgs(women)[0])}" alt="" loading="lazy">` : ''}<div class="in"><p class="eyebrow" style="margin:0 0 6px">Tough Bitch</p><h3>${t('women')}</h3><span class="link-u">${t('women_cta')}</span></div></a>
       </div>
     </section>
     ${c && sel.length ? `<section class="campaign">
@@ -874,7 +892,8 @@
               <button class="btn btn-block sub-btn" id="subBtn">${S.lang === 'es' ? 'Suscribirme cada mes' : 'Subscribe monthly'}</button></div>` : ''}
             ${canBuy ? `<button class="btn btn-solid btn-block" id="buyBtn">${t('buy')}</button>
             <button class="btn btn-block" id="addBtn">${t('add')}</button>
-            <p class="note" id="sizePayNote" role="status" hidden style="margin:2px 0 0;text-align:center;color:var(--gold)"></p>` : `<p class="muted">${t('soon')}</p>`}
+            <p class="note" id="sizePayNote" role="status" hidden style="margin:2px 0 0;text-align:center;color:var(--gold)"></p>
+            ${assureHTML(true)}` : `<p class="muted">${t('soon')}</p>`}
             <button class="btn btn-block" data-fav="${p.id}" style="border-color:var(--line2)">${S.favs.includes(p.id) ? '♥' : '♡'} ${t('favs')}</button>
           </div>
           <p class="note" style="margin-top:14px;text-align:center">${t('zoom')}</p>
@@ -963,6 +982,7 @@
           ${lines.length > 1 ? `<button class="pay-mini" data-pay="${p.id}">${t('pay_item')}</button>` : ''}</div></div></div>`;
     }).join('');
     $('#cartFoot').innerHTML = `<div class="total"><span>${t('total')}</span><span>${money(total)}</span></div>
+      <p class="note" style="margin:6px 0 10px">✓ ${t('ship_free')}<br>${esc(etaText())}</p>
       ${S.cur === 'EUR' ? `<p class="note">${t('fx_note')}</p>` : ''}
       ${lines.length === 1 ? `<button class="btn btn-solid btn-block" data-pay="${lines[0].id}">${t('checkout')}</button>${lines[0].size ? `<p class="note" style="margin-top:10px">${esc(t('size_pay').split('{s}').join(lines[0].size))}</p>` : ''}` : `<p class="note">${t('multi_note')}</p>`}`;
     $$('[data-q]').forEach(b => { b.onclick = () => {
