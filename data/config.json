@@ -1,6 +1,8 @@
 {
   "store_name": "DAZ Premium Fit",
-  "asistente": {"ia_url": ""},
+  "asistente": {
+    "ia_url": ""
+  },
   "domain": "dazpremiumfit.com",
   "site_url": "https://dazpremiumfit.com",
   "company": "Community16 LLC",
@@ -251,7 +253,9 @@
   },
   "pages_url": "https://ivanjalda.github.io/dazpremiumfit-store",
   "calidad": {
-    "nota_minima_atractivo": 7.0
+    "nota_minima_atractivo": 4.5,
+    "nota_objetivo_premium": 7.0,
+    "_nota": "Calibrado el 08/12/2026 con las primeras 220 fotos revisadas: media 5,4; con mínimo 7 se ocultaría el 94 % del catálogo. Se oculta por debajo de 4,5 (fallos reales: texto cortado, artefactos, estampado mal puesto). La nota ordena el catálogo (lo más atractivo primero). Subir el mínimo hacia 7 cuando haya fotos mejores (decisión del dueño)."
   },
   "ai": {
     "model": "gemini-2.5-flash-lite",
