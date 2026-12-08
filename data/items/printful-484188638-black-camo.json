@@ -31,6 +31,7 @@
  "art_score": 8,
  "audited": "2026-11-28",
  "available": true,
+ "badge": "new",
  "categories": [
   "hombre/chandal-sudaderas"
  ],
@@ -55,19 +56,27 @@
  "id": "printful-484188638-black-camo",
  "img_checked": "2026-12-03",
  "look": [
-  "interestprint-interestprint-dpf-basketball-suit-tiger-red",
   "interestprint-interestprint-dpf-rugby-long-sleeve-tiger-gold",
-  "printify-6b16001fce1e5950f70fcf37-true-red",
-  "printify-6b1600003c97228102058e2e-black"
+  "interestprint-interestprint-dpf-basketball-suit-tiger-red",
+  "printify-6b175470c195ccefc1026c4f-true-red",
+  "printify-6b175474ed66b6d1b80f6466"
  ],
  "material": "8.5oz Midweight",
  "name_en": "Immortal Warrior Hoodie · Black Camo",
  "name_es": "Sudadera con Capucha Immortal Warrior · Black Camo",
  "needs_review": false,
  "needs_studio": false,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/9B6bJ287aeT29eC36e1hc3k",
+  "pct": 5,
+  "price_usd": 52.0,
+  "ref_price_usd": 54.99
+ },
  "page": true,
  "price_usd": 54.99,
- "rank": 30,
+ "rank": 83,
  "shipping_usd": 7.0,
  "shipping_worst_usd": 7.29,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Ropa deportiva > Sudaderas para deporte y sudaderas con capucha > Sudaderas con capucha",
@@ -89,6 +98,7 @@
   "8446291_53796"
  ],
  "source_title": "Sudadera con capucha DPF Immortal Warrior de camuflaje",
+ "stripe_offer_link": "https://buy.stripe.com/9B6bJ287aeT29eC36e1hc3k",
  "stripe_payment_link": "https://buy.stripe.com/5kQ14o5Z2bGQ0I64ai1gX0v",
  "supplier": "Printful",
  "supplier_id": "484188638-black-camo",

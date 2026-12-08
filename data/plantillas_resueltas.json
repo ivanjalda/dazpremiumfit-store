@@ -808,52 +808,45 @@
     "v": 2
   },
   "shorts-mujer": {
-    "blueprint_id": 925,
-    "blueprint": "Women's Relaxed Shorts (AOP)",
-    "provider_id": 14,
-    "provider": "ArtsAdd",
+    "blueprint_id": 1290,
+    "blueprint": "Women's Workout Shorts (AOP)",
+    "provider_id": 47,
+    "provider": "Miami Sublimation",
     "variant_ids": [
-      77614,
-      77615,
-      77616,
-      77617,
-      77618,
-      77619,
-      77620,
-      77621,
-      77622,
-      77623,
-      77624,
-      77625
+      96680,
+      96681,
+      96682,
+      96683,
+      96684
     ],
-    "position": "front_right_leg",
+    "position": "right_leg",
     "positions": [
-      "front_right_leg",
-      "front_left_leg",
-      "back_left_leg",
-      "back_right_leg",
-      "waistband"
+      "right_leg",
+      "left_leg",
+      "front_waistband",
+      "back_waistband",
+      "gusset"
     ],
     "areas": {
-      "front_right_leg": [
-        1902,
-        1534
+      "right_leg": [
+        2897,
+        2318
       ],
-      "front_left_leg": [
-        1902,
-        1534
+      "left_leg": [
+        2897,
+        2318
       ],
-      "back_left_leg": [
-        2441,
-        1923
+      "front_waistband": [
+        2706,
+        1546
       ],
-      "back_right_leg": [
-        2441,
-        1923
+      "back_waistband": [
+        2706,
+        1546
       ],
-      "waistband": [
-        6164,
-        650
+      "gusset": [
+        586,
+        508
       ]
     },
     "v": 2
@@ -2500,19 +2493,24 @@
     "v": 2
   },
   "gorra-snapback|Navy": {
-    "blueprint_id": 5831,
-    "blueprint": "Snapback Cap",
+    "blueprint_id": 10552,
+    "blueprint": "CVC Snapback Cap",
     "provider_id": 217,
     "provider": "Fulfill Engine",
     "variant_ids": [
-      259148
+      394103
     ],
     "position": "front_left_dtf",
     "positions": [
-      "front_left_dtf"
+      "front_left_dtf",
+      "front_right_dtf"
     ],
     "areas": {
       "front_left_dtf": [
+        750,
+        705
+      ],
+      "front_right_dtf": [
         750,
         705
       ]
