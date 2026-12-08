@@ -333,5 +333,32 @@
       "Sábado: Rutina rápida de movilidad en casa vistiendo DAZ Premium Fit para generar interacción en comentarios.",
       "Domingo: Combinación de calzado deportivo con mallas y calcetines para lucir un look impecable de entrenamiento."
     ]
+  },
+  "competencia": {
+    "_nota": "Motor 5: estudio diario de la competencia (solo páginas públicas). Cada fuente: portada, y si es Shopify su products.json público.",
+    "fuentes": [
+      {
+        "id": "gymshark",
+        "nombre": "Gymshark",
+        "portada": "https://us.shop.gymshark.com/",
+        "productos_json": "https://us.shop.gymshark.com/products.json?limit=250"
+      },
+      {
+        "id": "youngla",
+        "nombre": "YoungLA",
+        "portada": "https://www.youngla.com/",
+        "productos_json": "https://www.youngla.com/products.json?limit=250"
+      },
+      {
+        "id": "alphalete",
+        "nombre": "Alphalete",
+        "portada": "https://alphaleteathletics.com/",
+        "productos_json": "https://alphaleteathletics.com/products.json?limit=250"
+      }
+    ],
+    "dpf_envio_gratis_minimo_usd": 0,
+    "dias_producto_nuevo": 14,
+    "alerta_precio_pct": 30,
+    "timeout_s": 10
   }
 }
