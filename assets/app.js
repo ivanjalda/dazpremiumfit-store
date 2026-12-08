@@ -341,6 +341,7 @@
     else if (parts[0] === 'campana') campaignView();
     else if (parts[0] === 'panel') panelView();
     else homeView();
+    anVista(parts);
     $$('#mainNav a, #mainNav button').forEach(el => el.classList.toggle('active',
       (el.getAttribute('href') || '').includes('/' + (parts[1] || parts[0])) || el.dataset.menu === (parts[1] || '').replace(/^calzado-.*/, 'calzado')));
     if (anchor) setTimeout(() => { const a = document.getElementById(anchor); if (a) a.scrollIntoView(); }, 50);
@@ -922,7 +923,7 @@
       if (S.user && S.user.email) url.searchParams.set('prefilled_email', S.user.email);
       location.href = url.toString();
     };
-    if ($('#buyBtn')) $('#buyBtn').onclick = () => { if (needSize()) { toast(t('choose_size')); return; } pay(p); };
+    if ($('#buyBtn')) $('#buyBtn').onclick = () => { if (needSize()) { toast(t('choose_size')); return; } anEvento('buy', 'p', p.id); pay(p); };
   }
 
   /* Zoom de alta definición: lupa al pasar el ratón y visor a pantalla completa al tocar */
@@ -952,6 +953,7 @@
 
   async function pay(p) {
     track('clicks', p.id);
+    anEvento('pay', 'p', p.id);  // salida al pago (analítica propia, solo con permiso)
     await full(p.id);
     const link = (p.offer && p.offer.payment_link) || p.stripe_payment_link;
     if (!link) { toast(t('soon')); return; }
@@ -964,6 +966,7 @@
   /* ---------- Carrito ---------- */
   function addToCart(id, size) {
     track('clicks', id);
+    anEvento('cart', 'p', id);
     const line = S.cart.find(l => l.id === id && l.size === size);
     if (line) line.qty += 1; else S.cart.push({ id, size, qty: 1 });
     store.set('dz_cart', S.cart); updateCounts(); toast(t('added'));
@@ -1174,8 +1177,8 @@
         : `<p>Controller: ${id}.</p><ul><li>Payments are processed by Stripe. We never see or store your card details.</li><li>Account and favorites: if you sign in, they are stored in Google Firebase.</li><li>Newsletter: your email is stored in Brevo only if you subscribe; you can unsubscribe in every email.</li><li>Shipping: we share your address only with the workshop that makes and ships your order.</li></ul><p>You can request access, correction or deletion of your data by writing to ${mail}.</p>`,
       terminos: es ? `<p>Los precios se muestran en USD; el importe en EUR es orientativo y el cobro se realiza en USD a través de Stripe.</p><p>Cada pieza se fabrica bajo pedido tras confirmarse el pago. Al comprar aceptas estas condiciones y las políticas de envío y devoluciones.</p><p>Ley aplicable: Estado de Nuevo México (EE. UU.), sin perjuicio de los derechos que te reconozca la ley de tu país de residencia.</p>`
         : `<p>Prices are shown in USD; EUR amounts are approximate and you are charged in USD through Stripe.</p><p>Each piece is made to order once payment is confirmed. By purchasing you accept these terms and the shipping and returns policies.</p><p>Governing law: State of New Mexico (USA), without prejudice to the rights granted by the law of your country of residence.</p>`,
-      cookies: es ? `<p>Usamos el almacenamiento imprescindible de tu navegador para recordar tu idioma, tu divisa, tus favoritos y tu selección.</p><p>Contamos las visitas a cada pieza de forma anónima (sin datos personales) para mostrar primero lo que más gusta. Si activamos Google Analytics, solo se carga si pulsas «Aceptar» en el aviso. No usamos cookies publicitarias.</p>`
-        : `<p>We use essential browser storage to remember your language, currency, favorites and selection.</p><p>We count visits to each piece anonymously (no personal data) to show the most loved pieces first. If Google Analytics is enabled, it only loads if you click "Accept". We do not use advertising cookies.</p>`,
+      cookies: es ? `<p>Usamos el almacenamiento imprescindible de tu navegador para recordar tu idioma, tu divisa, tus favoritos y tu selección.</p><p>Contamos las visitas a cada pieza de forma anónima (sin datos personales) para mostrar primero lo que más gusta. Si activamos Google Analytics, solo se carga si pulsas «Aceptar» en el aviso. Si activamos nuestro contador propio, también solo con tu «Aceptar»: es anónimo, sin cookies, sin terceros y sin tu IP. No usamos cookies publicitarias.</p>`
+        : `<p>We use essential browser storage to remember your language, currency, favorites and selection.</p><p>We count visits to each piece anonymously (no personal data) to show the most loved pieces first. If Google Analytics is enabled, it only loads if you click "Accept". If we switch on our own counter, it also only runs after you click "Accept": anonymous, no cookies, no third parties, no IP stored. We do not use advertising cookies.</p>`,
       envios: es ? `<p>Confección: entre 2 y 7 días laborables, porque cada pieza se produce para ti.</p><p>Envío internacional con seguimiento: normalmente entre 5 y 15 días laborables según el destino.</p><p>Los impuestos o aranceles de importación de tu país, si los hubiera, corren a cargo del comprador.</p>`
         : `<p>Production: 2 to 7 business days, because each piece is made for you.</p><p>International tracked shipping: usually 5 to 15 business days depending on destination.</p><p>Any import taxes or duties in your country are paid by the buyer.</p>`,
       devoluciones: es ? `<p>Si tu pieza llega defectuosa, dañada o no es la que pediste, escríbenos a ${mail} en los 30 días siguientes con una foto y te la reponemos o te devolvemos el dinero.</p><p>Si resides en la Unión Europea, conservas tu derecho de desistimiento de 14 días desde la entrega, salvo en productos personalizados a petición tuya.</p>`
@@ -1268,9 +1271,11 @@
       s.setAttribute('data-cf-beacon', JSON.stringify({ token: a.cloudflare_token }));
       document.head.appendChild(s);
     }
-    if (a.ga4_id) {
+    // Con permiso (aviso de cookies): Google Analytics (si hay id) y/o analítica propia (si está encendida)
+    const propia = anActiva();
+    if (a.ga4_id || propia) {
       const choice = store.get('dz_consent', null);
-      if (choice === 'yes') loadGA(a.ga4_id);
+      if (choice === 'yes') { if (a.ga4_id) loadGA(a.ga4_id); if (propia) anArrancar(); }
       else if (choice === null) consentBanner(a.ga4_id);
     }
   }
@@ -1285,9 +1290,58 @@
   function consentBanner(id) {
     const d = document.createElement('div');
     d.className = 'consent';
-    d.innerHTML = `<p>${t('cookie_t')}</p><div><button class="btn" data-c="no">${t('reject')}</button><button class="btn btn-solid" data-c="yes">${t('accept')}</button></div>`;
+    d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', t('cookie_t'));
+    // «Aceptar» y «Rechazar» con el mismo peso visual (misma clase, mismo tamaño y orden fijo)
+    d.innerHTML = `<p>${t('cookie_t')}</p><div><button class="btn" data-c="no">${t('reject')}</button><button class="btn" data-c="yes">${t('accept')}</button></div>`;
     document.body.appendChild(d);
-    $$('[data-c]', d).forEach(b => { b.onclick = () => { store.set('dz_consent', b.dataset.c); if (b.dataset.c === 'yes') loadGA(id); d.remove(); }; });
+    $$('[data-c]', d).forEach(b => { b.onclick = () => {
+      store.set('dz_consent', b.dataset.c);
+      if (b.dataset.c === 'yes') { if (id) loadGA(id); if (anActiva()) anArrancar(); }
+      d.remove(); }; });
+  }
+
+  /* ---------- Analítica propia, anónima y SOLO con permiso (apagada por defecto) ----------
+     data/config.json → "analitica": {"activo": false, "url": ""}.
+     Con "activo": false no se carga nada ni se envía nada. Si está encendida, solo envía algo
+     quien pulsa «Aceptar» en el aviso de cookies. Sin cookies, sin terceros, sin IP guardada,
+     sin datos personales: solo el tipo de evento, el producto y un id de sesión al azar que
+     se borra al cerrar la pestaña. */
+  const AN = { on: false, url: '', sid: '', ult: '' };
+  function anActiva() {
+    const c = (S.cfg && S.cfg.analitica) || {};
+    return c.activo === true && /^https:\/\//.test(String(c.url || ''));
+  }
+  function anArrancar() {
+    if (AN.on || !anActiva()) return;
+    AN.url = String(S.cfg.analitica.url).replace(/\/+$/, '');
+    try {  // id al azar de la sesión: vive en sessionStorage y se borra al cerrar
+      AN.sid = sessionStorage.getItem('dz_an_sid') || '';
+      if (!AN.sid) { AN.sid = Math.random().toString(36).slice(2, 12) + Date.now().toString(36); sessionStorage.setItem('dz_an_sid', AN.sid); }
+    } catch (e) { AN.sid = Math.random().toString(36).slice(2, 12); }
+    AN.on = true;
+    document.addEventListener('dz:chat', () => anEvento('chat', 'x', ''));
+    anVista(location.hash.replace(/^#\/?/, '').split('#')[0].split('/').filter(Boolean));  // la página que ya está abierta
+  }
+  // Envía un evento mínimo. e: view|buy|cart|chat|pay · t: home|cat|p|x · id: producto o categoría
+  function anEvento(e, t2, id) {
+    if (!AN.on) return;
+    try {
+      const body = JSON.stringify({ e: e, t: t2, id: String(id || '').slice(0, 120), s: AN.sid });
+      if (navigator.sendBeacon) { if (navigator.sendBeacon(AN.url + '/e', new Blob([body], { type: 'text/plain' }))) return; }
+      fetch(AN.url + '/e', { method: 'POST', body: body, keepalive: true, mode: 'cors', credentials: 'omit', headers: { 'Content-Type': 'text/plain' } }).catch(() => {});
+    } catch (err) { /* nunca rompe la tienda */ }
+  }
+  function anVista(parts) {
+    if (!AN.on) return;
+    let t2 = 'x', id = '';
+    if ((!parts.length && window.DZ_PRODUCT) || parts[0] === 'p') { t2 = 'p'; id = (window.DZ_PRODUCT && !parts.length) ? window.DZ_PRODUCT.id || window.DZ_PRODUCT : parts[1]; }
+    else if (!parts.length) t2 = 'home';
+    else if (parts[0] === 'c') { t2 = 'cat'; id = [parts[1], parts[2]].filter(Boolean).join('/'); }
+    else return;  // legales, cuenta, panel…: no se miden
+    const k = t2 + ':' + id;
+    if (k === AN.ult) return;  // el mismo recorrido no se cuenta dos veces seguidas
+    AN.ult = k;
+    anEvento('view', t2, id);
   }
 
   init();

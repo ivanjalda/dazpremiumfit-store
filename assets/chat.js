@@ -457,6 +457,7 @@
     function toggle(force) {
       var open = typeof force === 'boolean' ? force : !box.classList.contains('on');
       if (open) {
+        try { document.dispatchEvent(new CustomEvent('dz:chat')); } catch (e) {}  // aviso para la analítica propia (solo actúa con permiso)
         var nl = lang(); if (!started || nl !== L || box.dataset.l !== nl) { L = nl; setBtn(); build(); started = true; box.dataset.l = nl; }
         else chips();
         load().then(function () { if (box.dataset.p !== String(currentProductId())) { box.dataset.p = String(currentProductId()); chips(); } });
