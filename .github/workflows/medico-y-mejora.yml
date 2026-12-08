@@ -46,6 +46,9 @@ jobs:
       - name: 2a. Mejora de la web (portada, secciones destacadas y "Completa tu conjunto", una vez al día)
         run: python scripts/mejora_web.py
 
+      - name: 2a2. Estudio de la competencia (Gymshark, YoungLA, Alphalete; una mejora segura al día, sin tocar precios)
+        run: python scripts/competencia_diaria.py || true
+
       - name: 2b. Reunión semanal de dirección (comité de IA, se compara con las marcas de referencia)
         run: python scripts/reunion.py
 
