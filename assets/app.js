@@ -42,7 +42,7 @@
       l_aviso: 'Aviso legal', l_privacidad: 'Privacidad', l_terminos: 'Términos y condiciones', l_cookies: 'Cookies',
       l_envios: 'Envíos', l_devoluciones: 'Devoluciones',
       search_ph: 'Buscar en DAZ Premium Fit', cart: 'Tu selección', cart_empty: 'Tu selección está vacía.',
-      total: 'Total', checkout: 'Pagar de forma segura', pay_item: 'Pagar esta prenda',
+      total: 'Total', checkout: 'Pagar de forma segura', pay_item: 'Pagar esta prenda', set_title: 'Completa el conjunto', set_cta: 'Ver',
       multi_note: 'Cada prenda se paga en su propia página segura de Stripe.',
       fx_note: 'El cobro se realiza en USD. El importe en EUR es orientativo.',
       add: 'Añadir a mi selección', buy: 'Comprar ahora', added: 'Añadido a tu selección',
@@ -110,7 +110,7 @@
       l_aviso: 'Legal notice', l_privacidad: 'Privacy', l_terminos: 'Terms & conditions', l_cookies: 'Cookies',
       l_envios: 'Shipping', l_devoluciones: 'Returns',
       search_ph: 'Search DAZ Premium Fit', cart: 'Your selection', cart_empty: 'Your selection is empty.',
-      total: 'Total', checkout: 'Secure checkout', pay_item: 'Pay for this item',
+      total: 'Total', checkout: 'Secure checkout', pay_item: 'Pay for this item', set_title: 'Complete the set', set_cta: 'View',
       multi_note: 'Each item is paid on its own secure Stripe page.',
       fx_note: 'You are charged in USD. EUR amounts are approximate.',
       add: 'Add to my selection', buy: 'Buy now', added: 'Added to your selection',
@@ -971,6 +971,17 @@
     if (line) line.qty += 1; else S.cart.push({ id, size, qty: 1 });
     store.set('dz_cart', S.cart); updateCounts(); toast(t('added'));
   }
+  /* «Completa el conjunto» en el carrito (como Gymshark): 2 piezas de la MISMA línea y de otro tipo de prenda
+     que no están en el carrito (camiseta → mallas o shorts; leggings → top o sudadera). Sin descuentos. */
+  function cartSet(lines) {
+    const inCart = lines.map(l => S.byId[l.id]);
+    const g = grp(inCart[0]);
+    if (!g || g === 'suplementos' || g === 'calzado') return [];
+    const ids = new Set(inCart.map(p => p.id)), cgs = new Set(inCart.map(p => p.cg || p.id));
+    const cats = new Set(inCart.map(p => (p.categories || [''])[0]));
+    return collapse(S.products.filter(q => !ids.has(q.id) && !cgs.has(q.cg || q.id) && q.available !== false &&
+      grp(q) === g && !cats.has((q.categories || [''])[0]) && imgs(q)[0])).slice(0, 2);
+  }
   function renderCart() {
     const lines = S.cart.filter(l => S.byId[l.id]);
     if (!lines.length) { $('#cartItems').innerHTML = `<p class="empty">${t('cart_empty')}</p>`; $('#cartFoot').innerHTML = ''; return; }
@@ -983,7 +994,8 @@
         <div><div class="nm">${esc(p['name_' + S.lang])}</div><small>${l.size ? t('size') + ': ' + esc(l.size) : ''}</small><small class="price" style="color:var(--gold)">${priceHTML(p)}</small>
           <div class="line-row"><div class="qty"><button data-q="${i}" data-d="-1">−</button><span>${l.qty}</span><button data-q="${i}" data-d="1">+</button></div>
           ${lines.length > 1 ? `<button class="pay-mini" data-pay="${p.id}">${t('pay_item')}</button>` : ''}</div></div></div>`;
-    }).join('');
+    }).join('') + (set => set.length ? `<div class="cart-set"><p class="eyebrow">${t('set_title')}</p>${set.map(q => `<a class="cart-set-item" href="${plink(q)}">
+        <img src="${esc(imgs(q)[0])}" alt="" loading="lazy"><span><b>${esc(q['name_' + S.lang] || q.name_en)}</b><small>${priceHTML(q)}</small></span><em>${t('set_cta')} →</em></a>`).join('')}</div>` : '')(cartSet(lines));
     $('#cartFoot').innerHTML = `<div class="total"><span>${t('total')}</span><span>${money(total)}</span></div>
       <p class="note" style="margin:6px 0 10px">✓ ${t('ship_free')}<br>${esc(etaText())}</p>
       ${S.cur === 'EUR' ? `<p class="note">${t('fx_note')}</p>` : ''}
@@ -994,6 +1006,7 @@
       store.set('dz_cart', S.cart); updateCounts(); renderCart();
     }; });
     $$('[data-pay]').forEach(b => { b.onclick = () => pay(S.byId[b.dataset.pay]); });
+    $$('.cart-set-item').forEach(a => { a.addEventListener('click', () => closeLayers()); });
   }
   function updateCounts() {
     const n = S.cart.reduce((a, l) => a + (S.byId[l.id] ? l.qty : 0), 0);
