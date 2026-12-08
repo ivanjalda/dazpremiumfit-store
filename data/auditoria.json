@@ -1,21 +1,17 @@
 {
-  "fecha": "2026-12-08T02:57+00:00",
-  "articulos": 1088,
-  "excluir": [],
+  "fecha": "2026-12-08T03:57+00:00",
+  "articulos": 1086,
+  "excluir": [
+    "productifi-wish4-2646",
+    "productifi-wish4-2647"
+  ],
   "motivos": {
-    "printify-6b0c8315981a4f08b00f09ee": [
+    "productifi-wish4-2646": [
+      "la foto principal no carga",
       "pieza oculta en la tienda"
     ],
-    "printify-6b0c856a3537f93c80067741": [
-      "pieza oculta en la tienda"
-    ],
-    "printify-6b0a430451bee69afc0a2c85": [
-      "pieza oculta en la tienda"
-    ],
-    "printful-484195395-white": [
-      "pieza oculta en la tienda"
-    ],
-    "interestprint-descarga-4-cross-back-pocket-sport-dress-1": [
+    "productifi-wish4-2647": [
+      "la foto principal no carga",
       "pieza oculta en la tienda"
     ]
   },
@@ -93,12 +89,6 @@
       "facebook": "1491111907418427_122103667161566119"
     },
     {
-      "fecha": "2026-12-05",
-      "pieza": "printify-6b0c8315981a4f08b00f09ee",
-      "instagram": "18479482720187302",
-      "facebook": "1491111907418427_122104276329566119"
-    },
-    {
       "fecha": "2026-12-06",
       "pieza": "printify-6b10f6bc60d166c9390b4822",
       "instagram": "18138536884670751",
@@ -119,7 +109,7 @@
   ],
   "fuera": {
     "robots_google": true,
-    "catalogo_publicado": 544
+    "catalogo_publicado": 543
   },
   "fotos_ok": {
     "https://images-api.printify.com/mockup/6b135f6f1fc560002406be14/261737/160248/immortal-warrior-discipline-over-motivation-6-long-sleeve-tee.jpg?camera_label=front": "2026-12-07",
@@ -233,7 +223,8 @@
     "https://images.printify.com/mockup/6b0908851d99e97edf0dc8a0/322431/168084/dpf-essential-womens-sports-bra.jpg?camera_label=front": "2026-12-07",
     "https://dazpremiumfit.com/assets/products/shop/52f6b2f19769aab5dccf.jpg": "2026-12-07",
     "https://images.printify.com/mockup/6b090887d60c2fd53c025918/214131/138921/dpf-essential-womens-leggings.jpg?camera_label=front-right-leg": "2026-12-07",
-    "https://files.cdn.printful.com/files/0fa/0fa1b5b4835bc40ec9f0fb44e10755e5_preview.png": "2026-12-07"
+    "https://files.cdn.printful.com/files/0fa/0fa1b5b4835bc40ec9f0fb44e10755e5_preview.png": "2026-12-07",
+    "https://images-api.printify.com/mockup/6b0daf62c5d5ba9094063349/95203/94573/bunny-violet-set-sport-dress.jpg?camera_label=front": "2026-12-08"
   },
   "aviso": "2026-12-08"
 }
