@@ -248,17 +248,40 @@ def publish_reel(page, ig, token, ptoken, items, site, seed):
         time.sleep(10)
     if not src:
         raise RuntimeError("Facebook no devolvió la dirección del vídeo a tiempo")
-    c = api(f"{ig}/media", {"media_type": "REELS", "video_url": src, "caption": cap, "share_to_feed": "true",
-                            "access_token": token})
-    for _ in range(40):
-        st = api(c["id"], {"fields": "status_code", "access_token": token}, "GET").get("status_code")
-        if st == "FINISHED":
-            break
-        if st == "ERROR":
-            raise RuntimeError("Instagram no pudo procesar el vídeo")
-        time.sleep(10)
-    res["instagram"] = api(f"{ig}/media_publish", {"creation_id": c["id"], "access_token": token}).get("id")
-    return res
+    # 1.º subida DIRECTA del archivo a Instagram (método oficial «resumable»): Instagram no tiene que descargar
+    #    el vídeo de una dirección temporal de Facebook, que era lo que fallaba («no pudo procesar el vídeo»).
+    # 2.º si eso falla, el método de antes con la dirección del vídeo de Facebook.
+    errores = []
+    for metodo in ("directa", "enlace"):
+        try:
+            if metodo == "directa":
+                c = api(f"{ig}/media", {"media_type": "REELS", "upload_type": "resumable", "caption": cap,
+                                        "share_to_feed": "true", "access_token": token})
+                up = urllib.request.Request(f"https://rupload.facebook.com/ig-api-upload/v23.0/{c['id']}", data=data,
+                                            method="POST", headers={"Authorization": f"OAuth {token}", "offset": "0",
+                                                                    "file_size": str(len(data))})
+                with urllib.request.urlopen(up, timeout=300) as r:
+                    json.loads(r.read().decode() or "{}")
+            else:
+                c = api(f"{ig}/media", {"media_type": "REELS", "video_url": src, "caption": cap, "share_to_feed": "true",
+                                        "access_token": token})
+            for _ in range(40):
+                info = api(c["id"], {"fields": "status_code,status", "access_token": token}, "GET")
+                st = info.get("status_code")
+                if st == "FINISHED":
+                    break
+                if st == "ERROR":
+                    raise RuntimeError(f"Instagram no pudo procesar el vídeo ({metodo}): {str(info.get('status'))[:160]}")
+                time.sleep(10)
+            else:
+                raise RuntimeError(f"Instagram tardó demasiado en procesar el vídeo ({metodo})")
+            res["instagram"] = api(f"{ig}/media_publish", {"creation_id": c["id"], "access_token": token}).get("id")
+            res["reel_metodo"] = metodo
+            return res
+        except Exception as e:  # se prueba el siguiente método y se guarda el motivo exacto
+            errores.append(str(e)[:220])
+            log(f"Reel por subida {metodo}: {str(e)[:220]}")
+    raise RuntimeError(" | ".join(errores))
 
 
 def card_urls(page, ptoken, cards):
@@ -540,7 +563,7 @@ def publicar_turno(slot, token, conf, cfg, site, state, products):
             return finish(state, slot, result, items, links)
         except Exception as e:
             log(f"El vídeo falló, publico fotos en su lugar: {str(e)[:200]}")
-            result["reel_error"] = str(e)[:200]
+            result["reel_error"] = str(e)[:450]
     anotar_viral(result, items, slot, site, "carrusel" if len(items) > 1 else "foto")
     urls = None
     try:
