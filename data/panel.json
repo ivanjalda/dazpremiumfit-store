@@ -1,7 +1,7 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-08 13:51 UTC",
+  "updated": "2026-12-08 20:57 UTC",
   "totals": {
     "catalogo": 1296,
     "a_la_vista": 1186,
@@ -1517,22 +1517,19 @@
     "CSV leído: wish4.csv",
     "Printify: 903 piezas leídas",
     "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 57 s",
+    "⏱ lectura de proveedores: 60 s",
     "Productos en catálogo: 1296 · a la vista: 1198 · archivados: 82",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
     "Campaña activa: gala-invierno · 16 ofertas · 24 regalos",
-    "IA: fallo con printify-6b10e894b0080b8f790d3348: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
-    "IA: fallo con printify-6b10f6a04c73e0ae93050eda-true-red: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
-    "IA: fallo con printify-6b11046f759fe43270062eac: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
     "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
-    "IA: 2 productos revisados (fotos, guía de tallas y textos) · quedan 270",
-    "⏱ revisión con IA: 339 s",
-    "⏱ vigilante: 17 s",
+    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 270",
+    "⏱ revisión con IA: 126 s",
+    "⏱ vigilante: 15 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
-    "Cambio actualizado: 1 USD = 0.9204 EUR",
+    "Cambio actualizado: 1 USD = 0.922 EUR",
     "Listo."
   ]
 }
