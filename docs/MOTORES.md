@@ -2,7 +2,7 @@
 
 Un motor es una función real del negocio que trabaja sola, con un resultado que se puede medir en un archivo de `data/` o en la web. Esta lista se comprueba a mano en cada vuelta y la verifica el vigilante del CEO.
 
-Actualizado el 08/12/2026. Hay **38 motores activos**, 2 heredados de la mudanza y 1 parado a propósito.
+Actualizado el 08/12/2026. Hay **40 motores activos**, 2 heredados de la mudanza y 1 parado a propósito.
 
 ## Los 10 obligatorios
 
@@ -61,6 +61,8 @@ Actualizado el 08/12/2026. Hay **38 motores activos**, 2 heredados de la mudanza
 | 36 | Bot de clientes | responde en Telegram y pasa al dueño lo que no sabe | bot_loop.py, atencion_cliente.py | cada 30 min | data/bot_loop.json |
 | 37 | Informe diario | resumen al dueño a partir de las 21:00 | informe_diario.py, daily_report.py | diario | data/informe.json |
 | 38 | Asistente del dueño | contesta con datos reales por Telegram | asistente.py | al escribirle | data/journal.json |
+| 39 | Enlaces rotos | cada enlace interno, foto y script de todas las páginas y del mapa del sitio | enlaces_rotos.py | diario | data/enlaces.json |
+| 40 | Velocidad | peso de cada página tipo contra el presupuesto de móvil | velocidad_web.py | diario | data/velocidad.json |
 
 ## Heredados y parados
 
@@ -72,8 +74,6 @@ Actualizado el 08/12/2026. Hay **38 motores activos**, 2 heredados de la mudanza
 Cada uno se suma solo cuando funcione y se pueda medir:
 1. Recuperación de carritos abandonados.
 2. Reseñas reales tras la primera venta (autorizaciones).
-3. Velocidad de la web.
-4. Enlaces rotos.
 5. Fechas de temporada (calendario de campañas).
 6. Pines diarios de Pinterest (autorizaciones).
 7. Previsión de ventas.

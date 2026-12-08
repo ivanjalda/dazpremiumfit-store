@@ -58,6 +58,11 @@ jobs:
       - name: 2d. Auditoría de lo publicado fuera (Google, Bing, Pinterest y redes; saca del catálogo lo que no esté perfecto)
         run: python scripts/auditoria_externa.py || true
 
+      - name: 2e. Enlaces rotos y velocidad de la web (una vez al día)
+        run: |
+          python scripts/enlaces_rotos.py || true
+          python scripts/velocidad_web.py || true
+
       - name: 3. Guardar cambios
         id: guardar
         run: |
