@@ -418,6 +418,33 @@ def design_name(title):
     name = " ".join(w.capitalize() for w in out)
     return name if 3 <= len(name) <= 28 else (" ".join(w.capitalize() for w in out[:2]) if out[:2] else "")
 
+# Palabras en español que llegan en los títulos de InterestPrint/POPCUSTOMS (p. ej. "Conjunto Yoga Acanalado")
+# y que no deben salir en el nombre en inglés de la tienda (cliente de EE. UU.).
+ES_EN_PHRASES = [(r"\bmanga larga\b", "long-sleeve"), (r"\bmanga corta\b", "short-sleeve"),
+                 (r"\bsin mangas\b", "sleeveless"), (r"\bpantal[oó]n corto\b", "")]
+ES_EN_WORDS = {"conjunto": "", "camiseta": "", "sudadera": "", "chaqueta": "", "mallas": "", "pantalon": "",
+               "pantalón": "", "tirantes": "", "top": "", "acanalado": "Ribbed", "acanalada": "Ribbed",
+               "baloncesto": "Basketball", "entrenamiento": "Training", "gimnasio": "Gym", "deportivo": "Sport",
+               "deportiva": "Sport", "mujer": "", "hombre": "", "de": "", "con": "", "para": "", "y": ""}
+ES_EN_ADJ = {"Ribbed", "long-sleeve", "short-sleeve", "sleeveless"}
+
+
+def line_en(line):
+    """Pasa al inglés el nombre del diseño cuando viene de un título en español; deja igual los nombres
+    propios de la marca (Immortal Warrior, Tough Bitch, Beast Mode…)."""
+    txt = (line or "").lower()
+    for pat, rep in ES_EN_PHRASES:
+        txt = re.sub(pat, rep, txt)
+    adj, rest = [], []
+    for w in txt.split():
+        t = ES_EN_WORDS.get(w, w)
+        if not t:
+            continue
+        (adj if t in ES_EN_ADJ else rest).append(t)
+    out = " ".join(w if w[:1].isupper() else "-".join(x.capitalize() for x in w.split("-")) for w in adj + rest)
+    return out or line
+
+
 def luxury_copy(pid, n_es, n_en, row):
     text = (row.get("title", "") + " " + row.get("color", "") + " " + row.get("material", "")).lower()
     color = next((v for k, v in COLORS.items() if k in text), None)
@@ -425,7 +452,7 @@ def luxury_copy(pid, n_es, n_en, row):
     line = design_name(row.get("title", "")) or pick(pid + "line", LINES)
 
     name_es = f"{n_es} {line}" + (f" · {color[0]}" if color else "")
-    name_en = f"{line} {n_en}" + (f" · {color[1]}" if color else "")
+    name_en = re.sub(r"\s+", " ", f"{line_en(line)} {n_en}").strip() + (f" · {color[1]}" if color else "")
 
     mat_es = f" en {material[0]}" if material else ""
     mat_en = f" in {material[1]}" if material else ""
@@ -1063,6 +1090,9 @@ def _color_label(p, lang):
     if not c:
         return ""
     hit = COLORS.get(c.lower().split()[0]) if c.split() else None
+    if not hit and lang == "en" and len(c.split()) == 1:  # el color llega en español ("Blanco", "Negra"…): buscarlo por su nombre ES
+        k = c.lower().replace("negra", "negro").replace("blanca", "blanco").replace("roja", "rojo")
+        hit = next((v for v in COLORS.values() if v[0].lower() == k), None)
     return hit[0 if lang == "es" else 1] if hit and len(c.split()) == 1 else c.title()
 
 
