@@ -102,6 +102,24 @@ def calcular(estado, productos, hoy):
     }
 
 
+
+def lista_publicaciones(meta, dias=30):
+    """Lista simple de lo publicado de verdad (una fila por red y turno) para los informes del CEO:
+    {red, estado, post_id, publicado_en, piezas}. Solo cuenta lo que Instagram/Facebook/Threads devolvieron con id."""
+    desde = (datetime.now(timezone.utc).date() - timedelta(days=dias)).isoformat()
+    filas = []
+    for e in meta.get("log", []):
+        fecha = str(e.get("slot", ""))[:10]
+        if fecha < desde:
+            continue
+        for red in ("instagram", "facebook", "threads"):
+            pid = e.get(red)
+            if pid:
+                filas.append({"red": red, "estado": "publicado", "post_id": str(pid), "publicado_en": fecha,
+                              "piezas": e.get("ids", [])})
+    return {"actualizado": datetime.now(timezone.utc).isoformat(timespec="minutes"), "publicaciones": filas}
+
+
 def main(hoy=None):
     hoy = hoy or datetime.now(timezone.utc).date()
     previo = load_json("redes_variedad.json", {})
@@ -111,6 +129,7 @@ def main(hoy=None):
     out = calcular(load_json("meta_publisher.json", {"log": []}),
                    load_json("products.json", {"products": []}).get("products", []), hoy)
     save_json("redes_variedad.json", out)
+    save_json("publicaciones_redes.json", lista_publicaciones(load_json("meta_publisher.json", {"log": []})))
     print(f"[variedad] {out['publicaciones']} piezas en {VENTANA_DIAS} días · repetidas <14 d: "
           f"{len(out['repetidas_menos_14_dias'])} · evitar {len(out['evitar'])} · prefiere {out['preferir']['linea_nombre']}")
     return out
