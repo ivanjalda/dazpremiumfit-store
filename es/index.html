@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta name="p:domain_verify" content="1e4c52aaa3f7626e249ee21688c470f0"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DAZ Premium Fit — Ropa de gimnasio y suplementos</title>
+<meta name="description" content="DAZ Premium Fit — marca americana de ropa deportiva para culturismo, fitness y CrossFit, y suplementos esenciales. Hecho bajo pedido, envío gratis a EE. UU. y pago seguro con Stripe.">
+<meta name="theme-color" content="#000000">
+<meta name="google-site-verification" content="x01nFH4KHh-T-0Ib5TtVy9dsbSrzaLmss8EIcF4keSw" />
+<meta name="p:domain_verify" content="9a45b7e190c6f8750d23bffd2307f265"/>
+<meta name="msvalidate.01" content="1303C52AFCE3F45C2C819132F1E05D2C" />
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="DAZ Premium Fit">
+<meta property="og:title" content="DAZ Premium Fit — Ropa de gimnasio y suplementos">
+<meta property="og:description" content="DAZ Premium Fit — marca americana de ropa deportiva para culturismo, fitness y CrossFit, y suplementos esenciales. Hecho bajo pedido, envío gratis a EE. UU. y pago seguro con Stripe.">
+<meta property="og:image" content="https://dazpremiumfit.com/assets/brand/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://dazpremiumfit.com/es/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dazpremiumfit.com/es/">
+<link rel="alternate" hreflang="en" href="https://dazpremiumfit.com/">
+<link rel="alternate" hreflang="es" href="https://dazpremiumfit.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://dazpremiumfit.com/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://dazpremiumfit.com/#org", "name": "DAZ Premium Fit", "url": "https://dazpremiumfit.com/", "logo": "https://dazpremiumfit.com/assets/brand/logo-512.jpg", "email": "info@dazpremiumfit.com", "address": {"@type": "PostalAddress", "streetAddress": "500 4th St NW, Suite 102 #1327", "addressLocality": "Albuquerque", "addressRegion": "NM", "postalCode": "87102", "addressCountry": "US"}, "sameAs": ["https://www.instagram.com/dpf_dazpremiumfit", "https://www.threads.net/@dpf_dazpremiumfit", "https://www.facebook.com/1491111907418427", "https://www.pinterest.com/dazpremiumfit", "https://www.tiktok.com/@dazpremiumfit.com"]}, {"@type": "WebSite", "@id": "https://dazpremiumfit.com/#site", "name": "DAZ Premium Fit", "alternateName": "DPF", "url": "https://dazpremiumfit.com/", "publisher": {"@id": "https://dazpremiumfit.com/#org"}}]}</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+</head>
+<body>
+
+<!-- Barra superior: idioma y divisa -->
+<div class="topbar">
+  <div class="topbar-msg" id="topMsg"></div>
+  <div class="topbar-switches">
+    <button class="switch" id="langBtn" aria-label="Idioma / Language">ES | EN</button>
+    <button class="switch" id="curBtn" aria-label="Divisa / Currency">USD $</button>
+  </div>
+</div>
+
+<!-- Cabecera fija -->
+<header class="header">
+  <div class="header-left">
+    <button class="icon-btn" id="searchBtn" aria-label="Buscar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+    <button class="icon-btn" id="menuBtn" aria-label="Menú"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></svg></button>
+  </div>
+  <a href="#/" class="logo" aria-label="DAZ Premium Fit"><img src="../assets/brand/dpf-hex.png" alt="" width="34" height="34">DAZ <span>Premium</span> Fit</a>
+  <div class="header-right">
+    <a href="#/cuenta" class="icon-btn" aria-label="My account / Favorites" data-i18n-aria="a_account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span class="count" id="favCount"></span></a>
+    <button class="icon-btn" id="cartBtn" aria-label="Carrito"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg><span class="count" id="cartCount"></span></button>
+  </div>
+</header>
+
+<!-- Menú principal -->
+<nav class="mainnav" id="mainNav" aria-label="Menú principal"></nav>
+<div class="megamenu" id="megaMenu" hidden></div>
+
+<!-- Contenido (se cambia sin recargar la página) -->
+<main id="app" tabindex="-1" style="width: 100%; max-width: 100%; padding: 0; margin: 0;"></main>
+
+<!-- Suscripción -->
+<section class="subscribe" id="subscribe" style="width: 100%; max-width: 100%;">
+  <p class="eyebrow" data-i18n="sub_eyebrow">Club DPF</p>
+  <p class="sub-tier" data-i18n="sub_free" style="font-size:12px;letter-spacing:.18em;color:#c8a24a;margin:0 0 6px"></p>
+  <h2 data-i18n="sub_title">Acceso anticipado a lanzamientos exclusivos</h2>
+  <p class="muted" data-i18n="sub_text">Recibe lanzamientos, ofertas y consejos de entrenamiento antes que nadie.</p>
+  <form id="subForm" class="sub-form">
+    <input type="email" name="EMAIL" required autocomplete="email" data-i18n-ph="sub_ph">
+    <button type="submit" class="btn" data-i18n="sub_btn">Unirme</button>
+  </form>
+      <p class="note" style="margin-top:10px"><a href="https://t.me/DAZPremiumFitBot?start=club" target="_blank" rel="noopener" data-i18n="sub_tg">Únete al Club DPF en Telegram</a></p>
+  <p class="sub-msg" id="subMsg" role="status"></p>
+  <iframe name="subFrame" id="subFrame" hidden title="subscribe"></iframe>
+  <div class="sub-premium" style="margin:34px auto 0;max-width:620px;padding:22px 20px;border:1px solid #c8a24a;border-radius:10px">
+    <p data-i18n="sub_prem" style="font-size:12px;letter-spacing:.18em;color:#c8a24a;margin:0 0 8px"></p>
+    <p class="muted" data-i18n="sub_prem_text" style="margin:0 0 14px"></p>
+    <a href="#/c/decor" class="btn" data-i18n="sub_prem_btn">Ver suplementos</a>
+  </div>
+</section>
+
+<!-- Pie oficial -->
+<footer class="footer" style="width: 100%; max-width: 100%;">
+  <div class="footer-logo"><img src="../assets/brand/dpf-hex.png" alt="" width="48" height="48">DAZ <span>Premium</span> Fit</div>
+  <p class="footer-partners" hidden>Equipo DPF · <a href="https://dazperformance.com/?utm_source=dpf&utm_medium=footer" target="_blank" rel="noopener">DAZ Performance — entrenamiento y nutrición</a> · <a href="https://sportevlab.com/?utm_source=dpf&utm_medium=footer" target="_blank" rel="noopener">SportEVLab — predicciones deportivas</a></p>
+  <nav class="social" id="social" aria-label="Redes sociales"><a href="https://www.instagram.com/dpf_dazpremiumfit" target="_blank" rel="noopener" aria-label="DAZ Premium Fit en Instagram">Instagram</a><a href="https://www.facebook.com/1491111907418427" target="_blank" rel="noopener" aria-label="DAZ Premium Fit en Facebook">Facebook</a><a href="https://www.threads.net/@dpf_dazpremiumfit" target="_blank" rel="noopener" aria-label="DAZ Premium Fit en Threads">Threads</a><a href="https://www.pinterest.com/dazpremiumfit" target="_blank" rel="noopener" aria-label="DAZ Premium Fit en Pinterest">Pinterest</a></nav>
+  <div class="footer-cols">
+    <div>
+      <h4 data-i18n="f_house">La marca</h4>
+      <a href="#/identidad" data-i18n="f_identity">La Identidad</a>
+      <a href="#/identidad#campanas" data-i18n="f_campaigns">Campañas y Publicidad</a>
+      <a href="#/c/decor" data-i18n="f_decor">Accesorios y suplementos</a>
+    </div>
+    <div>
+      <h4 data-i18n="f_help">Ayuda</h4>
+      <a href="../policies/shipping/" data-i18n="l_envios">Envíos</a>
+      <a href="../policies/returns/" data-i18n="l_devoluciones">Devoluciones</a>
+      <a href="../contact/" data-i18n="l_contact">Contacto</a>
+      <a href="#/cuenta" data-i18n="f_account">Mi cuenta</a>
+    </div>
+    <div>
+      <h4 data-i18n="f_legal">Legal</h4>
+      <a href="#/legal/aviso" data-i18n="l_aviso">Aviso legal</a>
+      <a href="../policies/privacy/" data-i18n="l_privacidad">Privacidad</a>
+      <a href="../policies/terms/" data-i18n="l_terminos">Términos y condiciones</a>
+      <a href="#/legal/cookies" data-i18n="l_cookies">Cookies</a>
+    </div>
+    <div>
+      <h4>Shop by search · Buscar</h4>
+      <a href="../shop/womens-gym-leggings/">Women's Gym Leggings</a>
+      <a href="../shop/mens-bodybuilding-gym-shirts/">Men's Gym Shirts</a>
+      <a href="../shop/gym-hoodies-and-jackets/">Gym Hoodies</a>
+      <a href="../shop/creatine-whey-protein/">Creatine &amp; Whey Protein</a>
+      <a href="../shop/gym-gifts-under-50/">Gym Gifts Under $50</a>
+      <a href="../es/leggings-gym-mujer/">Leggings de gym mujer</a>
+      <a href="../es/regalos-gym-menos-50/">Regalos de gym</a>
+    </div>
+  </div>
+  <p class="secure" data-i18n="secure">Pago 100 % seguro</p>
+  <div class="payments" aria-label="Payment methods" data-i18n-aria="a_payments">
+    <span title="Visa" aria-label="Visa"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="21" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" font-style="italic" fill="#1A1F71">VISA</text></svg></span><span title="Mastercard" aria-label="Mastercard"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><circle cx="20" cy="16" r="9" fill="#EB001B"/><circle cx="30" cy="16" r="9" fill="#F79E1B"/><path d="M25 8.5a9 9 0 0 1 0 15 9 9 0 0 1 0-15z" fill="#FF5F00"/></svg></span><span title="American Express" aria-label="American Express"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#2E77BC"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" fill="#fff">AMEX</text></svg></span><span title="Apple Pay" aria-label="Apple Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" fill="#000">Apple Pay</text></svg></span><span title="Google Pay" aria-label="Google Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700"><tspan fill="#4285F4">G</tspan><tspan fill="#5F6368"> Pay</tspan></text></svg></span><span title="Stripe" aria-label="Stripe"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#635BFF"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#fff">stripe</text></svg></span>
+  </div>
+  <div class="footer-company" style="font-size: 0.85rem; color: #888; text-align: center; margin: 1.5rem 0 0.75rem; line-height: 1.5;"><p style="margin: 0;"><span data-i18n="f_operated">Operado por</span> <strong>Community16 LLC</strong> — 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA</p><p style="margin: 0.25rem 0 0;"><span data-i18n="f_contact">Contacto</span>: <a href="mailto:info@dazpremiumfit.com" style="color: inherit; text-decoration: underline;">info@dazpremiumfit.com</a> · Tel: <a href="tel:+15054375675" style="color: inherit; text-decoration: underline;">+1 505 437 5675</a></p></div>
+  <p class="copyright" id="copyright"></p>
+</footer>
+
+<!-- Buscador -->
+<div class="overlay" id="searchOverlay" hidden>
+  <div class="overlay-inner">
+    <div class="search-row">
+      <input type="search" id="searchInput" data-i18n-ph="search_ph" autocomplete="off">
+      <button class="icon-btn" data-close="searchOverlay" aria-label="Cerrar">✕</button>
+    </div>
+    <div class="grid" id="searchResults"></div>
+  </div>
+</div>
+
+<!-- Carrito -->
+<aside class="drawer" id="cartDrawer" hidden>
+  <div class="drawer-head">
+    <h3 data-i18n="cart">Tu selección</h3>
+    <button class="icon-btn" data-close="cartDrawer" aria-label="Cerrar">✕</button>
+  </div>
+  <div id="cartItems" class="drawer-body"></div>
+  <div class="drawer-foot" id="cartFoot"></div>
+</aside>
+<div class="backdrop" id="backdrop" hidden></div>
+
+<!-- Visor de zoom -->
+<div class="lightbox" id="lightbox" hidden><button class="close" id="lbClose" aria-label="Cerrar">✕</button><img id="lbImg" alt=""></div>
+
+<script>window.DZ_BASE = "../"; window.DZ_LANG = "es";</script>
+<script src="../assets/app.js" defer></script>
+<script src="/assets/chat.js" defer></script>
+</body>
+</html>

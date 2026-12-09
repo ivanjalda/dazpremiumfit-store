@@ -1554,7 +1554,38 @@ def active_campaign(cfg, today):
         if inside:
             year = today.year + (1 if s > e and md >= s else 0)
             found.append(dict(c, ends=f"{year}-{e}"))
-    return sorted(found, key=lambda c: c.get("priority", 9))[0] if found else None
+    best = sorted(found, key=lambda c: c.get("priority", 9))[0] if found else None
+    return campana_honesta(best, today)
+
+
+# Campañas de regalo con fecha (Navidad → 24/12): si con el plazo real (hasta 22 días laborables) ya no llega,
+# el texto no lo promete: dice cuándo llega. El descuento y las fechas de la campaña no cambian.
+REGALO_CON_FECHA = {"gala-invierno": "12-24"}
+
+
+def campana_honesta(c, today):
+    if not c or c.get("id") not in REGALO_CON_FECHA:
+        return c
+    try:
+        from calendario_campanas import llega_a_tiempo, sumar_laborables
+        from datetime import date as _date
+        d = today if isinstance(today, _date) else today.date()
+        limite = _date(d.year, *map(int, REGALO_CON_FECHA[c["id"]].split("-")))
+        if d > limite or llega_a_tiempo(d, limite):
+            return c
+        llega = sumar_laborables(d, 22)
+        mes_es = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"][llega.month - 1]
+        c = dict(c)
+        c["es"] = dict(c.get("es", {}), eyebrow="Año nuevo, entreno nuevo", title="Empieza el año con todo",
+                       text=f"Ropa de entreno DPF hecha para ti. Pide hoy y la recibes antes del {llega.day} de {mes_es}.",
+                       cta=c.get("es", {}).get("cta", "Ver colección"))
+        c["en"] = dict(c.get("en", {}), eyebrow="New year, new gear", title="Start the year strong",
+                       text=f"DPF training gear made for you. Order today and get it by {llega.strftime('%B')} {llega.day}.",
+                       cta=c.get("en", {}).get("cta", "Shop the collection"))
+        c["honesta"] = f"Navidad ya no llega con el plazo real; entrega estimada {llega.isoformat()}"
+    except Exception as e:  # si algo falla, se queda la campaña tal cual
+        print(f"aviso campaña honesta: {e}")
+    return c
 
 
 def record_price(p):

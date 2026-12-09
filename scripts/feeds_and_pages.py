@@ -485,7 +485,7 @@ def main():
     except Exception as e:
         landing_urls = []
         print(f"aviso páginas de búsqueda: {e}")
-    urls = [f"{site}/"] + landing_urls + policy_pages(cfg, site) + [f"{site}/p/{p['id']}/" for p in show]
+    urls = [f"{site}/", f"{site}/es/"] + landing_urls + policy_pages(cfg, site) + [f"{site}/p/{p['id']}/" for p in show]
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                 + "\n".join(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls) + "\n</urlset>\n")
