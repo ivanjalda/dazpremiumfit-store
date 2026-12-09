@@ -1,27 +1,12 @@
 {
-  "fecha": "2026-12-09T01:47+00:00",
-  "articulos": 1540,
-  "excluir": [],
+  "fecha": "2026-12-09T02:46+00:00",
+  "articulos": 1536,
+  "excluir": [
+    "productifi-wish4-2619"
+  ],
   "motivos": {
-    "printify-6b13672f7d5c933dc90b3e97-true-royal": [
-      "pieza oculta en la tienda"
-    ],
-    "printify-6b0daf62c5d5ba9094063349": [
-      "pieza oculta en la tienda"
-    ],
-    "printify-6b0da3aeefc40294550ce54e-black": [
-      "pieza oculta en la tienda"
-    ],
-    "printify-6b0c8315981a4f08b00f09ee": [
-      "pieza oculta en la tienda"
-    ],
-    "printify-6b0c856a3537f93c80067741": [
-      "pieza oculta en la tienda"
-    ],
-    "printify-6b0a430451bee69afc0a2c85": [
-      "pieza oculta en la tienda"
-    ],
-    "printful-484195395-white": [
+    "productifi-wish4-2619": [
+      "la foto principal no carga",
       "pieza oculta en la tienda"
     ]
   },
@@ -112,12 +97,6 @@
     },
     {
       "fecha": "2026-12-05",
-      "pieza": "printify-6b0c8315981a4f08b00f09ee",
-      "instagram": "18479482720187302",
-      "facebook": "1491111907418427_122104276329566119"
-    },
-    {
-      "fecha": "2026-12-05",
       "pieza": "printify-6b10be4424970dfabc07180c",
       "instagram": "18479482720187302",
       "facebook": "1491111907418427_122104276329566119"
@@ -143,7 +122,7 @@
   ],
   "fuera": {
     "robots_google": true,
-    "catalogo_publicado": 770
+    "catalogo_publicado": 768
   },
   "fotos_ok": {
     "https://images-api.printify.com/mockup/6b135f6f1fc560002406be14/261737/160248/immortal-warrior-discipline-over-motivation-6-long-sleeve-tee.jpg?camera_label=front": "2026-12-07",
@@ -322,7 +301,8 @@
     "https://images-api.printify.com/mockup/6b0cc745f353bdbec60e9285/391147/162391/bunny-pink-caps-performance-cap.jpg?camera_label=front": "2026-12-08",
     "https://images-api.printify.com/mockup/6b0daf0ebe2abdd51303f43e/284390/154483/tough-bitch-strong-girls-club-long-sleeve-crop-top.jpg?camera_label=back": "2026-12-08",
     "https://images-api.printify.com/mockup/6b0daf21be2abdd51303f463/284390/154483/tough-bitch-strong-is-sexy-long-sleeve-crop-top.jpg?camera_label=back": "2026-12-08",
-    "https://images-api.printify.com/mockup/6b0d512f25d50c51760a1094/91871/60894/bunny-pink-set-leggings.jpg?camera_label=front": "2026-12-08"
+    "https://images-api.printify.com/mockup/6b0d512f25d50c51760a1094/91871/60894/bunny-pink-set-leggings.jpg?camera_label=front": "2026-12-08",
+    "https://images-api.printify.com/mockup/6b135f730248b45b7c0503b2/157968/146413/immortal-warrior-discipline-over-motivation-6-compression-top.jpg?camera_label=front-side": "2026-12-09"
   },
   "aviso": "2026-12-09"
 }
