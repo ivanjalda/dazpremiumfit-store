@@ -52,6 +52,8 @@ jobs:
 
       - name: 1b. Páginas de producto y catálogos para Google, Bing, Pinterest, Meta y TikTok
         run: python scripts/feeds_and_pages.py
+      - name: Portada en español real (/es/)
+        run: python scripts/portada_es.py || true
 
       - name: 1c. Fichas para Amazon, Walmart, Target, eBay y TikTok Shop (feeds/plataformas; sin costes; nunca rompe la vuelta)
         continue-on-error: true

@@ -152,7 +152,11 @@ def page(site, lang, i, items, all_topics):
         {"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "description": sub, "url": url,
          "inLanguage": lang, "isPartOf": {"@type": "WebSite", "name": "DAZ Premium Fit", "url": site + "/"},
          "mainEntity": {"@type": "ItemList", "itemListElement": [
-             {"@type": "ListItem", "position": k + 1, "url": f"{site}/p/{p['id']}/", "name": p.get(nm) or p.get("name_en", "")}
+             {"@type": "ListItem", "position": k + 1, "item": {
+                 "@type": "Product", "name": p.get(nm) or p.get("name_en", ""), "url": f"{site}/p/{p['id']}/",
+                 "image": _img(site, p), "brand": {"@type": "Brand", "name": "DAZ Premium Fit"},
+                 "offers": {"@type": "Offer", "price": f"{_price(p):.2f}", "priceCurrency": "USD",
+                            "availability": "https://schema.org/InStock", "url": f"{site}/p/{p['id']}/"}}}
              for k, p in enumerate(items)]}},
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]},
