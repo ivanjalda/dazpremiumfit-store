@@ -183,7 +183,7 @@ def product_page(p, site, cat_names):
 <footer class="footer"><div class="footer-logo">DAZ <span>Premium</span> Fit</div><nav class="social" id="social"></nav>
 <div class="footer-cols"><div><h4 data-i18n="f_house"></h4><a href="../../#/identidad" data-i18n="f_identity"></a><a href="../../#/c/decor" data-i18n="f_decor"></a></div>
 <div><h4 data-i18n="f_help"></h4><a href="../../policies/shipping/" data-i18n="l_envios"></a><a href="../../policies/returns/" data-i18n="l_devoluciones"></a><a href="../../contact/">Contact · Contacto</a></div>
-<div><h4 data-i18n="f_legal"></h4><a href="../../#/legal/aviso" data-i18n="l_aviso"></a><a href="../../policies/privacy/" data-i18n="l_privacidad"></a><a href="../../policies/terms/" data-i18n="l_terminos"></a></div></div>
+<div><h4 data-i18n="f_legal"></h4><a href="../../#/legal/aviso" data-i18n="l_aviso"></a><a href="../../policies/privacy/" data-i18n="l_privacidad"></a><a href="../../policies/terms/" data-i18n="l_terminos"></a><a href="../../policies/cookies/" data-i18n="l_cookies"></a></div></div>
 <p class="secure" data-i18n="secure"></p><div class="payments"><span title="Visa" aria-label="Visa"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="21" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" font-style="italic" fill="#1A1F71">VISA</text></svg></span><span title="Mastercard" aria-label="Mastercard"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><circle cx="20" cy="16" r="9" fill="#EB001B"/><circle cx="30" cy="16" r="9" fill="#F79E1B"/><path d="M25 8.5a9 9 0 010 15 9 9 0 010-15z" fill="#FF5F00"/></svg></span><span title="American Express" aria-label="American Express"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#2E77BC"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" fill="#fff">AMEX</text></svg></span><span title="Apple Pay" aria-label="Apple Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" fill="#000">Apple Pay</text></svg></span><span title="Google Pay" aria-label="Google Pay"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#fff"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700"><tspan fill="#4285F4">G</tspan><tspan fill="#5F6368"> Pay</tspan></text></svg></span><span title="Stripe" aria-label="Stripe"><svg viewBox="0 0 50 32" role="img"><rect width="50" height="32" rx="4" fill="#635BFF"/><text x="25" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#fff">stripe</text></svg></span></div><p class="copyright" id="copyright"></p></footer>
 <div class="overlay" id="searchOverlay" hidden><div class="overlay-inner"><div class="search-row"><input type="search" id="searchInput" data-i18n-ph="search_ph" autocomplete="off"><button class="icon-btn" data-close="searchOverlay">✕</button></div><div class="grid" id="searchResults"></div></div></div>
 <aside class="drawer" id="cartDrawer" hidden><div class="drawer-head"><h3 data-i18n="cart"></h3><button class="icon-btn" data-close="cartDrawer">✕</button></div><div id="cartItems" class="drawer-body"></div><div class="drawer-foot" id="cartFoot"></div></aside>
@@ -298,6 +298,20 @@ def policy_pages(cfg, site):
 <h2>Privacidad</h2>
 <p>Responsable: {co}, {addr}. Los pagos los procesa Stripe; tu cuenta se guarda en Google Firebase (EE. UU.); el boletín en Brevo solo si te suscribes; tu dirección solo se comparte con el taller que fabrica y envía tu pedido. No vendemos tus datos. Para acceder, corregir o borrar tus datos escribe a {m}.</p>
 <p><b>Analítica anónima (solo con tu permiso):</b> si pulsas «Aceptar» en el aviso de cookies, contamos con un contador propio qué páginas y piezas se ven y si se usan el botón de comprar, el carrito y el asistente. No usa cookies ni terceros, no guardamos tu dirección IP y no contiene datos personales: solo un código de sesión al azar que se borra al cerrar la pestaña. Si pulsas «Rechazar», no se mide nada. Puedes cambiar de opinión borrando los datos de esta web en tu navegador.</p>"""),
+        "policies/cookies": ("Cookie Policy · Cookies", f"""
+<h2>Cookie Policy</h2>
+<p>DAZ Premium Fit is operated by {co}, {addr}. Contact: {m}.</p>
+<ul><li><b>Essential browser storage (always on):</b> we use localStorage and sessionStorage, not advertising cookies, to remember your language (dz_lang), currency (dz_cur), cart (dz_cart), favorites (dz_favs), filters (dz_filters), size preferences (dpf_size_prefs) and your cookie choice (dz_consent). It stays on your device.</li>
+<li><b>Anonymous page counters:</b> we count how many times each product page is viewed, without names, emails or IP addresses; the totals are stored in Google Firebase.</li>
+<li><b>Our own analytics (only with your permission):</b> currently switched off. If we turn it on, it runs only after you click &laquo;Accept&raquo; in the cookie notice; it uses a random session code (dz_an_sid) that is deleted when you close the tab, no cookies and no third parties.</li>
+<li><b>Google Analytics and Cloudflare Web Analytics:</b> not active today. Google Analytics would load only after you accept; Cloudflare Web Analytics is cookie-free.</li>
+<li><b>Google sign-in (optional):</b> if you sign in, Google Firebase keeps your session in your browser.</li>
+<li><b>Checkout:</b> payment happens on Stripe's own secure page, which uses its own cookies under its own policy. We never see your card.</li>
+<li><b>Fonts:</b> Google Fonts loads typefaces, so Google receives your IP address as any web server would.</li>
+<li>We do not use advertising or retargeting cookies.</li></ul>
+<p>You can delete this data at any time from your browser settings (clear site data), and change your cookie choice the same way. Questions: {m} · {tel}. See also our <a href="../privacy/">Privacy Policy</a>.</p>
+<h2>Cookies</h2>
+<p>Usamos el almacenamiento imprescindible del navegador (no cookies publicitarias) para recordar tu idioma, divisa, carrito, favoritos, filtros, preferencias de talla y tu elección sobre cookies; no sale de tu dispositivo. Contamos las visitas a cada página de producto de forma anónima, sin nombre, correo ni IP; los totales se guardan en Google Firebase. Nuestra analítica propia hoy está apagada: si la activamos, solo funciona si pulsas «Aceptar» en el aviso, con un código de sesión al azar que se borra al cerrar la pestaña. Google Analytics y Cloudflare Web Analytics hoy no están activos. Si inicias sesión con Google, Firebase guarda tu sesión en tu navegador. El pago se hace en la página segura de Stripe, con sus propias cookies. Google Fonts carga las letras y recibe tu IP como cualquier servidor. Puedes borrar estos datos desde los ajustes de tu navegador. Dudas: {m}.</p>"""),
         "policies/terms": ("Terms of Service · Condiciones", f"""
 <h2>Terms of Service</h2>
 <p>This store, dazpremiumfit.com, and the DAZ Premium Fit brand are operated by {co}, {addr}.</p>
@@ -319,6 +333,7 @@ def policy_pages(cfg, site):
 <li><a href="returns/">Return &amp; Refund Policy · Devoluciones</a></li>
 <li><a href="privacy/">Privacy Policy · Privacidad</a></li>
 <li><a href="terms/">Terms of Service · Condiciones</a></li>
+<li><a href="cookies/">Cookie Policy · Cookies</a></li>
 <li><a href="../contact/">Contact · Contacto</a></li>
 <li><a href="../about/">About Us · Quiénes somos</a></li>
 </ul>
@@ -338,7 +353,7 @@ def policy_pages(cfg, site):
     for path, (title, body) in pages.items():
         up = "../" * (path.count("/") + 1)
         nav = (f'<a href="{up}policies/shipping/">Shipping</a> · <a href="{up}policies/returns/">Returns</a> · '
-               f'<a href="{up}policies/privacy/">Privacy</a> · <a href="{up}policies/terms/">Terms</a> · <a href="{up}contact/">Contact</a> · <a href="{up}about/">About</a>')
+               f'<a href="{up}policies/privacy/">Privacy</a> · <a href="{up}policies/terms/">Terms</a> · <a href="{up}policies/cookies/">Cookies</a> · <a href="{up}contact/">Contact</a> · <a href="{up}about/">About</a>')
         page = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
