@@ -39,6 +39,7 @@
       sub_ok: 'Gracias. Ya formas parte del Club DPF.', sub_free: 'GRATIS · Club DPF', sub_prem: 'PREMIUM · Suscripción de suplementos', sub_prem_text: 'Tus suplementos DPF cada mes con un 10 % de descuento. Se cancela cuando quieras.', sub_prem_btn: 'Ver suplementos', sub_soon: 'La suscripción estará disponible muy pronto.',
       f_house: 'La marca', f_identity: 'La Identidad', f_campaigns: 'Campañas y Publicidad', f_decor: 'Accesorios y suplementos',
       f_help: 'Ayuda', f_account: 'Mi cuenta', f_legal: 'Legal',
+      f_operated: 'Operado por', f_contact: 'Contacto', a_account: 'Mi cuenta / Favoritos', a_payments: 'Métodos de pago',
       l_aviso: 'Aviso legal', l_privacidad: 'Privacidad', l_terminos: 'Términos y condiciones', l_cookies: 'Cookies',
       l_envios: 'Envíos', l_devoluciones: 'Devoluciones',
       search_ph: 'Buscar en DAZ Premium Fit', cart: 'Tu selección', cart_empty: 'Tu selección está vacía.',
@@ -107,6 +108,7 @@
       sub_ok: 'Thank you. You are now part of the DPF Club.', sub_soon: 'Subscriptions will open very soon.',
       f_house: 'The brand', f_identity: 'Our Identity', f_campaigns: 'Campaigns & Advertising', f_decor: 'Gear & Supplements',
       f_help: 'Help', f_account: 'My account', f_legal: 'Legal',
+      f_operated: 'Operated by', f_contact: 'Contact', a_account: 'My account / Favorites', a_payments: 'Payment methods',
       l_aviso: 'Legal notice', l_privacidad: 'Privacy', l_terminos: 'Terms & conditions', l_cookies: 'Cookies',
       l_envios: 'Shipping', l_devoluciones: 'Returns',
       search_ph: 'Search DAZ Premium Fit', cart: 'Your selection', cart_empty: 'Your selection is empty.',
@@ -262,6 +264,7 @@
     document.documentElement.lang = S.lang;
     $$('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
     $$('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
+    $$('[data-i18n-aria]').forEach(el => { el.setAttribute('aria-label', t(el.dataset.i18nAria)); });
     $('#langBtn').innerHTML = S.lang === 'es' ? '<b>ES</b> | EN' : 'ES | <b>EN</b>';
     $('#curBtn').textContent = S.cur === 'EUR' ? 'EUR €' : 'USD $';
     const cc = (S.cfg.coupons || []).find(x => x.for === 'subscribers' && x.created);
