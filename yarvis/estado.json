@@ -3,7 +3,7 @@
  "repo": "dazpremiumfit-store",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-08T23:46:39+00:00",
+ "actualizado": "2026-12-09T03:43:12+00:00",
  "dominio": "dazpremiumfit.com",
  "web": {
   "responde": true,
@@ -61,34 +61,34 @@
   ]
  },
  "ejecuciones": {
-  "bot-telegram.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T23:43:17Z",
-   "fallos_recientes": 0
-  },
   "publicar-redes.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T22:53:10Z",
-   "fallos_recientes": 0
-  },
-  "publicar-web.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T22:49:03Z",
+   "fecha": "2026-12-09T02:53:38Z",
    "fallos_recientes": 0
   },
   "tienda-cada-hora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T22:53:13Z",
+   "fecha": "2026-12-09T02:54:51Z",
+   "fallos_recientes": 0
+  },
+  "bot-telegram.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T03:05:12Z",
+   "fallos_recientes": 0
+  },
+  "publicar-web.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T01:57:17Z",
    "fallos_recientes": 0
   },
   "medico-y-mejora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T23:42:32Z",
+   "fecha": "2026-12-09T03:41:34Z",
    "fallos_recientes": 0
   },
   "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T18:09:24Z",
+   "fecha": "2026-12-08T23:46:49Z",
    "fallos_recientes": 0
   },
   "motor-diario.yml": {
