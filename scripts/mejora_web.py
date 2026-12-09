@@ -165,6 +165,10 @@ que no existan. Responde SOLO JSON:
  "why":"en una frase sencilla en español: por qué estos cambios hoy"}}"""
     raw = gemini(prompt)
     tuning = validate(raw, ok) if raw else fallback(ok, hist.get("days") or [])
+    # la franja de campaña de EE. UU. la decide otro motor (calendario_campanas.py): se conserva tal cual
+    previa = (load_json("web_tuning.json", {}) or {}).get("campana")
+    if previa and "campana" not in tuning:
+        tuning["campana"] = previa
     save_json("web_tuning.json", tuning)
     hist["days"] = (hist.get("days") or [])[-90:] + [{"date": TODAY, "spotlight": [s["cat"] for s in tuning.get("spotlight", [])],
                                                        "feature": (tuning.get("feature") or {}).get("cat"),

@@ -74,6 +74,18 @@ def image_url(p, site, ig=False):
     return cands[0] if cands else None
 
 
+def variedad_reciente(max_dias=2):
+    """data/redes_variedad.json si existe y tiene como mucho `max_dias` días; si no, None (se elige como siempre)."""
+    try:
+        v = load_json("redes_variedad.json", {})
+        f = datetime.strptime(str(v.get("fecha", "")), "%Y-%m-%d").replace(tzinfo=timezone.utc)
+        if v and 0 <= (datetime.now(timezone.utc) - f).days <= max_dias:
+            return v
+    except Exception:
+        pass
+    return None
+
+
 def pick(products, state, n, rng):
     used = set(state.get("used", [])[-600:])
     ok = [p for p in products if p.get("available", True) and not p.get("hidden") and not p.get("draft")
@@ -82,14 +94,39 @@ def pick(products, state, n, rng):
     if len(fresh) < n:
         state["used"] = []
         fresh = ok
+    # variedad (motor redes_variedad.py): si hay recomendación reciente, evita lo publicado hace <14 días
+    # (salvo que no queden otras piezas) y prefiere la línea menos publicada. Sin archivo: igual que siempre.
+    var = variedad_reciente()
+    if var:
+        evitar = set(var.get("evitar") or [])
+        otras = [p for p in fresh if p["id"] not in evitar]
+        if len(otras) >= n:
+            fresh = otras
     # primero diseños propios y novedades, luego el resto
     own = [p for p in fresh if "dazmond" in (p.get("source_text", "") + p.get("supplier", "")).lower()
            or p.get("badge") in ("new", "top1", "bestseller")]
     pool = own + [p for p in fresh if p not in own]
-    head = pool[:40]
-    rng.shuffle(head)
+    orden = None
+    if var:
+        try:
+            from redes_variedad import linea_de
+            pref = (var.get("preferir") or {}).get("linea")
+            if pref:  # la mitad de la tanda (mínimo 1) sale de la línea menos publicada; el resto, como siempre
+                a = [p for p in pool if linea_de(p) == pref]
+                b = [p for p in pool if linea_de(p) != pref]
+                ha, hb = a[:40], b[:40]
+                rng.shuffle(ha)
+                rng.shuffle(hb)
+                k = max(1, (n + 1) // 2)
+                orden = ha[:k] + hb + b[40:] + ha[k:] + a[40:]
+        except Exception:
+            orden = None
+    if orden is None:
+        head = pool[:40]
+        rng.shuffle(head)
+        orden = head + pool[40:]
     out, fams = [], set()
-    for p in head + pool[40:]:
+    for p in orden:
         if p.get("fam") in fams:
             continue
         fams.add(p.get("fam"))
