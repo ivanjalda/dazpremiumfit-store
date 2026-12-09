@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "fuentes_respondieron": [
     "gymshark",
     "youngla",
@@ -147,10 +147,10 @@
   "tabla_comparativa": {
     "camisetas": {
       "dpf": {
-        "n": 24,
+        "n": 30,
         "min": 20.99,
-        "max": 89.99,
-        "mediana": 35.99
+        "max": 84.99,
+        "mediana": 36.99
       },
       "competidores": {
         "gymshark": {
@@ -167,11 +167,11 @@
         }
       },
       "mediana_competidores": 41.0,
-      "dpf_vs_competencia_pct": -12.2
+      "dpf_vs_competencia_pct": -9.8
     },
     "leggings": {
       "dpf": {
-        "n": 9,
+        "n": 13,
         "min": 24.99,
         "max": 95.99,
         "mediana": 58.99
@@ -219,7 +219,7 @@
     },
     "shorts": {
       "dpf": {
-        "n": 8,
+        "n": 11,
         "min": 28.99,
         "max": 52.99,
         "mediana": 36.99
@@ -243,10 +243,10 @@
     },
     "sujetadores": {
       "dpf": {
-        "n": 2,
-        "min": 63.99,
+        "n": 5,
+        "min": 26.99,
         "max": 63.99,
-        "mediana": 63.99
+        "mediana": 26.99
       },
       "competidores": {
         "gymshark": {
@@ -261,7 +261,9 @@
           "max": 46.0,
           "mediana": 44.0
         }
-      }
+      },
+      "mediana_competidores": 41.0,
+      "dpf_vs_competencia_pct": -34.2
     }
   },
   "mejoras": [
@@ -277,9 +279,27 @@
       "reversible": "se restaura el valor anterior de topbar en data/web_tuning.json",
       "antes": null,
       "fecha": "2026-12-08"
+    },
+    {
+      "tipo": "barra_superior_envio_gratis",
+      "texto_es": "Envío gratis sin mínimo, sin letra pequeña · otras marcas lo piden desde $100",
+      "prueba": {
+        "competidor": "YoungLA",
+        "umbral_envio_gratis_usd": 100,
+        "dpf_envio_gratis_minimo_usd": 0,
+        "fuente": "portada pública de YoungLA"
+      },
+      "reversible": "se restaura el valor anterior de topbar en data/web_tuning.json",
+      "antes": {
+        "text_es": "Asesoramiento de tallas en directo por WhatsApp | Rendimiento y diseño premium",
+        "text_en": "Live sizing advice on WhatsApp | Premium performance and design"
+      },
+      "fecha": "2026-12-09"
     }
   ],
-  "para_el_dueno": [],
+  "para_el_dueno": [
+    "Sujetadores deportivos: DPF mediana $26.99 frente a $41.00 de la competencia (-34 %). Solo observación: no se ha cambiado ningún precio."
+  ],
   "historico": [
     {
       "fecha": "2026-12-08",
@@ -318,6 +338,46 @@
         "sujetadores": {
           "dpf": 63.99,
           "competencia": null
+        }
+      }
+    },
+    {
+      "fecha": "2026-12-09",
+      "fuentes_ok": [
+        "gymshark",
+        "youngla",
+        "alphalete"
+      ],
+      "envio_gratis_usd": {
+        "gymshark": null,
+        "youngla": 100,
+        "alphalete": 120
+      },
+      "nuevos": {
+        "gymshark": 202,
+        "youngla": null,
+        "alphalete": 3
+      },
+      "mediana_por_tipo": {
+        "camisetas": {
+          "dpf": 36.99,
+          "competencia": 41.0
+        },
+        "leggings": {
+          "dpf": 58.99,
+          "competencia": 58.0
+        },
+        "sudaderas": {
+          "dpf": 46.99,
+          "competencia": 66.0
+        },
+        "shorts": {
+          "dpf": 36.99,
+          "competencia": 49.0
+        },
+        "sujetadores": {
+          "dpf": 26.99,
+          "competencia": 41.0
         }
       }
     }
