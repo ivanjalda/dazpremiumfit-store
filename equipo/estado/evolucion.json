@@ -3,7 +3,7 @@
  "fecha": "2026-12-09",
  "firma": "— Podium · equipo de BETELGEUSE (DAZ Premium Fit)",
  "estado": "ok",
- "resumen": "1 reformas/sustituciones propuestas · 4 motores nuevos propuestos para huecos (nada se aplica solo)",
+ "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
  "sustituciones": [
   {
    "unidad": "medico-y-mejora.yml",
@@ -12,45 +12,11 @@
    "area": "Fiabilidad y coste",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
-   "sustitutos": [
-    {
-     "id": "presupuesto_minutos",
-     "idea": "Medir los minutos de Actions por workflow y proponer qué agrupar o espaciar"
-    },
-    {
-     "id": "pruebas_de_humo",
-     "idea": "Prueba de humo semanal de las páginas clave en móvil"
-    }
-   ],
+   "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   }
  ],
- "huecos": [
-  {
-   "area": "Marketplaces y afiliados",
-   "motores_actuales": 2,
-   "id": "programas_afiliados_nuevos",
-   "idea": "Buscar cada mes 5 programas de afiliación gratuitos del sector y valorarlos por comisión y reputación"
-  },
-  {
-   "area": "Marketplaces y afiliados",
-   "motores_actuales": 2,
-   "id": "listados_comparadores",
-   "idea": "Fichas para listados y comparadores gratuitos donde ya buscan los clientes"
-  },
-  {
-   "area": "Retención y recuperación",
-   "motores_actuales": 2,
-   "id": "encuesta_baja",
-   "idea": "Encuesta de una pregunta para quien cancela o deja de abrir mensajes"
-  },
-  {
-   "area": "Retención y recuperación",
-   "motores_actuales": 2,
-   "id": "hitos_cliente",
-   "idea": "Mensajes de hito (primer mes, tercer mes) con un consejo útil"
-  }
- ],
+ "huecos": [],
  "cobertura_por_area": {
   "SEO y páginas nuevas": 25,
   "Ventas y conversión": 59,
