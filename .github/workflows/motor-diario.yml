@@ -57,6 +57,13 @@ jobs:
         continue-on-error: true
         run: python scripts/fichas_plataformas.py || true
 
+      - name: 1d. Motores 41-43 (margen real, alertas del proveedor y equilibrio del catálogo; solo miden y avisan, nunca rompen la vuelta)
+        continue-on-error: true
+        run: |
+          python scripts/margen_real.py || true
+          python scripts/alertas_proveedor.py || true
+          python scripts/equilibrio_catalogo.py || true
+
       - name: 2. Informe diario por Telegram
         run: python scripts/daily_report.py
 

@@ -28,6 +28,7 @@ from datetime import datetime, timezone
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import equilibrio_catalogo  # noqa: E402  (solo lectura de data/prioridades_diseno.json; sin archivo no cambia nada)
 import tendencias  # noqa: E402  (solo lectura de data/tendencias.json; sin archivo no cambia nada)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -416,7 +417,14 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     used = {x.get("slogan") for x in state["made"][-40:]}  # no repetir las frases de los últimos días
     made = 0
-    for sec, gender, tpls, per_day in PLAN:
+    # Equilibrio del catálogo (data/prioridades_diseno.json, menos de 3 días): las secciones con hueco van primero
+    # y hacen un diseño más. Sin archivo: plan_hoy es PLAN tal cual y no hay extras.
+    try:
+        plan_hoy, hueco = equilibrio_catalogo.ordenar_plan(PLAN)
+    except Exception:
+        plan_hoy, hueco = PLAN, set()
+    extra = extra | hueco
+    for sec, gender, tpls, per_day in plan_hoy:
         while plan_done.get(sec, 0) < per_day + (1 if sec in extra else 0):
             n = len(state["made"])
             rng = random.Random(f"dpf-sport-{n}-{today}-{sec}")
