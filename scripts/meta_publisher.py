@@ -86,6 +86,63 @@ def variedad_reciente(max_dias=2):
     return None
 
 
+# ---------------------------------------------------------------- filtro de calidad (09/12/2026)
+# Regla del dueño: en redes NUNCA dibujos digitales/planos ni productos sin el diseño DPF grande y visible.
+# Cada foto la juzga Gemini (gratis) una sola vez y se guarda en data/redes_calidad.json.
+# Lo que no se ha podido comprobar NO sale: mejor un turno con menos productos que una pieza mala.
+JUEZ = ('Eres el director de arte de Nike y Gymshark. Mira SOLO esta foto de producto y responde SOLO JSON '
+        '{"realista":true|false,"diseno_grande":true|false}. realista=true solo si parece una FOTO real de estudio '
+        'o con modelo (tela, sombras y texturas reales); un render o dibujo digital plano, de tonos lisos y aspecto de '
+        'plantilla es false. diseno_grande=true solo si se ve un logo, frase o ilustracion GRANDE y llamativa en el '
+        'producto; un producto liso o con un logo diminuto es false.')
+
+
+def juez_foto(url):
+    try:
+        import base64
+        import tempfile
+        import ai_vision
+        if not ai_vision.ready():
+            return None
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        raw = urllib.request.urlopen(req, timeout=40).read()
+        fd, tmp = tempfile.mkstemp(suffix=".jpg")
+        with os.fdopen(fd, "wb") as fh:
+            fh.write(raw)
+        small = ai_vision._shrink(tmp) if hasattr(ai_vision, "_shrink") else tmp
+        with open(small, "rb") as fh:
+            data = base64.b64encode(fh.read()).decode()
+        out = ai_vision.generate_json({"contents": [{"role": "user", "parts": [
+            {"text": JUEZ}, {"inline_data": {"mime_type": "image/jpeg", "data": data}}]}],
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0}}) or {}
+        r, d = out.get("realista"), out.get("diseno_grande")
+        if not isinstance(r, bool) or not isinstance(d, bool):
+            return None
+        return r and d
+    except Exception as e:
+        log(f"filtro de calidad: {str(e)[:100]}")
+        return None
+
+
+def apta_redes(p, juicio, budget):
+    u = image_url(p, "https://dazpremiumfit.com", ig=True)
+    if not u:
+        return False
+    if u in juicio:
+        return juicio[u]
+    cur = load_json("curador_cache.json", {})
+    if cur.get("plano", {}).get(u) or cur.get("collage", {}).get(u) or cur.get("diseno_grande", {}).get(u) is False:
+        juicio[u] = False
+        return False
+    if budget[0] <= 0:
+        return False
+    budget[0] -= 1
+    v = juez_foto(u)
+    if v is not None:
+        juicio[u] = v
+    return bool(v)
+
+
 def pick(products, state, n, rng):
     used = set(state.get("used", [])[-600:])
     ok = [p for p in products if p.get("available", True) and not p.get("hidden") and not p.get("draft")
@@ -126,13 +183,18 @@ def pick(products, state, n, rng):
         rng.shuffle(head)
         orden = head + pool[40:]
     out, fams = [], set()
+    juicio = load_json("redes_calidad.json", {})
+    budget = [30]
     for p in orden:
         if p.get("fam") in fams:
+            continue
+        if not apta_redes(p, juicio, budget):
             continue
         fams.add(p.get("fam"))
         out.append(p)
         if len(out) >= n:
             break
+    save_json("redes_calidad.json", juicio)
     return out
 
 
@@ -535,6 +597,9 @@ def main():
         cards = campaign_cards(items, site)
     except Exception as e:
         log(f"No pude preparar las piezas con el logo: {str(e)[:150]}")
+    if len(cards) != len(items):
+        log("Sin pieza con el logo para cada producto: este turno no se publica (regla: todo con el logo).")
+        return 0
     motivos = revisar_turno(items, products, state, cfg, site, cards)
     import revision_redes
     txt = textos(items, site)
@@ -576,6 +641,14 @@ def publicar_turno(slot, token, conf, cfg, site, state, products):
             log(f"No pude preparar las piezas con el logo: {str(e)[:150]}")
     # se vuelve a revisar justo antes de publicar (por si algo cambió en estas 2 horas)
     motivos = revisar_turno(items, products, state, cfg, site, cards) if items else ["los productos ya no están en la tienda"]
+    if items and not motivos:  # lo que ya estaba en cola también pasa el filtro de calidad nuevo
+        juicio, budget = load_json("redes_calidad.json", {}), [10]
+        malas = [p.get("name_en") or p["id"] for p in items if not apta_redes(p, juicio, budget)]
+        save_json("redes_calidad.json", juicio)
+        if malas:
+            motivos = ["foto digital o sin el diseño DPF visible: " + ", ".join(malas)[:200]]
+        elif len(cards) != len(items):
+            motivos = ["falta la pieza con el logo de algún producto"]
     if motivos:
         aprobacion.marcar(slot, "fallida", motivos=motivos[:5])
         notify(f"🔎 La revisión automática ha parado una publicación de redes justo antes de salir.\n"

@@ -14,7 +14,7 @@ Uso desde otros scripts:  card(brand, image_path_or_PIL, title, kicker) -> PIL.I
 import os
 import random
 
-from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps, ImageStat
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.path.join(HERE, "..", "assets", "fonts")
@@ -83,6 +83,33 @@ def cutout(img, bg_guess=None):
     return img, True
 
 
+def has_halo(piece):
+    """¿El recorte dejó un borde claro alrededor (halo)? Se mira una franja por dentro del contorno:
+    si casi toda es blanca, el fondo no se quitó bien y la pieza saldría con ese recorte feo."""
+    try:
+        sm = piece.copy()
+        sm.thumbnail((400, 400))
+        a = sm.split()[-1].point(lambda v: 255 if v > 128 else 0)
+        inner = a.filter(ImageFilter.MinFilter(9))
+        ring = ImageChops.subtract(a, inner)
+        light = ImageOps.grayscale(sm.convert("RGB")).point(lambda v: 255 if v > 222 else 0)
+        st = ImageStat.Stat(light, mask=ring)
+        return bool(st.count[0]) and st.mean[0] / 255 > 0.6
+    except Exception:
+        return True
+
+
+def studio_panel(img, w, h):
+    """Foto entera sobre un panel claro con esquinas redondeadas (cuando el recorte no queda limpio)."""
+    panel = Image.new("RGBA", (w, h), (238, 238, 238, 255))
+    ph = fit(img.convert("RGBA"), w - 60, h - 60)
+    panel.alpha_composite(ph, ((w - ph.width) // 2, (h - ph.height) // 2))
+    m = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(m).rounded_rectangle([0, 0, w - 1, h - 1], radius=36, fill=255)
+    panel.putalpha(m)
+    return panel
+
+
 def fit(img, box_w, box_h):
     bb = img.getbbox()
     if bb:
@@ -140,12 +167,12 @@ def card_dpf(img, title, kicker="IMMORTAL WARRIOR"):
     word = random.choice(["TRAIN", "NO LIMITS", "DISCIPLINE", "RELENTLESS", "BEAST MODE"])
     big = f(SANS, 250 if len(word) <= 6 else 170, 900)
     d.text((W / 2, 470), word, font=big, fill=(32, 32, 32), anchor="mm")
-    if clean:
+    if clean and not has_halo(piece):
         p = fit(piece, 860, 940)
         shadow(can, p, (W - p.width) // 2, 200 + (940 - p.height) // 2, strength=160, blur=30, dy=30)
-    else:
-        p = ImageOps.fit(img.convert("RGB"), (W, 1000), Image.LANCZOS)
-        can.paste(p, (0, 110))
+    else:  # recorte con halo o foto con fondo: foto entera en un panel de estudio, nunca un recorte feo
+        p = studio_panel(img, 900, 960)
+        shadow(can, p, (W - p.width) // 2, 190, strength=120, blur=30, dy=24)
     d = ImageDraw.Draw(can)
     d.rectangle([60, 1185, 140, 1193], fill=(214, 30, 38))
     d.text((60, 1215), kicker.upper(), font=f(SANS, 30, 800), fill=(255, 255, 255), anchor="la")
