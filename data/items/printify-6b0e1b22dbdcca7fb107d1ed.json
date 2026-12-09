@@ -1,4 +1,19 @@
 {
+ "atractivo": {
+  "criterios": {
+   "armonia_color": 7.0,
+   "composicion": 4.0,
+   "encuadre": 5.0,
+   "llamativo": 4.0,
+   "modelo": 3.0,
+   "nitidez": 6.0,
+   "sin_distorsion": 7.0
+  },
+  "fecha": "2026-12-09",
+  "foto": "https://images-api.printify.com/mockup/6b0e1b22dbdcca7fb107d1ed/71924/50616/immortal-warrior-discipline-over-motivation-3-training-socks.jpg?camera_label=front",
+  "nota": 5.2,
+  "v": 3
+ },
  "available": true,
  "badge": "new",
  "blueprint_id": 574,
@@ -30,7 +45,7 @@
  "needs_review": false,
  "page": true,
  "price_usd": 26.99,
- "rank": 144,
+ "rank": 145,
  "shipping_usd": 4.99,
  "shipping_worst_usd": 11.89,
  "shop_category": "",

@@ -11,6 +11,20 @@
  "ai_ver": 2,
  "art_note": "Flat vector mockups instead of high-end photography.",
  "art_score": 3,
+ "atractivo": {
+  "criterios": {
+   "armonia_color": 4.0,
+   "composicion": 4.0,
+   "encuadre": 6.0,
+   "llamativo": 2.0,
+   "nitidez": 5.0,
+   "sin_distorsion": 8.0
+  },
+  "fecha": "2026-12-09",
+  "foto": "https://images-api.printify.com/mockup/6b0f6b6f7432ec888f0448e9/171932/121539/dpf-emblem-strength-meets-beauty-2-racerback-tank.jpg?camera_label=front",
+  "nota": 5.1,
+  "v": 3
+ },
  "available": true,
  "badge": "new",
  "blueprint_id": 3038,
@@ -53,7 +67,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 37.99,
- "rank": 110,
+ "rank": 111,
  "shipping_usd": 5.69,
  "shipping_worst_usd": 13.49,
  "shop_category": "",
