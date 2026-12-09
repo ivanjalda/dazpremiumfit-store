@@ -1,0 +1,18 @@
+{
+ "motor": "llms_robots",
+ "grupo": "escaparate",
+ "nombre": "Guía para buscadores de IA",
+ "fecha": "2026-12-09",
+ "ok": true,
+ "seg": 0.4,
+ "ventas": true,
+ "resumen": "llms.txt al día con 15 categorías y 15 productos; robots.txt permite rastrear.",
+ "acciones": [],
+ "necesita_dueno": [],
+ "datos": {
+  "categorias": 15,
+  "bloquea": false,
+  "sitemap_en_robots": true
+ },
+ "firma": "— Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)"
+}

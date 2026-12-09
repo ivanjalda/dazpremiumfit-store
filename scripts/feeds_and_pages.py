@@ -116,6 +116,16 @@ def usd(v):
     return f"${v:,.0f}" if abs(v - round(v)) < 0.005 else f"${v:,.2f}"
 
 
+_SEO = {}
+
+
+def seo_aplicado(pid):
+    """Título, descripción y texto alternativo ya verificados por el equipo (data/seo_aplicado.json); {} si no hay."""
+    if "d" not in _SEO:
+        _SEO["d"] = (load_json("seo_aplicado.json", {}) or {}).get("productos", {})
+    return _SEO["d"].get(pid, {})
+
+
 def product_page(p, site, cat_names):
     name_es, name_en = p.get("name_es", ""), p.get("name_en", "")
     price = (p.get("offer") or {}).get("price_usd", p["price_usd"])
@@ -131,20 +141,23 @@ def product_page(p, site, cat_names):
     }
     sizes = " · ".join(esc(s) for s in p.get("sizes", []))
     buy = (p.get("offer") or {}).get("payment_link") or p.get("stripe_payment_link") or ""
+    seo = seo_aplicado(p["id"])
+    meta_desc = esc(seo.get("meta") or (p.get('desc_en') or p.get('desc_es', ''))[:155])
+    alt0 = esc(seo.get("alt") or name_en or name_es)
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{esc(seo_title(name_en or name_es, ' — DAZ Premium Fit'))}</title>
-<meta name="description" content="{esc((p.get('desc_en') or p.get('desc_es', ''))[:155])}">
+<title>{esc(seo.get("title") or seo_title(name_en or name_es, ' — DAZ Premium Fit'))}</title>
+<meta name="description" content="{meta_desc}">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{url}?lang=en">
 <link rel="alternate" hreflang="es" href="{url}?lang=es">
 <link rel="alternate" hreflang="x-default" href="{url}">
 <meta property="og:type" content="product">
-<meta property="og:title" content="{esc(name_en or name_es)} — DAZ Premium Fit">
-<meta property="og:description" content="{esc((p.get('desc_en') or p.get('desc_es', ''))[:155])}">
+<meta property="og:title" content="{esc(seo.get("title") or (name_en or name_es) + " — DAZ Premium Fit")}">
+<meta property="og:description" content="{meta_desc}">
 <meta property="og:image" content="{esc(imgs[0] if imgs else '')}">
 <meta property="og:url" content="{url}">
 <meta property="product:price:amount" content="{price:.2f}">
@@ -171,7 +184,7 @@ def product_page(p, site, cat_names):
 </header>
 <nav class="mainnav" id="mainNav"></nav><div class="megamenu" id="megaMenu" hidden></div>
 <main id="app" tabindex="-1">
-  <section class="section"><div class="pdp"><div class="gallery">{''.join(f'<div class="shot"><img src="{esc(u)}" alt="{esc(name_en or name_es)}"></div>' for u in imgs[:6])}</div>
+  <section class="section"><div class="pdp"><div class="gallery">{''.join(f'<div class="shot"><img src="{esc(u)}" alt="{alt0 if i == 0 else esc(name_en or name_es) + " — view " + str(i + 1)}"></div>' for i, u in enumerate(imgs[:6]))}</div>
   <div class="pdp-info"><p class="crumbs">{esc(cat[1] or cat[0])}</p><h1>{esc(name_en or name_es)}</h1><div class="pdp-price">{usd(price)}</div>
   <p class="note">{sizes}</p>{f'<a class="btn btn-solid btn-block" href="{esc(buy)}">Buy now · Comprar</a>' if buy else ''}<p class="note" style="margin-top:12px">Free shipping to the USA · Made to order in 2–7 business days · Free replacement or refund if it arrives damaged · Secure checkout by Stripe</p>
   <p class="muted" style="margin-top:20px;white-space:pre-line">{esc(p.get('desc_en', ''))}</p>
@@ -304,14 +317,14 @@ def policy_pages(cfg, site):
 <ul><li><b>Essential browser storage (always on):</b> we use localStorage and sessionStorage, not advertising cookies, to remember your language (dz_lang), currency (dz_cur), cart (dz_cart), favorites (dz_favs), filters (dz_filters), size preferences (dpf_size_prefs) and your cookie choice (dz_consent). It stays on your device.</li>
 <li><b>Anonymous page counters:</b> we count how many times each product page is viewed, without names, emails or IP addresses; the totals are stored in Google Firebase.</li>
 <li><b>Our own analytics (only with your permission):</b> currently switched off. If we turn it on, it runs only after you click &laquo;Accept&raquo; in the cookie notice; it uses a random session code (dz_an_sid) that is deleted when you close the tab, no cookies and no third parties.</li>
-<li><b>Google Analytics and Cloudflare Web Analytics:</b> not active today. Google Analytics would load only after you accept; Cloudflare Web Analytics is cookie-free.</li>
+<li><b>Cloudflare Web Analytics (active):</b> cookie-free, privacy-first page statistics (pages viewed, country, device). It does not use cookies, does not track you across sites and does not build profiles. <b>Google Analytics:</b> not active; it would load only after you accept.</li>
 <li><b>Google sign-in (optional):</b> if you sign in, Google Firebase keeps your session in your browser.</li>
 <li><b>Checkout:</b> payment happens on Stripe's own secure page, which uses its own cookies under its own policy. We never see your card.</li>
 <li><b>Fonts:</b> Google Fonts loads typefaces, so Google receives your IP address as any web server would.</li>
 <li>We do not use advertising or retargeting cookies.</li></ul>
 <p>You can delete this data at any time from your browser settings (clear site data), and change your cookie choice the same way. Questions: {m} · {tel}. See also our <a href="../privacy/">Privacy Policy</a>.</p>
 <h2>Cookies</h2>
-<p>Usamos el almacenamiento imprescindible del navegador (no cookies publicitarias) para recordar tu idioma, divisa, carrito, favoritos, filtros, preferencias de talla y tu elección sobre cookies; no sale de tu dispositivo. Contamos las visitas a cada página de producto de forma anónima, sin nombre, correo ni IP; los totales se guardan en Google Firebase. Nuestra analítica propia hoy está apagada: si la activamos, solo funciona si pulsas «Aceptar» en el aviso, con un código de sesión al azar que se borra al cerrar la pestaña. Google Analytics y Cloudflare Web Analytics hoy no están activos. Si inicias sesión con Google, Firebase guarda tu sesión en tu navegador. El pago se hace en la página segura de Stripe, con sus propias cookies. Google Fonts carga las letras y recibe tu IP como cualquier servidor. Puedes borrar estos datos desde los ajustes de tu navegador. Dudas: {m}.</p>"""),
+<p>Usamos el almacenamiento imprescindible del navegador (no cookies publicitarias) para recordar tu idioma, divisa, carrito, favoritos, filtros, preferencias de talla y tu elección sobre cookies; no sale de tu dispositivo. Contamos las visitas a cada página de producto de forma anónima, sin nombre, correo ni IP; los totales se guardan en Google Firebase. Nuestra analítica propia hoy está apagada: si la activamos, solo funciona si pulsas «Aceptar» en el aviso, con un código de sesión al azar que se borra al cerrar la pestaña. Cloudflare Web Analytics está activo: mide páginas vistas, país y dispositivo sin cookies, sin seguirte entre webs y sin crear perfiles. Google Analytics no está activo. Si inicias sesión con Google, Firebase guarda tu sesión en tu navegador. El pago se hace en la página segura de Stripe, con sus propias cookies. Google Fonts carga las letras y recibe tu IP como cualquier servidor. Puedes borrar estos datos desde los ajustes de tu navegador. Dudas: {m}.</p>"""),
         "policies/terms": ("Terms of Service · Condiciones", f"""
 <h2>Terms of Service</h2>
 <p>This store, dazpremiumfit.com, and the DAZ Premium Fit brand are operated by {co}, {addr}.</p>

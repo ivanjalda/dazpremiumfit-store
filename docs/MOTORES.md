@@ -1,5 +1,7 @@
 # Motores de DAZ Premium Fit
 
+> Desde el 09/12/2026 la lista completa y al día (80 motores reales, con el equipo «Podium») está en `MOTORES.md` en la raíz del repositorio. Esta página queda como historia de los 46 primeros.
+
 Un motor es una función real del negocio que trabaja sola, con un resultado que se puede medir en un archivo de `data/` o en la web. Esta lista se comprueba a mano en cada vuelta y la verifica el vigilante del CEO.
 
 Actualizado el 08/12/2026. Hay **46 motores activos** y 2 programados apagados hasta el sí del dueño (viralidad y analítica), 2 heredados de la mudanza y 1 parado a propósito.

@@ -1,0 +1,16 @@
+{
+ "motor": "utm_canales",
+ "grupo": "ventas",
+ "nombre": "Etiquetador de enlaces",
+ "fecha": "2026-12-09",
+ "ok": false,
+ "seg": 0.0,
+ "ventas": true,
+ "resumen": "ERROR: TypeError: unsupported operand type(s) for *: 'dict' and 'int'",
+ "acciones": [
+  "Revisar el motor utm_canales: TypeError"
+ ],
+ "necesita_dueno": [],
+ "datos": {},
+ "firma": "— Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)"
+}

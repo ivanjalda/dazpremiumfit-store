@@ -1,0 +1,26 @@
+{
+ "motor": "merchant_atributos",
+ "grupo": "escaparate",
+ "nombre": "Preparador de Google Merchant",
+ "fecha": "2026-12-09",
+ "ok": true,
+ "seg": 0.3,
+ "ventas": true,
+ "resumen": "99 % de los productos listos para listados gratuitos de Google; faltas más frecuentes: material (127), color (11), descripción (10).",
+ "acciones": [
+  "Completar material en 127 productos",
+  "Completar color en 11 productos",
+  "Completar descripción en 10 productos"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "listos_pct": 98.8,
+  "faltas": {
+   "color": 11,
+   "descripción": 10,
+   "material": 127,
+   "tallas": 3
+  }
+ },
+ "firma": "— Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)"
+}

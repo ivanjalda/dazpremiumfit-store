@@ -1285,7 +1285,7 @@
     if (a.cloudflare_token) {  // sin cookies: no necesita aviso
       const s = document.createElement('script');
       s.defer = true; s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
-      s.setAttribute('data-cf-beacon', JSON.stringify({ token: a.cloudflare_token }));
+      s.setAttribute('data-cf-beacon', JSON.stringify({ token: a.cloudflare_token, spa: true }));
       document.head.appendChild(s);
     }
     // Con permiso (aviso de cookies): Google Analytics (si hay id) y/o analítica propia (si está encendida)

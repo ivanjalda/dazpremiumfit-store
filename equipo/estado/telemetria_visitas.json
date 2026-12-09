@@ -1,0 +1,22 @@
+{
+ "motor": "telemetria_visitas",
+ "grupo": "observatorio",
+ "nombre": "Comprobador de la medición de visitas",
+ "fecha": "2026-12-09",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": false,
+ "resumen": "Medición de visitas CONECTADA: Cloudflare sí, script sí, Firebase no; vistas por ficha leídas (30 d): 0; panel propio no existe.",
+ "acciones": [
+  "Firebase sin configurar: no hay contadores por producto (el panel de visitas por ficha queda en 0)"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "cloudflare_token": true,
+  "script": true,
+  "firebase": false,
+  "vistas_fichas_30d": 0,
+  "panel_propio": false
+ },
+ "firma": "— Podium · Observatorio, equipo de BETELGEUSE (DAZ Premium Fit)"
+}

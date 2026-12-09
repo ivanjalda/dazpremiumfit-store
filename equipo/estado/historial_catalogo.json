@@ -1,0 +1,38 @@
+{
+ "motor": "historial_catalogo",
+ "grupo": "observatorio",
+ "nombre": "Contador del catálogo",
+ "fecha": "2026-12-09",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": false,
+ "resumen": "161 productos a la venta (0 nuevos y 0 retirados desde la última vuelta); 18 categorías.",
+ "acciones": [],
+ "necesita_dueno": [],
+ "datos": {
+  "total": 161,
+  "nuevos": 0,
+  "retirados": 0,
+  "por_categoria": {
+   "camisetas-deportivas": 13,
+   "camiseta": 16,
+   "conjuntos": 7,
+   "mallas-leggings": 9,
+   "leggings": 11,
+   "abrigo-chaqueta-sueter": 10,
+   "pantalones-cortos": 12,
+   "decor": 18,
+   "gorros-bufandas": 9,
+   "gorro-bufanda": 3,
+   "zapatillas-hombre": 4,
+   "chaqueta-sudadera-sueter": 6,
+   "camisetas-blusas-tops": 14,
+   "vestidos-monos-petos": 6,
+   "pantalones": 6,
+   "falda": 7,
+   "chandal-sudaderas": 8,
+   "zapatillas": 2
+  }
+ },
+ "firma": "— Podium · Observatorio, equipo de BETELGEUSE (DAZ Premium Fit)"
+}

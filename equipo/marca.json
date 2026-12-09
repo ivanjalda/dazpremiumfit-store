@@ -1,0 +1,135 @@
+{
+ "nombre": "DAZ Premium Fit",
+ "nombre_corto": "DAZ Premium Fit",
+ "dominio": "dazpremiumfit.com",
+ "repo": "dazpremiumfit-store",
+ "equipo": "Podium",
+ "jefe": "BETELGEUSE",
+ "direccion": "RIGEL",
+ "email": "info@dazpremiumfit.com",
+ "logo": "https://dazpremiumfit.com/assets/brand/logo-512.jpg",
+ "tipo": "deporte",
+ "grupos": {
+  "escaparate": {
+   "puesto": "Escaparate (SEO y catálogo)",
+   "persona": "Cuida que cada ficha se vea y se encuentre perfecta. Le obsesionan los títulos, las fotos y los datos. KPI: fichas con SEO verificado, errores de catálogo."
+  },
+  "ventas": {
+   "puesto": "Salón de Ventas",
+   "persona": "Trae clientes y pedidos con métodos gratis: Pinterest, TikTok, correo, foros, creadores, packs. KPI: visitas con origen medido, correos captados, conversión de ficha."
+  },
+  "observatorio": {
+   "puesto": "Observatorio",
+   "persona": "Mide: visitas, cobro, crecimiento del catálogo. Si no se mide, no existe. KPI: medición conectada, fichas con cobro."
+  },
+  "guardia": {
+   "puesto": "Guardia",
+   "persona": "Seguridad, privacidad y funcionamiento. Nada de secretos expuestos, nada de promesas que la web no cumple. KPI: hallazgos abiertos, ejecuciones fallidas."
+  },
+  "direccion": {
+   "puesto": "Dirección del equipo",
+   "persona": "Resume y prioriza para el director."
+  }
+ },
+ "modificadores": [
+  "gym",
+  "workout",
+  "bodybuilding",
+  "training",
+  "gift for gym lover"
+ ],
+ "hashtags": [
+  "#DAZPremiumFit",
+  "#GymWear",
+  "#TrainHard",
+  "#Bodybuilding",
+  "#WorkoutStyle"
+ ],
+ "descripcion_ia": "Premium gym and training apparel for women and men: leggings, compression, hoodies and gym essentials, made to order with free tracked shipping.",
+ "tableros": [
+  "Women's Gym Leggings",
+  "Men's Gym Shirts",
+  "Compression & Tights",
+  "Gym Hoodies & Jackets",
+  "Gym Gifts Under $50",
+  "Training Essentials"
+ ],
+ "formatos_video": [
+  "POV: your {n} survives leg day.",
+  "Gym check: why the {n} stays in place during squats.",
+  "3 ways to train in the {n}.",
+  "The gift your gym partner will actually use: {n}.",
+  "Rep 1 to rep 50: the {n} does not move."
+ ],
+ "preguntas_foros": [
+  [
+   "What should I look for in gym leggings that do not go see-through?",
+   "Check the fabric weight and do the squat test in good light: opaque, squat-proof leggings usually have a dense knit and a high-waist, flat-seam construction. Size by waist and hip measurements, not by habit."
+  ],
+  [
+   "What is the best fabric for training in a hot gym?",
+   "Moisture-wicking polyester or nylon blends dry faster than cotton; look for light mesh panels and flat seams to avoid chafing. Cotton is fine for post-workout or cold-weather layers."
+  ],
+  [
+   "How do I choose a gym gift for someone who trains every day?",
+   "Pick consumables or essentials they use every week: a quality training shirt, compression tights, a hoodie for warm-ups. Avoid guessing sizes: check the size guide or choose accessories."
+  ]
+ ],
+ "segmentos_creadores": [
+  "gym and bodybuilding training",
+  "women's workout and leggings",
+  "calisthenics and home workouts",
+  "fitness gift guides"
+ ],
+ "hoja_estilos": "/assets/style.css",
+ "no_cuentan": {
+  "dz_common.py": "ayuda común",
+  "mirror_shopify_images.py": "heredado de la mudanza de Shopify (ya cerrada)",
+  "shopify_import.py": "heredado de la mudanza de Shopify (ya cerrada)",
+  "importar_dazmond.py": "parado a propósito: no mezclar negocios"
+ },
+ "existentes": {
+  "analitica.py": "apagado (la medición se hace ahora con Cloudflare Web Analytics sin cookies; no cuenta)",
+  "viralidad.py": "apagado hasta el sí del dueño (no cuenta)"
+ },
+ "motores": [
+  "seo_titulos_aplicar",
+  "huecos_palabras_clave",
+  "landings_nuevas",
+  "enlaces_internos",
+  "alt_imagenes",
+  "merchant_atributos",
+  "feeds_salud",
+  "llms_robots",
+  "descripciones_calidad",
+  "traduccion_paridad",
+  "galeria_fotos",
+  "tallas_cobertura",
+  "pines_pinterest",
+  "ganchos_tiktok",
+  "secuencias_brevo",
+  "paquetes_cruzadas",
+  "empuje_semana",
+  "precios_coherencia",
+  "fechas_clave",
+  "respuestas_foros",
+  "creadores_alianzas",
+  "cro_fichas",
+  "captacion_formulario",
+  "utm_canales",
+  "pagina_404",
+  "telemetria_visitas",
+  "cobro_publico",
+  "historial_catalogo",
+  "secretos_repo",
+  "contacto_marca",
+  "privacidad_coherencia",
+  "salud_workflows",
+  "imagenes_vivas",
+  "sitemap_cobertura"
+ ],
+ "promesa_envio": "Free shipping on every order, tracked delivery.",
+ "faq_envio": "Every piece is made to order: 2 to 7 business days to make it, then usually 5 to 15 business days of tracked delivery.",
+ "faq_devolucion": "Free replacement or full refund if it arrives damaged, defective or wrong (30 days); made-to-order pieces are not returnable for change of mind.",
+ "plazo_max_dias": 22
+}

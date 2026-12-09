@@ -1,0 +1,23 @@
+{
+ "motor": "captacion_formulario",
+ "grupo": "ventas",
+ "nombre": "Vigilante de la captación de correos",
+ "fecha": "2026-12-09",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": true,
+ "resumen": "Formularios configurados: 0; responden: 0; en portada: sí; en fichas: sí.",
+ "acciones": [
+  "No hay formulario de Brevo configurado: no se captan correos"
+ ],
+ "necesita_dueno": [
+  "Crear en Brevo el formulario de suscripción (inglés y español) y pasar su dirección al equipo; ahora no se captan correos."
+ ],
+ "datos": {
+  "configurados": 0,
+  "vivos": 0,
+  "portada": true,
+  "ficha": true
+ },
+ "firma": "— Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)"
+}

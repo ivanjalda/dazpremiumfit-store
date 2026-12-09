@@ -1,0 +1,23 @@
+{
+ "motor": "feeds_salud",
+ "grupo": "escaparate",
+ "nombre": "Inspector de catálogos para buscadores",
+ "fecha": "2026-12-09",
+ "ok": true,
+ "seg": 1.1,
+ "ventas": true,
+ "resumen": "1744 artículos en 2 catálogos; 0 problemas; catálogo propio: 161 productos.",
+ "acciones": [],
+ "necesita_dueno": [],
+ "datos": {
+  "feeds/catalogo-en.xml": {
+   "articulos": 872,
+   "problemas": {}
+  },
+  "feeds/catalogo-es.xml": {
+   "articulos": 872,
+   "problemas": {}
+  }
+ },
+ "firma": "— Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)"
+}
