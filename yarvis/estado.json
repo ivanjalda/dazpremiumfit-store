@@ -3,7 +3,7 @@
  "repo": "dazpremiumfit-store",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-09T14:57:57+00:00",
+ "actualizado": "2026-12-09T20:43:36+00:00",
  "dominio": "dazpremiumfit.com",
  "web": {
   "responde": true,
@@ -33,6 +33,9 @@
   "telegram": true
  },
  "automatizaciones": {
+  "aprendizaje.yml": [
+   "37 14 * * *"
+  ],
   "bot-telegram.yml": [
    "*/30 * * * *"
   ],
@@ -41,6 +44,9 @@
    "11 */3 * * *"
   ],
   "dpf-diario.yml": [],
+  "equipo-diario.yml": [
+   "37 14 * * *"
+  ],
   "medico-y-mejora.yml": [
    "56 * * * *"
   ],
@@ -63,37 +69,47 @@
  "ejecuciones": {
   "publicar-redes.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T14:04:08Z",
+   "fecha": "2026-12-09T20:05:33Z",
    "fallos_recientes": 0
   },
-  "bot-telegram.yml": {
+  "aprendizaje.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T14:53:17Z",
-   "fallos_recientes": 0
-  },
-  "tienda-cada-hora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T14:03:56Z",
-   "fallos_recientes": 0
-  },
-  "medico-y-mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T14:54:07Z",
+   "fecha": "2026-12-09T19:57:18Z",
    "fallos_recientes": 0
   },
   "publicar-web.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T10:59:12Z",
+   "fecha": "2026-12-09T19:58:43Z",
    "fallos_recientes": 0
   },
-  "director-yarvis.yml": {
+  "tienda-cada-hora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T09:05:58Z",
+   "fecha": "2026-12-09T20:03:28Z",
+   "fallos_recientes": 0
+  },
+  "bot-telegram.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T19:57:30Z",
    "fallos_recientes": 0
   },
   "motor-diario.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T09:32:36Z",
+   "fecha": "2026-12-09T19:10:45Z",
+   "fallos_recientes": 0
+  },
+  "medico-y-mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T19:53:41Z",
+   "fallos_recientes": 0
+  },
+  "equipo-diario.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T18:30:00Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T14:58:08Z",
    "fallos_recientes": 0
   }
  },
