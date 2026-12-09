@@ -2,7 +2,7 @@
 
 Un motor es una función real del negocio que trabaja sola, con un resultado que se puede medir en un archivo de `data/` o en la web. Esta lista se comprueba a mano en cada vuelta y la verifica el vigilante del CEO.
 
-Actualizado el 08/12/2026. Hay **40 motores activos**, 2 heredados de la mudanza y 1 parado a propósito.
+Actualizado el 08/12/2026. Hay **46 motores activos** y 2 programados apagados hasta el sí del dueño (viralidad y analítica), 2 heredados de la mudanza y 1 parado a propósito.
 
 ## Los 10 obligatorios
 
@@ -63,6 +63,14 @@ Actualizado el 08/12/2026. Hay **40 motores activos**, 2 heredados de la mudanza
 | 38 | Asistente del dueño | contesta con datos reales por Telegram | asistente.py | al escribirle | data/journal.json |
 | 39 | Enlaces rotos | cada enlace interno, foto y script de todas las páginas y del mapa del sitio | enlaces_rotos.py | diario | data/enlaces.json |
 | 40 | Velocidad | peso de cada página tipo contra el presupuesto de móvil | velocidad_web.py | diario | data/velocidad.json |
+| 41 | Margen real | beneficio real por pieza, suscripción y pedido (peor envío + Stripe) | margen_real.py | diario | data/margenes.json |
+| 42 | Alertas del proveedor | subidas de coste o envío y piezas que el proveedor deja de dar | alertas_proveedor.py | diario | data/alertas_proveedor.json |
+| 43 | Equilibrio del catálogo | huecos por línea y tipo; prioriza el estudio de diseño | equilibrio_catalogo.py | diario | data/prioridades_diseno.json |
+| 44 | SEO de fichas | título, descripción, h1, fotos, hreflang y JSON-LD de 173 páginas | seo_fichas.py | diario | data/seo_fichas.json |
+| 45 | Calendario de campañas | campaña de EE. UU. con plazos de entrega honestos, sin descuentos | calendario_campanas.py | diario | data/calendario.json, web_tuning.json → campana |
+| 46 | Variedad en redes | no repetir piezas en 14 días y equilibrar líneas | redes_variedad.py | diario | data/redes_variedad.json |
+| — | Viralidad (apagado) | aprende hora, gancho y formato ganadores | viralidad.py | diario al encender | data/viralidad.json |
+| — | Analítica con consentimiento (apagada) | embudo, más vistos y previsión semanal | analitica.py | diario al encender | data/analitica.json |
 
 ## Heredados y parados
 
