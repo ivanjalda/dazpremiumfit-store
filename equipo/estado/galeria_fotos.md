@@ -1,16 +1,16 @@
 # Inspector de galerías
 
-**14 de 161 productos con 1 foto o ninguna; media 3.0 fotos por producto.**
+**13 de 153 productos con 1 foto o ninguna; media 3.0 fotos por producto.**
 
 ## Acciones
-- Completar galería de 14 productos (prioridad: los de más puntuación)
+- Completar galería de 13 productos (prioridad: los de más puntuación)
 
 | Fotos | Productos |
 |---|---|
-| 1 | 14 |
-| 2 | 51 |
-| 3 | 28 |
-| 4 | 58 |
+| 1 | 13 |
+| 2 | 48 |
+| 3 | 27 |
+| 4 | 55 |
 | 5 | 8 |
 | 6 | 2 |
 

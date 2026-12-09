@@ -1,6 +1,6 @@
 # Auditor de conversión
 
-**Nota media de conversión 10.0/10 en 161 fichas; lo que más falta: nada.**
+**Nota media de conversión 10.0/10 en 153 fichas; lo que más falta: nada.**
 
 | Nota | Ficha más débil | Falta |
 |---|---|---|
@@ -12,7 +12,7 @@
 | 10.0 | Black Athletic Skort · Iron Grey |  |
 | 10.0 | Built Different Gym Sack |  |
 | 10.0 | Built Different Snapback Cap |  |
-| 10.0 | Bunny Gold Joggers |  |
 | 10.0 | Bunny Gold Sport Skirt |  |
+| 10.0 | Bunny Gold Sports Skirt · Iron Grey |  |
 
 — Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)

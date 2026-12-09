@@ -4,15 +4,15 @@
  "nombre": "Revisor de precios",
  "fecha": "2026-12-09",
  "ok": true,
- "seg": 0.0,
+ "seg": 0.1,
  "ventas": true,
- "resumen": "18 precios atípicos frente a su categoría; 0 productos que pierden dinero tras la comisión de Stripe.",
+ "resumen": "17 precios atípicos frente a su categoría; 0 productos que pierden dinero tras la comisión de Stripe.",
  "acciones": [
-  "Revisar 18 precios atípicos"
+  "Revisar 17 precios atípicos"
  ],
  "necesita_dueno": [],
  "datos": {
-  "atipicos": 18,
+  "atipicos": 17,
   "perdida": 0
  },
  "firma": "— Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)"

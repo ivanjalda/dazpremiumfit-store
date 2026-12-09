@@ -3,14 +3,14 @@
  "grupo": "guardia",
  "nombre": "Comprobador de fotos",
  "fecha": "2026-12-09",
- "ok": true,
- "seg": 1.5,
+ "ok": false,
+ "seg": 0.9,
  "ventas": false,
- "resumen": "Sin salida a Internet en esta vuelta: no se pudo comprobar la muestra de fotos.",
- "acciones": [],
+ "resumen": "ERROR: ValueError: unknown url type: 'assets/verified/wish4/creatine.jpg'",
+ "acciones": [
+  "Revisar el motor imagenes_vivas: ValueError"
+ ],
  "necesita_dueno": [],
- "datos": {
-  "comprobadas": 0
- },
+ "datos": {},
  "firma": "— Podium · Guardia, equipo de BETELGEUSE (DAZ Premium Fit)"
 }

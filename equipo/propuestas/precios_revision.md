@@ -3,9 +3,7 @@
 ## Atípicos
 | Producto | Precio | Mediana categoría | Categoría |
 |---|---|---|---|
-| Immortal Warrior Long Sleeve Tee | 60.99 | 28.99 | hombre/camiseta |
 | Immortal Warrior Tiger Tee · Navy | 61.99 | 28.99 | hombre/camiseta |
-| Immortal Warrior Compression Tights | 43.99 | 84.99 | hombre/mallas-leggings |
 | Strength Brushstrokes Leggings | 24.99 | 58.99 | mujer/leggings |
 | Rebel Hearts Pocket Leggings | 26.99 | 58.99 | mujer/leggings |
 | Purple Star Pocket Leggings | 26.99 | 58.99 | mujer/leggings |
@@ -18,6 +16,7 @@
 | Long Sleeve Crop Top | 55.99 | 26.99 | mujer/camisetas-blusas-tops |
 | Unstoppable Grace Sports Bra | 63.99 | 26.99 | mujer/camisetas-blusas-tops |
 | DPF Essential Sports Bra | 63.99 | 26.99 | mujer/camisetas-blusas-tops |
+| No Gain Sport Dress | 66.99 | 36.99 | mujer/vestidos-monos-petos |
 | Black Athletic Skort · Iron Grey | 107.99 | 47.99 | mujer/falda |
 | Bunny Violet Sport Skirt · Black | 107.99 | 47.99 | mujer/falda |
 | Plume High-Waisted Performance Skirt | 22.99 | 47.99 | mujer/falda |
