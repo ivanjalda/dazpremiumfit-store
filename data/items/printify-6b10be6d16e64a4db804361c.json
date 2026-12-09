@@ -1,5 +1,17 @@
 {
+ "ai_cats": [
+  "hombre/abrigo-chaqueta-sueter",
+  "mujer/chaqueta-sudadera-sueter"
+ ],
+ "ai_color": "black",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "jacket",
+ "ai_ver": 2,
+ "art_note": "Flat vector-style mockups lacking realistic lighting, texture, and dimension.",
+ "art_score": 3,
  "atractivo": {
   "criterios": {
    "armonia_color": 2.0,
@@ -20,12 +32,14 @@
  "categories": [
   "hombre/abrigo-chaqueta-sueter"
  ],
- "cats_curador": "2026-12-03",
+ "cats_curador": "2026-12-09",
  "cg": "printify-6b10be6d16e64a4db804361c",
  "color": "Black",
  "created": "2026-12-03",
- "desc_en": "Built to train hard. Made to order, comfortable and durable for every session.",
- "desc_es": "Hecha para entrenar duro. Producida bajo demanda, cómoda y resistente para cada sesión.",
+ "desc_en": "Engineered for absolute exigency. This three-zip jacket merges technical functionality with a refined aesthetic. Each piece is made to order to ensure absolute exclusivity. Clean lines and a structured silhouette deliver an imposing presence inside and outside the training space. An essential garment for those who command their environment with relentless discipline and absolute focus. Available with worldwide shipping.",
+ "desc_es": "Diseñada para la exigencia absoluta. Esta chaqueta de tres cierres combina funcionalidad técnica y una estética depurada. Cada pieza se confecciona bajo pedido para garantizar la exclusividad absoluta. Las líneas limpias y la silueta estructurada ofrecen una presencia imponente dentro y fuera del entrenamiento. Un elemento esencial para quienes dominan su entorno con disciplina implacable y enfoque absoluto. Disponible con envío internacional.",
+ "details_en": "· Made to order\n· Three-zip closure\n· Worldwide shipping",
+ "details_es": "· Hecho bajo pedido\n· Cierre de tres cremalleras\n· Envío a todo el mundo",
  "display_images": [
   "https://images-api.printify.com/mockup/6b10be6d16e64a4db804361c/205022/140513/immortal-warrior-outwork-everyone-3-zip-jacket.jpg?camera_label=back",
   "https://images-api.printify.com/mockup/6b10be6d16e64a4db804361c/205022/140509/immortal-warrior-outwork-everyone-3-zip-jacket.jpg?camera_label=left-chest",
@@ -41,18 +55,19 @@
  "id": "printify-6b10be6d16e64a4db804361c",
  "img_checked": "2026-12-03",
  "look": [
+  "interestprint-interestprint-dpf-soccer-suit-warrior-black",
   "interestprint-interestprint-dpf-rugby-long-sleeve-tiger-gold",
-  "interestprint-interestprint-dpf-basketball-suit-tiger-red",
   "printify-6b1754888ffd118fb90f7d88",
   "printify-6b18a4409d8513157710fee1-black"
  ],
  "material": "",
- "name_en": "Immortal Warrior Outwork Jacket · Black",
- "name_es": "Chaqueta Immortal Warrior Outwork · Negro",
+ "name_en": "Immortal Warrior 3 Zip Jacket",
+ "name_es": "Chaqueta Immortal Warrior 3 Zips",
  "needs_review": false,
+ "needs_studio": true,
  "page": false,
  "price_usd": 93.99,
- "rank": 183,
+ "rank": 97,
  "shipping_usd": 10.39,
  "shipping_worst_usd": 18.49,
  "shop_category": "",
