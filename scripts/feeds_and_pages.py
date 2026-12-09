@@ -31,6 +31,12 @@ SUB_CAT = [(r"pantalones-cortos|shorts", "207"), (r"falda", "1581"), (r"vestidos
            (r"conjuntos", "5322"), (r"camis|top|polo|blusa|bodies|sudadera|chandal|sueter", "212")]
 
 
+
+def seo_title(base, suffix, limit=65):
+    """Título de Google de 65 caracteres como mucho: si con la marca no cabe, va sin ella (ya está en la página)."""
+    base = str(base or "").strip()
+    return base + suffix if len(base + suffix) <= limit else base[:limit].rstrip()
+
 def google_cat(p):
     import re as _re
     c = (p.get("categories") or [""])[0]
@@ -130,7 +136,7 @@ def product_page(p, site, cat_names):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{esc(name_en or name_es)} — DAZ Premium Fit</title>
+<title>{esc(seo_title(name_en or name_es, ' — DAZ Premium Fit'))}</title>
 <meta name="description" content="{esc((p.get('desc_en') or p.get('desc_es', ''))[:155])}">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{url}?lang=en">
@@ -338,7 +344,7 @@ def policy_pages(cfg, site):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} — DAZ Premium Fit</title>
+<title>{seo_title(title, ' — DAZ Premium Fit')}</title>
 <link rel="canonical" href="{site}/{path}/">
 <link rel="alternate" hreflang="en" href="{site}/{path}/?lang=en">
 <link rel="alternate" hreflang="es" href="{site}/{path}/?lang=es">

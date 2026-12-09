@@ -163,7 +163,7 @@ def page(site, lang, i, items, all_topics):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{escape(h1)} | DAZ Premium Fit</title>
+<title>{escape(h1 + ' | DAZ Premium Fit' if len(h1) + 18 <= 65 else h1[:65].rstrip())}</title>
 <meta name="description" content="{escape(desc)}">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="{lang}" href="{url}">
