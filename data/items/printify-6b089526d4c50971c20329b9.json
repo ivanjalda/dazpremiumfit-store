@@ -12,6 +12,7 @@
  "art_score": 5,
  "audited": "2026-11-28",
  "available": true,
+ "badge": "new",
  "blueprint_id": 88,
  "categories": [
   "mujer/camisetas-deportivas"
@@ -43,16 +44,24 @@
   "interestprint-interestprint-dpf-yoga-vest-set-bunny-pink",
   "printify-6b17718a11d72c3eeb079b7c",
   "printify-6b1763b284e98ada1e022c95",
-  "printify-6b17549e016776346809640e"
+  "interestprint-interestprint-dpf-yoga-top-yj037-bunny-violet"
  ],
  "material": "",
  "name_en": "Tough Bitch White Tee",
  "name_es": "Camiseta Blanca Tough Bitch",
  "needs_review": false,
  "needs_studio": true,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/eVqbJ2gDGfX6fD09uC1hd0i",
+  "pct": 7,
+  "price_usd": 43.0,
+  "ref_price_usd": 45.99
+ },
  "page": true,
  "price_usd": 45.99,
- "rank": 87,
+ "rank": 236,
  "shipping_usd": 23.99,
  "shipping_worst_usd": 23.99,
  "shop_category": "",
@@ -181,6 +190,7 @@
   "13487469769302671050"
  ],
  "source_title": "Tough Bitch White Edition Women's White Tee",
+ "stripe_offer_link": "https://buy.stripe.com/eVqbJ2gDGfX6fD09uC1hd0i",
  "stripe_payment_link": "https://buy.stripe.com/cNi9AUfzCh1a3Ui8qy1h10m",
  "supplier": "Printify",
  "supplier_id": "6b089526d4c50971c20329b9",

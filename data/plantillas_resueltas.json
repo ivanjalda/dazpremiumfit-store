@@ -2799,21 +2799,21 @@
     "v": 2
   },
   "gorra-snapback|Maroon": {
-    "blueprint_id": 5831,
-    "blueprint": "Snapback Cap",
+    "blueprint_id": 1526,
+    "blueprint": "Flat Bill Snapback",
     "provider_id": 217,
     "provider": "Fulfill Engine",
     "variant_ids": [
-      259137
+      109566
     ],
-    "position": "front_left_dtf",
+    "position": "front",
     "positions": [
-      "front_left_dtf"
+      "front"
     ],
     "areas": {
-      "front_left_dtf": [
-        750,
-        705
+      "front": [
+        1200,
+        675
       ]
     },
     "v": 2

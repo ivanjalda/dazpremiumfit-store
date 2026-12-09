@@ -21,7 +21,7 @@
   "fx": {
     "base": "USD",
     "EUR": 0.922,
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   },
   "pricing": {
     "default_markup": 2.6,
@@ -317,7 +317,7 @@
     "enabled": true,
     "per_run": 12,
     "model": "gemini-2.5-flash-image",
-    "blocked_on": "2026-12-08",
+    "blocked_on": "2026-12-09",
     "blocked_reason": "bloqueado: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://a"
   },
   "store_rules": {
@@ -375,6 +375,20 @@
     "dias": 30,
     "min_publicaciones": 10,
     "explorar": true,
-    "horas_permitidas_utc": [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 0, 1, 2]
+    "horas_permitidas_utc": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      0,
+      1,
+      2
+    ]
   }
 }
