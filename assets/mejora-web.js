@@ -53,8 +53,36 @@
     return out;
   }
 
+  /* Franja de campaña de EE. UU. (la decide scripts/calendario_campanas.py en la clave «campana»).
+     Discreta, bilingüe y reversible: si no hay texto, está fuera de fechas o la persona la cierra, no se pinta. */
+  function paintCampaign() {
+    try {
+      curLang();
+      var c = T && T.campana, old = document.getElementById('mw-campana');
+      var txt = c ? L(c, 'text') : '';
+      var hoy = new Date().toISOString().slice(0, 10);
+      var vale = txt && (!c.desde || c.desde <= hoy) && (!c.hasta || hoy <= c.hasta);
+      try { if (vale && sessionStorage.getItem('mw-campana-off') === (c.id || '1')) vale = false; } catch (e) {}
+      if (!vale) { if (old) old.parentNode.removeChild(old); return; }
+      if (old) { old.firstChild.textContent = txt; return; }
+      var bar = document.querySelector('.topbar');
+      if (!bar || !bar.parentNode) return;
+      var d = document.createElement('div');
+      d.id = 'mw-campana'; d.setAttribute('role', 'note');
+      d.style.cssText = 'text-align:center;font-size:12px;letter-spacing:.04em;padding:6px 36px;background:#111;color:#e8e2d6;border-bottom:1px solid #2a2a2a;position:relative';
+      var sp = document.createElement('span'); sp.textContent = txt; d.appendChild(sp);
+      var x = document.createElement('button');
+      x.type = 'button'; x.setAttribute('aria-label', LANG === 'es' ? 'Cerrar' : 'Close'); x.textContent = '\u2715';
+      x.style.cssText = 'position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:0;color:inherit;cursor:pointer;font-size:12px;opacity:.7';
+      x.onclick = function () { try { sessionStorage.setItem('mw-campana-off', c.id || '1'); } catch (e) {} d.parentNode.removeChild(d); };
+      d.appendChild(x);
+      bar.parentNode.insertBefore(d, bar.nextSibling);
+    } catch (e) {}
+  }
+
   function apply() {
     if (!T) return;
+    paintCampaign();
     var app = document.getElementById('app');
     if (!app) return;
     curLang();

@@ -1,0 +1,235 @@
+{
+  "zona": "EE. UU.",
+  "dias_laborables_peor_caso": 22,
+  "nota": "Calendario fijo. La campaña de cada día la decide scripts/calendario_campanas.py.",
+  "eventos": [
+    {
+      "id": "ano_nuevo",
+      "nombre": "Año Nuevo y propósitos",
+      "anio": 2026,
+      "desde": "2025-12-01",
+      "hasta": "2026-01-31",
+      "entrega_antes_de": null
+    },
+    {
+      "id": "san_valentin",
+      "nombre": "San Valentín",
+      "anio": 2026,
+      "desde": "2026-01-02",
+      "hasta": "2026-02-14",
+      "entrega_antes_de": "2026-02-14",
+      "ultimo_dia_para_pedir_peor_caso": "2026-01-13"
+    },
+    {
+      "id": "summer_body",
+      "nombre": "Primavera y «summer body»",
+      "anio": 2026,
+      "desde": "2026-03-01",
+      "hasta": "2026-06-20",
+      "entrega_antes_de": null
+    },
+    {
+      "id": "dia_madre",
+      "nombre": "Día de la Madre",
+      "anio": 2026,
+      "desde": "2026-03-20",
+      "hasta": "2026-05-10",
+      "entrega_antes_de": "2026-05-10",
+      "ultimo_dia_para_pedir_peor_caso": "2026-04-08"
+    },
+    {
+      "id": "dia_padre",
+      "nombre": "Día del Padre",
+      "anio": 2026,
+      "desde": "2026-05-01",
+      "hasta": "2026-06-21",
+      "entrega_antes_de": "2026-06-21",
+      "ultimo_dia_para_pedir_peor_caso": "2026-05-18"
+    },
+    {
+      "id": "memorial_day",
+      "nombre": "Memorial Day",
+      "anio": 2026,
+      "desde": "2026-05-21",
+      "hasta": "2026-05-25",
+      "entrega_antes_de": null
+    },
+    {
+      "id": "vuelta_al_cole",
+      "nombre": "Vuelta al cole",
+      "anio": 2026,
+      "desde": "2026-08-01",
+      "hasta": "2026-09-10",
+      "entrega_antes_de": null
+    },
+    {
+      "id": "navidad",
+      "nombre": "Navidad",
+      "anio": 2026,
+      "desde": "2026-11-01",
+      "hasta": "2026-12-24",
+      "entrega_antes_de": "2026-12-24",
+      "ultimo_dia_para_pedir_peor_caso": "2026-11-23"
+    },
+    {
+      "id": "black_friday",
+      "nombre": "Black Friday y Cyber Monday",
+      "anio": 2026,
+      "desde": "2026-11-27",
+      "hasta": "2026-11-30",
+      "entrega_antes_de": null
+    },
+    {
+      "id": "ano_nuevo",
+      "nombre": "Año Nuevo y propósitos",
+      "anio": 2027,
+      "desde": "2026-12-01",
+      "hasta": "2027-01-31",
+      "entrega_antes_de": null
+    },
+    {
+      "id": "san_valentin",
+      "nombre": "San Valentín",
+      "anio": 2027,
+      "desde": "2027-01-02",
+      "hasta": "2027-02-14",
+      "entrega_antes_de": "2027-02-14",
+      "ultimo_dia_para_pedir_peor_caso": "2027-01-12"
+    },
+    {
+      "id": "summer_body",
+      "nombre": "Primavera y «summer body»",
+      "anio": 2027,
+      "desde": "2027-03-01",
+      "hasta": "2027-06-20",
+      "entrega_antes_de": null
+    },
+    {
+      "id": "dia_madre",
+      "nombre": "Día de la Madre",
+      "anio": 2027,
+      "desde": "2027-03-20",
+      "hasta": "2027-05-09",
+      "entrega_antes_de": "2027-05-09",
+      "ultimo_dia_para_pedir_peor_caso": "2027-04-07"
+    },
+    {
+      "id": "dia_padre",
+      "nombre": "Día del Padre",
+      "anio": 2027,
+      "desde": "2027-05-01",
+      "hasta": "2027-06-20",
+      "entrega_antes_de": "2027-06-20",
+      "ultimo_dia_para_pedir_peor_caso": "2027-05-17"
+    },
+    {
+      "id": "memorial_day",
+      "nombre": "Memorial Day",
+      "anio": 2027,
+      "desde": "2027-05-27",
+      "hasta": "2027-05-31",
+      "entrega_antes_de": null
+    },
+    {
+      "id": "vuelta_al_cole",
+      "nombre": "Vuelta al cole",
+      "anio": 2027,
+      "desde": "2027-08-01",
+      "hasta": "2027-09-10",
+      "entrega_antes_de": null
+    },
+    {
+      "id": "navidad",
+      "nombre": "Navidad",
+      "anio": 2027,
+      "desde": "2027-11-01",
+      "hasta": "2027-12-24",
+      "entrega_antes_de": "2027-12-24",
+      "ultimo_dia_para_pedir_peor_caso": "2027-11-22"
+    },
+    {
+      "id": "black_friday",
+      "nombre": "Black Friday y Cyber Monday",
+      "anio": 2027,
+      "desde": "2027-11-26",
+      "hasta": "2027-11-29",
+      "entrega_antes_de": null
+    },
+    {
+      "id": "ano_nuevo",
+      "nombre": "Año Nuevo y propósitos",
+      "anio": 2028,
+      "desde": "2027-12-01",
+      "hasta": "2028-01-31",
+      "entrega_antes_de": null
+    },
+    {
+      "id": "san_valentin",
+      "nombre": "San Valentín",
+      "anio": 2028,
+      "desde": "2028-01-02",
+      "hasta": "2028-02-14",
+      "entrega_antes_de": "2028-02-14",
+      "ultimo_dia_para_pedir_peor_caso": "2028-01-12"
+    },
+    {
+      "id": "summer_body",
+      "nombre": "Primavera y «summer body»",
+      "anio": 2028,
+      "desde": "2028-03-01",
+      "hasta": "2028-06-20",
+      "entrega_antes_de": null
+    },
+    {
+      "id": "dia_madre",
+      "nombre": "Día de la Madre",
+      "anio": 2028,
+      "desde": "2028-03-20",
+      "hasta": "2028-05-14",
+      "entrega_antes_de": "2028-05-14",
+      "ultimo_dia_para_pedir_peor_caso": "2028-04-12"
+    },
+    {
+      "id": "dia_padre",
+      "nombre": "Día del Padre",
+      "anio": 2028,
+      "desde": "2028-05-01",
+      "hasta": "2028-06-18",
+      "entrega_antes_de": "2028-06-18",
+      "ultimo_dia_para_pedir_peor_caso": "2028-05-16"
+    },
+    {
+      "id": "memorial_day",
+      "nombre": "Memorial Day",
+      "anio": 2028,
+      "desde": "2028-05-25",
+      "hasta": "2028-05-29",
+      "entrega_antes_de": null
+    },
+    {
+      "id": "vuelta_al_cole",
+      "nombre": "Vuelta al cole",
+      "anio": 2028,
+      "desde": "2028-08-01",
+      "hasta": "2028-09-10",
+      "entrega_antes_de": null
+    },
+    {
+      "id": "navidad",
+      "nombre": "Navidad",
+      "anio": 2028,
+      "desde": "2028-11-01",
+      "hasta": "2028-12-24",
+      "entrega_antes_de": "2028-12-24",
+      "ultimo_dia_para_pedir_peor_caso": "2028-11-21"
+    },
+    {
+      "id": "black_friday",
+      "nombre": "Black Friday y Cyber Monday",
+      "anio": 2028,
+      "desde": "2028-11-24",
+      "hasta": "2028-11-27",
+      "entrega_antes_de": null
+    }
+  ]
+}

@@ -64,6 +64,18 @@ jobs:
           python scripts/alertas_proveedor.py || true
           python scripts/equilibrio_catalogo.py || true
 
+      - name: 1e. Revisión SEO de todas las fichas y páginas de búsqueda (una vez al día; solo lee; nunca rompe la vuelta)
+        continue-on-error: true
+        run: python scripts/seo_fichas.py || true
+
+      - name: 1f. Calendario de campañas de EE. UU. (franja honesta según plazos reales; sin descuentos; nunca rompe la vuelta)
+        continue-on-error: true
+        run: python scripts/calendario_campanas.py || true
+
+      - name: 1g. Variedad en redes (qué evitar y qué preferir al elegir productos; nunca rompe la vuelta)
+        continue-on-error: true
+        run: python scripts/redes_variedad.py || true
+
       - name: 2. Informe diario por Telegram
         run: python scripts/daily_report.py
 
