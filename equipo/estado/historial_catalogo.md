@@ -1,6 +1,6 @@
 # Contador del catálogo
 
-**153 productos a la venta (0 nuevos y 8 retirados desde la última vuelta); 18 categorías.**
+**153 productos a la venta (0 nuevos y 0 retirados desde la última vuelta); 18 categorías.**
 
 | Día | Productos |
 |---|---|

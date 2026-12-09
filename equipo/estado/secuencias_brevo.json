@@ -3,14 +3,17 @@
  "grupo": "ventas",
  "nombre": "Redactor de secuencias de correo",
  "fecha": "2026-12-09",
- "ok": false,
+ "ok": true,
  "seg": 0.1,
  "ventas": true,
- "resumen": "ERROR: TypeError: unsupported operand type(s) for *: 'dict' and 'int'",
+ "resumen": "6 correos de la secuencia actualizados con 4 productos de hoy; cupón detectado.",
  "acciones": [
-  "Revisar el motor secuencias_brevo: TypeError"
+  "Cargar la secuencia en Brevo como borrador y activarla con el visto bueno del dueño"
  ],
  "necesita_dueno": [],
- "datos": {},
+ "datos": {
+  "correos": 6,
+  "cupon": true
+ },
  "firma": "— Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)"
 }

@@ -3,14 +3,14 @@
  "grupo": "ventas",
  "nombre": "Etiquetador de enlaces",
  "fecha": "2026-12-09",
- "ok": false,
- "seg": 0.0,
+ "ok": true,
+ "seg": 0.1,
  "ventas": true,
- "resumen": "ERROR: TypeError: unsupported operand type(s) for *: 'dict' and 'int'",
- "acciones": [
-  "Revisar el motor utm_canales: TypeError"
- ],
+ "resumen": "120 enlaces con etiquetas para 6 canales y 20 productos.",
+ "acciones": [],
  "necesita_dueno": [],
- "datos": {},
+ "datos": {
+  "enlaces": 120
+ },
  "firma": "— Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)"
 }

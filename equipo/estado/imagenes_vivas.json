@@ -3,14 +3,73 @@
  "grupo": "guardia",
  "nombre": "Comprobador de fotos",
  "fecha": "2026-12-09",
- "ok": false,
- "seg": 0.9,
+ "ok": true,
+ "seg": 0.4,
  "ventas": false,
- "resumen": "ERROR: ValueError: unknown url type: 'assets/verified/wish4/creatine.jpg'",
+ "resumen": "40 fotos comprobadas hoy: 13 con error.",
  "acciones": [
-  "Revisar el motor imagenes_vivas: ValueError"
+  "Foto rota en «Immortal Warrior Sweat Shorts · Blue Jean» (HTTP 0)",
+  "Foto rota en «Bunny Gold Sports Skirt · Iron Grey» (HTTP 0)",
+  "Foto rota en «Tiger Gold Training Sneakers · Black» (HTTP 0)",
+  "Foto rota en «Immortal Warrior Red Crewneck» (HTTP 0)"
  ],
  "necesita_dueno": [],
- "datos": {},
+ "datos": {
+  "comprobadas": 40,
+  "rotas": [
+   [
+    "Immortal Warrior Sweat Shorts · Blue Jean",
+    0
+   ],
+   [
+    "Bunny Gold Sports Skirt · Iron Grey",
+    0
+   ],
+   [
+    "Tiger Gold Training Sneakers · Black",
+    0
+   ],
+   [
+    "Immortal Warrior Red Crewneck",
+    0
+   ],
+   [
+    "Beast Mode Black Cropped Hoodie",
+    0
+   ],
+   [
+    "Tough Bitch Cropped Hoodie",
+    0
+   ],
+   [
+    "Sweat Slay Repeat Tee",
+    0
+   ],
+   [
+    "Emblem Built Different Tank Top",
+    0
+   ],
+   [
+    "DPF Essential Gym Bag · Navy",
+    0
+   ],
+   [
+    "Essential Black Jogger Pants",
+    0
+   ],
+   [
+    "DPF Essential Sweat Shorts · Blue Jean",
+    0
+   ],
+   [
+    "Quarter-Zip Performance Pullover · Black",
+    0
+   ],
+   [
+    "DPF Essential Sports Bra",
+    0
+   ]
+  ]
+ },
  "firma": "— Podium · Guardia, equipo de BETELGEUSE (DAZ Premium Fit)"
 }

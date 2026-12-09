@@ -14,13 +14,16 @@ Para: **BETELGEUSE** (dirección de la web) → **RIGEL** (Dirección de Ecommer
 - **Guionista de TikTok y Reels**: 12 guiones nuevos de 15 s (los productos con guion de la Dirección no se repiten).
 - **Cazador de palabras clave**: 28 búsquedas con ≥4 productos y sin página propia; la mayor: «men's t-shirts» (19 productos).
 - **Redactor de páginas de búsqueda**: 5 borradores de páginas de búsqueda listos con productos reales.
-- **Guía para buscadores de IA**: llms.txt actualizado con 15 categorías y 15 productos; robots.txt permite rastrear.
+- **Guía para buscadores de IA**: llms.txt al día con 15 categorías y 15 productos; robots.txt permite rastrear.
 - **Preparador de Google Merchant**: 99 % de los productos listos para listados gratuitos de Google; faltas más frecuentes: material (119), color (11), descripción (10).
 - **Rescatador de visitas perdidas**: 404.html al día con 8 productos destacados.
 - **Armador de packs**: 12 packs propuestos (4 con margen para descuento); la Dirección había propuesto 6.
 - **Planificador de Pinterest**: 15 pines listos para la semana en 3 tableros; 5 candidatos descartados por calidad o repetición.
 - **Revisor de precios**: 17 precios atípicos frente a su categoría; 0 productos que pierden dinero tras la comisión de Stripe.
+- **Redactor de respuestas útiles**: 3 respuestas útiles redactadas, todas con divulgación.
+- **Redactor de secuencias de correo**: 6 correos de la secuencia actualizados con 4 productos de hoy; cupón detectado.
 - **Aplicador de títulos SEO**: 138 fichas con título/descripción/alt reescritos y verificados en vivo; 41 rechazadas por calidad.
+- **Etiquetador de enlaces**: 120 enlaces con etiquetas para 6 canales y 20 productos.
 
 ## 2. Las 5 acciones de hoy para el director
 
@@ -36,11 +39,7 @@ Para: **BETELGEUSE** (dirección de la web) → **RIGEL** (Dirección de Ecommer
 
 ## 4. Salud del equipo
 
-- 30 motores OK, 4 con error, 34 ejecutados hoy en 2 s (el resto descansa por rotación semanal).
-- ERROR en `imagenes_vivas`: ERROR: ValueError: unknown url type: 'assets/verified/wish4/creatine.jpg'
-- ERROR en `secuencias_brevo`: ERROR: TypeError: unsupported operand type(s) for *: 'dict' and 'int'
-- ERROR en `respuestas_foros`: ERROR: TypeError: unsupported operand type(s) for *: 'dict' and 'int'
-- ERROR en `utm_canales`: ERROR: TypeError: unsupported operand type(s) for *: 'dict' and 'int'
+- 34 motores OK, 0 con error, 34 ejecutados hoy en 2 s (el resto descansa por rotación semanal).
 
 ## 5. Aplicado en la web hoy / propuestas
 

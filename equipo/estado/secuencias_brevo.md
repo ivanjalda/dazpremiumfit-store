@@ -1,23 +1,18 @@
 # Redactor de secuencias de correo
 
-**ERROR: TypeError: unsupported operand type(s) for *: 'dict' and 'int'**
+**6 correos de la secuencia actualizados con 4 productos de hoy; cupón detectado.**
 
 ## Acciones
-- Revisar el motor secuencias_brevo: TypeError
+- Cargar la secuencia en Brevo como borrador y activarla con el visto bueno del dueño
 
-```
-Traceback (most recent call last):
-  File "/work/dazpremiumfit-store/equipo/ejecutar.py", line 38, in correr
-    res = f() or n.r("sin resultado")
-          ~^^
-  File "/work/dazpremiumfit-store/equipo/m_ventas.py", line 123, in secuencias_brevo
-    top = sorted(_vendibles(), key=puntos, reverse=True)[:4]
-          ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/work/dazpremiumfit-store/equipo/m_ventas.py", line 42, in puntos
-    return (p["art"] or 0) * 2 + (p["created"] >= (NOW.strftime("%Y-%m-%d")[:8] + "01") and 1 or 0) - p["rank"] / 400
-           ~~~~~~~~~~~~~~~~^~~
-TypeError: unsupported operand type(s) for *: 'dict' and 'int'
+# DAZ Premium Fit — borrador (NO enviado)
 
-```
+Condiciones reales de la web: Free shipping on every order, tracked delivery. Free replacement or full refund if it arrives damaged, defective or wrong (30 days); made-to-order pieces are not returnable for change of mind.
+
+Productos de hoy:
+  - DPF Monogram Cropped Sweatshirt — $20.99 — https://dazpremiumfit.com/p/interestprint-design-womens-cropped-crew-neck-sun-protection-shirt/?utm_source=email&utm_medium=flow
+  - Immortal Mindset T-Shirt — $22.99 — https://dazpremiumfit.com/p/interestprint-design-washed-drop-shoulder-t-shirt/?utm_source=email&utm_medium=flow
+  - Rebel Hearts Pocket Leggings — $26.99 — https://dazpremiumfit.com/p/interestprint-descarga-55-womens-high-waist-pockets-yoga-leggings/?utm_source=email&utm_medium=flow
+  - Purple Star Pocket Leggings — $26.99 — https://dazpremiumfit.com/p/interestprint-purple-stars-womens-high-waist-pockets-yoga-leggings/?utm_source=email&utm_medium=flow
 
 — Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)

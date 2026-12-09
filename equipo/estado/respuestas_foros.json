@@ -3,14 +3,16 @@
  "grupo": "ventas",
  "nombre": "Redactor de respuestas útiles",
  "fecha": "2026-12-09",
- "ok": false,
+ "ok": true,
  "seg": 0.0,
  "ventas": true,
- "resumen": "ERROR: TypeError: unsupported operand type(s) for *: 'dict' and 'int'",
+ "resumen": "3 respuestas útiles redactadas, todas con divulgación.",
  "acciones": [
-  "Revisar el motor respuestas_foros: TypeError"
+  "Publicar 1 respuesta útil por día en el foro con más preguntas"
  ],
  "necesita_dueno": [],
- "datos": {},
+ "datos": {
+  "respuestas": 3
+ },
  "firma": "— Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)"
 }

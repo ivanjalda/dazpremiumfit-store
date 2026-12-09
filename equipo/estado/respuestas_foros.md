@@ -1,23 +1,23 @@
 # Redactor de respuestas útiles
 
-**ERROR: TypeError: unsupported operand type(s) for *: 'dict' and 'int'**
+**3 respuestas útiles redactadas, todas con divulgación.**
 
 ## Acciones
-- Revisar el motor respuestas_foros: TypeError
+- Publicar 1 respuesta útil por día en el foro con más preguntas
 
-```
-Traceback (most recent call last):
-  File "/work/dazpremiumfit-store/equipo/ejecutar.py", line 38, in correr
-    res = f() or n.r("sin resultado")
-          ~^^
-  File "/work/dazpremiumfit-store/equipo/m_ventas.py", line 244, in respuestas_foros
-    top = sorted(_vendibles(), key=puntos, reverse=True)[0]
-          ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/work/dazpremiumfit-store/equipo/m_ventas.py", line 42, in puntos
-    return (p["art"] or 0) * 2 + (p["created"] >= (NOW.strftime("%Y-%m-%d")[:8] + "01") and 1 or 0) - p["rank"] / 400
-           ~~~~~~~~~~~~~~~~^~~
-TypeError: unsupported operand type(s) for *: 'dict' and 'int'
+## What should I look for in gym leggings that do not go see-through?
+Check the fabric weight and do the squat test in good light: opaque, squat-proof leggings usually have a dense knit and a high-waist, flat-seam construction. Size by waist and hip measurements, not by habit.
 
-```
+_Divulgación_: «Trabajo en DAZ Premium Fit; si quieres un ejemplo concreto, tenemos el DPF Monogram Cropped Sweatshirt.»
+
+## What is the best fabric for training in a hot gym?
+Moisture-wicking polyester or nylon blends dry faster than cotton; look for light mesh panels and flat seams to avoid chafing. Cotton is fine for post-workout or cold-weather layers.
+
+_Divulgación_: «Trabajo en DAZ Premium Fit; si quieres un ejemplo concreto, tenemos el DPF Monogram Cropped Sweatshirt.»
+
+## How do I choose a gym gift for someone who trains every day?
+Pick consumables or essentials they use every week: a quality training shirt, compression tights, a hoodie for warm-ups. Avoid guessing sizes: check the size guide or choose accessories.
+
+_Divulgación_: «Trabajo en DAZ Premium Fit; si quieres un ejemplo concreto, tenemos el DPF Monogram Cropped Sweatshirt.»
 
 — Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)
