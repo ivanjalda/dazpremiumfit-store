@@ -12,6 +12,20 @@
  "ai_ver": 2,
  "art_note": "Flat vector mockup style product images lacking realistic studio lighting and texture.",
  "art_score": 3,
+ "atractivo": {
+  "criterios": {
+   "armonia_color": 4.0,
+   "composicion": 3.0,
+   "encuadre": 5.0,
+   "llamativo": 1.0,
+   "nitidez": 8.0,
+   "sin_distorsion": 9.0
+  },
+  "fecha": "2026-12-10",
+  "foto": "https://images-api.printify.com/mockup/6b0dc6a5d3674341e90dea3c/391147/162391/tough-bitch-bunny-gold-performance-cap.jpg?camera_label=front",
+  "nota": 5.3,
+  "v": 3
+ },
  "available": true,
  "badge": "new",
  "blueprint_id": 10408,
@@ -53,7 +67,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 37.99,
- "rank": 158,
+ "rank": 150,
  "shipping_usd": 4.99,
  "shipping_worst_usd": 13.49,
  "shop_category": "",

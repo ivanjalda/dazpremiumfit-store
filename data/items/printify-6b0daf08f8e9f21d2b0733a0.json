@@ -10,6 +10,20 @@
  "ai_ver": 2,
  "art_note": "The model shots look composited and flat, reducing the overall luxury perception.",
  "art_score": 4,
+ "atractivo": {
+  "criterios": {
+   "armonia_color": 3.0,
+   "composicion": 4.0,
+   "encuadre": 6.0,
+   "llamativo": 2.0,
+   "nitidez": 5.0,
+   "sin_distorsion": 4.0
+  },
+  "fecha": "2026-12-10",
+  "foto": "https://images-api.printify.com/mockup/6b0daf08f8e9f21d2b0733a0/95203/94573/tough-bitch-no-pain-no-gain-sport-dress.jpg?camera_label=front",
+  "nota": 4.1,
+  "v": 3
+ },
  "audited": "2026-11-30",
  "available": true,
  "badge": "new",
@@ -47,7 +61,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 66.99,
- "rank": 32,
+ "rank": 34,
  "shipping_usd": 6.39,
  "shipping_worst_usd": 23.49,
  "shop_category": "",
