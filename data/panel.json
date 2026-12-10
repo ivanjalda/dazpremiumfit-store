@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-10 06:50 UTC",
+  "updated": "2026-12-10 15:53 UTC",
   "totals": {
-    "catalogo": 1327,
-    "a_la_vista": 1211,
-    "disenos_a_la_vista": 967,
+    "catalogo": 1329,
+    "a_la_vista": 1213,
+    "disenos_a_la_vista": 969,
     "ocultos": 116,
     "ia_revisados": 1044,
-    "ia_pendientes": 270,
-    "con_boton_de_pago": 1211,
+    "ia_pendientes": 272,
+    "con_boton_de_pago": 1213,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 53,
     "ventas_30_dias": 0,
@@ -30,7 +30,7 @@
       "ocultos": 65
     },
     "Productifi": {
-      "visibles": 202,
+      "visibles": 204,
       "ocultos": 0
     },
     "Printful": {
@@ -1583,19 +1583,23 @@
     "CSV leído: wish4.csv",
     "Printify: 929 piezas leídas",
     "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 70 s",
-    "Productos en catálogo: 1327 · a la vista: 1211 · archivados: 100",
+    "⏱ lectura de proveedores: 63 s",
+    "Productos en catálogo: 1329 · a la vista: 1213 · archivados: 100",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
     "Campaña activa: gala-invierno · 29 ofertas · 24 regalos",
+    "IA: fallo con printify-6b19f7b9d70639fa7f0370ba: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
     "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
-    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 270",
-    "⏱ revisión con IA: 127 s",
-    "⏱ vigilante: 6 s",
+    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 272",
+    "⏱ revisión con IA: 192 s",
+    "⏱ vigilante: 0 s",
     "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
-    "Cambio actualizado: 1 USD = 0.9191 EUR",
+    "Stripe: enlace normal listo para productifi-wish4-2688",
+    "Stripe: enlace normal listo para productifi-wish4-2687",
+    "Stripe: 2 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 1 s",
+    "Cambio actualizado: 1 USD = 0.9212 EUR",
     "Listo."
   ]
 }
