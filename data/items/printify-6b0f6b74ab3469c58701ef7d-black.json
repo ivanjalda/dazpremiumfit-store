@@ -1,4 +1,18 @@
 {
+ "atractivo": {
+  "criterios": {
+   "armonia_color": 8.0,
+   "composicion": 8.0,
+   "encuadre": 9.0,
+   "llamativo": 6.0,
+   "nitidez": 9.0,
+   "sin_distorsion": 8.0
+  },
+  "fecha": "2026-12-10",
+  "foto": "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
+  "nota": 8.0,
+  "v": 3
+ },
  "available": true,
  "badge": "new",
  "blueprint_id": 5483,
@@ -12,8 +26,8 @@
  "desc_es": "Diseño DPF para el gimnasio y para la calle. Cada unidad se fabrica solo cuando la pides.",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
-  "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248813/128125/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=left",
   "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248813/128126/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=back",
+  "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248813/128125/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=left",
   "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248813/128127/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=right"
  ],
  "draft": false,
@@ -30,7 +44,7 @@
  "needs_review": false,
  "page": false,
  "price_usd": 47.99,
- "rank": 452,
+ "rank": 174,
  "shipping_usd": 10.99,
  "shipping_worst_usd": 10.99,
  "shop_category": "",
