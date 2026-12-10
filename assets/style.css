@@ -460,3 +460,17 @@ h1,h2,h3,h4{color:#fff;text-transform:uppercase;letter-spacing:.01em;font-weight
 .cart-set-item small{display:block;color:var(--gold);font-size:12px;margin-top:2px}
 .cart-set-item em{font-style:normal;font-size:11px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:.85}
 .cart-set-item:hover em{opacity:1;color:var(--gold)}
+
+/* Ficha: enlaces de políticas, aviso de talla y barra de compra fija en móvil */
+.assure-more{margin-top:2px}
+.assure-more a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.options button.hint{border-color:var(--gold);animation:dpfhint 1s ease-in-out 3}
+@keyframes dpfhint{0%,100%{box-shadow:0 0 0 0 rgba(197,160,89,0)}50%{box-shadow:0 0 0 4px rgba(197,160,89,.55)}}
+.sbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;align-items:center;gap:14px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#000;border-top:2px solid var(--gold);box-shadow:0 -8px 24px rgba(0,0,0,.6)}
+.sbar-p{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.sbar-p b{font-weight:800;color:var(--gold);font-size:16px;letter-spacing:.08em}
+.sbar-p b s{font-size:.75em;font-weight:400}
+.sbar-p small{color:var(--pearl);font-size:10.5px;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sbar .btn{flex:0 0 auto;min-width:150px;padding:14px 22px;text-align:center}
+@media(max-width:759px){.sbar.on{display:flex}body.has-sbar{padding-bottom:78px}body.has-sbar .toast{bottom:92px}body.has-sbar .dpfc-btn{bottom:calc(86px + env(safe-area-inset-bottom))}.gallery .shot{aspect-ratio:4/5}}
+@media(prefers-reduced-motion:reduce){.options button.hint{animation:none;box-shadow:0 0 0 3px rgba(197,160,89,.55)}}

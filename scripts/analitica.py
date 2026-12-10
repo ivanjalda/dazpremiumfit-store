@@ -69,7 +69,7 @@ def _suma_dic(dst, src):
 
 def agregar(dias, desde, hasta):
     """Suma los registros diarios entre dos fechas (incluidas, 'YYYY-MM-DD')."""
-    t = {"home": 0, "cat": {}, "p": {}, "buy": {}, "cart": {}, "pay": {}, "chat": 0,
+    t = {"home": 0, "cat": {}, "p": {}, "buy": {}, "cart": {}, "pay": {}, "nosize": {}, "chat": 0,
          "ses": {"visita": 0, "ficha": 0, "cart": 0, "pay": 0}, "dias_con_datos": 0}
     for d, reg in (dias or {}).items():
         if not (desde <= d <= hasta) or not isinstance(reg, dict):
@@ -79,7 +79,7 @@ def agregar(dias, desde, hasta):
         t["home"] += _n(view.get("home"))
         _suma_dic(t["cat"], view.get("cat"))
         _suma_dic(t["p"], view.get("p"))
-        for k in ("buy", "cart", "pay"):
+        for k in ("buy", "cart", "pay", "nosize"):
             _suma_dic(t[k], ev.get(k))
         t["chat"] += _n(ev.get("chat"))
         for k in t["ses"]:
@@ -101,13 +101,15 @@ def embudo(t):
         "pct_ficha": pct(s["ficha"], s["visita"]), "pct_anadir": pct(s["cart"], s["ficha"]),
         "pct_pagar": pct(s["pay"], s["cart"]), "abandonos_carrito": abandonos,
         "pct_abandono": pct(abandonos, s["cart"]), "abrio_asistente": t["chat"],
+        # pulsó «Comprar»/«Añadir» sin elegir talla: sin esto, un 0 no distingue «nadie quiere» de «nadie consigue»
+        "intentos_sin_talla": sum(t["nosize"].values()),
     }
 
 
 def mas_vistos(t, nombres, n=10):
     filas = sorted(t["p"].items(), key=lambda kv: (-kv[1], kv[0]))[:n]
     return [{"id": pid, "nombre": nombres.get(pid, pid), "vistas": v, "comprar": t["buy"].get(pid, 0),
-             "carrito": t["cart"].get(pid, 0)} for pid, v in filas]
+             "carrito": t["cart"].get(pid, 0), "sin_talla": t["nosize"].get(pid, 0)} for pid, v in filas]
 
 
 def abandonos_por_producto(t, nombres, n=5):
@@ -219,6 +221,8 @@ def informe_texto(emb, top):
               f"· Fueron a pagar: {emb['pagar']} ({emb['pct_pagar']} %)"]
     if emb["abandonos_carrito"]:
         lineas.append(f"· Dejaron el carrito sin pagar: {emb['abandonos_carrito']}")
+    if emb.get("intentos_sin_talla"):
+        lineas.append(f"· Pulsaron comprar sin elegir talla: {emb['intentos_sin_talla']}")
     if top:
         lineas.append("Las 3 más vistas:")
         lineas += [f"{i}. {x['nombre'][:55]} ({x['vistas']} vistas)" for i, x in enumerate(top[:3], 1)]

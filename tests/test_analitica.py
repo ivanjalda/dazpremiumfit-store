@@ -39,7 +39,7 @@ def resumen_simulado(base=HOY):
         sem = n // 7  # 0 = semana en curso/reciente
         dias[dia(n, base)] = {
             "ev": {"view": {"home": 5, "cat": {"mujer": 4}, "p": {"A": 10 - sem, "B": 4}},
-                   "buy": {"A": 2}, "cart": {"A": 2, "B": 1}, "pay": {"A": 1}, "chat": 1},
+                   "buy": {"A": 2}, "cart": {"A": 2, "B": 1}, "pay": {"A": 1}, "nosize": {"A": 1}, "chat": 1},
             "ses": {"visita": 12, "ficha": 8, "cart": 3, "pay": 1}}
     return dias
 
@@ -144,6 +144,8 @@ class TestEncendida(Base):
         self.assertEqual((e["visitas"], e["ficha"], e["anadir"], e["pagar"]), (84, 56, 21, 7))
         self.assertEqual(e["pct_ficha"], 66.7)
         self.assertEqual(e["abandonos_carrito"], 14)
+        self.assertEqual(e["intentos_sin_talla"], 7)  # pulsó comprar sin talla: 1 por día x 7 días
+        self.assertEqual(a["mas_vistos_30_dias"][0]["sin_talla"], 30)
         self.assertEqual(a["mas_vistos_30_dias"][0]["id"], "A")
         self.assertEqual(a["mas_vistos_30_dias"][0]["nombre"], "Camiseta A")
         self.assertEqual({x["id"] for x in a["abandonos_por_producto"]}, {"A", "B"})  # carrito sin pagar: 30 cada uno

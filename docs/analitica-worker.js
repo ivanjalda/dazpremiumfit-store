@@ -21,7 +21,7 @@
  * Límite honesto: KV no suma de forma atómica; si dos eventos llegan en el mismo instante puede perderse
  * alguno. Para tendencias y rankings es suficiente; no es contabilidad.
  */
-const EVENTOS = ['view', 'buy', 'cart', 'chat', 'pay'];
+const EVENTOS = ['view', 'buy', 'cart', 'chat', 'pay', 'nosize'];  // nosize = pulsó comprar/añadir sin elegir talla (solo cuenta el intento)
 const TIPOS = ['home', 'cat', 'p', 'x'];
 // Pasos del embudo por sesión: visita → ficha → añadir → pagar
 const PASO_DE = { view: 'visita', buy: 'ficha', cart: 'cart', pay: 'pay' };

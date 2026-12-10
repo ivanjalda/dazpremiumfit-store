@@ -22,7 +22,7 @@
       hero_text: 'Ropa deportiva de culturismo, fitness y CrossFit con diseño propio, y suplementos esenciales para entrenar mejor.',
       hero_cta: 'Ver la colección',
       private_eyebrow: 'Immortal Warrior · Tough Bitch', private_title: 'Dos líneas, una disciplina',
-      eta: 'Recíbelo entre el {a} y el {b}', eta_steps: 'Pagas → Se confecciona para ti (2–7 días) → Envío con seguimiento (5–15 días)', ship_free: 'Envío gratis sin mínimo · Precio final, sin sorpresas', guarantee: '¿Llega defectuosa? Te la reponemos o devolvemos gratis',
+      eta: 'Recíbelo entre el {a} y el {b}', eta_steps: 'Pagas → Se confecciona para ti (2–7 días) → Envío con seguimiento (5–15 días)', ship_free: 'Envío gratis sin mínimo · Precio final, sin sorpresas', guarantee: '¿Llega defectuosa? Te la reponemos o devolvemos gratis', as_secure: 'Pago seguro con Stripe · tarjeta y carteras digitales', as_more: 'Envíos', as_ret: 'Devoluciones', sb_free: 'Envío gratis · precio final',
       men: 'Hombre', women: 'Mujer', explore: 'Explorar',
       couture_eyebrow: 'Rendimiento', couture_title: 'Diseñado para entrenar duro',
       p1_t: 'Bajo Demanda', p1_d: 'Cada prenda se produce solo cuando la pides. Sin excedentes y con acabados cuidados.',
@@ -91,7 +91,7 @@
       hero_text: 'Bodybuilding, fitness and CrossFit apparel with original designs, plus the essential supplements to train better.',
       hero_cta: 'Shop the collection',
       private_eyebrow: 'Immortal Warrior · Tough Bitch', private_title: 'Two lines, one discipline',
-      eta: 'Get it between {a} and {b}', eta_steps: 'You order → Made for you (2–7 days) → Tracked shipping (5–15 days)', ship_free: 'Free shipping, no minimum · Final price, no surprises', guarantee: 'Arrives defective? We replace or refund it free',
+      eta: 'Get it between {a} and {b}', eta_steps: 'You order → Made for you (2–7 days) → Tracked shipping (5–15 days)', ship_free: 'Free shipping, no minimum · Final price, no surprises', guarantee: 'Arrives defective? We replace or refund it free', as_secure: 'Secure checkout by Stripe · cards and digital wallets', as_more: 'Shipping', as_ret: 'Returns', sb_free: 'Free shipping · final price',
       men: 'Men', women: 'Women', explore: 'Explore',
       couture_eyebrow: 'Performance', couture_title: 'Built to train hard',
       p1_t: 'Made to Order', p1_d: 'Every item is produced only when you order it. No overstock, quality finishes.',
@@ -357,6 +357,7 @@
     const [path, anchor] = raw.split('#');
     const parts = path.split('/').filter(Boolean);
     window.scrollTo(0, 0);
+    try { if (S.sbarObs) S.sbarObs.disconnect(); const sb = document.getElementById('sbar'); if (sb) sb.remove(); document.body.classList.remove('has-sbar'); } catch (e) {}
     if (!parts.length && window.DZ_PRODUCT) productView(window.DZ_PRODUCT);
     else if (!parts.length) homeView();
     else if (parts[0] === 'c') listView(parts[1], parts[2]);
@@ -457,7 +458,8 @@
     const pays = ($('.payments') || {}).innerHTML || '';
     return `<div class="assure"><p class="assure-eta"><b>${esc(etaText())}</b></p>
       ${withSteps ? `<p class="assure-steps">${t('eta_steps')}</p>` : ''}
-      <p>✓ ${t('ship_free')}</p><p>✓ ${t('guarantee')}</p>
+      <p>✓ ${t('ship_free')}</p><p>✓ ${t('as_secure')}</p><p>✓ ${t('guarantee')}</p>
+      <p class="assure-more"><a href="${BASE}policies/shipping/">${t('as_more')}</a> · <a href="${BASE}policies/returns/">${t('as_ret')}</a></p>
       ${pays ? `<div class="assure-pay" aria-hidden="true">${pays}</div>` : ''}</div>`;
   }
 
@@ -882,7 +884,7 @@
     document.title = name + ' — DAZ Premium Fit';
     let size = null;
     const list = imgs(p).length ? imgs(p) : [null];
-    const shots = list.map(u => `<div class="shot">${u ? `<img src="${esc(u)}" alt="${esc(name)}" decoding="async">` : '<span class="ph" style="font-size:140px">D</span>'}</div>`).join('');
+    const shots = list.map((u, i) => `<div class="shot">${u ? `<img src="${esc(u)}" alt="${esc(name)}" decoding="async"${i ? ' loading="lazy"' : ' fetchpriority="high"'}>` : '<span class="ph" style="font-size:140px">D</span>'}</div>`).join('');
     const look = collapse(picks(p.look).filter(q => (q.cg || q.id) !== (p.cg || p.id)));
     const canBuy = p.available !== false && p.price_usd > 0;
     const c = p.offer && S.camp.active && S.camp[S.lang];
@@ -942,7 +944,16 @@
     $$('#sizes button').forEach(b => { b.onclick = () => { size = b.dataset.size; $$('#sizes button').forEach(x => x.classList.toggle('sel', x === b));
       const n = $('#sizePayNote'); if (n) { n.textContent = t('size_pay').split('{s}').join(size); n.hidden = false; } }; });
     const needSize = () => p.sizes && p.sizes.length && !size;
-    if ($('#addBtn')) $('#addBtn').onclick = () => { if (needSize()) { toast(t('choose_size')); return; } addToCart(p.id, size); };
+    /* Una sola talla (p. ej. «One Size»): ya viene elegida, no hay nada que marcar */
+    if (p.sizes && p.sizes.length === 1 && !size) { const b1 = $('#sizes button'); if (b1) b1.click(); }
+    /* Pulsó comprar sin talla: se cuenta como intento (solo con permiso de analítica), se lleva a las tallas y se marcan */
+    const askSize = () => {
+      anEvento('nosize', 'p', p.id); toast(t('choose_size'));
+      const el = $('#sizes');
+      if (el) { try { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) { el.scrollIntoView(); } $$('#sizes button').forEach(x => x.classList.add('hint')); }
+    };
+    const doBuy = () => { if (needSize()) { askSize(); return; } anEvento('buy', 'p', p.id); pay(p); };
+    if ($('#addBtn')) $('#addBtn').onclick = () => { if (needSize()) { askSize(); return; } addToCart(p.id, size); };
     if ($('#subBtn')) $('#subBtn').onclick = () => {
       track('clicks', p.id);
       const url = new URL(p.stripe_sub_link);
@@ -950,7 +961,23 @@
       if (S.user && S.user.email) url.searchParams.set('prefilled_email', S.user.email);
       location.href = url.toString();
     };
-    if ($('#buyBtn')) $('#buyBtn').onclick = () => { if (needSize()) { toast(t('choose_size')); return; } anEvento('buy', 'p', p.id); pay(p); };
+    if ($('#buyBtn')) $('#buyBtn').onclick = doBuy;
+    /* Móvil: barra fija abajo con el precio y «Comprar» cuando el botón grande no se ve en pantalla */
+    if (canBuy && $('#buyBtn')) {
+      try { if (S.sbarObs) S.sbarObs.disconnect(); const old = document.getElementById('sbar'); if (old) old.remove(); } catch (e) {}
+      const bar = document.createElement('div');
+      bar.className = 'sbar'; bar.id = 'sbar';
+      bar.innerHTML = `<div class="sbar-p"><b>${priceHTML(p)}</b><small>${t('sb_free')}</small></div><button type="button" class="btn btn-solid" id="sbarBuy">${t('buy')}</button>`;
+      document.body.appendChild(bar);
+      $('#sbarBuy').onclick = doBuy;
+      if ('IntersectionObserver' in window) {
+        S.sbarObs = new IntersectionObserver(es => {
+          const vis = es[0].isIntersecting;
+          bar.classList.toggle('on', !vis); document.body.classList.toggle('has-sbar', !vis);
+        });
+        S.sbarObs.observe($('#buyBtn'));
+      } else { bar.classList.add('on'); document.body.classList.add('has-sbar'); }
+    }
   }
 
   /* Zoom de alta definición: lupa al pasar el ratón y visor a pantalla completa al tocar */
@@ -1362,7 +1389,7 @@
     document.addEventListener('dz:chat', () => anEvento('chat', 'x', ''));
     anVista(location.hash.replace(/^#\/?/, '').split('#')[0].split('/').filter(Boolean));  // la página que ya está abierta
   }
-  // Envía un evento mínimo. e: view|buy|cart|chat|pay · t: home|cat|p|x · id: producto o categoría
+  // Envía un evento mínimo. e: view|buy|cart|chat|pay|nosize · t: home|cat|p|x · id: producto o categoría
   function anEvento(e, t2, id) {
     if (!AN.on) return;
     try {
