@@ -11,6 +11,20 @@
  "ai_ver": 2,
  "art_note": "Clean studio product shots on invisible mannequin, lacks lifestyle context.",
  "art_score": 6,
+ "atractivo": {
+  "criterios": {
+   "armonia_color": 7.0,
+   "composicion": 7.0,
+   "encuadre": 8.0,
+   "llamativo": 5.0,
+   "nitidez": 8.0,
+   "sin_distorsion": 9.0
+  },
+  "fecha": "2026-12-10",
+  "foto": "https://images-api.printify.com/mockup/6b0da3ab8423b620e0065202/24996/103304/dpf-emblem-immortal-warrior-long-sleeve-tee.jpg?camera_label=front",
+  "nota": 7.4,
+  "v": 3
+ },
  "available": true,
  "badge": "new",
  "blueprint_id": 41,
@@ -50,7 +64,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 40.99,
- "rank": 225,
+ "rank": 117,
  "shipping_usd": 4.95,
  "shipping_worst_usd": 13.49,
  "shop_category": "",
