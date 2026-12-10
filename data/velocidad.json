@@ -1,28 +1,28 @@
 {
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-10",
   "presupuesto_kb": {
     "codigo": 350,
     "fotos_entrada": 1500
   },
   "paginas": {
     "portada": {
-      "codigo_kb": 190.5,
+      "codigo_kb": 192.0,
       "fotos_entrada_kb": 28.2
     },
     "ficha": {
-      "codigo_kb": 190.4,
+      "codigo_kb": 191.0,
       "fotos_entrada_kb": 0.0
     },
     "busqueda_en": {
-      "codigo_kb": 83.1,
+      "codigo_kb": 84.4,
       "fotos_entrada_kb": 0.0
     },
     "busqueda_es": {
-      "codigo_kb": 84.5,
+      "codigo_kb": 88.2,
       "fotos_entrada_kb": 0.0
     },
     "politica": {
-      "codigo_kb": 78.5,
+      "codigo_kb": 79.4,
       "fotos_entrada_kb": 0.0
     }
   },
@@ -43,6 +43,14 @@
       "busqueda_en": 83.1,
       "busqueda_es": 84.5,
       "politica": 78.5
+    },
+    {
+      "fecha": "2026-12-10",
+      "portada": 192.0,
+      "ficha": 191.0,
+      "busqueda_en": 84.4,
+      "busqueda_es": 88.2,
+      "politica": 79.4
     }
   ]
 }
