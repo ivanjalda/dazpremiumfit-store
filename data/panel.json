@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-09 21:41 UTC",
+  "updated": "2026-12-10 01:53 UTC",
   "totals": {
-    "catalogo": 1315,
-    "a_la_vista": 1205,
-    "disenos_a_la_vista": 956,
-    "ocultos": 110,
-    "ia_revisados": 1043,
-    "ia_pendientes": 272,
-    "con_boton_de_pago": 1205,
+    "catalogo": 1327,
+    "a_la_vista": 1211,
+    "disenos_a_la_vista": 967,
+    "ocultos": 116,
+    "ia_revisados": 1044,
+    "ia_pendientes": 270,
+    "con_boton_de_pago": 1211,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 53,
     "ventas_30_dias": 0,
@@ -17,9 +17,8 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Vigilante": 12,
-    "Esperando la IA": 16,
-    "Ya no está en el proveedor": 82
+    "Ya no está en el proveedor": 100,
+    "Esperando la IA": 16
   },
   "suppliers": {
     "InterestPrint": {
@@ -27,8 +26,8 @@
       "ocultos": 0
     },
     "Printify": {
-      "visibles": 907,
-      "ocultos": 59
+      "visibles": 913,
+      "ocultos": 65
     },
     "Productifi": {
       "visibles": 202,
@@ -40,11 +39,6 @@
     }
   },
   "guard": [
-    {
-      "date": "2026-12-03",
-      "n": 0,
-      "fixes": []
-    },
     {
       "date": "2026-12-04",
       "n": 12,
@@ -87,6 +81,24 @@
       "date": "2026-12-09",
       "n": 0,
       "fixes": []
+    },
+    {
+      "date": "2026-12-10",
+      "n": 12,
+      "fixes": [
+        "Termo Emblem Die Water · Negro: vuelve a la web",
+        "Termo Emblem Die Water · Negro: vuelve a la web",
+        "Termo Emblem Die Water · Negro: vuelve a la web",
+        "Termo Emblem Die Water · Negro: vuelve a la web",
+        "Termo Emblem Die Water · Negro: vuelve a la web",
+        "Termo Emblem Die Water · Negro: vuelve a la web",
+        "Termo Emblem Train Insane · Negro: vuelve a la web",
+        "Termo Immortal Warrior Discipline · Negro: vuelve a la web",
+        "Termo Immortal Warrior Discipline · Negro: vuelve a la web",
+        "Termo Immortal Warrior Discipline · Negro: vuelve a la web",
+        "Termo Immortal Warrior Discipline · Negro: vuelve a la web",
+        "Termo Emblem Train Insane · Negro: vuelve a la web"
+      ]
     }
   ],
   "top_sales": [],
@@ -519,112 +531,112 @@
   ],
   "hidden": [
     {
-      "id": "printify-6b10be3f12c8b0f54f1070e8-black",
+      "id": "printify-6b10be3f12c8b0f54f1070e8",
       "n": "Termo Emblem Die Water · Negro",
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b10be3f12c8b0f54f1070e8/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
       "c": "decor",
       "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b10be3f12c8b0f54f1070e8"
+      "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b10f687e8cc31330f009b0c-black",
-      "n": "Termo Emblem Die Water · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10f687e8cc31330f009b0c/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b10f687e8cc31330f009b0c"
-    },
-    {
-      "id": "printify-6b10e87db39962257a101496-black",
-      "n": "Termo Emblem Die Water · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b10e87db39962257a101496"
-    },
-    {
-      "id": "printify-6b110430ee38dcdf870482b3-black",
-      "n": "Termo Emblem Die Water · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b110430ee38dcdf870482b3/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b110430ee38dcdf870482b3"
-    },
-    {
-      "id": "printify-6b10cc44b0080b8f790d0e05-black",
-      "n": "Termo Emblem Die Water · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10cc44b0080b8f790d0e05/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b10cc44b0080b8f790d0e05"
-    },
-    {
-      "id": "printify-6b10da559168ead975109a21-black",
-      "n": "Termo Emblem Die Water · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10da559168ead975109a21/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b10da559168ead975109a21"
-    },
-    {
-      "id": "printify-6b0f7d1b57d40efe1c0f357c-black",
-      "n": "Termo Emblem Train Insane · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0f7d1b57d40efe1c0f357c/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b0f7d1b57d40efe1c0f357c"
-    },
-    {
-      "id": "printify-6b0e371f52de3f08940e1879-black",
-      "n": "Termo Immortal Warrior Discipline · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e371f52de3f08940e1879/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b0e371f52de3f08940e1879"
-    },
-    {
-      "id": "printify-6b0e1b1fdbdcca7fb107d1ea-black",
-      "n": "Termo Immortal Warrior Discipline · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e1b1fdbdcca7fb107d1ea/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b0e1b1fdbdcca7fb107d1ea"
-    },
-    {
-      "id": "printify-6b0e44d1a0fe8901c6061bf5-black",
-      "n": "Termo Immortal Warrior Discipline · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e44d1a0fe8901c6061bf5/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b0e44d1a0fe8901c6061bf5"
-    },
-    {
-      "id": "printify-6b0e296b3e54c7dbe705b62b-black",
-      "n": "Termo Immortal Warrior Discipline · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e296b3e54c7dbe705b62b/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b0e296b3e54c7dbe705b62b"
-    },
-    {
-      "id": "printify-6b0f6b74ab3469c58701ef7d-black",
+      "id": "printify-6b0f6b74ab3469c58701ef7d",
       "n": "Termo Emblem Train Insane · Negro",
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
       "c": "decor",
       "pr": 47.99,
-      "why": "Vigilante: repetido de printify-6b0f6b74ab3469c58701ef7d"
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0f7d1b57d40efe1c0f357c",
+      "n": "Termo Emblem Train Insane · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0f7d1b57d40efe1c0f357c/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10f687e8cc31330f009b0c",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10f687e8cc31330f009b0c/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e371f52de3f08940e1879",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e371f52de3f08940e1879/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10e87db39962257a101496",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b110430ee38dcdf870482b3",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b110430ee38dcdf870482b3/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e1b1fdbdcca7fb107d1ea",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e1b1fdbdcca7fb107d1ea/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10cc44b0080b8f790d0e05",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10cc44b0080b8f790d0e05/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10da559168ead975109a21",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10da559168ead975109a21/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e44d1a0fe8901c6061bf5",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e44d1a0fe8901c6061bf5/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e296b3e54c7dbe705b62b",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e296b3e54c7dbe705b62b/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "printify-6b135f89bd6cc083700b3e58",
@@ -769,6 +781,276 @@
       "c": "hombre/camiseta",
       "pr": 97.99,
       "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
+    {
+      "id": "printify-6b0cc74d00d0f805430645bb-navy",
+      "n": "Bolsa de deporte Bunny Pink · Azul Marino",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0cc74d00d0f805430645bb/149524/126539/bunny-pink-gear-gym-bag.jpg?camera_label=back",
+      "c": "decor",
+      "pr": 62.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0d513e171e03d42d08c4e2-navy",
+      "n": "Bolsa de deporte Bunny Violet · Azul Marino",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0d513e171e03d42d08c4e2/149524/126539/bunny-violet-gear-gym-bag.jpg?camera_label=back",
+      "c": "decor",
+      "pr": 62.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0da3fc3c05d2886604a466-navy",
+      "n": "Bolsa de deporte Immortal Warrior · Azul Marino",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0da3fc3c05d2886604a466/149524/126539/immortal-warrior-stay-hungry-gym-bag.jpg?camera_label=back",
+      "c": "decor",
+      "pr": 62.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0daf5f2140564520011b41-navy",
+      "n": "Bolsa de deporte Bunny Violet · Azul Marino",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0daf5f2140564520011b41/149524/126539/bunny-violet-gear-gym-bag.jpg?camera_label=back",
+      "c": "decor",
+      "pr": 62.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0db8c465d44e4fdb0b4e7c",
+      "n": "Bolsa de Gimnasio Immortal Tiger Gear · Azul Marino",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0db8c465d44e4fdb0b4e7c/149524/126539/immortal-tiger-gear-gym-bag.jpg?camera_label=back",
+      "c": "decor",
+      "pr": 62.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-tarro-de-cristal-con-diseno-de-diamante-y-pajita",
+      "n": "Tarro de vidrio esmerilado",
+      "s": "Printify",
+      "img": "assets/products/shop/5e5ce222a5880d721c6c.jpg",
+      "c": "decor",
+      "pr": 27.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-botella-deportiva-oregon-daz-premium-fit",
+      "n": "Botella Deportiva Oregon",
+      "s": "Printify",
+      "img": "assets/products/shop/031507e4d1ca50da4c2a.jpg",
+      "c": "decor",
+      "pr": 30.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-vaso-gator-de-32-oz-daz-premium-fit",
+      "n": "Vaso de Acero Inoxidable 32 oz",
+      "s": "Printify",
+      "img": "assets/products/shop/91e415cde00c7870a6c6.jpg",
+      "c": "decor",
+      "pr": 40.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-botella-termica-de-20-oz-perfecta-para-la-hidratacion-sobre-la-marcha",
+      "n": "Botella Térmica Signature 20 oz",
+      "s": "Printify",
+      "img": "assets/products/shop/5cd99ec015fed5f77229.jpg",
+      "c": "decor",
+      "pr": 37.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-botella-de-agua-de-acero-inoxidable-vibrante-con-tapa-estandar-perfecta-para-hidratarse-en-movimiento",
+      "n": "Botella de Acero Inoxidable Aislada",
+      "s": "Printify",
+      "img": "assets/products/shop/e17c05d21e8ab4ae779d.jpg",
+      "c": "decor",
+      "pr": 41.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-vaso-con-diseno-de-diamante-de-40-oz-el-regalo-perfecto-para-cualquier-ocasion",
+      "n": "Vaso Térmico Diamante 40 oz",
+      "s": "Printify",
+      "img": "assets/products/shop/87a64753b3d25dd4bad3.jpg",
+      "c": "decor",
+      "pr": 38.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-botella-termica-de-20oz-daz-premium-fit",
+      "n": "Botella Térmica Premium Fit",
+      "s": "Printify",
+      "img": "assets/products/shop/bf38884cc92ccc8b950b.jpg",
+      "c": "decor",
+      "pr": 38.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-vaso-de-40oz-daz",
+      "n": "Vaso Térmico DAZ 40oz",
+      "s": "Printify",
+      "img": "assets/products/shop/cd9df56c63cb43c109a4.jpg",
+      "c": "decor",
+      "pr": 55.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-botella-de-agua-ecologica-de-acero-inoxidable-con-pajita-hidratacion-esencial-de-590-ml",
+      "n": "Botella de Acero Inoxidable Diamond",
+      "s": "Printify",
+      "img": "assets/products/shop/fceed4d68c7ef932fbf2.jpg",
+      "c": "decor",
+      "pr": 30.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-botella-de-agua-de-acero-inoxidable-daz-premium-fit",
+      "n": "Botella de Acero Inoxidable White",
+      "s": "Printify",
+      "img": "assets/products/shop/bb2888ece8f78971d96b.jpg",
+      "c": "decor",
+      "pr": 42.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-botella-de-agua-de-acero-inoxidable-daz-premium-fit-con-pajita-20oz",
+      "n": "Botella de Acero Inoxidable Premium",
+      "s": "Printify",
+      "img": "assets/products/shop/b626e7d6b24ea1c15ef6.jpg",
+      "c": "decor",
+      "pr": 38.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-correa-de-reloj-apple-watch-daz-1-black-matte",
+      "n": "Correa de Reloj Matte Regale · Black Matte",
+      "s": "Printify",
+      "img": "assets/products/shop/9fd08e9c3d5eae76290b.jpg",
+      "c": "decor",
+      "pr": 49.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-correa-de-reloj-apple-watch-daz-1-gold-matte",
+      "n": "Correa de Reloj Matte Regale · Gold Matte",
+      "s": "Printify",
+      "img": "assets/products/shop/2f09fcfa0a4cd45c3f0e.jpg",
+      "c": "decor",
+      "pr": 49.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-correa-de-reloj-apple-watch-daz-1-rose-gold-matte",
+      "n": "Correa de Reloj Matte Regale · Rose Gold Matte",
+      "s": "Printify",
+      "img": "assets/products/shop/8704e59567b02d5a17c7.jpg",
+      "c": "decor",
+      "pr": 49.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-correa-de-reloj-apple-watch-daz-1-silver-matte",
+      "n": "Correa de Reloj Matte Regale · Silver Matte",
+      "s": "Printify",
+      "img": "assets/products/shop/630d0d5168168ca00a95.jpg",
+      "c": "decor",
+      "pr": 49.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-correa-de-reloj-apple-watch-daz-black-matte",
+      "n": "Correa de Reloj Matte Regale · Black Matte",
+      "s": "Printify",
+      "img": "assets/products/shop/f2784a795449e79d223b.jpg",
+      "c": "decor",
+      "pr": 49.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-correa-de-reloj-apple-watch-daz-gold-matte",
+      "n": "Correa de Reloj Matte Regale · Gold Matte",
+      "s": "Printify",
+      "img": "assets/products/shop/10eae22b31e4d12367d8.jpg",
+      "c": "decor",
+      "pr": 49.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-correa-de-reloj-apple-watch-daz-rose-gold-matte",
+      "n": "Correa de Reloj Matte Regale · Rose Gold Matte",
+      "s": "Printify",
+      "img": "assets/products/shop/4ccbfd0e68c2b8905aa9.jpg",
+      "c": "decor",
+      "pr": 49.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-correa-de-reloj-apple-watch-daz-silver-matte",
+      "n": "Correa de Reloj Matte Regale · Silver Matte",
+      "s": "Printify",
+      "img": "assets/products/shop/5419e849d0d7d3345205.jpg",
+      "c": "decor",
+      "pr": 49.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-elegante-taza-de-viaje-con-aislamiento-y-diseno-de-diamantes-40-oz-dark-gray",
+      "n": "Taza de Viaje Aislada 40 oz · Dark Gray",
+      "s": "Printify",
+      "img": "assets/products/shop/10001246f93b535dcc88.jpg",
+      "c": "decor",
+      "pr": 64.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-elegante-taza-de-viaje-con-aislamiento-y-diseno-de-diamantes-40-oz-teal",
+      "n": "Taza de Viaje Aislada 40 oz · Teal",
+      "s": "Printify",
+      "img": "assets/products/shop/ab755757bac6e3e9df2e.jpg",
+      "c": "decor",
+      "pr": 64.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-elegante-taza-de-viaje-con-aislamiento-y-diseno-de-diamantes-40-oz-white",
+      "n": "Taza de Viaje Aislada 40 oz · Blanco",
+      "s": "Printify",
+      "img": "assets/products/shop/41a786e2f931150ef96a.jpg",
+      "c": "decor",
+      "pr": 64.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-botella-de-agua-delgada-y-elegante-con-diseno-de-diamante-perfecta-para-hidratarse-en-movimiento",
+      "n": "Botella Térmica Diamond",
+      "s": "Printify",
+      "img": "assets/products/shop/35841ec6cf6cf1d430d2.jpg",
+      "c": "decor",
+      "pr": 35.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-elegante-botella-de-cobre-de-22-oz-con-aislamiento-al-vacio-diseno-de-diamante-para-aventuras-cotidianas-pebble-blue",
+      "n": "Botella Térmica Diamante 22 oz · Pebble Blue",
+      "s": "Printify",
+      "img": "assets/products/shop/ea3e6633eac8bd5a06a0.jpg",
+      "c": "decor",
+      "pr": 43.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-elegante-botella-de-cobre-de-22-oz-con-aislamiento-al-vacio-diseno-de-diamante-para-aventuras-cotidianas-white",
+      "n": "Botella Térmica Diamante 22 oz · Blanco",
+      "s": "Printify",
+      "img": "assets/products/shop/4fb4319d18f7940c4067.jpg",
+      "c": "decor",
+      "pr": 43.99,
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "dz-printful-345759651",
@@ -1230,228 +1512,12 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-tarro-de-cristal-con-diseno-de-diamante-y-pajita",
-      "n": "Tarro de vidrio esmerilado",
+      "id": "printify-6b09088dc87e8df47b098636-navy",
+      "n": "Bolsa de deporte esencial DPF · Azul Marino",
       "s": "Printify",
-      "img": "assets/products/shop/5e5ce222a5880d721c6c.jpg",
+      "img": "https://images.printify.com/mockup/6b09088dc87e8df47b098636/149524/126539/dpf-essential-gym-bag.jpg?camera_label=back",
       "c": "decor",
-      "pr": 27.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-botella-deportiva-oregon-daz-premium-fit",
-      "n": "Botella Deportiva Oregon",
-      "s": "Printify",
-      "img": "assets/products/shop/031507e4d1ca50da4c2a.jpg",
-      "c": "decor",
-      "pr": 30.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-vaso-gator-de-32-oz-daz-premium-fit",
-      "n": "Vaso de Acero Inoxidable 32 oz",
-      "s": "Printify",
-      "img": "assets/products/shop/91e415cde00c7870a6c6.jpg",
-      "c": "decor",
-      "pr": 40.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-botella-termica-de-20-oz-perfecta-para-la-hidratacion-sobre-la-marcha",
-      "n": "Botella Térmica Signature 20 oz",
-      "s": "Printify",
-      "img": "assets/products/shop/5cd99ec015fed5f77229.jpg",
-      "c": "decor",
-      "pr": 37.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-botella-de-agua-de-acero-inoxidable-vibrante-con-tapa-estandar-perfecta-para-hidratarse-en-movimiento",
-      "n": "Botella de Acero Inoxidable Aislada",
-      "s": "Printify",
-      "img": "assets/products/shop/e17c05d21e8ab4ae779d.jpg",
-      "c": "decor",
-      "pr": 41.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-vaso-con-diseno-de-diamante-de-40-oz-el-regalo-perfecto-para-cualquier-ocasion",
-      "n": "Vaso Térmico Diamante 40 oz",
-      "s": "Printify",
-      "img": "assets/products/shop/87a64753b3d25dd4bad3.jpg",
-      "c": "decor",
-      "pr": 38.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-botella-termica-de-20oz-daz-premium-fit",
-      "n": "Botella Térmica Premium Fit",
-      "s": "Printify",
-      "img": "assets/products/shop/bf38884cc92ccc8b950b.jpg",
-      "c": "decor",
-      "pr": 38.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-vaso-de-40oz-daz",
-      "n": "Vaso Térmico DAZ 40oz",
-      "s": "Printify",
-      "img": "assets/products/shop/cd9df56c63cb43c109a4.jpg",
-      "c": "decor",
-      "pr": 55.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-botella-de-agua-ecologica-de-acero-inoxidable-con-pajita-hidratacion-esencial-de-590-ml",
-      "n": "Botella de Acero Inoxidable Diamond",
-      "s": "Printify",
-      "img": "assets/products/shop/fceed4d68c7ef932fbf2.jpg",
-      "c": "decor",
-      "pr": 30.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-botella-de-agua-de-acero-inoxidable-daz-premium-fit",
-      "n": "Botella de Acero Inoxidable White",
-      "s": "Printify",
-      "img": "assets/products/shop/bb2888ece8f78971d96b.jpg",
-      "c": "decor",
-      "pr": 42.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-botella-de-agua-de-acero-inoxidable-daz-premium-fit-con-pajita-20oz",
-      "n": "Botella de Acero Inoxidable Premium",
-      "s": "Printify",
-      "img": "assets/products/shop/b626e7d6b24ea1c15ef6.jpg",
-      "c": "decor",
-      "pr": 38.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-correa-de-reloj-apple-watch-daz-1-black-matte",
-      "n": "Correa de Reloj Matte Regale · Black Matte",
-      "s": "Printify",
-      "img": "assets/products/shop/9fd08e9c3d5eae76290b.jpg",
-      "c": "decor",
-      "pr": 49.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-correa-de-reloj-apple-watch-daz-1-gold-matte",
-      "n": "Correa de Reloj Matte Regale · Gold Matte",
-      "s": "Printify",
-      "img": "assets/products/shop/2f09fcfa0a4cd45c3f0e.jpg",
-      "c": "decor",
-      "pr": 49.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-correa-de-reloj-apple-watch-daz-1-rose-gold-matte",
-      "n": "Correa de Reloj Matte Regale · Rose Gold Matte",
-      "s": "Printify",
-      "img": "assets/products/shop/8704e59567b02d5a17c7.jpg",
-      "c": "decor",
-      "pr": 49.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-correa-de-reloj-apple-watch-daz-1-silver-matte",
-      "n": "Correa de Reloj Matte Regale · Silver Matte",
-      "s": "Printify",
-      "img": "assets/products/shop/630d0d5168168ca00a95.jpg",
-      "c": "decor",
-      "pr": 49.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-correa-de-reloj-apple-watch-daz-black-matte",
-      "n": "Correa de Reloj Matte Regale · Black Matte",
-      "s": "Printify",
-      "img": "assets/products/shop/f2784a795449e79d223b.jpg",
-      "c": "decor",
-      "pr": 49.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-correa-de-reloj-apple-watch-daz-gold-matte",
-      "n": "Correa de Reloj Matte Regale · Gold Matte",
-      "s": "Printify",
-      "img": "assets/products/shop/10eae22b31e4d12367d8.jpg",
-      "c": "decor",
-      "pr": 49.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-correa-de-reloj-apple-watch-daz-rose-gold-matte",
-      "n": "Correa de Reloj Matte Regale · Rose Gold Matte",
-      "s": "Printify",
-      "img": "assets/products/shop/4ccbfd0e68c2b8905aa9.jpg",
-      "c": "decor",
-      "pr": 49.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-correa-de-reloj-apple-watch-daz-silver-matte",
-      "n": "Correa de Reloj Matte Regale · Silver Matte",
-      "s": "Printify",
-      "img": "assets/products/shop/5419e849d0d7d3345205.jpg",
-      "c": "decor",
-      "pr": 49.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-elegante-taza-de-viaje-con-aislamiento-y-diseno-de-diamantes-40-oz-dark-gray",
-      "n": "Taza de Viaje Aislada 40 oz · Dark Gray",
-      "s": "Printify",
-      "img": "assets/products/shop/10001246f93b535dcc88.jpg",
-      "c": "decor",
-      "pr": 64.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-elegante-taza-de-viaje-con-aislamiento-y-diseno-de-diamantes-40-oz-teal",
-      "n": "Taza de Viaje Aislada 40 oz · Teal",
-      "s": "Printify",
-      "img": "assets/products/shop/ab755757bac6e3e9df2e.jpg",
-      "c": "decor",
-      "pr": 64.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-elegante-taza-de-viaje-con-aislamiento-y-diseno-de-diamantes-40-oz-white",
-      "n": "Taza de Viaje Aislada 40 oz · Blanco",
-      "s": "Printify",
-      "img": "assets/products/shop/41a786e2f931150ef96a.jpg",
-      "c": "decor",
-      "pr": 64.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-botella-de-agua-delgada-y-elegante-con-diseno-de-diamante-perfecta-para-hidratarse-en-movimiento",
-      "n": "Botella Térmica Diamond",
-      "s": "Printify",
-      "img": "assets/products/shop/35841ec6cf6cf1d430d2.jpg",
-      "c": "decor",
-      "pr": 35.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-elegante-botella-de-cobre-de-22-oz-con-aislamiento-al-vacio-diseno-de-diamante-para-aventuras-cotidianas-pebble-blue",
-      "n": "Botella Térmica Diamante 22 oz · Pebble Blue",
-      "s": "Printify",
-      "img": "assets/products/shop/ea3e6633eac8bd5a06a0.jpg",
-      "c": "decor",
-      "pr": 43.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-elegante-botella-de-cobre-de-22-oz-con-aislamiento-al-vacio-diseno-de-diamante-para-aventuras-cotidianas-white",
-      "n": "Botella Térmica Diamante 22 oz · Blanco",
-      "s": "Printify",
-      "img": "assets/products/shop/4fb4319d18f7940c4067.jpg",
-      "c": "decor",
-      "pr": 43.99,
+      "pr": 62.99,
       "why": "Ya no está en el proveedor"
     },
     {
@@ -1515,20 +1581,39 @@
     "CSV leído: shopify_productos.csv",
     "CSV leído: telegram.csv",
     "CSV leído: wish4.csv",
-    "Printify: 917 piezas leídas",
+    "Printify: 929 piezas leídas",
     "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 68 s",
-    "Productos en catálogo: 1315 · a la vista: 1217 · archivados: 82",
+    "⏱ lectura de proveedores: 73 s",
+    "Productos en catálogo: 1327 · a la vista: 1211 · archivados: 100",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
-    "Campaña activa: gala-invierno · 26 ofertas · 24 regalos",
+    "Campaña activa: gala-invierno · 29 ofertas · 24 regalos",
     "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
-    "IA: 2 productos revisados (fotos, guía de tallas y textos) · quedan 272",
-    "⏱ revisión con IA: 208 s",
-    "⏱ vigilante: 0 s",
+    "IA: 1 productos revisados (fotos, guía de tallas y textos) · quedan 270",
+    "⏱ revisión con IA: 135 s",
+    "Vigilante: 12 correcciones en esta hora",
+    "⏱ vigilante: 30 s",
+    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
+    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
     "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: enlace normal listo para printify-6b19f795d70639fa7f037095",
+    "Stripe: enlace normal listo para printify-6b1a05df3b524eca8e102386",
+    "Stripe: enlace normal listo para printify-6b19f7b9d70639fa7f0370ba",
+    "Stripe: enlace normal listo para printify-6b1a05fc3b524eca8e1023ce",
+    "Stripe: enlace normal listo para printify-6b19f78f7ff30dba3900b7c2",
+    "Stripe: enlace normal listo para printify-6b1a05d97c8751f4e10931a5",
+    "Stripe: enlace normal listo para printify-6b19f79dad8c3056d00b420a",
+    "Stripe: enlace normal listo para printify-6b1a05e7f630745e6f0936fe",
+    "Stripe: enlace normal listo para printify-6b19f7a498925f6efa08af22",
+    "Stripe: enlace normal listo para printify-6b1a05ee7a4e9a0809071fe3",
+    "Stripe: enlace normal listo para printify-6b19f7a8ad8c3056d00b421e",
+    "Stripe: enlace normal listo para printify-6b1a05f3900485685f0e3835",
+    "Stripe: enlace de oferta listo para printify-6b090882c87e8df47b09862a",
+    "Stripe: enlace de oferta listo para printify-6b08e9f6db66d9659e06dc37",
+    "Stripe: enlace de oferta listo para printify-6b08ea0108b8102972076713",
+    "Stripe: 15 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 8 s",
     "Cambio actualizado: 1 USD = 0.9191 EUR",
     "Listo."
   ]
