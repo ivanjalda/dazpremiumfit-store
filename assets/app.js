@@ -163,6 +163,29 @@
   const t = k => (T[S.lang] && T[S.lang][k]) || T.es[k] || k;
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const L = o => (o && (o[S.lang] || o.es)) || '';
+  /* Nombre del color en el idioma del visitante (el proveedor los da mezclados en inglés y español) */
+  const COLOR_NAMES = {
+    'black': ['Black', 'Negro'], 'white': ['White', 'Blanco'], 'red': ['Red', 'Rojo'], 'true red': ['Red', 'Rojo'],
+    'navy': ['Navy', 'Azul marino'], 'true navy': ['Navy', 'Azul marino'], 'royal': ['Royal blue', 'Azul real'], 'true royal': ['Royal blue', 'Azul real'],
+    'grey': ['Grey', 'Gris'], 'iron grey': ['Iron grey', 'Gris hierro'], 'dark smoke grey': ['Dark smoke grey', 'Gris humo oscuro'], 'charcoal': ['Charcoal', 'Gris carbón'],
+    'pepper': ['Pepper grey', 'Gris pimienta'], 'dark heather': ['Dark heather', 'Gris jaspeado oscuro'], 'maroon': ['Maroon', 'Granate'],
+    'purple': ['Purple', 'Morado'], 'violet': ['Violet', 'Violeta'], 'neon violet': ['Neon violet', 'Violeta neón'], 'bunny violet': ['Bunny violet', 'Violeta Bunny'],
+    'hunter': ['Hunter green', 'Verde cazador'], 'forest green': ['Forest green', 'Verde bosque'], 'military green': ['Military green', 'Verde militar'],
+    'gold': ['Gold', 'Dorado'], 'blue jean': ['Blue jean', 'Azul vaquero'], 'ink blue': ['Ink blue', 'Azul tinta'], 'hydrangea': ['Hydrangea', 'Hortensia'],
+    'peachy': ['Peach', 'Melocotón'], 'black camo': ['Black camo', 'Camuflaje negro'], 'forest camo': ['Forest camo', 'Camuflaje verde'],
+    'multicolor': ['Multicolor', 'Multicolor'], 'monogram': ['Monogram', 'Monograma'],
+    'black drawstring': ['Black drawstring', 'Cordón negro'], 'black sole': ['Black sole', 'Suela negra'], 'white sole': ['White sole', 'Suela blanca'],
+    'black stitching': ['Black stitching', 'Costuras negras'], 'white stitching': ['White stitching', 'Costuras blancas'],
+    'white / purple': ['White / purple', 'Blanco / morado'], 'white and violet': ['White and violet', 'Blanco y violeta'], 'yellow and black': ['Yellow and black', 'Amarillo y negro'],
+    'seam thread color automatically matched to design': ['Seams matched to the design', 'Costuras a juego con el diseño']
+  };
+  Object.keys(COLOR_NAMES).forEach(k => { const es = COLOR_NAMES[k][1].toLowerCase(); if (!COLOR_NAMES[es]) COLOR_NAMES[es] = COLOR_NAMES[k]; });
+  const colorTxt = c => {
+    if (!c) return '';
+    const r = COLOR_NAMES[String(c).trim().toLowerCase()];
+    if (r) return S.lang === 'en' ? r[0] : r[1];
+    return String(c).charAt(0).toUpperCase() + String(c).slice(1);
+  };
   const app = $('#app');
   const BASE = window.DZ_BASE || '';
   const abs = u => (!u || /^(https?:|data:)/.test(u)) ? u : BASE + u;
@@ -865,7 +888,7 @@
     const c = p.offer && S.camp.active && S.camp[S.lang];
     const info = (S.catalog.menus.find(m => m.groups.some(g => g.id === (p.categories || [''])[0].split('/')[0])) || {});
     const aiDet = p['details_' + S.lang];
-    const details = aiDet ? aiDet : [p.material ? `${t('d_material')}: ${p.material}` : '', p.color ? `${t('d_color')}: ${p.color}` : '', t('d_made')].filter(Boolean).join('\n');
+    const details = aiDet ? aiDet : [p.material ? `${t('d_material')}: ${p.material}` : '', p.color ? `${t('d_color')}: ${colorTxt(p.color)}` : '', t('d_made')].filter(Boolean).join('\n');
     const sc = p.size_chart;
     const guideTable = sc && sc.rows && sc.rows.length ? `<div class="size-table"><table><thead><tr>${((S.lang === 'es' && sc.headers_es) || sc.headers || []).map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead>
       <tbody>${sc.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>
@@ -885,8 +908,8 @@
           ${c ? `<p class="camp-tag" style="margin-top:14px">${esc(c.title)}${p.offer.ends ? ' · ' + t('until') + ' ' + fdate(p.offer.ends) : ''}</p>` : ''}
           <div class="pdp-price">${priceHTML(p)}</div>
           ${S.cur === 'EUR' ? `<p class="note">${t('fx_note')}</p>` : ''}
-          ${siblings(p).length > 1 ? `<p class="eyebrow" style="margin-top:26px">${t('color')}${p.color ? ' · ' + esc(p.color) : ''}</p>
-            <div class="swatches">${siblings(p).map(q => `<a href="${plink(q)}" class="${q.id === p.id ? 'sel' : ''}" title="${esc(q.color || '')}" aria-label="${esc(q.color || q.name_en)}">${q.img ? `<img src="${esc(abs(q.img))}" alt="" loading="lazy">` : '<span>' + esc((q.color || '·').slice(0, 2)) + '</span>'}</a>`).join('')}</div>` : ''}
+          ${siblings(p).length > 1 ? `<p class="eyebrow" style="margin-top:26px">${t('color')}${p.color ? ' · ' + esc(colorTxt(p.color)) : ''}</p>
+            <div class="swatches">${siblings(p).map(q => `<a href="${plink(q)}" class="${q.id === p.id ? 'sel' : ''}" title="${esc(colorTxt(q.color))}" aria-label="${esc(colorTxt(q.color) || q.name_en)}">${q.img ? `<img src="${esc(abs(q.img))}" alt="" loading="lazy">` : '<span>' + esc((colorTxt(q.color) || '·').slice(0, 2)) + '</span>'}</a>`).join('')}</div>` : ''}
           ${p.sizes && p.sizes.length ? `<p class="eyebrow" style="margin-top:26px">${t('size')}</p>
             <div class="options" id="sizes">${p.sizes.map(s => `<button type="button" data-size="${esc(s)}">${esc(s)}</button>`).join('')}</div>` : '<div style="height:22px"></div>'}
           ${sg ? sg.html : ''}
