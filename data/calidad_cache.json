@@ -10271,6 +10271,34 @@
         "llamativo": 3.0
       },
       "fecha": "2026-12-10"
+    },
+    "v3|https://images-api.printify.com/mockup/6b0db8eb52de3f08940d5e77/149523/126538/tiger-gold-gear-gym-bag.jpg?camera_label=front|0|0|0": {
+      "ok": false,
+      "motivo": "Es un render plano sobre fondo blanco sin ningún logo o diseño visible de marca.",
+      "nota": 8.2,
+      "criterios": {
+        "composicion": 8.0,
+        "nitidez": 9.0,
+        "sin_distorsion": 9.0,
+        "encuadre": 9.0,
+        "armonia_color": 8.0,
+        "llamativo": 6.0
+      },
+      "fecha": "2026-12-10"
+    },
+    "v3|https://images-api.printify.com/mockup/6b0daf3d3c05d2886604b563/43199/699/tough-bitch-sport-skirt.jpg?camera_label=front|1|0|0": {
+      "ok": false,
+      "motivo": "El diseño en 3D se ve plano, con textos cortados en los laterales y una presentación poco profesional.",
+      "nota": 6.0,
+      "criterios": {
+        "composicion": 5.0,
+        "nitidez": 6.0,
+        "sin_distorsion": 8.0,
+        "encuadre": 7.0,
+        "armonia_color": 5.0,
+        "llamativo": 4.0
+      },
+      "fecha": "2026-12-10"
     }
   }
 }

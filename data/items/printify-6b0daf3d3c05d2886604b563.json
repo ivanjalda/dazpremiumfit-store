@@ -10,6 +10,20 @@
  "ai_ver": 2,
  "art_note": "Clean studio product shots on invisible mannequin, lacks high-end model campaign imagery.",
  "art_score": 5,
+ "atractivo": {
+  "criterios": {
+   "armonia_color": 5.0,
+   "composicion": 5.0,
+   "encuadre": 7.0,
+   "llamativo": 4.0,
+   "nitidez": 6.0,
+   "sin_distorsion": 8.0
+  },
+  "fecha": "2026-12-10",
+  "foto": "https://images-api.printify.com/mockup/6b0daf3d3c05d2886604b563/43199/699/tough-bitch-sport-skirt.jpg?camera_label=front",
+  "nota": 6.0,
+  "v": 3
+ },
  "available": true,
  "badge": "new",
  "blueprint_id": 286,
@@ -48,7 +62,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 47.99,
- "rank": 122,
+ "rank": 123,
  "shipping_usd": 6.09,
  "shipping_worst_usd": 15.49,
  "shop_category": "",
