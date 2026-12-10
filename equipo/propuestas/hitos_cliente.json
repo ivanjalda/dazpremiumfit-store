@@ -1,0 +1,147 @@
+{
+ "fecha": "2026-12-10",
+ "reglas": [
+  "No enviar sin visto bueno del dueño",
+  "Cada mensaje lleva baja en un clic y la dirección postal",
+  "Solo piezas de este negocio"
+ ],
+ "hitos": [
+  {
+   "dia": 3,
+   "asunto": "Your order is in production",
+   "texto": "Confirmación y qué esperar: Every piece is made to order: 2 to 7 business days to make it, then usually 5 to 15 business days of tracked delivery."
+  },
+  {
+   "dia": 12,
+   "asunto": "Care tips for your new piece",
+   "texto": "Consejo de cuidado según la familia de prenda (ver `piezas`) y cómo contactar: info@dazpremiumfit.com"
+  },
+  {
+   "dia": 30,
+   "asunto": "How is it fitting?",
+   "texto": "Pedir reseña honesta (sin incentivo que obligue a opinar bien) y mostrar 3 piezas complementarias de la misma marca."
+  }
+ ],
+ "piezas": {
+  "bottoms": {
+   "cuidado": "wash cold with similar colours, do not wring",
+   "recompra": [
+    {
+     "id": "interestprint-descarga-55-womens-high-waist-pockets-yoga-leggings",
+     "nombre": "Rebel Hearts Pocket Leggings",
+     "enlace": "https://dazpremiumfit.com/p/interestprint-descarga-55-womens-high-waist-pockets-yoga-leggings/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "interestprint-purple-stars-womens-high-waist-pockets-yoga-leggings",
+     "nombre": "Purple Star Pocket Leggings",
+     "enlace": "https://dazpremiumfit.com/p/interestprint-purple-stars-womens-high-waist-pockets-yoga-leggings/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "interestprint-design-yoga-leggings-yj033",
+     "nombre": "Strength Brushstrokes Leggings",
+     "enlace": "https://dazpremiumfit.com/p/interestprint-design-yoga-leggings-yj033/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    }
+   ]
+  },
+  "tops": {
+   "cuidado": "wash cold, inside out, hang dry to keep the print crisp",
+   "recompra": [
+    {
+     "id": "interestprint-design-washed-drop-shoulder-t-shirt",
+     "nombre": "Immortal Mindset T-Shirt",
+     "enlace": "https://dazpremiumfit.com/p/interestprint-design-washed-drop-shoulder-t-shirt/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
+     "nombre": "DPF 144 Tank Top",
+     "enlace": "https://dazpremiumfit.com/p/interestprint-descarga-135-mens-all-over-print-tank-top-model-t46/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "printify-6b0f6b6bd44f481a6a0d18d4",
+     "nombre": "Emblem Strength Meets Tee · Red",
+     "enlace": "https://dazpremiumfit.com/p/printify-6b0f6b6bd44f481a6a0d18d4/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    }
+   ]
+  },
+  "outer": {
+   "cuidado": "wash cold, zip up, tumble dry low or hang dry",
+   "recompra": [
+    {
+     "id": "interestprint-design-womens-cropped-crew-neck-sun-protection-shirt",
+     "nombre": "DPF Monogram Cropped Sweatshirt",
+     "enlace": "https://dazpremiumfit.com/p/interestprint-design-womens-cropped-crew-neck-sun-protection-shirt/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "printful-484188638-black-camo",
+     "nombre": "Immortal Warrior Hoodie · Black Camo",
+     "enlace": "https://dazpremiumfit.com/p/printful-484188638-black-camo/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "printify-6b0c831d45fbfa325208e429",
+     "nombre": "Immortal Warrior Red Crewneck",
+     "enlace": "https://dazpremiumfit.com/p/printify-6b0c831d45fbfa325208e429/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    }
+   ]
+  },
+  "home": {
+   "cuidado": "wipe with a soft damp cloth",
+   "recompra": [
+    {
+     "id": "printify-6b14aff2d1aef8d80203668c",
+     "nombre": "Immortal Warrior Discipline Bottle · White",
+     "enlace": "https://dazpremiumfit.com/p/printify-6b14aff2d1aef8d80203668c/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "printify-6b0daf047d7e816e1102a9e6",
+     "nombre": "Tough Bitch Training Mat",
+     "enlace": "https://dazpremiumfit.com/p/printify-6b0daf047d7e816e1102a9e6/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "printify-6b0da3fc3c05d2886604a466-maroon",
+     "nombre": "Immortal Warrior Gym Bag · Maroon",
+     "enlace": "https://dazpremiumfit.com/p/printify-6b0da3fc3c05d2886604a466-maroon/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    }
+   ]
+  },
+  "dress": {
+   "cuidado": "hand wash or gentle cycle, hang to dry",
+   "recompra": [
+    {
+     "id": "interestprint-sport-2-half-zip-backless-sport-jumpsuit",
+     "nombre": "No Permission Sport Short Unitard · Red",
+     "enlace": "https://dazpremiumfit.com/p/interestprint-sport-2-half-zip-backless-sport-jumpsuit/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "interestprint-sport-1-half-zip-backless-sport-jumpsuit",
+     "nombre": "No Permission Sport Short Unitard · Black",
+     "enlace": "https://dazpremiumfit.com/p/interestprint-sport-1-half-zip-backless-sport-jumpsuit/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "interestprint-conjunto-violeta-tough-bitch-womens-short-yoga-setmodelsets-03",
+     "nombre": "DPF Tough Violet Athletic Set",
+     "enlace": "https://dazpremiumfit.com/p/interestprint-conjunto-violeta-tough-bitch-womens-short-yoga-setmodelsets-03/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    }
+   ]
+  },
+  "acc": {
+   "cuidado": "spot clean and store flat",
+   "recompra": [
+    {
+     "id": "printify-6b0d5133a1f4668df6049df0",
+     "nombre": "Bunny Violet Trucker Cap",
+     "enlace": "https://dazpremiumfit.com/p/printify-6b0d5133a1f4668df6049df0/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "printify-6b0e5289623134ad4b07f944",
+     "nombre": "Immortal Warrior No Excuses Beanie",
+     "enlace": "https://dazpremiumfit.com/p/printify-6b0e5289623134ad4b07f944/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    },
+    {
+     "id": "printify-6b135f99f7cf813ee504c449",
+     "nombre": "Tough Bitch Lift Hat · Purple",
+     "enlace": "https://dazpremiumfit.com/p/printify-6b135f99f7cf813ee504c449/?utm_source=email&utm_medium=hito_30&utm_campaign=recompra"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "motor": "dominio_salud",
+ "grupo": "guardia",
+ "nombre": "Vigilante del dominio y su DNS",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.1,
+ "ventas": false,
+ "resumen": "DNS de dazpremiumfit.com: 3/4; falta: las 4 direcciones A.",
+ "acciones": [
+  "DNS: las 4 direcciones A"
+ ],
+ "necesita_dueno": [
+  "En Cloudflare corregir el DNS: las 4 direcciones A"
+ ],
+ "datos": {
+  "a": [
+   "185.199.108.153"
+  ],
+  "www": [
+   "ivanjalda.github.io."
+  ],
+  "comprobaciones": {
+   "A apunta a GitHub Pages": true,
+   "las 4 direcciones A": false,
+   "www tiene CNAME": true,
+   "dominio personalizado configurado (archivo CNAME o despliegue por Actions)": true
+  }
+ },
+ "firma": "— Podium · Guardia, equipo de BETELGEUSE (DAZ Premium Fit)"
+}

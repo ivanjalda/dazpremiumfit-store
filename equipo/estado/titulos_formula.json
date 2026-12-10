@@ -1,0 +1,23 @@
+{
+ "motor": "titulos_formula",
+ "grupo": "escaparate",
+ "nombre": "Revisor de títulos para escaparates",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": true,
+ "resumen": "149 de 153 títulos no llevan la fórmula completa de escaparate ({'género': 136, 'largo': 83, 'color': 75}).",
+ "acciones": [
+  "Mejorar título de «Yoga Tough Bitch Tee» → «DAZ Premium Fit women's Yoga Tough Bitch Tee»"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "incompletos": 149,
+  "por_falta": {
+   "género": 136,
+   "largo": 83,
+   "color": 75
+  }
+ },
+ "firma": "— Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)"
+}

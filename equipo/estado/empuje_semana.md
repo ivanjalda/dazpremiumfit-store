@@ -1,6 +1,6 @@
 # Selector de la semana
 
-**12 productos para empujar esta semana en 7 categorías.**
+**12 productos para empujar esta semana en 8 categorías.**
 
 ## Acciones
 - Destacar «DPF Monogram Cropped Sweatshirt» en portada, correo y redes
@@ -14,10 +14,10 @@
 | No Permission Sport Short Unitard · Red | 36.99 | dresses and jumpsuits | 3.45 |
 | DPF 144 Tank Top | 22.99 | t-shirts | 2.23 |
 | No Permission Sport Short Unitard · Black | 36.99 | dresses and jumpsuits | 3.45 |
-| Emblem Die Water Bottle · Black | 47.99 | home decor | 10.89 |
-| Emblem Train Insane Bottle · Black | 47.99 | home decor | 10.89 |
 | Emblem Strength Meets Tee · Red | 35.99 | workout tops | 8.36 |
+| Immortal Warrior Discipline Bottle · White | 50.99 | home decor | 9.84 |
 | Immortal Warrior Sweat Shorts · Blue Jean | 52.99 | shorts | 3.95 |
 | DPF Essential Sweat Shorts · Blue Jean | 52.99 | shorts | 3.95 |
+| Tough Bitch 2 Training Sneakers · Black Sole | 75.99 | sneakers | 12.43 |
 
 — Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)

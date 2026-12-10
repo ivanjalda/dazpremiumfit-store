@@ -1,0 +1,33 @@
+{
+ "motor": "estacionalidad_catalogo",
+ "grupo": "ventas",
+ "nombre": "Vigilante de la temporada",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.3,
+ "ventas": true,
+ "resumen": "21 de 153 piezas fuera de temporada en el mes 12; 3 de las 15 que se empujan hoy están fuera de temporada.",
+ "acciones": [
+  "Cambiar «Plume High-Waisted Performance Skirt» por una pieza de temporada como «DPF Monogram Cropped Sweatshirt»"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "fuera_de_temporada": 21,
+  "empujadas_fuera": [
+   "interestprint-design-womens-high-waist-layered-sport-skirt",
+   "printify-6b09087f1d99e97edf0dc891-blue-jean",
+   "printify-6b0c831f78a4245a520de9c3-blue-jean"
+  ],
+  "de_temporada_sugeridas": [
+   "interestprint-design-womens-cropped-crew-neck-sun-protection-shirt",
+   "printful-484188638-black-camo",
+   "printify-6b0c831d45fbfa325208e429",
+   "printify-6b14affe181163dae20b5738",
+   "printify-6b0e1aebf8e856821b07ec88",
+   "printify-6b0d5133a1f4668df6049df0",
+   "printify-6b0c85664d4072425d0c3dd7",
+   "printify-6b0a4313cefbb1b2e907a6fb"
+  ]
+ },
+ "firma": "— Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)"
+}

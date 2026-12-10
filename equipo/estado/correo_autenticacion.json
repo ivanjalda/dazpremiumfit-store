@@ -1,0 +1,30 @@
+{
+ "motor": "correo_autenticacion",
+ "grupo": "ventas",
+ "nombre": "Comprobador de entrega del correo",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.2,
+ "ventas": true,
+ "resumen": "Entrega de correo de dazpremiumfit.com: 3/6; falta: SPF incluye Brevo, DKIM de Brevo, código de Brevo.",
+ "acciones": [
+  "Añadir SPF incluye Brevo en el DNS de Cloudflare",
+  "Añadir DKIM de Brevo en el DNS de Cloudflare",
+  "Añadir código de Brevo en el DNS de Cloudflare"
+ ],
+ "necesita_dueno": [
+  "En Cloudflare, añadir en el DNS de dazpremiumfit.com: SPF incluye Brevo, DKIM de Brevo, código de Brevo"
+ ],
+ "datos": {
+  "dominio": "dazpremiumfit.com",
+  "comprobaciones": {
+   "SPF": true,
+   "SPF incluye Brevo": false,
+   "DMARC": true,
+   "DKIM de Brevo": false,
+   "MX (recibe correo)": true,
+   "código de Brevo": false
+  }
+ },
+ "firma": "— Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)"
+}

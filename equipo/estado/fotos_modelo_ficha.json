@@ -1,0 +1,47 @@
+{
+ "motor": "fotos_modelo_ficha",
+ "grupo": "ventas",
+ "nombre": "Revisor de fotos con modelo",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": true,
+ "resumen": "11 de 113 fichas con fotos etiquetadas tienen modelo o estilo de vida (10 %); 40 fichas no traen etiquetas para saberlo.",
+ "acciones": [
+  "Pedir foto con modelo para «Emblem Strength Meets Tee · Red»"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "con_modelo": 11,
+  "sin_modelo": 102,
+  "sin_etiqueta": 40,
+  "prioridad": [
+   "printify-6b0f6b6bd44f481a6a0d18d4",
+   "printify-6b14aff2d1aef8d80203668c",
+   "printify-6b09087f1d99e97edf0dc891-blue-jean",
+   "printify-6b0da404bf4144e0b40742a9-black-sole",
+   "printify-6b0daf26cc2dd86855068802-black-sole",
+   "printify-6b0daf047d7e816e1102a9e6",
+   "printify-6b08924d75d150be770301be",
+   "printify-6b0da3fc3c05d2886604a466-maroon",
+   "printify-6b135f9f0248b45b7c0503df-white",
+   "printify-6b0c831d45fbfa325208e429",
+   "printify-6b13672ce4aa8b799703fe9f",
+   "printify-6b0f6ba615fe140531057cdf-white",
+   "printify-6b14affe181163dae20b5738",
+   "printify-6b11047a7f90fedd960aa3eb",
+   "printify-6b0e1af59376fbc4db09dd7b-white",
+   "printify-6b0e1b0cb3dbee131708f8ef-black",
+   "printify-6b0e1aebf8e856821b07ec88",
+   "printify-6b14b010181163dae20b5763-white",
+   "printify-6b0f6b787432ec888f0448f7",
+   "printify-6b10be9412c8b0f54f107183",
+   "printify-6b0d5133a1f4668df6049df0",
+   "printify-6b0c85664d4072425d0c3dd7",
+   "printify-6b0a4313cefbb1b2e907a6fb",
+   "printify-6b10e8a09168ead97510ad60",
+   "printify-6b16003243ee0bea97018090"
+  ]
+ },
+ "firma": "— Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)"
+}

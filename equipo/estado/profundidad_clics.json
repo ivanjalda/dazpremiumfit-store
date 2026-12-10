@@ -1,0 +1,39 @@
+{
+ "motor": "profundidad_clics",
+ "grupo": "escaparate",
+ "nombre": "Medidor de profundidad de clics",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 2.8,
+ "ventas": false,
+ "resumen": "146 de 197 páginas se alcanzan por enlaces HTML; 0 a más de 3 clics y 51 solo por el mapa del sitio o JavaScript.",
+ "acciones": [
+  "Enlazar desde categorías las 51 páginas no alcanzables"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "alcanzables": 146,
+  "total": 197,
+  "mas_de_3": 0,
+  "sin_ruta": 51,
+  "distribucion": {
+   "0": 1,
+   "1": 14,
+   "2": 89,
+   "3": 42
+  },
+  "ejemplos": [
+   "/p/",
+   "/p/interestprint-action-painting-i-mila-blau-elastic-waist-double-layered-active-shorts/",
+   "/p/interestprint-conjunto-blanco-tough-bitch-womens-short-yoga-setmodelsets-03/",
+   "/p/interestprint-conjunto-tough-bitch-womens-short-yoga-setmodelsets-03/",
+   "/p/interestprint-conjunto-violeta-tough-bitch-womens-short-yoga-setmodelsets-03/",
+   "/p/interestprint-design-womens-v-neck-long-sleeve-sun-protection-top/",
+   "/p/interestprint-immortal-warrior-short-2-mens-all-over-print-baggy-shorts-model-l37/",
+   "/p/interestprint-interestprint-dpf-basketball-suit-tiger-red/",
+   "/p/interestprint-interestprint-dpf-soccer-suit-warrior-black/",
+   "/p/interestprint-interestprint-dpf-vneck-soccer-suit-tiger-gold/"
+  ]
+ },
+ "firma": "— Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)"
+}

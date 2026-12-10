@@ -1,0 +1,27 @@
+{
+ "motor": "enlaces_externos_auditoria",
+ "grupo": "guardia",
+ "nombre": "Auditor de enlaces externos",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.4,
+ "ventas": false,
+ "resumen": "14 enlaces salientes a 7 dominios; 0 con _blank sin noopener, 0 sin https y 0 posibles afiliados sin rel=sponsored.",
+ "acciones": [],
+ "necesita_dueno": [],
+ "datos": {
+  "dominios": {
+   "t.me": 2,
+   "dazperformance.com": 2,
+   "sportevlab.com": 2,
+   "www.instagram.com": 2,
+   "www.facebook.com": 2,
+   "www.threads.net": 2,
+   "www.pinterest.com": 2
+  },
+  "sin_noopener": 0,
+  "http": 0,
+  "afiliados_sin_marca": 0
+ },
+ "firma": "— Podium · Guardia, equipo de BETELGEUSE (DAZ Premium Fit)"
+}

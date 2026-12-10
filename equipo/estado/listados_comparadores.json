@@ -1,0 +1,38 @@
+{
+ "motor": "listados_comparadores",
+ "grupo": "ventas",
+ "nombre": "Revisor de escaparates gratuitos",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.9,
+ "ventas": true,
+ "resumen": "Catálogos accesibles; verificaciones de dominio que faltan: Meta (dominio).",
+ "acciones": [
+  "Verificar el dominio en Meta (dominio) (gratis) para activar el escaparate gratuito"
+ ],
+ "necesita_dueno": [
+  "Verificar el dominio en Meta (dominio)"
+ ],
+ "datos": {
+  "feeds": {
+   "feeds/catalogo-en.xml": {
+    "http": 200,
+    "items_vistos": 265,
+    "ultima_modificacion": "Thu, 10 Dec 2026 05:01:20 GMT"
+   },
+   "feeds/catalogo-es.xml": {
+    "http": 200,
+    "items_vistos": 260,
+    "ultima_modificacion": "Thu, 10 Dec 2026 05:01:20 GMT"
+   }
+  },
+  "verificaciones": {
+   "Google (Search Console)": true,
+   "Bing": true,
+   "Pinterest": true,
+   "Meta (dominio)": false,
+   "TikTok": true
+  }
+ },
+ "firma": "— Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)"
+}

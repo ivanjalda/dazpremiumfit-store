@@ -1,5 +1,13 @@
 # Médico de las ejecuciones
 
-**No se pudo leer la API de ejecuciones (sin red o sin permiso); se reintenta mañana.**
+**20 ejecuciones recientes: 0 fallidas en 0 flujos.**
+
+| Flujo | Ejecuciones | Fallos | Último fallo |
+|---|---|---|---|
+| Bot de Telegram (siempre escuchando) | 5 | 0 | — |
+| Director (informa a YARVIS) | 1 | 0 | — |
+| Médico (mantenimiento cada hora) y mejora diaria | 4 | 0 | — |
+| Publicar en redes (Facebook, Instagram, Threads y TikTok) | 5 | 0 | — |
+| Tienda cada hora (bot, diseños, productos y pedidos) | 5 | 0 | — |
 
 — Podium · Guardia, equipo de BETELGEUSE (DAZ Premium Fit)

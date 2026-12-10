@@ -1,0 +1,129 @@
+{
+ "motor": "assets_locales_peso",
+ "grupo": "escaparate",
+ "nombre": "Pesador de archivos propios",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.3,
+ "ventas": false,
+ "resumen": "assets/ pesa 82.3 MB; 78 archivos de más de 150 KB (mayor: assets/fonts/Montserrat.ttf 727 KB).",
+ "acciones": [
+  "Comprimir assets/fonts/Montserrat.ttf (727 KB)"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "total_mb": 82.3,
+  "grandes": [
+   [
+    "assets/fonts/Montserrat.ttf",
+    727,
+    "ttf"
+   ],
+   [
+    "assets/fonts/Cardo.ttf",
+    391,
+    "ttf"
+   ],
+   [
+    "assets/brand/dpf-chest-dark.png",
+    226,
+    "png"
+   ],
+   [
+    "assets/brand/dpf-chest-light.png",
+    226,
+    "png"
+   ],
+   [
+    "assets/products/shop/2c3fe109a497bee16ecf.jpg",
+    221,
+    "jpg"
+   ],
+   [
+    "assets/products/shop/10882ce43f1fa45c7abf.jpg",
+    209,
+    "jpg"
+   ],
+   [
+    "assets/products/shop/00c0094c7e8f566999be.jpg",
+    208,
+    "jpg"
+   ],
+   [
+    "assets/products/shop/80341ac6087e6b1e3a3a.jpg",
+    208,
+    "jpg"
+   ],
+   [
+    "assets/products/shop/bd22b703cc431b9f0cfc.jpg",
+    206,
+    "jpg"
+   ],
+   [
+    "assets/products/shop/431bb99cf590eab4d13d.jpg",
+    206,
+    "jpg"
+   ],
+   [
+    "assets/products/shop/5232d74aa4fef7133ff4.jpg",
+    203,
+    "jpg"
+   ],
+   [
+    "assets/products/shop/ec94c7cf337b9bf64c88.jpg",
+    191,
+    "jpg"
+   ],
+   [
+    "assets/products/shop/2066f6104b677c3c5c97.jpg",
+    191,
+    "jpg"
+   ],
+   [
+    "assets/products/shop/c01805d9a70b3deaada1.jpg",
+    188,
+    "jpg"
+   ],
+   [
+    "assets/products/shop/412e6f8658f7c736489c.jpg",
+    182,
+    "jpg"
+   ],
+   [
+    "assets/products/shop/4e671bd00fa051289576.jpg",
+    177,
+    "jpg"
+   ],
+   [
+    "assets/products/shop/83c6ae7f78992bd939a6.jpg",
+    177,
+    "jpg"
+   ],
+   [
+    "assets/products/shop/94ced5d0b894f0b45af2.jpg",
+    176,
+    "jpg"
+   ],
+   [
+    "assets/products/shop/5f439cb49fb80099be1f.jpg",
+    175,
+    "jpg"
+   ],
+   [
+    "assets/products/shop/c19b6dea2c8805de6cec.jpg",
+    175,
+    "jpg"
+   ]
+  ],
+  "por_tipo_kb": {
+   "jpg": 78272,
+   "ttf": 1374,
+   "png": 546,
+   "js": 167,
+   "css": 34,
+   "txt": 17,
+   "md": 0
+  }
+ },
+ "firma": "— Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)"
+}

@@ -1,0 +1,26 @@
+{
+ "motor": "home_conversion",
+ "grupo": "ventas",
+ "nombre": "Auditor de la portada",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": true,
+ "resumen": "Portada: 9/9 comprobaciones; falta: nada.",
+ "acciones": [],
+ "necesita_dueno": [],
+ "datos": {
+  "comprobaciones": {
+   "título 30-65 letras": true,
+   "descripción 70-160": true,
+   "canonical": true,
+   "garantías visibles (envío/seguro/devolución)": true,
+   "formulario de correo": true,
+   "enlaces a /shop/ o /tienda/": true,
+   "datos estructurados de empresa": true,
+   "carga diferida del script (defer)": true,
+   "buscador": true
+  }
+ },
+ "firma": "— Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)"
+}

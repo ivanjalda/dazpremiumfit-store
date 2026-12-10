@@ -1,0 +1,53 @@
+{
+ "motor": "huecos_palabras_clave_es",
+ "grupo": "ventas",
+ "nombre": "Cazador de búsquedas en español",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": true,
+ "resumen": "8 búsquedas en español con ≥4 productos y sin página propia; la mayor: «decoración del hogar» (16).",
+ "acciones": [
+  "Crear página en español «decoración del hogar» (16 productos)",
+  "Crear página en español «pantalones cortos de mujer» (10 productos)",
+  "Crear página en español «abrigos y chaquetas de hombre» (9 productos)"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "huecos": [
+   {
+    "kw": "decoración del hogar",
+    "productos": 16
+   },
+   {
+    "kw": "pantalones cortos de mujer",
+    "productos": 10
+   },
+   {
+    "kw": "abrigos y chaquetas de hombre",
+    "productos": 9
+   },
+   {
+    "kw": "faldas de mujer",
+    "productos": 7
+   },
+   {
+    "kw": "conjuntos de mujer",
+    "productos": 6
+   },
+   {
+    "kw": "vestidos y monos de mujer",
+    "productos": 5
+   },
+   {
+    "kw": "pantalones de hombre",
+    "productos": 4
+   },
+   {
+    "kw": "pantalones cortos de hombre",
+    "productos": 4
+   }
+  ]
+ },
+ "firma": "— Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)"
+}

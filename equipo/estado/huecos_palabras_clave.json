@@ -2,22 +2,31 @@
  "motor": "huecos_palabras_clave",
  "grupo": "escaparate",
  "nombre": "Cazador de palabras clave",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "ok": true,
- "seg": 0.1,
+ "seg": 1.0,
  "ventas": true,
- "resumen": "28 búsquedas con ≥4 productos y sin página propia; la mayor: «men's t-shirts» (19 productos).",
+ "resumen": "28 búsquedas con ≥4 productos y sin página propia; la mayor: «women's tops and blouses» (17 productos).",
  "acciones": [
-  "Crear página para «men's t-shirts» (19 productos)",
-  "Crear página para «home decor» (18 productos)",
-  "Crear página para «women's tops and blouses» (15 productos)"
+  "Crear página para «women's tops and blouses» (17 productos)",
+  "Crear página para «men's t-shirts» (16 productos)",
+  "Crear página para «home decor» (16 productos)"
  ],
  "necesita_dueno": [],
  "datos": {
   "huecos": [
    {
+    "kw": "women's tops and blouses",
+    "productos": 17,
+    "clave": [
+     "women's",
+     "tops and blouses",
+     ""
+    ]
+   },
+   {
     "kw": "men's t-shirts",
-    "productos": 19,
+    "productos": 16,
     "clave": [
      "men's",
      "t-shirts",
@@ -26,7 +35,7 @@
    },
    {
     "kw": "home decor",
-    "productos": 18,
+    "productos": 16,
     "clave": [
      "",
      "home decor",
@@ -34,17 +43,17 @@
     ]
    },
    {
-    "kw": "women's tops and blouses",
-    "productos": 15,
+    "kw": "women's shorts",
+    "productos": 12,
     "clave": [
      "women's",
-     "tops and blouses",
+     "shorts",
      ""
     ]
    },
    {
     "kw": "men's jackets and sweaters",
-    "productos": 13,
+    "productos": 12,
     "clave": [
      "men's",
      "jackets and sweaters",
@@ -70,24 +79,6 @@
     ]
    },
    {
-    "kw": "women's shorts",
-    "productos": 9,
-    "clave": [
-     "women's",
-     "shorts",
-     ""
-    ]
-   },
-   {
-    "kw": "men's hoodies and sweatshirts",
-    "productos": 8,
-    "clave": [
-     "men's",
-     "hoodies and sweatshirts",
-     ""
-    ]
-   },
-   {
     "kw": "women's jackets and sweaters",
     "productos": 7,
     "clave": [
@@ -97,11 +88,20 @@
     ]
    },
    {
-    "kw": "women's dresses and jumpsuits",
+    "kw": "men's hoodies and sweatshirts",
     "productos": 7,
     "clave": [
-     "women's",
-     "dresses and jumpsuits",
+     "men's",
+     "hoodies and sweatshirts",
+     ""
+    ]
+   },
+   {
+    "kw": "men's matching sets",
+    "productos": 6,
+    "clave": [
+     "men's",
+     "matching sets",
      ""
     ]
    },
@@ -115,12 +115,12 @@
     ]
    },
    {
-    "kw": "men's black t-shirts",
+    "kw": "women's dresses and jumpsuits",
     "productos": 6,
     "clave": [
-     "men's",
-     "t-shirts",
-     "black"
+     "women's",
+     "dresses and jumpsuits",
+     ""
     ]
    },
    {
@@ -138,15 +138,6 @@
     "clave": [
      "men's",
      "hoodies and sweatshirts",
-     "black"
-    ]
-   },
-   {
-    "kw": "men's black compression tights",
-    "productos": 5,
-    "clave": [
-     "men's",
-     "compression tights",
      "black"
     ]
    },
@@ -178,6 +169,15 @@
     ]
    },
    {
+    "kw": "men's black compression tights",
+    "productos": 4,
+    "clave": [
+     "men's",
+     "compression tights",
+     "black"
+    ]
+   },
+   {
     "kw": "women's white leggings",
     "productos": 4,
     "clave": [
@@ -192,15 +192,6 @@
     "clave": [
      "men's",
      "jackets and sweaters",
-     "black"
-    ]
-   },
-   {
-    "kw": "black home decor",
-    "productos": 4,
-    "clave": [
-     "",
-     "home decor",
      "black"
     ]
    },
@@ -256,6 +247,15 @@
      "men's",
      "shorts",
      ""
+    ]
+   },
+   {
+    "kw": "men's black t-shirts",
+    "productos": 4,
+    "clave": [
+     "men's",
+     "t-shirts",
+     "black"
     ]
    },
    {

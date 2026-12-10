@@ -1,0 +1,23 @@
+{
+ "motor": "cuadro_datos",
+ "grupo": "observatorio",
+ "nombre": "Cuadro de mando de los datos",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.4,
+ "ventas": false,
+ "resumen": "46 archivos de datos: 0 ilegibles, 0 sin actualizar >7 días, 1 de más de 2 MB.",
+ "acciones": [],
+ "necesita_dueno": [],
+ "datos": {
+  "rotos": [],
+  "viejos": [],
+  "grandes": [
+   [
+    "products.json",
+    9.3
+   ]
+  ]
+ },
+ "firma": "— Podium · Observatorio, equipo de BETELGEUSE (DAZ Premium Fit)"
+}

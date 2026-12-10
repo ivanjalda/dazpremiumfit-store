@@ -1,0 +1,23 @@
+{
+ "motor": "aria_estructura",
+ "grupo": "guardia",
+ "nombre": "Auditor de estructura accesible",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.1,
+ "ventas": false,
+ "resumen": "Estructura accesible: {'salto de títulos': 168, 'campo sin etiqueta': 168, 'sin lang': 1}.",
+ "acciones": [
+  "Corregir «salto de títulos» en 168 páginas",
+  "Corregir «campo sin etiqueta» en 168 páginas"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "fallos": {
+   "salto de títulos": 168,
+   "campo sin etiqueta": 168,
+   "sin lang": 1
+  }
+ },
+ "firma": "— Podium · Guardia, equipo de BETELGEUSE (DAZ Premium Fit)"
+}

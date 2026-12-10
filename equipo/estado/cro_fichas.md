@@ -1,6 +1,6 @@
 # Auditor de conversión
 
-**Nota media de conversión 10.0/10 en 153 fichas; lo que más falta: nada.**
+**Nota media de conversión 10.0/10 en 156 fichas; lo que más falta: nada.**
 
 | Nota | Ficha más débil | Falta |
 |---|---|---|

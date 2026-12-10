@@ -1,0 +1,22 @@
+{
+ "motor": "lazy_dimensiones",
+ "grupo": "escaparate",
+ "nombre": "Auditor de carga de imágenes",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": false,
+ "resumen": "969 imágenes en 188 páginas: 965 sin ancho/alto, 20 páginas con la imagen principal en carga diferida y 327 imágenes secundarias sin lazy.",
+ "acciones": [
+  "Poner width/height a 965 imágenes (generador)",
+  "Quitar loading=lazy de la imagen principal en 20 páginas"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "imagenes": 969,
+  "sin_dimensiones": 965,
+  "principal_lazy": 20,
+  "secundarias_sin_lazy": 327
+ },
+ "firma": "— Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)"
+}

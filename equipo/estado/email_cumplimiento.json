@@ -1,0 +1,27 @@
+{
+ "motor": "email_cumplimiento",
+ "grupo": "guardia",
+ "nombre": "Revisor del cumplimiento del correo",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": false,
+ "resumen": "Correo: 5/6 comprobaciones de cumplimiento; falta: formulario con consentimiento en Brevo.",
+ "acciones": [
+  "Arreglar: formulario con consentimiento en Brevo"
+ ],
+ "necesita_dueno": [
+  "Correo: formulario con consentimiento en Brevo"
+ ],
+ "datos": {
+  "comprobaciones": {
+   "hay motor de correo diario": true,
+   "enlace de baja en el correo": true,
+   "dirección postal de la empresa": true,
+   "remitente de la marca (no gmail)": true,
+   "formulario con consentimiento en Brevo": false,
+   "asunto sin spam": true
+  }
+ },
+ "firma": "— Podium · Guardia, equipo de BETELGEUSE (DAZ Premium Fit)"
+}

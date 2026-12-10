@@ -1,0 +1,43 @@
+{
+ "motor": "color_taxonomia",
+ "grupo": "escaparate",
+ "nombre": "Ordenador de colores",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": false,
+ "resumen": "35 nombres de color distintos se reducen a 11 colores base; 11 nombres sin reconocer.",
+ "acciones": [
+  "Mapear colores nuevos: Forest Green, Dark Smoke Grey, True Red, True Royal, Dark Heather"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "base": {
+   "otro": 32,
+   "black": 55,
+   "white": 34,
+   "red": 14,
+   "purple": 3,
+   "navy": 9,
+   "maroon": 3,
+   "gold": 2,
+   "blue": 2,
+   "yellow": 1,
+   "grey": 1
+  },
+  "sin_reconocer": {
+   "Forest Green": 2,
+   "Dark Smoke Grey": 1,
+   "True Red": 1,
+   "True Royal": 3,
+   "Dark Heather": 2,
+   "Charcoal": 1,
+   "Bunny Violet": 1,
+   "Iron Grey": 2,
+   "monogram": 1,
+   "violet": 1,
+   "Multicolor": 1
+  }
+ },
+ "firma": "— Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)"
+}

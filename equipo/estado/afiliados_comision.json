@@ -1,0 +1,109 @@
+{
+ "motor": "afiliados_comision",
+ "grupo": "ventas",
+ "nombre": "Calculador del programa de afiliados",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": true,
+ "resumen": "2 de 15 categorías permiten una comisión ≥5 % sin perder dinero.",
+ "acciones": [
+  "Ofrecer afiliación en «hoodies and sweatshirts» al 7.8 %"
+ ],
+ "necesita_dueno": [],
+ "datos": {
+  "categorias": [
+   {
+    "cat": "hoodies and sweatshirts",
+    "n": 7,
+    "margen_pct": 22.3,
+    "comision_pct": 7.8
+   },
+   {
+    "cat": "sneakers",
+    "n": 6,
+    "margen_pct": 17.8,
+    "comision_pct": 6.2
+   },
+   {
+    "cat": "compression tights",
+    "n": 7,
+    "margen_pct": 12.6,
+    "comision_pct": 4.4
+   },
+   {
+    "cat": "jackets and sweaters",
+    "n": 15,
+    "margen_pct": 12.0,
+    "comision_pct": 4.2
+   },
+   {
+    "cat": "leggings",
+    "n": 11,
+    "margen_pct": 10.3,
+    "comision_pct": 3.6
+   },
+   {
+    "cat": "tops and blouses",
+    "n": 13,
+    "margen_pct": 10.3,
+    "comision_pct": 3.6
+   },
+   {
+    "cat": "workout tops",
+    "n": 14,
+    "margen_pct": 10.1,
+    "comision_pct": 3.5
+   },
+   {
+    "cat": "dresses and jumpsuits",
+    "n": 4,
+    "margen_pct": 9.3,
+    "comision_pct": 3.3
+   },
+   {
+    "cat": "matching sets",
+    "n": 9,
+    "margen_pct": 9.0,
+    "comision_pct": 3.2
+   },
+   {
+    "cat": "home decor",
+    "n": 15,
+    "margen_pct": 9.2,
+    "comision_pct": 3.2
+   },
+   {
+    "cat": "t-shirts",
+    "n": 13,
+    "margen_pct": 9.0,
+    "comision_pct": 3.1
+   },
+   {
+    "cat": "hats and scarves",
+    "n": 12,
+    "margen_pct": 8.8,
+    "comision_pct": 3.1
+   },
+   {
+    "cat": "skirts",
+    "n": 7,
+    "margen_pct": 7.6,
+    "comision_pct": 2.7
+   },
+   {
+    "cat": "shorts",
+    "n": 14,
+    "margen_pct": 7.6,
+    "comision_pct": 2.6
+   },
+   {
+    "cat": "pants",
+    "n": 5,
+    "margen_pct": 7.5,
+    "comision_pct": 2.6
+   }
+  ]
+ },
+ "firma": "— Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)"
+}

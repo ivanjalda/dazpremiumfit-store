@@ -1,0 +1,21 @@
+{
+ "motor": "formulario_salida",
+ "grupo": "ventas",
+ "nombre": "Diseñador del mensaje de salida",
+ "fecha": "2026-12-10",
+ "ok": true,
+ "seg": 0.0,
+ "ventas": true,
+ "resumen": "Mensaje de salida listo para pegar: falta el formulario de Brevo en la configuración.",
+ "acciones": [
+  "Configurar primero el formulario de Brevo"
+ ],
+ "necesita_dueno": [
+  "Crear el formulario de suscripción en Brevo (sin él no se captan correos)"
+ ],
+ "datos": {
+  "formulario": false,
+  "cupon": true
+ },
+ "firma": "— Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)"
+}

@@ -1,14 +1,14 @@
 # Revisor de descripciones
 
-**44 avisos de calidad de descripción: repetida en otros productos 34, corta (<80) 10.**
+**51 avisos de calidad de descripción: repetida en otros productos 38, corta (<80) 13.**
 
 ## Acciones
-- Reescribir descripciones: repetida en otros productos (34)
-- Reescribir descripciones: corta (<80) (10)
+- Reescribir descripciones: repetida en otros productos (38)
+- Reescribir descripciones: corta (<80) (13)
 
 | Aviso | Productos |
 |---|---|
-| repetida en otros productos | 34 |
-| corta (<80) | 10 |
+| repetida en otros productos | 38 |
+| corta (<80) | 13 |
 
 — Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)
