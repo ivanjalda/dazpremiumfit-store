@@ -10,6 +10,20 @@
  "ai_ver": 2,
  "art_note": "Clean studio product shots on pure white background, standard e-commerce presentation.",
  "art_score": 6,
+ "atractivo": {
+  "criterios": {
+   "armonia_color": 7.0,
+   "composicion": 7.0,
+   "encuadre": 8.0,
+   "llamativo": 5.0,
+   "nitidez": 8.0,
+   "sin_distorsion": 9.0
+  },
+  "fecha": "2026-12-10",
+  "foto": "https://images-api.printify.com/mockup/6b0daf5f2140564520011b41/149521/126538/bunny-violet-gear-gym-bag.jpg?camera_label=front",
+  "nota": 7.4,
+  "v": 3
+ },
  "available": true,
  "badge": "new",
  "blueprint_id": 2765,
@@ -43,7 +57,7 @@
  "needs_studio": true,
  "page": false,
  "price_usd": 62.99,
- "rank": 102,
+ "rank": 110,
  "shipping_usd": 12.19,
  "shipping_worst_usd": 25.49,
  "shop_category": "",

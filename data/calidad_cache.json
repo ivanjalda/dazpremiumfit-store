@@ -10173,6 +10173,62 @@
         "llamativo": 2.0
       },
       "fecha": "2026-12-10"
+    },
+    "v3|https://images-api.printify.com/mockup/6b0e0dc2ec79e9c1cb0da83a/171930/121539/tough-bitch-bunny-pink-racerback-tank.jpg?camera_label=front|0|0|0": {
+      "ok": false,
+      "motivo": "El diseño es un boceto plano 2D, parece un render de baja calidad y el texto es demasiado pequeño.",
+      "nota": 5.0,
+      "criterios": {
+        "composicion": 4.0,
+        "nitidez": 6.0,
+        "sin_distorsion": 7.0,
+        "encuadre": 5.0,
+        "armonia_color": 4.0,
+        "llamativo": 3.0
+      },
+      "fecha": "2026-12-10"
+    },
+    "v3|https://images-api.printify.com/mockup/6b0cc74d00d0f805430645bb/149521/126538/bunny-pink-gear-gym-bag.jpg?camera_label=front|0|0|0": {
+      "ok": false,
+      "motivo": "render 3D limpio pero sin branding visible ni suficiente atractivo visual",
+      "nota": 8.4,
+      "criterios": {
+        "composicion": 8.0,
+        "nitidez": 9.0,
+        "sin_distorsion": 10.0,
+        "encuadre": 9.0,
+        "armonia_color": 8.0,
+        "llamativo": 6.0
+      },
+      "fecha": "2026-12-10"
+    },
+    "v3|https://images-api.printify.com/mockup/6b0da3fc3c05d2886604a466/149523/126539/immortal-warrior-stay-hungry-gym-bag.jpg?camera_label=back|0|0|0": {
+      "ok": false,
+      "motivo": "el diseño del logo es demasiado pequeño y pierde impacto visual en miniatura",
+      "nota": 8.4,
+      "criterios": {
+        "composicion": 9.0,
+        "nitidez": 9.0,
+        "sin_distorsion": 10.0,
+        "encuadre": 9.0,
+        "armonia_color": 8.0,
+        "llamativo": 5.0
+      },
+      "fecha": "2026-12-10"
+    },
+    "v3|https://images-api.printify.com/mockup/6b0daf5f2140564520011b41/149521/126538/bunny-violet-gear-gym-bag.jpg?camera_label=front|0|0|0": {
+      "ok": false,
+      "motivo": "Es un render 3D básico sobre fondo blanco sin marca ni logotipo visible.",
+      "nota": 7.4,
+      "criterios": {
+        "composicion": 7.0,
+        "nitidez": 8.0,
+        "sin_distorsion": 9.0,
+        "encuadre": 8.0,
+        "armonia_color": 7.0,
+        "llamativo": 5.0
+      },
+      "fecha": "2026-12-10"
     }
   }
 }
