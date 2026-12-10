@@ -18,6 +18,30 @@ from html import escape
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
+MESES_ES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
+            "octubre", "noviembre", "diciembre"]
+
+
+def linea_entrega(lang, slug_en, hoy=None):
+    """«Pide hoy y te llega antes del …» con el plazo real en el peor caso (22 días laborables,
+    calendario_campanas.py, el mismo que usa la portada). En la página de regalos, si la Navidad
+    ya no llega a tiempo, lo dice claro para que nadie compre un regalo que no llegará."""
+    try:
+        from datetime import date
+        from calendario_campanas import llega_a_tiempo, sumar_laborables, DIAS_PEOR_CASO
+        hoy = hoy or date.today()
+        llega = sumar_laborables(hoy, DIAS_PEOR_CASO)
+        navidad = date(hoy.year, 12, 24)
+        tarde = slug_en == "gym-gifts-under-50" and hoy.month == 12 and hoy <= navidad and not llega_a_tiempo(hoy, navidad)
+        if lang == "en":
+            t = f"Order today and get it by {llega.strftime('%B')} {llega.day} · free shipping"
+            return ("Christmas delivery is no longer possible. " + t + " — perfect for New Year's goals.") if tarde else t + "."
+        t = f"Pide hoy y te llega antes del {llega.day} de {MESES_ES[llega.month - 1]} · envío gratis"
+        return ("Ya no llega para Navidad. " + t + ": perfecto para los propósitos de Año Nuevo.") if tarde else t + "."
+    except Exception as e:  # si falla, la página sale como antes
+        print(f"aviso línea de entrega: {e}")
+        return ""
+
 
 def _has(p, *words):
     n = (p.get("name_en", "") + " " + p.get("name_es", "")).lower()
@@ -145,6 +169,8 @@ def page(site, lang, i, items, all_topics):
         f'<div class="price">{usd(_price(p))}</div></div></a>' for p in items)
     faqs = FAQ[lang]
     faq_html = "".join(f"<details><summary>{escape(q)}</summary><div class=\"body\">{escape(a)}</div></details>" for q, a in faqs)
+    entrega = linea_entrega(lang, slug_en)
+    entrega_html = f'<p style="text-align:center;margin:12px auto 0;font-weight:600">📦 {escape(entrega)}</p>' if entrega else ""
     links = " · ".join(
         f'<a href="../../{"shop/" + t[0] if lang == "en" else "es/" + t[1]}/">{escape((t[3] if lang == "en" else t[4])[0])}</a>'
         for j, t in enumerate(all_topics) if j != i)
@@ -190,7 +216,7 @@ def page(site, lang, i, items, all_topics):
 <header class="header"><div class="header-left"></div><a href="../../?lang={lang}&amp;cur=USD" class="logo">DAZ <span>Premium</span> Fit</a><div class="header-right"></div></header>
 <main>
 <section class="section"><div class="section-head"><p class="eyebrow">DAZ Premium Fit®</p><h1>{escape(h1)}</h1><div class="rule"></div>
-<p class="muted" style="max-width:760px;margin:14px auto 0;text-align:center">{escape(sub)}. {escape(intro)}</p></div>
+<p class="muted" style="max-width:760px;margin:14px auto 0;text-align:center">{escape(sub)}. {escape(intro)}</p>{entrega_html}</div>
 <div class="grid">{cards}</div>
 <p style="text-align:center;margin-top:34px"><a class="btn btn-solid" href="../../?lang={lang}&amp;cur=USD">{u['home']}</a></p></section>
 <section class="section" style="padding-top:0"><div class="section-head"><h2>{u['faq']}</h2><div class="rule"></div></div>
