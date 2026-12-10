@@ -10299,6 +10299,35 @@
         "llamativo": 4.0
       },
       "fecha": "2026-12-10"
+    },
+    "v3|https://images-api.printify.com/mockup/6b0db89a8d4172f518002e1b/43199/699/bunny-violet-skirt-sport-skirt.jpg?camera_label=front|1|0|0": {
+      "ok": false,
+      "motivo": "Render 3D plano sin modelo, diseño con aspecto amateur de tienda de baja calidad.",
+      "nota": 6.2,
+      "criterios": {
+        "composicion": 5.0,
+        "nitidez": 6.0,
+        "sin_distorsion": 7.0,
+        "encuadre": 8.0,
+        "armonia_color": 6.0,
+        "llamativo": 5.0
+      },
+      "fecha": "2026-12-10"
+    },
+    "v3|https://images-api.printify.com/mockup/6b0db8dc2140564520012914/103934/201457/immortal-warrior-red-mens-joggers.jpg?camera_label=person-1|0|0|0": {
+      "ok": false,
+      "motivo": "el diseño es demasiado pequeño en la pierna y el encuadre corta la parte superior del cuerpo",
+      "nota": 5.9,
+      "criterios": {
+        "composicion": 5.0,
+        "nitidez": 8.0,
+        "sin_distorsion": 7.0,
+        "encuadre": 5.0,
+        "armonia_color": 7.0,
+        "modelo": 6.0,
+        "llamativo": 3.0
+      },
+      "fecha": "2026-12-10"
     }
   }
 }
