@@ -520,7 +520,8 @@ def main():
     with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8") as f:
         f.write("User-agent: Googlebot\nAllow: /\n\nUser-agent: Googlebot-Image\nAllow: /\n\n"  # Merchant Center los pide por nombre
                 "User-agent: AdsBot-Google\nAllow: /\n\nUser-agent: Storebot-Google\nAllow: /\n\nUser-agent: bingbot\nAllow: /\n\n"
-                f"User-agent: *\nAllow: /\nDisallow: /scripts/\nDisallow: /data/suppliers/\n\nSitemap: {site}/sitemap.xml\n")
+                f"User-agent: *\nAllow: /\nDisallow: /scripts/\nDisallow: /data/suppliers/\n\nSitemap: {site}/sitemap.xml\n"
+                + (f"Sitemap: {site}/sitemap-equipo.xml\n" if os.path.exists(os.path.join(ROOT, "sitemap-equipo.xml")) else ""))
     print(f"[escaparates] {len(show)} páginas de producto y 2 catálogos listos ({site}/feeds/catalogo-es.xml)")
     return 0
 
