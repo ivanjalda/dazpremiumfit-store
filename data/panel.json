@@ -1,14 +1,14 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-10 15:53 UTC",
+  "updated": "2026-12-10 20:52 UTC",
   "totals": {
-    "catalogo": 1329,
+    "catalogo": 1336,
     "a_la_vista": 1213,
     "disenos_a_la_vista": 969,
-    "ocultos": 116,
+    "ocultos": 123,
     "ia_revisados": 1044,
-    "ia_pendientes": 272,
+    "ia_pendientes": 279,
     "con_boton_de_pago": 1213,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 53,
@@ -17,6 +17,7 @@
     "fotos_de_campana": 0
   },
   "reasons": {
+    "Vigilante": 7,
     "Ya no está en el proveedor": 100,
     "Esperando la IA": 16
   },
@@ -27,7 +28,7 @@
     },
     "Printify": {
       "visibles": 913,
-      "ocultos": 65
+      "ocultos": 72
     },
     "Productifi": {
       "visibles": 204,
@@ -84,7 +85,7 @@
     },
     {
       "date": "2026-12-10",
-      "n": 12,
+      "n": 19,
       "fixes": [
         "Termo Emblem Die Water · Negro: vuelve a la web",
         "Termo Emblem Die Water · Negro: vuelve a la web",
@@ -97,7 +98,14 @@
         "Termo Immortal Warrior Discipline · Negro: vuelve a la web",
         "Termo Immortal Warrior Discipline · Negro: vuelve a la web",
         "Termo Immortal Warrior Discipline · Negro: vuelve a la web",
-        "Termo Emblem Train Insane · Negro: vuelve a la web"
+        "Termo Emblem Train Insane · Negro: vuelve a la web",
+        "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black: oculto: repetido de printify-6b18a4409d8513157710fee1",
+        "Mochila Immortal Warrior Stay Hungry · Dark Grey/ Black: oculto: repetido de printify-6b18b295f1d10165df060329",
+        "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black: oculto: repetido de printify-6b1754790b3945659f0eb4b2",
+        "Mochila Immortal Warrior Training Black · Dark Grey/ Black: oculto: repetido de printify-6b17639970ceb635a100df9d",
+        "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black: oculto: repetido de printify-6b17717b3de8e0524c0c0b9a",
+        "Mochila de entrenamiento Emblem Lift Heavy · Dark Grey/ Black: oculto: repetido de printify-6b1600003c97228102058e2e",
+        "Mochila de Entrenamiento DPF Emblem Lift Heavy · Dark Grey/ Black: oculto: repetido de printify-6b160347cde078f568107976"
       ]
     }
   ],
@@ -530,6 +538,69 @@
     }
   ],
   "hidden": [
+    {
+      "id": "printify-6b18a4409d8513157710fee1-dark-grey-black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b18a4409d8513157710fee1/242257/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Vigilante: repetido de printify-6b18a4409d8513157710fee1"
+    },
+    {
+      "id": "printify-6b18b295f1d10165df060329-dark-grey-black",
+      "n": "Mochila Immortal Warrior Stay Hungry · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b18b295f1d10165df060329/242257/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Vigilante: repetido de printify-6b18b295f1d10165df060329"
+    },
+    {
+      "id": "printify-6b1754790b3945659f0eb4b2-dark-grey-black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1754790b3945659f0eb4b2/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Vigilante: repetido de printify-6b1754790b3945659f0eb4b2"
+    },
+    {
+      "id": "printify-6b17639970ceb635a100df9d-dark-grey-black",
+      "n": "Mochila Immortal Warrior Training Black · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b17639970ceb635a100df9d/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Vigilante: repetido de printify-6b17639970ceb635a100df9d"
+    },
+    {
+      "id": "printify-6b17717b3de8e0524c0c0b9a-dark-grey-black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b17717b3de8e0524c0c0b9a/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Vigilante: repetido de printify-6b17717b3de8e0524c0c0b9a"
+    },
+    {
+      "id": "printify-6b1600003c97228102058e2e-dark-grey-black",
+      "n": "Mochila de entrenamiento Emblem Lift Heavy · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1600003c97228102058e2e/242257/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Vigilante: repetido de printify-6b1600003c97228102058e2e"
+    },
+    {
+      "id": "printify-6b160347cde078f568107976-dark-grey-black",
+      "n": "Mochila de Entrenamiento DPF Emblem Lift Heavy · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b160347cde078f568107976/242257/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Vigilante: repetido de printify-6b160347cde078f568107976"
+    },
     {
       "id": "printify-6b10be3f12c8b0f54f1070e8",
       "n": "Termo Emblem Die Water · Negro",
@@ -1581,24 +1652,35 @@
     "CSV leído: shopify_productos.csv",
     "CSV leído: telegram.csv",
     "CSV leído: wish4.csv",
-    "Printify: 929 piezas leídas",
+    "Printify: 922 piezas leídas",
     "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 63 s",
-    "Productos en catálogo: 1329 · a la vista: 1213 · archivados: 100",
+    "⏱ lectura de proveedores: 69 s",
+    "Productos en catálogo: 1336 · a la vista: 1220 · archivados: 100",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
     "Campaña activa: gala-invierno · 29 ofertas · 24 regalos",
-    "IA: fallo con printify-6b19f7b9d70639fa7f0370ba: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
     "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
-    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 272",
-    "⏱ revisión con IA: 192 s",
-    "⏱ vigilante: 0 s",
+    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 279",
+    "⏱ revisión con IA: 128 s",
+    "Vigilante: 7 correcciones en esta hora",
+    "⏱ vigilante: 2 s",
     "⏱ estudio de fotos: 0 s",
-    "Stripe: enlace normal listo para productifi-wish4-2688",
-    "Stripe: enlace normal listo para productifi-wish4-2687",
-    "Stripe: 2 productos con enlace de pago nuevo en esta hora",
-    "⏱ enlaces de pago: 1 s",
+    "Stripe: enlace normal listo para printify-6b1600003c97228102058e2e",
+    "Stripe: enlace normal listo para printify-6b160347cde078f568107976",
+    "Stripe: enlace normal listo para printify-6b1754790b3945659f0eb4b2",
+    "Stripe: enlace normal listo para printify-6b17639970ceb635a100df9d",
+    "Stripe: enlace normal listo para printify-6b17717b3de8e0524c0c0b9a",
+    "Stripe: enlace normal listo para printify-6b18a4409d8513157710fee1",
+    "Stripe: enlace normal listo para printify-6b18b295f1d10165df060329",
+    "Stripe: enlace normal listo para printify-6b10be6d16e64a4db804361c",
+    "Stripe: enlace normal listo para printify-6b10e89bb0080b8f790d3359",
+    "Stripe: enlace normal listo para printify-6b10f6a460d166c9390b47b9",
+    "Stripe: enlace normal listo para printify-6b110455ee38dcdf870482e1",
+    "Stripe: enlace normal listo para printify-6b10cc654c73e0ae9304cf21",
+    "Stripe: enlace normal listo para printify-6b10da769168ead975109a56",
+    "Stripe: 13 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 9 s",
     "Cambio actualizado: 1 USD = 0.9212 EUR",
     "Listo."
   ]
