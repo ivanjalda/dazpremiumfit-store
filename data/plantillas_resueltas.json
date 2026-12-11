@@ -807,45 +807,51 @@
     "v": 2
   },
   "shorts-mujer": {
-    "blueprint_id": 1290,
-    "blueprint": "Women's Workout Shorts (AOP)",
-    "provider_id": 47,
-    "provider": "Miami Sublimation",
+    "blueprint_id": 1724,
+    "blueprint": "Women's Polyester Yoga Shorts (AOP)",
+    "provider_id": 332,
+    "provider": "Printdoors",
     "variant_ids": [
-      96680,
-      96681,
-      96682,
-      96683,
-      96684
+      118113,
+      118114,
+      118115,
+      118116,
+      118117,
+      118118
     ],
     "position": "right_leg",
     "positions": [
       "right_leg",
       "left_leg",
-      "front_waistband",
-      "back_waistband",
-      "gusset"
+      "front_waistband_inside",
+      "front_waistband_outside",
+      "back_waistband_inside",
+      "back_waistband_outside"
     ],
     "areas": {
       "right_leg": [
-        2897,
-        2318
+        2954,
+        1578
       ],
       "left_leg": [
-        2897,
-        2318
+        2954,
+        1578
       ],
-      "front_waistband": [
-        2706,
-        1546
+      "front_waistband_inside": [
+        2037,
+        673
       ],
-      "back_waistband": [
-        2706,
-        1546
+      "front_waistband_outside": [
+        2037,
+        656
       ],
-      "gusset": [
-        586,
-        508
+      "back_waistband_inside": [
+        2041,
+        622
+      ],
+      "back_waistband_outside": [
+        2041,
+        641
       ]
     },
     "v": 2
