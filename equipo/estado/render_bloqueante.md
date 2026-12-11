@@ -4,8 +4,8 @@
 
 | Tipo | Páginas | Scripts sin defer/pág. | Hojas CSS/pág. | Fuentes ext./pág. |
 |---|---|---|---|---|
-| otra | 29 | 0.0 | 2.0 | 1.0 |
+| otra | 35 | 0.0 | 1.8 | 0.8 |
 | portada | 1 | 0.0 | 2.0 | 1.0 |
-| ficha | 167 | 0.0 | 2.0 | 1.0 |
+| ficha | 170 | 0.0 | 2.0 | 1.0 |
 
 — Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)

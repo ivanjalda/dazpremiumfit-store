@@ -2,11 +2,11 @@
  "motor": "empuje_semana",
  "grupo": "ventas",
  "nombre": "Selector de la semana",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "ok": true,
- "seg": 0.0,
+ "seg": 0.2,
  "ventas": true,
- "resumen": "12 productos para empujar esta semana en 8 categorías.",
+ "resumen": "12 productos para empujar esta semana en 7 categorías.",
  "acciones": [
   "Destacar «DPF Monogram Cropped Sweatshirt» en portada, correo y redes"
  ],
@@ -49,13 +49,6 @@
     "margen_usd": 3.45
    },
    {
-    "id": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
-    "nombre": "DPF 144 Tank Top",
-    "precio": 22.99,
-    "categoria": "t-shirts",
-    "margen_usd": 2.23
-   },
-   {
     "id": "interestprint-sport-1-half-zip-backless-sport-jumpsuit",
     "nombre": "No Permission Sport Short Unitard · Black",
     "precio": 36.99,
@@ -63,18 +56,18 @@
     "margen_usd": 3.45
    },
    {
-    "id": "printify-6b0f6b6bd44f481a6a0d18d4",
-    "nombre": "Emblem Strength Meets Tee · Red",
-    "precio": 35.99,
-    "categoria": "workout tops",
-    "margen_usd": 8.36
+    "id": "printify-6b10be3f12c8b0f54f1070e8-black",
+    "nombre": "Emblem Die Water Bottle · Black",
+    "precio": 47.99,
+    "categoria": "home decor",
+    "margen_usd": 10.89
    },
    {
-    "id": "printify-6b14aff2d1aef8d80203668c",
-    "nombre": "Immortal Warrior Discipline Bottle · White",
-    "precio": 50.99,
+    "id": "printify-6b0f6b74ab3469c58701ef7d-black",
+    "nombre": "Emblem Train Insane Bottle · Black",
+    "precio": 47.99,
     "categoria": "home decor",
-    "margen_usd": 9.84
+    "margen_usd": 10.89
    },
    {
     "id": "printify-6b0c831f78a4245a520de9c3-blue-jean",
@@ -93,6 +86,13 @@
    {
     "id": "printify-6b0da404bf4144e0b40742a9-black-sole",
     "nombre": "Tough Bitch 2 Training Sneakers · Black Sole",
+    "precio": 75.99,
+    "categoria": "sneakers",
+    "margen_usd": 12.43
+   },
+   {
+    "id": "printify-6b0daf26cc2dd86855068802-black-sole",
+    "nombre": "Unstoppable 2 Training Sneakers · Black Sole",
     "precio": 75.99,
     "categoria": "sneakers",
     "margen_usd": 12.43

@@ -2,16 +2,16 @@
  "motor": "coherencia_fuentes",
  "grupo": "observatorio",
  "nombre": "Contrastador de fuentes de precio",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "ok": true,
- "seg": 0.1,
+ "seg": 0.6,
  "ventas": true,
- "resumen": "Precios coherentes entre catálogo, fichas y XML (904 artículos contrastados).",
+ "resumen": "Precios coherentes entre catálogo, fichas y XML (857 artículos contrastados).",
  "acciones": [],
  "necesita_dueno": [],
  "datos": {
   "discrepancias": 0,
-  "xml": 904
+  "xml": 857
  },
  "firma": "— Podium · Observatorio, equipo de BETELGEUSE (DAZ Premium Fit)"
 }

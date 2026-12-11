@@ -1,6 +1,6 @@
 # Motores de DAZ Premium Fit — equipo «Podium» (BETELGEUSE → RIGEL)
 
-Actualizado 2026-12-10. **152 motores reales**: 46 que ya tenía la web + 106 nuevos del equipo. De los nuevos, 64 empujan ventas o captación de clientes.
+Actualizado 2026-12-11. **152 motores reales**: 46 que ya tenía la web + 106 nuevos del equipo. De los nuevos, 64 empujan ventas o captación de clientes.
 
 Un motor es una función real con un resultado medible (un archivo de `data/` o `equipo/estado/`). Nada de pruebas vacías.
 
@@ -43,7 +43,7 @@ Un motor es una función real con un resultado medible (un archivo de `data/` o 
 | 79 | `email_cumplimiento` | Lee el código del correo diario y la configuración y comprueba lo que exige la ley de correo comercial de EE. UU. (CAN-SPAM): baja visible, dirección postal, remitente real y asunto no engañoso; mala entrega = menos ventas. | Guardia | scripts/daily_fashion_mailer.py + config | semanal | — | OK |
 | 80 | `enlaces_externos_auditoria` | Mide los enlaces que salen de la web: dominios, enlaces sin https, con target=_blank sin rel=noopener y posibles enlaces de afiliado sin rel=sponsored (propuesta de evolución: aviso visible de afiliación). | Guardia | todas las páginas propias | semanal | — | OK |
 | 81 | `imagenes_vivas` | Comprueba en vivo una muestra rotatoria de 40 fotos de producto (todo el catálogo cada pocos días): las que dan error desaparecen de la ficha y de los catálogos. | Guardia | catálogo + peticiones HTTP | diario | — | OK |
-| 82 | `medico_fiabilidad` | Analiza las últimas 30 ejecuciones del flujo medico-y-mejora.yml (el que la capa de evolución marcó como el más flojo): fallos, duración y paso que falla; propone reintentos y límites concretos. | Guardia | API de GitHub (ejecuciones y pasos) | diario | — | OK |
+| 82 | `medico_fiabilidad` | Analiza las últimas 15 ejecuciones del flujo medico-y-mejora.yml (el que la capa de evolución marcó como el más flojo): fallos, duración y paso que falla; propone reintentos y límites concretos. | Guardia | API de GitHub (ejecuciones y pasos) | diario | — | OK |
 | 83 | `movil_estatico` | Revisa en el código lo que rompe una página en el móvil: viewport, zoom bloqueado, anchos fijos grandes, letra diminuta en línea, tablas sin contenedor y número de reglas @media del CSS. | Guardia | todas las páginas + assets/style.css | semanal | — | OK |
 | 84 | `politicas_checklist` | Comprueba que cada política (devoluciones, envío, privacidad, términos, cookies) contiene los apartados mínimos que esperan Stripe, Google Merchant y la ley (plazos, reembolso, terceros, derechos, ley aplicable). No da asesoría legal: señala lo que falta. | Guardia | policies/*/index.html | semanal | — | OK |
 | 85 | `presupuesto_minutos` | Suma los minutos reales de cada flujo en los últimos 7 días con la API de GitHub y marca los que más gastan: el repositorio es público (minutos gratis), pero el tiempo largo indica trabajo repetido (propuesta de evolución). | Guardia | API de GitHub (ejecuciones) | diario | — | OK |

@@ -2,7 +2,7 @@
  "motor": "render_bloqueante",
  "grupo": "escaparate",
  "nombre": "Auditor de recursos que bloquean la carga",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "ok": true,
  "seg": 0.0,
  "ventas": false,
@@ -13,10 +13,10 @@
   "filas": [
    [
     "otra",
-    29,
+    35,
     0.0,
-    2.0,
-    1.0
+    1.8,
+    0.8
    ],
    [
     "portada",
@@ -27,7 +27,7 @@
    ],
    [
     "ficha",
-    167,
+    170,
     0.0,
     2.0,
     1.0
