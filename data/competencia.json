@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "fuentes_respondieron": [
     "gymshark",
     "youngla",
@@ -25,7 +25,7 @@
       "palabras": {},
       "productos": {
         "productos_leidos": 250,
-        "nuevos": 206,
+        "nuevos": 202,
         "precios": {
           "leggings": {
             "n": 38,
@@ -108,7 +108,7 @@
       },
       "productos": {
         "productos_leidos": 250,
-        "nuevos": 3,
+        "nuevos": 1,
         "precios": {
           "shorts": {
             "n": 98,
@@ -129,7 +129,7 @@
             "mediana": 68.0
           },
           "sujetadores": {
-            "n": 26,
+            "n": 28,
             "min": 44.0,
             "max": 46.0,
             "mediana": 44.0
@@ -147,7 +147,7 @@
   "tabla_comparativa": {
     "camisetas": {
       "dpf": {
-        "n": 29,
+        "n": 37,
         "min": 20.99,
         "max": 84.99,
         "mediana": 35.99
@@ -219,10 +219,10 @@
     },
     "shorts": {
       "dpf": {
-        "n": 15,
+        "n": 16,
         "min": 28.99,
         "max": 94.99,
-        "mediana": 42.99
+        "mediana": 42.49
       },
       "competidores": {
         "gymshark": {
@@ -239,12 +239,12 @@
         }
       },
       "mediana_competidores": 49.0,
-      "dpf_vs_competencia_pct": -12.3
+      "dpf_vs_competencia_pct": -13.3
     },
     "sujetadores": {
       "dpf": {
-        "n": 5,
-        "min": 26.99,
+        "n": 6,
+        "min": 18.99,
         "max": 63.99,
         "mediana": 26.99
       },
@@ -256,7 +256,7 @@
           "mediana": 38.0
         },
         "alphalete": {
-          "n": 26,
+          "n": 28,
           "min": 44.0,
           "max": 46.0,
           "mediana": 44.0
@@ -308,6 +308,19 @@
       "reversible": "se restaura el valor anterior de topbar en data/web_tuning.json",
       "antes": null,
       "fecha": "2026-12-10"
+    },
+    {
+      "tipo": "barra_superior_envio_gratis",
+      "texto_es": "Envío gratis sin mínimo, sin letra pequeña · otras marcas lo piden desde $100",
+      "prueba": {
+        "competidor": "YoungLA",
+        "umbral_envio_gratis_usd": 100,
+        "dpf_envio_gratis_minimo_usd": 0,
+        "fuente": "portada pública de YoungLA"
+      },
+      "reversible": "se restaura el valor anterior de topbar en data/web_tuning.json",
+      "antes": null,
+      "fecha": "2026-12-11"
     }
   ],
   "para_el_dueno": [
@@ -426,6 +439,46 @@
         },
         "shorts": {
           "dpf": 42.99,
+          "competencia": 49.0
+        },
+        "sujetadores": {
+          "dpf": 26.99,
+          "competencia": 41.0
+        }
+      }
+    },
+    {
+      "fecha": "2026-12-11",
+      "fuentes_ok": [
+        "gymshark",
+        "youngla",
+        "alphalete"
+      ],
+      "envio_gratis_usd": {
+        "gymshark": null,
+        "youngla": 100,
+        "alphalete": 120
+      },
+      "nuevos": {
+        "gymshark": 202,
+        "youngla": null,
+        "alphalete": 1
+      },
+      "mediana_por_tipo": {
+        "camisetas": {
+          "dpf": 35.99,
+          "competencia": 41.0
+        },
+        "leggings": {
+          "dpf": 58.99,
+          "competencia": 58.0
+        },
+        "sudaderas": {
+          "dpf": 46.99,
+          "competencia": 66.0
+        },
+        "shorts": {
+          "dpf": 42.49,
           "competencia": 49.0
         },
         "sujetadores": {
