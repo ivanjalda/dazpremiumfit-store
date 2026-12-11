@@ -17,7 +17,8 @@
     "2026-12-08-1",
     "2026-12-08-17",
     "2026-12-09-1",
-    "2026-12-10-1"
+    "2026-12-10-1",
+    "2026-12-11-1"
   ],
   "used": [
     "printify-6b0c85743537f93c80067751",
@@ -72,7 +73,8 @@
     "printify-6b0f6b9157d40efe1c0f19f3",
     "printify-6b0e1b5752de3f08940dee39",
     "printify-6b120e8d2c8516006e0c13ff",
-    "printify-6b0e298fdcfb7a0e5808c953-black-stitching"
+    "printify-6b0e298fdcfb7a0e5808c953-black-stitching",
+    "printify-6b10be3f12c8b0f54f1070e8-black"
   ],
   "log": [
     {
@@ -250,8 +252,16 @@
       ],
       "instagram_error": "sin Instagram conectado a la página",
       "facebook_error": "{\"error\":{\"message\":\"Unsupported post request. Object with ID '1491111907418427' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\":\"GraphMethodExceptio"
+    },
+    {
+      "slot": "2026-12-11-1",
+      "ids": [
+        "printify-6b10be3f12c8b0f54f1070e8-black"
+      ],
+      "instagram_error": "sin Instagram conectado a la página",
+      "facebook_error": "{\"error\":{\"message\":\"Unsupported post request. Object with ID '1491111907418427' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\":\"GraphMethodExceptio"
     }
   ],
-  "last_ts": 1796904429.7113514,
+  "last_ts": 1796972677.8150785,
   "last_err": "instagram_error: sin Instagram conectado a la página; facebook_error: {\"error\":{\"message\":\"Unsupported post request. Object with ID '1491111907418427' does not exist, cannot be loaded due to missing permissions, or does "
 }
