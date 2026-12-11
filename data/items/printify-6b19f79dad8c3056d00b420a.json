@@ -1,5 +1,17 @@
 {
+ "ai_cats": [
+  "hombre/camiseta",
+  "mujer/camisetas-blusas-tops"
+ ],
+ "ai_color": "Red",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "Long Sleeve Tee",
+ "ai_ver": 2,
+ "art_note": "Clean studio lighting and professional child model photography elevate the performance aesthetic.",
+ "art_score": 8,
  "atractivo": {
   "criterios": {
    "armonia_color": 5.0,
@@ -19,14 +31,16 @@
  "blueprint_id": 586,
  "categories": [
   "hombre/camiseta",
-  "mujer/camisetas-deportivas"
+  "mujer/camisetas-blusas-tops"
  ],
  "cats_curador": "2026-12-10",
  "cg": "printify-6b19f79dad8c3056d00b420a",
  "color": "Red",
  "created": "2026-12-10",
- "desc_en": "Built to train hard. Made to order, comfortable and durable for every session.",
- "desc_es": "Hecha para entrenar duro. Producida bajo demanda, cómoda y resistente para cada sesión.",
+ "desc_en": "A silhouette engineered for continuous movement. This long sleeve design blends comfort and resolute character into every detail. The front graphic projects a firm presence, ideal for maintaining focus during any activity. Crafted on demand to ensure absolute exclusivity in every piece. Available with worldwide shipping to accompany you through every stage of your performance.",
+ "desc_es": "Una silueta diseñada para el movimiento constante. Este modelo de manga larga combina comodidad y un carácter decidido en cada detalle. El diseño frontal transmite una presencia firme, ideal para mantener el enfoque durante cualquier actividad. Confeccionada bajo demanda para garantizar una exclusividad absoluta en cada prenda. Disponible con envío a todo el mundo para acompañarle en cada etapa de su rendimiento.",
+ "details_en": "· Made to order\n· Worldwide shipping",
+ "details_es": "· Hecho a pedido\n· Envío a todo el mundo",
  "display_images": [
   "https://images-api.printify.com/mockup/6b19f79dad8c3056d00b420a/71446/101068/dpf-emblem-outwork-everyone-9-long-sleeve-tee.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b19f79dad8c3056d00b420a/71446/101069/dpf-emblem-outwork-everyone-9-long-sleeve-tee.jpg?camera_label=back"
@@ -41,18 +55,19 @@
  "id": "printify-6b19f79dad8c3056d00b420a",
  "img_checked": "2026-12-10",
  "look": [
-  "printify-6b1b585b3b55352f950707a3",
   "interestprint-interestprint-dpf-soccer-suit-warrior-black",
   "printify-6b1754888ffd118fb90f7d88",
-  "printify-6b1771782bb5cb4aa409d523"
+  "printify-6b1771782bb5cb4aa409d523",
+  "printify-6b1b4a33a0877283a80ead23"
  ],
  "material": "",
- "name_en": "Emblem Outwork Everyone Tee · Red",
- "name_es": "Camiseta Emblem Outwork Everyone · Rojo",
+ "name_en": "Emblem Outwork Long Sleeve Tee",
+ "name_es": "Camiseta Manga Larga Emblem Outwork",
  "needs_review": false,
+ "needs_studio": false,
  "page": true,
  "price_usd": 31.99,
- "rank": 45,
+ "rank": 3,
  "shipping_usd": 4.95,
  "shipping_worst_usd": 4.95,
  "shop_category": "",
