@@ -11,6 +11,21 @@
  "ai_ver": 2,
  "art_note": "The lifestyle model shots feature professional studio lighting and clean composition, elevating the overall visual standard despite standard product mockups.",
  "art_score": 8,
+ "atractivo": {
+  "criterios": {
+   "armonia_color": 7.0,
+   "composicion": 7.0,
+   "encuadre": 7.0,
+   "llamativo": 6.0,
+   "modelo": 7.0,
+   "nitidez": 8.0,
+   "sin_distorsion": 8.0
+  },
+  "fecha": "2026-12-12",
+  "foto": "assets/products/shop/02f25f5211caa515b5ea.jpg",
+  "nota": 7.2,
+  "v": 3
+ },
  "audited": "2026-11-26",
  "available": true,
  "badge": null,
@@ -48,7 +63,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 25.99,
- "rank": 118,
+ "rank": 115,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "",

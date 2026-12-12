@@ -11,6 +11,21 @@
  "ai_ver": 2,
  "art_note": "The imagery features standard print-on-demand mockups that lack high-end brand distinction.",
  "art_score": 4,
+ "atractivo": {
+  "criterios": {
+   "armonia_color": 7.0,
+   "composicion": 6.0,
+   "encuadre": 8.0,
+   "llamativo": 5.0,
+   "modelo": 6.0,
+   "nitidez": 8.0,
+   "sin_distorsion": 7.0
+  },
+  "fecha": "2026-12-12",
+  "foto": "assets/products/shop/e03861061293738e5131.jpg",
+  "nota": 6.8,
+  "v": 3
+ },
  "audited": "2026-11-25",
  "available": true,
  "badge": null,
@@ -47,7 +62,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 25.99,
- "rank": 169,
+ "rank": 165,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "Ropa y accesorios > Prendas de vestir > Conjuntos de ropa",

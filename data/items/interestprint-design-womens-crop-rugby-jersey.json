@@ -11,6 +11,20 @@
  "ai_ver": 2,
  "art_note": "The model imagery relies on flat digital compositing which lowers the perceived brand standard.",
  "art_score": 4,
+ "atractivo": {
+  "criterios": {
+   "armonia_color": 7.0,
+   "composicion": 6.0,
+   "encuadre": 8.0,
+   "llamativo": 4.0,
+   "nitidez": 8.0,
+   "sin_distorsion": 9.0
+  },
+  "fecha": "2026-12-12",
+  "foto": "assets/products/shop/bba6c167e5e3e40ca920.jpg",
+  "nota": 7.1,
+  "v": 3
+ },
  "audited": "2026-11-26",
  "available": true,
  "badge": null,
@@ -49,7 +63,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 20.99,
- "rank": 167,
+ "rank": 163,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "",

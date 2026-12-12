@@ -12,6 +12,21 @@
  "ai_ver": 2,
  "art_note": "The product photography relies heavily on composited studio lifestyle mockups that lack high-end editorial depth.",
  "art_score": 4,
+ "atractivo": {
+  "criterios": {
+   "armonia_color": 3.0,
+   "composicion": 4.0,
+   "encuadre": 3.0,
+   "llamativo": 6.0,
+   "modelo": 4.0,
+   "nitidez": 7.0,
+   "sin_distorsion": 5.0
+  },
+  "fecha": "2026-12-12",
+  "foto": "assets/products/shop/68e55d63cdd62a8522dd.jpg",
+  "nota": 4.7,
+  "v": 3
+ },
  "audited": "2026-11-25",
  "available": true,
  "badge": null,
@@ -51,7 +66,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 20.99,
- "rank": 163,
+ "rank": 159,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "",

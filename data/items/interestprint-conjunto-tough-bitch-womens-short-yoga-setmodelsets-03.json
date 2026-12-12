@@ -11,6 +11,21 @@
  "ai_ver": 2,
  "art_note": "The imagery features flat mockups and awkward digital composites typical of marketplace suppliers, lowering the brand's luxury aesthetic.",
  "art_score": 3,
+ "atractivo": {
+  "criterios": {
+   "armonia_color": 6.0,
+   "composicion": 4.0,
+   "encuadre": 5.0,
+   "llamativo": 3.0,
+   "modelo": 3.0,
+   "nitidez": 5.0,
+   "sin_distorsion": 4.0
+  },
+  "fecha": "2026-12-12",
+  "foto": "assets/products/shop/c9454bc34f016200ff7f.jpg",
+  "nota": 4.2,
+  "v": 3
+ },
  "audited": "2026-11-26",
  "available": true,
  "badge": null,
@@ -49,7 +64,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 25.99,
- "rank": 173,
+ "rank": 169,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "",

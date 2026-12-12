@@ -11,6 +11,21 @@
  "ai_ver": 2,
  "art_note": "Clean studio lifestyle and product mockups with consistent lighting, though standard print-on-demand staging keeps it from elite luxury level.",
  "art_score": 6,
+ "atractivo": {
+  "criterios": {
+   "armonia_color": 6.0,
+   "composicion": 5.0,
+   "encuadre": 5.0,
+   "llamativo": 4.0,
+   "modelo": 5.0,
+   "nitidez": 6.0,
+   "sin_distorsion": 7.0
+  },
+  "fecha": "2026-12-12",
+  "foto": "assets/products/shop/2eb70586a09949255e21.jpg",
+  "nota": 5.5,
+  "v": 3
+ },
  "audited": "2026-11-26",
  "available": true,
  "badge": null,
@@ -50,7 +65,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 23.99,
- "rank": 139,
+ "rank": 135,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "",
