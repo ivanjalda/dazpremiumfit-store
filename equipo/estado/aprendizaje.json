@@ -1,11 +1,11 @@
 {
  "motor": "aprendizaje",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Podium · equipo de BETELGEUSE (DAZ Premium Fit)",
  "ventana_ejecuciones": 30,
  "minimo_para_puntuar": 5,
  "fuente_workflows": "API de GitHub Actions",
- "resumen": "118 unidades vigiladas (106 motores + 12 workflows) · 7 puntuadas · 111 nuevas sin datos suficientes · puntuación media 80 · 10 % peor: medico-y-mejora.yml",
+ "resumen": "118 unidades vigiladas (106 motores + 12 workflows) · 7 puntuadas · 111 nuevas sin datos suficientes · puntuación media 81 · 10 % peor: medico-y-mejora.yml",
  "estado": "ok",
  "unidades": 118,
  "evaluadas": 7,
@@ -122,7 +122,7 @@
   "equipo-diario.yml",
   "recordatorio-ordenador.yml"
  ],
- "media": 80,
+ "media": 81,
  "bottom10": [
   {
    "id": "medico-y-mejora.yml",
@@ -135,7 +135,7 @@
    "valor": 0.5,
    "nivel": "medio",
    "nombre": "Médico (mantenimiento cada hora) y mejora diaria",
-   "minutos_medios": 105.6
+   "minutos_medios": 103.1
   }
  ],
  "ranking": [
@@ -168,7 +168,7 @@
   {
    "id": "director-yarvis.yml",
    "tipo": "workflow",
-   "n": 19,
+   "n": 24,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -181,7 +181,7 @@
   {
    "id": "motor-diario.yml",
    "tipo": "workflow",
-   "n": 22,
+   "n": 24,
    "score": 89,
    "fiab": 1.0,
    "prod": 1.0,
@@ -194,7 +194,7 @@
   {
    "id": "bot-telegram.yml",
    "tipo": "workflow",
-   "n": 29,
+   "n": 28,
    "score": 75,
    "fiab": 1.0,
    "prod": null,
@@ -208,14 +208,14 @@
    "id": "tienda-cada-hora.yml",
    "tipo": "workflow",
    "n": 30,
-   "score": 54,
-   "fiab": 0.97,
+   "score": 56,
+   "fiab": 1.0,
    "prod": 0.0,
-   "efic": 0.38,
+   "efic": 0.39,
    "valor": 0.5,
    "nivel": "medio",
    "nombre": "Tienda cada hora (bot, diseños, productos y pedidos)",
-   "minutos_medios": 13.5
+   "minutos_medios": 13.4
   },
   {
    "id": "medico-y-mejora.yml",
@@ -228,7 +228,7 @@
    "valor": 0.5,
    "nivel": "medio",
    "nombre": "Médico (mantenimiento cada hora) y mejora diaria",
-   "minutos_medios": 105.6
+   "minutos_medios": 103.1
   }
  ]
 }

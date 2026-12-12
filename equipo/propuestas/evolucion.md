@@ -1,4 +1,4 @@
-# Evolución del equipo de motores · 2026-12-11
+# Evolución del equipo de motores · 2026-12-12
 
 > PROPUESTA (no se aplica sola, no se borra ningún motor). — Podium · equipo de BETELGEUSE (DAZ Premium Fit)
 
