@@ -2,9 +2,9 @@
  "motor": "salud_workflows",
  "grupo": "guardia",
  "nombre": "Médico de las ejecuciones",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "ok": true,
- "seg": 0.9,
+ "seg": 0.7,
  "ventas": false,
  "resumen": "21 ejecuciones recientes: 0 fallidas en 0 flujos.",
  "acciones": [],
@@ -26,11 +26,6 @@
     0,
     ""
    ],
-   "Director (informa a YARVIS)": [
-    1,
-    0,
-    ""
-   ],
    "Bot de Telegram (siempre escuchando)": [
     4,
     0,
@@ -38,6 +33,11 @@
    ],
    "Médico (mantenimiento cada hora) y mejora diaria": [
     4,
+    0,
+    ""
+   ],
+   "Director (informa a YARVIS)": [
+    1,
     0,
     ""
    ]

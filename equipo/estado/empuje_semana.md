@@ -14,10 +14,10 @@
 | No Permission Sport Short Unitard · Red | 36.99 | dresses and jumpsuits | 3.45 |
 | No Permission Sport Short Unitard · Black | 36.99 | dresses and jumpsuits | 3.45 |
 | Emblem Die Water Bottle · Black | 47.99 | home decor | 10.89 |
+| Tiger Training Sneakers · Black Sole | 75.99 | sneakers | 12.43 |
 | Emblem Train Insane Bottle · Black | 47.99 | home decor | 10.89 |
-| Immortal Warrior Sweat Shorts · Blue Jean | 52.99 | shorts | 3.95 |
+| Immortal Warrior Sweat Shorts · Ivory | 52.99 | shorts | 3.95 |
+| Tough Bitch 2 Training Sneakers · White Sole | 75.99 | sneakers | 12.43 |
 | DPF Essential Sweat Shorts · Blue Jean | 52.99 | shorts | 3.95 |
-| Tough Bitch 2 Training Sneakers · Black Sole | 75.99 | sneakers | 12.43 |
-| Unstoppable 2 Training Sneakers · Black Sole | 75.99 | sneakers | 12.43 |
 
 — Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)

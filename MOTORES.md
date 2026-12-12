@@ -1,6 +1,6 @@
 # Motores de DAZ Premium Fit — equipo «Podium» (BETELGEUSE → RIGEL)
 
-Actualizado 2026-12-11. **152 motores reales**: 46 que ya tenía la web + 106 nuevos del equipo. De los nuevos, 64 empujan ventas o captación de clientes.
+Actualizado 2026-12-12. **152 motores reales**: 46 que ya tenía la web + 106 nuevos del equipo. De los nuevos, 64 empujan ventas o captación de clientes.
 
 Un motor es una función real con un resultado medible (un archivo de `data/` o `equipo/estado/`). Nada de pruebas vacías.
 

@@ -3,8 +3,9 @@
 ## Atípicos
 | Producto | Precio | Mediana categoría | Categoría |
 |---|---|---|---|
-| Unstoppable Grace Sports Bra | 63.99 | 26.99 | mujer/camisetas-blusas-tops |
+| Strong Girls Club Long Sleeve Crop Top | 55.99 | 26.99 | mujer/camisetas-blusas-tops |
 | DPF Essential Sports Bra | 63.99 | 26.99 | mujer/camisetas-blusas-tops |
+| Immortal Warrior Tiger Tee · Navy | 61.99 | 33.99 | hombre/camiseta |
 | Tough Bitch Training Mat | 97.99 | 47.99 | decor |
 | Creatine Monohydrate · 50 servings (281 g) | 25.99 | 47.99 | decor |
 | Hydration Electrolyte · 30 servings (174 g) | 23.99 | 47.99 | decor |
