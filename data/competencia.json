@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-12",
   "fuentes_respondieron": [
     "gymshark",
     "youngla",
@@ -174,7 +174,7 @@
         "n": 16,
         "min": 24.99,
         "max": 95.99,
-        "mediana": 58.99
+        "mediana": 59.99
       },
       "competidores": {
         "gymshark": {
@@ -191,11 +191,11 @@
         }
       },
       "mediana_competidores": 58.0,
-      "dpf_vs_competencia_pct": 1.7
+      "dpf_vs_competencia_pct": 3.4
     },
     "sudaderas": {
       "dpf": {
-        "n": 13,
+        "n": 12,
         "min": 20.99,
         "max": 90.99,
         "mediana": 46.99
@@ -219,10 +219,10 @@
     },
     "shorts": {
       "dpf": {
-        "n": 16,
+        "n": 17,
         "min": 28.99,
         "max": 94.99,
-        "mediana": 42.49
+        "mediana": 42.99
       },
       "competidores": {
         "gymshark": {
@@ -239,11 +239,11 @@
         }
       },
       "mediana_competidores": 49.0,
-      "dpf_vs_competencia_pct": -13.3
+      "dpf_vs_competencia_pct": -12.3
     },
     "sujetadores": {
       "dpf": {
-        "n": 6,
+        "n": 4,
         "min": 18.99,
         "max": 63.99,
         "mediana": 26.99
@@ -321,6 +321,19 @@
       "reversible": "se restaura el valor anterior de topbar en data/web_tuning.json",
       "antes": null,
       "fecha": "2026-12-11"
+    },
+    {
+      "tipo": "barra_superior_envio_gratis",
+      "texto_es": "Envío gratis sin mínimo, sin letra pequeña · otras marcas lo piden desde $100",
+      "prueba": {
+        "competidor": "YoungLA",
+        "umbral_envio_gratis_usd": 100,
+        "dpf_envio_gratis_minimo_usd": 0,
+        "fuente": "portada pública de YoungLA"
+      },
+      "reversible": "se restaura el valor anterior de topbar en data/web_tuning.json",
+      "antes": null,
+      "fecha": "2026-12-12"
     }
   ],
   "para_el_dueno": [
@@ -479,6 +492,46 @@
         },
         "shorts": {
           "dpf": 42.49,
+          "competencia": 49.0
+        },
+        "sujetadores": {
+          "dpf": 26.99,
+          "competencia": 41.0
+        }
+      }
+    },
+    {
+      "fecha": "2026-12-12",
+      "fuentes_ok": [
+        "gymshark",
+        "youngla",
+        "alphalete"
+      ],
+      "envio_gratis_usd": {
+        "gymshark": null,
+        "youngla": 100,
+        "alphalete": 120
+      },
+      "nuevos": {
+        "gymshark": 202,
+        "youngla": null,
+        "alphalete": 1
+      },
+      "mediana_por_tipo": {
+        "camisetas": {
+          "dpf": 35.99,
+          "competencia": 41.0
+        },
+        "leggings": {
+          "dpf": 59.99,
+          "competencia": 58.0
+        },
+        "sudaderas": {
+          "dpf": 46.99,
+          "competencia": 66.0
+        },
+        "shorts": {
+          "dpf": 42.99,
           "competencia": 49.0
         },
         "sujetadores": {
