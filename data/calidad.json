@@ -277,13 +277,15 @@
     },
     "2026-12-12": {
       "apartados": {
-        "foto no pasa la revisión": 37,
-        "repetido": 393,
-        "en espera": 128,
+        "foto no pasa la revisión": 39,
+        "repetido": 392,
+        "en espera": 126,
         "esperando tu sí": 8
       },
       "a_la_vista": 241,
       "ejemplos": [
+        "Sudadera Corta con Cremallera DPF · Negro → foto no pasa la revisión: El logo es pequeño en el pecho y parece un mockup plano estándar de catálogo que no destaca.",
+        "Sudadera Corta con Cremallera DPF · Stone → foto no pasa la revisión: Es un mockup plano básico de catálogo y el logo es pequeño en el pecho, sin impacto de campaña de lujo.",
         "Chaqueta Relentless Ambition → foto no pasa la revisión: El diseño es un boceto plano de baja calidad, no está centrado y el logo es demasiado pequeño para una marca de lujo.",
         "Chaqueta Relentless Ambition Charcoal → foto no pasa la revisión: El diseño es un boceto plano de baja calidad, demasiado pequeño y desplazado del centro.",
         "Sujetador Deportivo Emblem Unstoppable Grace · Neg → foto no pasa la revisión: Es un boceto técnico plano en 2D en lugar de una foto de producto real y profesional.",
@@ -293,9 +295,7 @@
         "Sujetador Deportivo Emblem Unstoppable Grace · Neg → foto no pasa la revisión: es un mockup plano de baja calidad y aspecto poco profesional",
         "Sujetador Deportivo Emblem Glutes Glory · Negro → foto no pasa la revisión: Es un mock-up plano vectorial y no una foto real de producto ni de campaña.",
         "Sujetador Deportivo Emblem Glutes Glory · Negro → foto no pasa la revisión: es un render plano tipo vector en lugar de una foto de producto real o modelo",
-        "Sujetador Deportivo Emblem Glutes Glory · Negro → foto no pasa la revisión: Es un mockup plano vectorial básico, carece de realismo fotográfico y nivel de marca de lujo.",
-        "Gorro Tiger Gold → foto no pasa la revisión: Es un mockup plano y aburrido, y el logo es demasiado pequeño.",
-        "Gorro No Excuses → foto no pasa la revisión: Es un mockup plano genérico, el diseño es demasiado pequeño y carece de aspecto profesional de marca de lujo."
+        "Sujetador Deportivo Emblem Glutes Glory · Negro → foto no pasa la revisión: Es un mockup plano vectorial básico, carece de realismo fotográfico y nivel de marca de lujo."
       ]
     }
   },
@@ -304,13 +304,13 @@
     "version": 3,
     "fecha": "2026-12-12",
     "nota_minima": 4.5,
-    "revisados": 721,
-    "de": 730,
-    "pendientes": 9,
+    "revisados": 728,
+    "de": 729,
+    "pendientes": 1,
     "vueltas_que_faltan": 1,
-    "nota_media": 5.96,
+    "nota_media": 5.97,
     "ocultos_por_atractivo": 0,
     "frenados": 0,
-    "sin_poder_mirar": 603
+    "sin_poder_mirar": 599
   }
 }

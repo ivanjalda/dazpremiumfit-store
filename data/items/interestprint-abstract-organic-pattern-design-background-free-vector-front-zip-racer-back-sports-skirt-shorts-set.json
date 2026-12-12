@@ -11,6 +11,21 @@
  "ai_ver": 2,
  "art_note": "The photos utilize low-quality digital mockups and composites, undermining the premium brand aesthetic.",
  "art_score": 4,
+ "atractivo": {
+  "criterios": {
+   "armonia_color": 5.0,
+   "composicion": 5.0,
+   "encuadre": 7.0,
+   "llamativo": 3.0,
+   "modelo": 3.0,
+   "nitidez": 6.0,
+   "sin_distorsion": 4.0
+  },
+  "fecha": "2026-12-12",
+  "foto": "assets/products/shop/52f6b2f19769aab5dccf.jpg",
+  "nota": 4.8,
+  "v": 3
+ },
  "audited": "2026-11-28",
  "available": true,
  "badge": null,
@@ -54,7 +69,7 @@
  "needs_studio": true,
  "page": true,
  "price_usd": 39.99,
- "rank": 164,
+ "rank": 161,
  "shipping_usd": 8.0,
  "shipping_worst_usd": 12.8,
  "shop_category": "",
