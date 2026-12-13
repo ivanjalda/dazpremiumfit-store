@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "ventana": 30,
  "motores": {
   "alt_imagenes": [
@@ -29,6 +29,15 @@
     "h": "a2982b7177",
     "v": 0,
     "r": "495 fotos revisadas: 0 sin alt, 7 con alt en español en página inglesa; 63 fichas con alt reescrito aplicado."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.7,
+    "a": 1,
+    "h": "bf20306128",
+    "v": 0,
+    "r": "530 fotos revisadas: 0 sin alt, 7 con alt en español en página inglesa; 56 fichas con alt reescrito aplicado."
    }
   ],
   "captacion_formulario": [
@@ -54,6 +63,15 @@
     "f": "2026-12-11",
     "e": "ok",
     "s": 0.0,
+    "a": 1,
+    "h": "2ba8232d3f",
+    "v": 1,
+    "r": "Formularios configurados: 0; responden: 0; en portada: sí; en fichas: sí."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.1,
     "a": 1,
     "h": "2ba8232d3f",
     "v": 1,
@@ -87,6 +105,15 @@
     "h": "be9a20a6a2",
     "v": 0,
     "r": "164 de 164 fichas (100.0 %) con botón de pago de Stripe; 0 con enlace distinto al catálogo; 0 sin enlace."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.3,
+    "a": 0,
+    "h": "bc750197f7",
+    "v": 0,
+    "r": "171 de 171 fichas (100.0 %) con botón de pago de Stripe; 0 con enlace distinto al catálogo; 0 sin enlace."
    }
   ],
   "contacto_marca": [
@@ -110,6 +137,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.9,
+    "a": 0,
+    "h": "2466c1229d",
+    "v": 0,
+    "r": "Correo de marca correcto; 0 apariciones de correos personales; dirección postal presente en privacidad."
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.9,
     "a": 0,
@@ -156,6 +192,15 @@
     "h": "39ad5131fe",
     "v": 1,
     "r": "Nota media de conversión 10.0/10 en 164 fichas; lo que más falta: nada."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.4,
+    "a": 0,
+    "h": "bc0a88f352",
+    "v": 1,
+    "r": "Nota media de conversión 10.0/10 en 171 fichas; lo que más falta: nada."
    }
   ],
   "descripciones_calidad": [
@@ -185,6 +230,15 @@
     "h": "3505dcb15c",
     "v": 0,
     "r": "65 avisos de calidad de descripción: repetida en otros productos 47, corta (<80) 18."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.3,
+    "a": 2,
+    "h": "2a71949cbd",
+    "v": 0,
+    "r": "67 avisos de calidad de descripción: repetida en otros productos 51, corta (<80) 16."
    }
   ],
   "empuje_semana": [
@@ -208,6 +262,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.2,
+    "a": 1,
+    "h": "2fa041ccb7",
+    "v": 1,
+    "r": "12 productos para empujar esta semana en 7 categorías."
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.2,
     "a": 1,
@@ -263,6 +326,15 @@
     "h": "35825cc801",
     "v": 1,
     "r": "Próxima fecha fuerte: Navidad en 14 días; 2 fechas en los próximos 60 días."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.1,
+    "a": 2,
+    "h": "223d21ad05",
+    "v": 1,
+    "r": "Próxima fecha fuerte: Navidad en 13 días; 2 fechas en los próximos 60 días."
    }
   ],
   "feeds_salud": [
@@ -292,6 +364,15 @@
     "h": "c7d011f1c5",
     "v": 1,
     "r": "1714 artículos en 2 catálogos; 0 problemas; catálogo propio: 164 productos."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 2.2,
+    "a": 0,
+    "h": "54f8e6a1ed",
+    "v": 1,
+    "r": "1742 artículos en 2 catálogos; 0 problemas; catálogo propio: 171 productos."
    }
   ],
   "galeria_fotos": [
@@ -332,6 +413,15 @@
     "h": "ef06a7477a",
     "v": 1,
     "r": "12 guiones nuevos de 15 s (los productos con guion de la Dirección no se repiten)."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.2,
+    "a": 1,
+    "h": "ef06a7477a",
+    "v": 1,
+    "r": "12 guiones nuevos de 15 s (los productos con guion de la Dirección no se repiten)."
    }
   ],
   "historial_catalogo": [
@@ -361,6 +451,15 @@
     "h": "6e0b8e6ef7",
     "v": 0,
     "r": "164 productos a la venta (32 nuevos y 24 retirados desde la última vuelta); 18 categorías."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "81652f317d",
+    "v": 0,
+    "r": "171 productos a la venta (32 nuevos y 25 retirados desde la última vuelta); 18 categorías."
    }
   ],
   "huecos_palabras_clave": [
@@ -410,6 +509,15 @@
     "h": "88f914c109",
     "v": 0,
     "r": "40 fotos comprobadas hoy: 0 con error."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 1.3,
+    "a": 0,
+    "h": "88f914c109",
+    "v": 0,
+    "r": "40 fotos comprobadas hoy: 0 con error."
    }
   ],
   "landings_nuevas": [
@@ -417,6 +525,15 @@
     "f": "2026-12-09",
     "e": "ok",
     "s": 0.1,
+    "a": 3,
+    "h": "0fe9c4c9ab",
+    "v": 1,
+    "r": "5 borradores de páginas de búsqueda listos con productos reales."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 1.0,
     "a": 3,
     "h": "0fe9c4c9ab",
     "v": 1,
@@ -450,6 +567,15 @@
     "h": "67a9d090b6",
     "v": 1,
     "r": "llms.txt actualizado con 15 categorías y 15 productos; robots.txt permite rastrear."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.4,
+    "a": 0,
+    "h": "67a9d090b6",
+    "v": 1,
+    "r": "llms.txt actualizado con 15 categorías y 15 productos; robots.txt permite rastrear."
    }
   ],
   "merchant_atributos": [
@@ -479,6 +605,15 @@
     "h": "9c0a398749",
     "v": 1,
     "r": "97 % de los productos listos para listados gratuitos de Google; faltas más frecuentes: material (128), descripción (18), color (15)."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.2,
+    "a": 3,
+    "h": "4441b199f1",
+    "v": 1,
+    "r": "98 % de los productos listos para listados gratuitos de Google; faltas más frecuentes: material (135), descripción (16), color (14)."
    }
   ],
   "pagina_404": [
@@ -502,6 +637,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "7282dfd2f6",
+    "v": 1,
+    "r": "404.html actualizada con 8 productos destacados."
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -537,6 +681,15 @@
     "h": "5c556b3dd5",
     "v": 1,
     "r": "12 packs propuestos (3 con margen para descuento); la Dirección había propuesto 6."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.2,
+    "a": 1,
+    "h": "c9fbd4c77c",
+    "v": 1,
+    "r": "12 packs propuestos (4 con margen para descuento); la Dirección había propuesto 6."
    }
   ],
   "pines_pinterest": [
@@ -566,6 +719,15 @@
     "h": "de9817f9f5",
     "v": 1,
     "r": "15 pines listos para la semana en 2 tableros; 9 candidatos descartados por calidad o repetición."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.3,
+    "a": 1,
+    "h": "eb7fb76138",
+    "v": 1,
+    "r": "15 pines listos para la semana en 3 tableros; 12 candidatos descartados por calidad o repetición."
    }
   ],
   "precios_coherencia": [
@@ -595,6 +757,15 @@
     "h": "c2a4302c84",
     "v": 1,
     "r": "13 precios atípicos frente a su categoría; 0 productos que pierden dinero tras la comisión de Stripe."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.1,
+    "a": 1,
+    "h": "69a979558d",
+    "v": 1,
+    "r": "14 precios atípicos frente a su categoría; 0 productos que pierden dinero tras la comisión de Stripe."
    }
   ],
   "privacidad_coherencia": [
@@ -618,6 +789,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "cac45e6a22",
+    "v": 0,
+    "r": "4 servicios de terceros en uso (Cloudflare, Google Analytics, Google Fonts, Stripe); 0 no aparecen en las políticas."
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -664,6 +844,15 @@
     "h": "4a081952f3",
     "v": 0,
     "r": "21 ejecuciones recientes: 0 fallidas en 0 flujos."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.7,
+    "a": 0,
+    "h": "4a081952f3",
+    "v": 0,
+    "r": "21 ejecuciones recientes: 0 fallidas en 0 flujos."
    }
   ],
   "secretos_repo": [
@@ -693,6 +882,15 @@
     "h": "f3f6ab5d48",
     "v": 0,
     "r": "706 archivos revisados: ningún secreto expuesto."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 2.1,
+    "a": 0,
+    "h": "38616a5e1e",
+    "v": 0,
+    "r": "649 archivos revisados: ningún secreto expuesto."
    }
   ],
   "secuencias_brevo": [
@@ -733,6 +931,15 @@
     "h": "40540ee3ed",
     "v": 1,
     "r": "115 fichas con título/descripción/alt reescritos y verificados en vivo; 64 rechazadas por calidad."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.2,
+    "a": 2,
+    "h": "f8b6985f5c",
+    "v": 1,
+    "r": "104 fichas con título/descripción/alt reescritos y verificados en vivo; 75 rechazadas por calidad."
    }
   ],
   "sitemap_cobertura": [
@@ -762,6 +969,15 @@
     "h": "a2c51cb408",
     "v": 0,
     "r": "199 direcciones en el mapa; 0 fichas sin incluir; 0 direcciones muertas; robots.txt lo apunta."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "6ac3c17b91",
+    "v": 0,
+    "r": "201 direcciones en el mapa; 0 fichas sin incluir; 0 direcciones muertas; robots.txt lo apunta."
    }
   ],
   "tallas_cobertura": [
@@ -802,6 +1018,15 @@
     "h": "94a5b1ade9",
     "v": 0,
     "r": "Medición de visitas CONECTADA: Cloudflare sí, script sí, Firebase no; vistas por ficha leídas (30 d): 0; panel propio no existe."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "94a5b1ade9",
+    "v": 0,
+    "r": "Medición de visitas CONECTADA: Cloudflare sí, script sí, Firebase no; vistas por ficha leídas (30 d): 0; panel propio no existe."
    }
   ],
   "traduccion_paridad": [
@@ -827,6 +1052,15 @@
     "f": "2026-12-11",
     "e": "ok",
     "s": 0.3,
+    "a": 0,
+    "h": "68d27ae849",
+    "v": 0,
+    "r": "0 fichas con problema de idioma: ninguna."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
     "a": 0,
     "h": "68d27ae849",
     "v": 0,
@@ -917,6 +1151,15 @@
     "h": "a3a06867f1",
     "v": 1,
     "r": "Esta web aún no guarda procedencia de visitas (no hay data/medicion)."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "a3a06867f1",
+    "v": 1,
+    "r": "Esta web aún no guarda procedencia de visitas (no hay data/medicion)."
    }
   ],
   "bancos_captions": [
@@ -942,6 +1185,15 @@
   "base_conocimiento_asistente": [
    {
     "f": "2026-12-10",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "f61c04778e",
+    "v": 0,
+    "r": "13 preguntas con respuesta real listas para el asistente virtual."
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -999,6 +1251,15 @@
     "h": "dd9f7e9007",
     "v": 0,
     "r": "1 páginas con canonical dudosa, 0 canonicales compartidas y 0 páginas noindex dentro del mapa del sitio."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.3,
+    "a": 1,
+    "h": "dd9f7e9007",
+    "v": 0,
+    "r": "1 páginas con canonical dudosa, 0 canonicales compartidas y 0 páginas noindex dentro del mapa del sitio."
    }
   ],
   "categorias_conversion": [
@@ -1015,6 +1276,15 @@
     "f": "2026-12-11",
     "e": "ok",
     "s": 0.2,
+    "a": 0,
+    "h": "23c5181fa4",
+    "v": 1,
+    "r": "10 páginas de categoría: 0 con algún fallo; más repetido: ninguno."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.4,
     "a": 0,
     "h": "23c5181fa4",
     "v": 1,
@@ -1039,6 +1309,15 @@
     "h": "2317f2fba1",
     "v": 0,
     "r": "Certificado de dazpremiumfit.com: 74 días restantes (emisor Let's Encrypt)."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "1949bbb93e",
+    "v": 0,
+    "r": "Certificado de dazpremiumfit.com: 73 días restantes (emisor Let's Encrypt)."
    }
   ],
   "coherencia_fuentes": [
@@ -1059,6 +1338,15 @@
     "h": "95c460f76e",
     "v": 1,
     "r": "Precios coherentes entre catálogo, fichas y XML (857 artículos contrastados)."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.7,
+    "a": 0,
+    "h": "0ed1eec697",
+    "v": 1,
+    "r": "Precios coherentes entre catálogo, fichas y XML (871 artículos contrastados)."
    }
   ],
   "colab_busquedas": [
@@ -1134,6 +1422,15 @@
     "h": "96d4580844",
     "v": 0,
     "r": "46 archivos de datos: 0 ilegibles, 0 sin actualizar >7 días, 1 de más de 2 MB."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.2,
+    "a": 0,
+    "h": "96d4580844",
+    "v": 0,
+    "r": "46 archivos de datos: 0 ilegibles, 0 sin actualizar >7 días, 1 de más de 2 MB."
    }
   ],
   "cupon_simulador": [
@@ -1154,6 +1451,15 @@
     "h": "70311c29a9",
     "v": 1,
     "r": "Cupón CIRCULO10 (10 %): 159 de 163 productos quedan bajo las reglas de margen de la propia web y 84 perderían dinero."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "318e4d4462",
+    "v": 1,
+    "r": "Cupón CIRCULO10 (10 %): 164 de 170 productos quedan bajo las reglas de margen de la propia web y 87 perderían dinero."
    }
   ],
   "dominio_salud": [
@@ -1187,6 +1493,15 @@
     "h": "63498aeb55",
     "v": 1,
     "r": "14 asuntos válidos (6 descartados por largo o spam)."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.4,
+    "a": 1,
+    "h": "10d246ae8a",
+    "v": 1,
+    "r": "13 asuntos válidos (7 descartados por largo o spam)."
    }
   ],
   "email_cumplimiento": [
@@ -1212,6 +1527,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "44b8f26f8c",
+    "v": 1,
+    "r": "Esta web aún no guarda medición propia de sesiones."
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -1324,6 +1648,15 @@
     "h": "41d2fd91e5",
     "v": 1,
     "r": "Portada: 9/9 comprobaciones; falta: nada."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.5,
+    "a": 0,
+    "h": "41d2fd91e5",
+    "v": 1,
+    "r": "Portada: 9/9 comprobaciones; falta: nada."
    }
   ],
   "hora_optima_redes": [
@@ -1388,6 +1721,15 @@
     "h": "c6e968cf53",
     "v": 1,
     "r": "5 páginas de búsqueda publicadas en vivo en /find/ (0 nuevas hoy, 0 retiradas); borradores rechazados: ninguno."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.5,
+    "a": 0,
+    "h": "006eaa1a9b",
+    "v": 1,
+    "r": "7 páginas de búsqueda publicadas en vivo en /find/ (2 nuevas hoy, 0 retiradas); borradores rechazados: ninguno."
    }
   ],
   "lazy_dimensiones": [
@@ -1430,6 +1772,15 @@
     "h": "22c93c39ad",
     "v": 1,
     "r": "llms-full.txt actualizado: 161 piezas y 15 categorías."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.3,
+    "a": 0,
+    "h": "82ede423a9",
+    "v": 1,
+    "r": "llms-full.txt actualizado: 168 piezas y 15 categorías."
    }
   ],
   "localizacion_ejemplos": [
@@ -1461,6 +1812,15 @@
     "h": "688c72f878",
     "v": 1,
     "r": "Este negocio aún no genera CSV de marketplaces: nada que revisar."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "688c72f878",
+    "v": 1,
+    "r": "Este negocio aún no genera CSV de marketplaces: nada que revisar."
    }
   ],
   "medico_fiabilidad": [
@@ -1481,6 +1841,15 @@
     "h": "c8c9bdbfa4",
     "v": 0,
     "r": "15 ejecuciones: {'en curso': 2, 'success': 11, 'cancelled': 2}; mediana 104.7 min, máx. 112.9 min; paso que más falla: ninguno."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.9,
+    "a": 1,
+    "h": "e092d6521b",
+    "v": 0,
+    "r": "15 ejecuciones: {'en curso': 2, 'success': 11, 'cancelled': 2}; mediana 106.2 min, máx. 112.9 min; paso que más falla: ninguno."
    }
   ],
   "movil_estatico": [
@@ -1598,6 +1967,15 @@
     "h": "847b0610a9",
     "v": 0,
     "r": "≈38450 minutos de Actions en 7 días (≈5493 min/día) en 13 flujos activos; el mayor: Médico (mantenimiento cada hora) y mejora diaria (≈24209"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 8.1,
+    "a": 1,
+    "h": "de2debae86",
+    "v": 0,
+    "r": "≈37851 minutos de Actions en 7 días (≈5407 min/día) en 13 flujos activos; el mayor: Médico (mantenimiento cada hora) y mejora diaria (≈23942"
    }
   ],
   "profundidad_clics": [
@@ -1623,6 +2001,15 @@
   "prueba_titulares": [
    {
     "f": "2026-12-10",
+    "e": "ok",
+    "s": 0.3,
+    "a": 1,
+    "h": "70e0062d71",
+    "v": 1,
+    "r": "10 pruebas A/B de titular preparadas con enlaces medibles."
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.3,
     "a": 1,
@@ -1713,6 +2100,15 @@
     "h": "851045f724",
     "v": 0,
     "r": "11 páginas con alguna promesa a verificar en 3 tipos."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 1.0,
+    "a": 3,
+    "h": "c39ec76d92",
+    "v": 0,
+    "r": "9 páginas con alguna promesa a verificar en 3 tipos."
    }
   ],
   "schema_producto": [
@@ -1797,6 +2193,15 @@
     "h": "25ec7a6219",
     "v": 0,
     "r": "sitemap-equipo.xml con 6 páginas; robots.txt lo enlaza."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.3,
+    "a": 0,
+    "h": "f13b469043",
+    "v": 0,
+    "r": "sitemap-equipo.xml con 8 páginas; robots.txt lo enlaza."
    }
   ],
   "surtido_precio": [
@@ -1846,6 +2251,15 @@
     "f": "2026-12-11",
     "e": "ok",
     "s": 0.3,
+    "a": 1,
+    "h": "08c5e00ff7",
+    "v": 1,
+    "r": "20 looks «completa el look» con 3 complementos reales cada uno."
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.4,
     "a": 1,
     "h": "08c5e00ff7",
     "v": 1,
