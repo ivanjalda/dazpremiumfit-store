@@ -2,14 +2,14 @@
  "motor": "cupon_simulador",
  "grupo": "ventas",
  "nombre": "Simulador del cupón de bienvenida",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "ok": true,
  "seg": 0.0,
  "ventas": true,
- "resumen": "Cupón CIRCULO10 (10 %): 164 de 170 productos quedan bajo las reglas de margen de la propia web y 87 perderían dinero.",
+ "resumen": "Cupón CIRCULO10 (10 %): 154 de 157 productos quedan bajo las reglas de margen de la propia web y 81 perderían dinero.",
  "acciones": [
-  "Excluir del cupón t-shirts (19 de 20 piezas bajo el mínimo)",
-  "Excluir del cupón home decor (18 de 18 piezas bajo el mínimo)"
+  "Excluir del cupón home decor (17 de 17 piezas bajo el mínimo)",
+  "Excluir del cupón hats and scarves (15 de 15 piezas bajo el mínimo)"
  ],
  "necesita_dueno": [],
  "datos": {
@@ -17,24 +17,24 @@
    {
     "codigo": "CIRCULO10",
     "pct": 10.0,
-    "pierden_dinero": 87,
-    "productos_fuera_de_regla": 164,
-    "con_coste": 170,
+    "pierden_dinero": 81,
+    "productos_fuera_de_regla": 154,
+    "con_coste": 157,
     "peores": [
      [
-      "t-shirts",
-      19,
-      20
-     ],
-     [
       "home decor",
-      18,
-      18
+      17,
+      17
      ],
      [
-      "shorts",
-      14,
-      14
+      "hats and scarves",
+      15,
+      15
+     ],
+     [
+      "t-shirts",
+      15,
+      16
      ],
      [
       "jackets and sweaters",
@@ -42,19 +42,19 @@
       14
      ],
      [
-      "hats and scarves",
+      "workout tops",
       13,
       15
      ],
      [
-      "workout tops",
-      12,
-      15
+      "shorts",
+      13,
+      13
      ],
      [
       "tops and blouses",
-      12,
-      12
+      11,
+      11
      ],
      [
       "leggings",

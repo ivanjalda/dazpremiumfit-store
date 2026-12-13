@@ -2,21 +2,21 @@
  "motor": "revision_claims",
  "grupo": "guardia",
  "nombre": "Revisor de promesas del texto",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "ok": true,
- "seg": 1.0,
+ "seg": 0.5,
  "ventas": false,
- "resumen": "9 páginas con alguna promesa a verificar en 3 tipos.",
+ "resumen": "12 páginas con alguna promesa a verificar en 3 tipos.",
  "acciones": [
-  "Revisar «garantía absoluta» en 5 páginas (ej. p/printify-6b0daf2bcc2dd86855068807/index.html)",
+  "Revisar «garantía absoluta» en 7 páginas (ej. p/printify-6b0894ffedc552ae350870fd/index.html)",
   "Revisar «origen: verificar proveedor» en 3 páginas (ej. p/productifi-wish4-2562/index.html)",
-  "Revisar «porcentaje absoluto» en 1 páginas (ej. es/index.html)"
+  "Revisar «porcentaje absoluto» en 2 páginas (ej. es/index.html)"
  ],
  "necesita_dueno": [],
  "datos": {
   "por_tipo": {
-   "porcentaje absoluto": 1,
-   "garantía absoluta": 5,
+   "porcentaje absoluto": 2,
+   "garantía absoluta": 7,
    "origen: verificar proveedor": 3
   }
  },

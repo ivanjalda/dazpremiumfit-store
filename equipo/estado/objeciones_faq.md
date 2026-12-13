@@ -3,12 +3,12 @@
 **Respuestas a 3 objeciones listas para 12 categorías con las políticas reales.**
 
 - home decor
-- tops and blouses
-- jackets and sweaters
-- workout tops
-- shorts
 - t-shirts
+- workout tops
 - hats and scarves
+- jackets and sweaters
+- shorts
+- tops and blouses
 - leggings
 
 — Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)

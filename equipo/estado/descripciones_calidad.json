@@ -2,20 +2,20 @@
  "motor": "descripciones_calidad",
  "grupo": "escaparate",
  "nombre": "Revisor de descripciones",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "ok": true,
  "seg": 0.3,
  "ventas": false,
- "resumen": "67 avisos de calidad de descripción: repetida en otros productos 51, corta (<80) 16.",
+ "resumen": "62 avisos de calidad de descripción: repetida en otros productos 47, corta (<80) 15.",
  "acciones": [
-  "Reescribir descripciones: repetida en otros productos (51)",
-  "Reescribir descripciones: corta (<80) (16)"
+  "Reescribir descripciones: repetida en otros productos (47)",
+  "Reescribir descripciones: corta (<80) (15)"
  ],
  "necesita_dueno": [],
  "datos": {
   "avisos": {
-   "corta (<80)": 16,
-   "repetida en otros productos": 51
+   "corta (<80)": 15,
+   "repetida en otros productos": 47
   }
  },
  "firma": "— Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)"

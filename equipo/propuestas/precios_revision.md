@@ -3,20 +3,17 @@
 ## Atípicos
 | Producto | Precio | Mediana categoría | Categoría |
 |---|---|---|---|
-| Strong Girls Club Long Sleeve Crop Top | 55.99 | 26.99 | mujer/camisetas-blusas-tops |
-| DPF Essential Sports Bra | 63.99 | 26.99 | mujer/camisetas-blusas-tops |
-| Immortal Warrior Tiger Tee · Navy | 61.99 | 33.99 | hombre/camiseta |
-| Tough Bitch Training Mat | 97.99 | 47.99 | decor |
+| Strong Girls Club Long Sleeve Crop Top | 53.0 | 25.99 | mujer/camisetas-blusas-tops |
+| Tough Bitch Training Mat | 93.0 | 47.99 | decor |
 | Creatine Monohydrate · 50 servings (281 g) | 25.99 | 47.99 | decor |
 | Hydration Electrolyte · 30 servings (174 g) | 23.99 | 47.99 | decor |
+| Kaleido Yoga Leggings | 26.99 | 56.0 | mujer/leggings |
 | Glutes And Glory Biker Shorts | 94.99 | 42.99 | mujer/pantalones-cortos |
-| Strength Brushstrokes Leggings | 24.99 | 58.99 | mujer/leggings |
-| Rebel Hearts Pocket Leggings | 26.99 | 58.99 | mujer/leggings |
-| Purple Star Pocket Leggings | 26.99 | 58.99 | mujer/leggings |
 | DPF Monogram Cropped Sweatshirt | 20.99 | 77.99 | mujer/chaqueta-sudadera-sueter |
+| Plume High-Waisted Performance Skirt | 22.99 | 47.99 | mujer/falda |
 | Black Athletic Skort · Iron Grey | 107.99 | 47.99 | mujer/falda |
 | Bunny Violet Sport Skirt · Black | 107.99 | 47.99 | mujer/falda |
-| Plume High-Waisted Performance Skirt | 22.99 | 47.99 | mujer/falda |
+| Bunny Pink Sport Dress | 66.99 | 36.99 | mujer/vestidos-monos-petos |
 
 ## Venta con pérdida tras Stripe
 | Producto | Precio | Coste + envío |

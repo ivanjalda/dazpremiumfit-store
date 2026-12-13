@@ -7,11 +7,11 @@
 
 | Pieza | Completa con |
 |---|---|
-| DPF Monogram Cropped Sweatshirt | Tough Bitch Bunny Tee · B + Rebel Hearts Pocket Leggi + Strong Is Sexy Snapback H |
-| Immortal Mindset T-Shirt | Immortal Warrior Sweat Sh + Immortal Warrior Hoodie · + Immortal Warrior Stay Hun |
-| Rebel Hearts Pocket Leggings | Tough Bitch Bunny Tee · B + DPF Monogram Cropped Swea + Tiger Training Sneakers · |
-| Purple Star Pocket Leggings | Tough Bitch Bunny Tee · B + DPF Monogram Cropped Swea + Tiger Training Sneakers · |
-| No Permission Sport Short Unitard · Red | Strong Is Sexy Snapback H + Tiger Training Sneakers · + DPF Monogram Cropped Swea |
-| Strength Brushstrokes Leggings | Tough Bitch Bunny Tee · B + DPF Monogram Cropped Swea + Tiger Training Sneakers · |
+| DPF Monogram Cropped Sweatshirt | Tough Bitch White Tee + Kaleido Yoga Leggings + Glutes And Glory Snapback |
+| No Permission Sport Short Unitard · Red | Glutes And Glory Snapback + DPF Monogram Cropped Swea |
+| Immortal Mindset T-Shirt | DPF Essential Sweat Short + Immortal Warrior Hoodie |
+| No Permission Sport Short Unitard · Blac | Glutes And Glory Snapback + DPF Monogram Cropped Swea |
+| Emblem Die Water Bottle · Black | Emblem Train Insane Bottl |
+| Emblem Train Insane Bottle · Black | Emblem Die Water Bottle · |
 
 — Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)

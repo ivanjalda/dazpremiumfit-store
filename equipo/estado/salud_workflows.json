@@ -2,22 +2,22 @@
  "motor": "salud_workflows",
  "grupo": "guardia",
  "nombre": "Médico de las ejecuciones",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "ok": true,
- "seg": 0.7,
+ "seg": 0.8,
  "ventas": false,
- "resumen": "21 ejecuciones recientes: 0 fallidas en 0 flujos.",
+ "resumen": "20 ejecuciones recientes: 0 fallidas en 0 flujos.",
  "acciones": [],
  "necesita_dueno": [],
  "datos": {
   "flujos": {
-   "Capa de aprendizaje (puntúa motores y propone cambios)": [
-    1,
+   "Publicar en redes (Facebook, Instagram, Threads y TikTok)": [
+    6,
     0,
     ""
    ],
-   "Publicar en redes (Facebook, Instagram, Threads y TikTok)": [
-    6,
+   "Bot de Telegram (siempre escuchando)": [
+    5,
     0,
     ""
    ],
@@ -26,13 +26,8 @@
     0,
     ""
    ],
-   "Bot de Telegram (siempre escuchando)": [
-    4,
-    0,
-    ""
-   ],
    "Médico (mantenimiento cada hora) y mejora diaria": [
-    4,
+    3,
     0,
     ""
    ],

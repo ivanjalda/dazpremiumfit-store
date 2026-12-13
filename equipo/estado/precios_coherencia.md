@@ -1,8 +1,8 @@
 # Revisor de precios
 
-**14 precios atípicos frente a su categoría; 0 productos que pierden dinero tras la comisión de Stripe.**
+**11 precios atípicos frente a su categoría; 0 productos que pierden dinero tras la comisión de Stripe.**
 
 ## Acciones
-- Revisar 14 precios atípicos
+- Revisar 11 precios atípicos
 
 — Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)

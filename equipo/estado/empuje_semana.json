@@ -2,11 +2,11 @@
  "motor": "empuje_semana",
  "grupo": "ventas",
  "nombre": "Selector de la semana",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "ok": true,
- "seg": 0.2,
+ "seg": 0.1,
  "ventas": true,
- "resumen": "12 productos para empujar esta semana en 7 categorías.",
+ "resumen": "12 productos para empujar esta semana en 8 categorías.",
  "acciones": [
   "Destacar «DPF Monogram Cropped Sweatshirt» en portada, correo y redes"
  ],
@@ -21,32 +21,18 @@
     "margen_usd": 1.7
    },
    {
-    "id": "interestprint-design-washed-drop-shoulder-t-shirt",
-    "nombre": "Immortal Mindset T-Shirt",
-    "precio": 22.99,
-    "categoria": "t-shirts",
-    "margen_usd": 2.29
-   },
-   {
-    "id": "interestprint-descarga-55-womens-high-waist-pockets-yoga-leggings",
-    "nombre": "Rebel Hearts Pocket Leggings",
-    "precio": 26.99,
-    "categoria": "leggings",
-    "margen_usd": 2.49
-   },
-   {
-    "id": "interestprint-purple-stars-womens-high-waist-pockets-yoga-leggings",
-    "nombre": "Purple Star Pocket Leggings",
-    "precio": 26.99,
-    "categoria": "leggings",
-    "margen_usd": 2.49
-   },
-   {
     "id": "interestprint-sport-2-half-zip-backless-sport-jumpsuit",
     "nombre": "No Permission Sport Short Unitard · Red",
     "precio": 36.99,
     "categoria": "dresses and jumpsuits",
     "margen_usd": 3.45
+   },
+   {
+    "id": "interestprint-design-washed-drop-shoulder-t-shirt",
+    "nombre": "Immortal Mindset T-Shirt",
+    "precio": 22.99,
+    "categoria": "t-shirts",
+    "margen_usd": 2.29
    },
    {
     "id": "interestprint-sport-1-half-zip-backless-sport-jumpsuit",
@@ -63,13 +49,6 @@
     "margen_usd": 10.89
    },
    {
-    "id": "printify-6b0db8ac21405645200128c4-black-sole",
-    "nombre": "Tiger Training Sneakers · Black Sole",
-    "precio": 75.99,
-    "categoria": "sneakers",
-    "margen_usd": 12.43
-   },
-   {
     "id": "printify-6b0f6b74ab3469c58701ef7d-black",
     "nombre": "Emblem Train Insane Bottle · Black",
     "precio": 47.99,
@@ -77,25 +56,46 @@
     "margen_usd": 10.89
    },
    {
-    "id": "printify-6b0c831f78a4245a520de9c3-ivory",
-    "nombre": "Immortal Warrior Sweat Shorts · Ivory",
+    "id": "printify-6b09087f1d99e97edf0dc891-hydrangea",
+    "nombre": "DPF Essential Sweat Shorts · Hydrangea",
     "precio": 52.99,
     "categoria": "shorts",
     "margen_usd": 3.95
    },
    {
-    "id": "printify-6b0da404bf4144e0b40742a9-white-sole",
-    "nombre": "Tough Bitch 2 Training Sneakers · White Sole",
-    "precio": 75.99,
-    "categoria": "sneakers",
-    "margen_usd": 12.43
+    "id": "interestprint-descarga-93-womens-wide-waist-yoga-cropped-leggings",
+    "nombre": "Kaleido Yoga Leggings",
+    "precio": 26.99,
+    "categoria": "leggings",
+    "margen_usd": 2.59
    },
    {
-    "id": "printify-6b09087f1d99e97edf0dc891-blue-jean",
-    "nombre": "DPF Essential Sweat Shorts · Blue Jean",
-    "precio": 52.99,
+    "id": "interestprint-descarga-52-womens-high-waist-leggingsmodell44plus-size",
+    "nombre": "Tough Plaid Performance Leggings",
+    "precio": 45.99,
+    "categoria": "leggings",
+    "margen_usd": 5.57
+   },
+   {
+    "id": "interestprint-design-womens-high-waist-layered-sport-skirt",
+    "nombre": "Plume High-Waisted Performance Skirt",
+    "precio": 22.99,
+    "categoria": "skirts",
+    "margen_usd": 2.17
+   },
+   {
+    "id": "interestprint-descarga-81-deep-v-neck-racerback-cutout-active-crop-tops",
+    "nombre": "Deep V Racerback Crop Top",
+    "precio": 25.99,
+    "categoria": "tops and blouses",
+    "margen_usd": 1.81
+   },
+   {
+    "id": "interestprint-action-painting-i-mila-blau-elastic-waist-double-layered-active-shorts",
+    "nombre": "Tough Double-Layer Shorts",
+    "precio": 29.99,
     "categoria": "shorts",
-    "margen_usd": 3.95
+    "margen_usd": 2.05
    }
   ]
  },
