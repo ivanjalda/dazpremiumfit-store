@@ -26,6 +26,7 @@
   "v": 3
  },
  "available": true,
+ "badge": "new",
  "blueprint_id": 10408,
  "categories": [
   "mujer/gorros-bufandas"
@@ -63,9 +64,17 @@
  "name_es": "Gorra Performance Bunny Pink",
  "needs_review": false,
  "needs_studio": true,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/eVqbJ2evyeT2fD0ayG1hf1X",
+  "pct": 6,
+  "price_usd": 33.0,
+  "ref_price_usd": 34.99
+ },
  "page": true,
  "price_usd": 34.99,
- "rank": 109,
+ "rank": 236,
  "shipping_usd": 5.09,
  "shipping_worst_usd": 5.09,
  "shop_category": "",
@@ -79,6 +88,7 @@
   "12408919188413775686"
  ],
  "source_title": "Bunny Pink Caps Performance Cap",
+ "stripe_offer_link": "https://buy.stripe.com/eVqbJ2evyeT2fD0ayG1hf1X",
  "stripe_payment_link": "https://buy.stripe.com/6oU00kfzCdOY62q36e1hc0A",
  "supplier": "Printify",
  "supplier_id": "6b0cc745f353bdbec60e9285",

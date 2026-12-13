@@ -25,6 +25,7 @@
   "v": 3
  },
  "available": true,
+ "badge": "new",
  "blueprint_id": 1185,
  "categories": [
   "mujer/leggings"
@@ -57,9 +58,17 @@
  "name_es": "Mallas Bunny Pink",
  "needs_review": false,
  "needs_studio": true,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/14A6oI4UY4eoduS7mu1hf1W",
+  "pct": 5,
+  "price_usd": 56.0,
+  "ref_price_usd": 58.99
+ },
  "page": true,
  "price_usd": 58.99,
- "rank": 99,
+ "rank": 215,
  "shipping_usd": 20.79,
  "shipping_worst_usd": 20.79,
  "shop_category": "",
@@ -85,6 +94,7 @@
   "89574279287188748390"
  ],
  "source_title": "Bunny Pink Set Leggings",
+ "stripe_offer_link": "https://buy.stripe.com/14A6oI4UY4eoduS7mu1hf1W",
  "stripe_payment_link": "https://buy.stripe.com/7sY4gA87acKU3UieOW1h13j",
  "supplier": "Printify",
  "supplier_id": "6b0daf4fbf4144e0b407535a",

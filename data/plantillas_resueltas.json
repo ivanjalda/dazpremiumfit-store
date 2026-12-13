@@ -765,14 +765,12 @@
     "v": 2
   },
   "botella": {
-    "blueprint_id": 887,
-    "blueprint": "Stainless Steel Water Bottle, Standard Lid",
-    "provider_id": 99,
-    "provider": "Printify Choice",
+    "blueprint_id": 1139,
+    "blueprint": "Stainless Steel Water Bottle With Straw, 20oz",
+    "provider_id": 59,
+    "provider": "Imagine Your Photos",
     "variant_ids": [
-      77044,
-      77045,
-      77046
+      87246
     ],
     "position": "front",
     "positions": [
@@ -780,28 +778,29 @@
     ],
     "areas": {
       "front": [
-        2759,
-        1500
+        2602,
+        1333
       ]
     },
     "v": 2
   },
   "mochila": {
-    "blueprint_id": 5073,
-    "blueprint": "City Backpack",
+    "blueprint_id": 5074,
+    "blueprint": "Exec Backpack",
     "provider_id": 217,
     "provider": "Fulfill Engine",
     "variant_ids": [
-      242267
+      242268,
+      242269
     ],
-    "position": "front_dtf",
+    "position": "front_bottom_dtf",
     "positions": [
-      "front_dtf"
+      "front_bottom_dtf"
     ],
     "areas": {
-      "front_dtf": [
-        1500,
-        2700
+      "front_bottom_dtf": [
+        1200,
+        1800
       ]
     },
     "v": 2

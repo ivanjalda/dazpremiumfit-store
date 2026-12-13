@@ -22,6 +22,7 @@
   "v": 3
  },
  "available": true,
+ "badge": "new",
  "blueprint_id": 414,
  "categories": [
   "decor"
@@ -52,9 +53,17 @@
  "name_es": "Mochila Saco Built Different",
  "needs_review": false,
  "needs_studio": true,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/6oU4gAcnq6mw2Qe8qy1hf1L",
+  "pct": 6,
+  "price_usd": 45.0,
+  "ref_price_usd": 47.99
+ },
  "page": true,
  "price_usd": 47.99,
- "rank": 55,
+ "rank": 133,
  "shipping_usd": 4.95,
  "shipping_worst_usd": 4.95,
  "shop_category": "",
@@ -68,6 +77,7 @@
   "89944224256985645721"
  ],
  "source_title": "Tough Bitch Built Different 3 Gym Sack",
+ "stripe_offer_link": "https://buy.stripe.com/6oU4gAcnq6mw2Qe8qy1hf1L",
  "stripe_payment_link": "https://buy.stripe.com/14A8wQ87adOY1MadKS1h12n",
  "supplier": "Printify",
  "supplier_id": "6b0da40ecc2dd86855067750",

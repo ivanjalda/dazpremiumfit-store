@@ -25,6 +25,7 @@
   "v": 3
  },
  "available": true,
+ "badge": "new",
  "blueprint_id": 1185,
  "categories": [
   "mujer/leggings"
@@ -57,9 +58,17 @@
  "name_es": "Mallas Bunny Violet",
  "needs_review": false,
  "needs_studio": true,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/dRm14ogDG3ak0I622a1hf1Y",
+  "pct": 5,
+  "price_usd": 56.0,
+  "ref_price_usd": 58.99
+ },
  "page": true,
  "price_usd": 58.99,
- "rank": 112,
+ "rank": 241,
  "shipping_usd": 20.79,
  "shipping_worst_usd": 20.79,
  "shop_category": "",
@@ -85,6 +94,7 @@
   "31180689302056854392"
  ],
  "source_title": "Bunny Violet Set Leggings",
+ "stripe_offer_link": "https://buy.stripe.com/dRm14ogDG3ak0I622a1hf1Y",
  "stripe_payment_link": "https://buy.stripe.com/4gM8wQ0EIh1aaiGgX41h13k",
  "supplier": "Printify",
  "supplier_id": "6b0daf67cc2dd86855068864",

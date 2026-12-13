@@ -14,6 +14,7 @@
   "v": 3
  },
  "available": true,
+ "badge": "new",
  "blueprint_id": 3828,
  "categories": [
   "mujer/camisetas-deportivas"
@@ -46,9 +47,17 @@
  "name_en": "Tough Bitch Bunny Tee · Red",
  "name_es": "Camiseta Tough Bitch Bunny · Rojo",
  "needs_review": false,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/bJe00k4UYbGQgH49uC1hf1B",
+  "pct": 6,
+  "price_usd": 34.0,
+  "ref_price_usd": 35.99
+ },
  "page": true,
  "price_usd": 35.99,
- "rank": 128,
+ "rank": 286,
  "shipping_usd": 4.95,
  "shipping_worst_usd": 4.95,
  "shop_category": "",
@@ -72,6 +81,7 @@
   "57975150781179565765"
  ],
  "source_title": "Tough Bitch Bunny Purple Women's Tee",
+ "stripe_offer_link": "https://buy.stripe.com/bJe00k4UYbGQgH49uC1hf1B",
  "stripe_payment_link": "https://buy.stripe.com/14A4gAafi7qAbmKeOW1h22Q",
  "supplier": "Printify",
  "supplier_id": "6b0de3a0ec79e9c1cb0d7036",

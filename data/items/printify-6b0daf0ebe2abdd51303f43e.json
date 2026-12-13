@@ -25,6 +25,7 @@
   "v": 3
  },
  "available": true,
+ "badge": "new",
  "blueprint_id": 6494,
  "categories": [
   "mujer/camisetas-blusas-tops"
@@ -59,9 +60,17 @@
  "name_es": "Top corto de manga larga Strong Girls Club",
  "needs_review": false,
  "needs_studio": true,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/00wfZi5Z2fX676u6iq1hf20",
+  "pct": 5,
+  "price_usd": 53.0,
+  "ref_price_usd": 55.99
+ },
  "page": true,
  "price_usd": 55.99,
- "rank": 115,
+ "rank": 252,
  "shipping_usd": 4.95,
  "shipping_worst_usd": 4.95,
  "shop_category": "",
@@ -87,6 +96,7 @@
   "66951693014777951625"
  ],
  "source_title": "Tough Bitch Strong Girls Club Long Sleeve Crop Top",
+ "stripe_offer_link": "https://buy.stripe.com/00wfZi5Z2fX676u6iq1hf20",
  "stripe_payment_link": "https://buy.stripe.com/8x2eVeevy8uEeyWcGO1h13a",
  "supplier": "Printify",
  "supplier_id": "6b0daf0ebe2abdd51303f43e",

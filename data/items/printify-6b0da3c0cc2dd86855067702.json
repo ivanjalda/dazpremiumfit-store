@@ -25,6 +25,7 @@
   "v": 3
  },
  "available": true,
+ "badge": "new",
  "blueprint_id": 1185,
  "categories": [
   "mujer/leggings"
@@ -57,9 +58,17 @@
  "name_es": "Mallas Emblem Strength Meets Beauty",
  "needs_review": false,
  "needs_studio": true,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/8x2bJ20EIcKUaiGfT01hf21",
+  "pct": 5,
+  "price_usd": 56.0,
+  "ref_price_usd": 58.99
+ },
  "page": true,
  "price_usd": 58.99,
- "rank": 130,
+ "rank": 291,
  "shipping_usd": 20.79,
  "shipping_worst_usd": 20.79,
  "shop_category": "",
@@ -85,6 +94,7 @@
   "12864898118211195472"
  ],
  "source_title": "Dpf Emblem Strength Meets Beauty Leggings",
+ "stripe_offer_link": "https://buy.stripe.com/8x2bJ20EIcKUaiGfT01hf21",
  "stripe_payment_link": "https://buy.stripe.com/00wcN6bjmcKU1Ma4ai1h12t",
  "supplier": "Printify",
  "supplier_id": "6b0da3c0cc2dd86855067702",

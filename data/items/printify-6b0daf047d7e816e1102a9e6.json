@@ -22,6 +22,7 @@
   "v": 3
  },
  "available": true,
+ "badge": "new",
  "blueprint_id": 588,
  "categories": [
   "decor"
@@ -57,9 +58,17 @@
  "name_es": "Mat de Entrenamiento Tough Bitch",
  "needs_review": false,
  "needs_studio": false,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/00w00k5Z226g9eC6iq1hf22",
+  "pct": 5,
+  "price_usd": 93.0,
+  "ref_price_usd": 97.99
+ },
  "page": true,
  "price_usd": 97.99,
- "rank": 50,
+ "rank": 117,
  "shipping_usd": 18.89,
  "shipping_worst_usd": 18.89,
  "shop_category": "",
@@ -73,6 +82,7 @@
   "16151766174980968282"
  ],
  "source_title": "Tough Bitch Lift Like A Girl 3 Training Mat",
+ "stripe_offer_link": "https://buy.stripe.com/00w00k5Z226g9eC6iq1hf22",
  "stripe_payment_link": "https://buy.stripe.com/28EbJ2bjm3ak3UieOW1h13r",
  "supplier": "Printify",
  "supplier_id": "6b0daf047d7e816e1102a9e6",

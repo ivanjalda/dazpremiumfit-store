@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-12 11:29 UTC",
+  "updated": "2026-12-13 03:18 UTC",
   "totals": {
-    "catalogo": 1357,
-    "a_la_vista": 1227,
-    "disenos_a_la_vista": 990,
-    "ocultos": 130,
+    "catalogo": 1377,
+    "a_la_vista": 1226,
+    "disenos_a_la_vista": 985,
+    "ocultos": 151,
     "ia_revisados": 1052,
-    "ia_pendientes": 292,
-    "con_boton_de_pago": 1227,
+    "ia_pendientes": 311,
+    "con_boton_de_pago": 1226,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 53,
     "ventas_30_dias": 0,
@@ -17,13 +17,13 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Ya no está en el proveedor": 114,
+    "Ya no está en el proveedor": 135,
     "Esperando la IA": 16
   },
   "suppliers": {
     "Printify": {
-      "visibles": 926,
-      "ocultos": 79
+      "visibles": 925,
+      "ocultos": 100
     },
     "InterestPrint": {
       "visibles": 78,
@@ -39,11 +39,6 @@
     }
   },
   "guard": [
-    {
-      "date": "2026-12-06",
-      "n": 0,
-      "fixes": []
-    },
     {
       "date": "2026-12-07",
       "n": 0,
@@ -91,6 +86,11 @@
     },
     {
       "date": "2026-12-12",
+      "n": 0,
+      "fixes": []
+    },
+    {
+      "date": "2026-12-13",
       "n": 0,
       "fixes": []
     }
@@ -813,6 +813,42 @@
       "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
     },
     {
+      "id": "printify-6b0daf46510fb7756a042932",
+      "n": "Sudadera con capucha corta",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0daf46510fb7756a042932/72716/16566/bunny-pink-joggers-cropped-hoodie.jpg?camera_label=front",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0daf33f8e9f21d2b0733f7",
+      "n": "Sudadera Corta Unstoppable",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0daf33f8e9f21d2b0733f7/72716/16566/tough-bitch-unstoppable-cropped-hoodie.jpg?camera_label=front",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0db904bf4144e0b4076165",
+      "n": "Sudadera Tough Bitch Bunny · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0db904bf4144e0b4076165/72716/16566/tough-bitch-bunny-gold-cropped-hoodie.jpg?camera_label=front",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0cc73db322007ecc01fcd3",
+      "n": "Sudadera corta Elegance in Motion",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0cc73db322007ecc01fcd3/72716/16566/tough-bitch-elegance-in-motion-cropped-hoodie.jpg?camera_label=front",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
       "id": "printify-6b10be4bb3077906f80efe15",
       "n": "Pieza Emblem Sweat Slay",
       "s": "Printify",
@@ -867,12 +903,66 @@
       "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
     },
     {
+      "id": "printify-6b08950ad4c50971c2032998",
+      "n": "Sudadera Cropped Clásica",
+      "s": "Printify",
+      "img": "https://images.printify.com/mockup/6b08950ad4c50971c2032998/72716/16566/tough-bitch-classic-cropped-hoodie.jpg?camera_label=front",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0ca13e5593bee60b0bd9dd",
+      "n": "Sudadera corta Beast Mode",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca13e5593bee60b0bd9dd/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
       "id": "printify-6b089b3e155f8bb8d10801c1",
       "n": "Sudadera Immortal Warrior No Days Off",
       "s": "Printify",
       "img": "https://images.printify.com/mockup/6b089b3e155f8bb8d10801c1/32920/98424/immortal-warrior-no-days-off-hoodie.jpg?camera_label=front",
       "c": "hombre/chandal-sudaderas",
       "pr": 46.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0c84a2c7f6f7cf93036765",
+      "n": "Sudadera corta Beast Mode Red",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c84a2c7f6f7cf93036765/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0c8c6bef831803ba052d0d",
+      "n": "Sudadera corta Beast Mode Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c8c6bef831803ba052d0d/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0ca36400d0f80543061421",
+      "n": "Sudadera Cropped Beast Mode Negra",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca36400d0f80543061421/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0ca952981a4f08b00f3fa0",
+      "n": "Sudadera Cropped Beast Mode",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0ca952981a4f08b00f3fa0/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 61.99,
       "why": "Ya no está en el proveedor"
     },
     {
@@ -885,12 +975,102 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b0a4313cefbb1b2e907a6fb",
+      "n": "Sudadera Cropped Tough Bitch",
+      "s": "Printify",
+      "img": "https://images.printify.com/mockup/6b0a4313cefbb1b2e907a6fb/72716/16566/tough-bitch-sweat-slay-repeat-cropped-hoodie.jpg?camera_label=front",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b08ea0108b8102972076713",
+      "n": "Sudadera Corta Emblem",
+      "s": "Printify",
+      "img": "https://images.printify.com/mockup/6b08ea0108b8102972076713/72716/16566/dpf-emblem-built-different-cropped-hoodie.jpg?camera_label=front",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0b79e9dd73b80fc2039f44",
+      "n": "Sudadera corta Lift Like A Girl",
+      "s": "Printify",
+      "img": "https://images.printify.com/mockup/6b0b79e9dd73b80fc2039f44/72716/16566/tough-bitch-lift-like-a-girl-cropped-hoodie.jpg?camera_label=front",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0c85664d4072425d0c3dd7",
+      "n": "Sudadera corta Beast Mode Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c85664d4072425d0c3dd7/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0c8623c472ba26ef0fc667",
+      "n": "Sudadera corta Beast Mode Red",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c8623c472ba26ef0fc667/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
       "id": "printify-6b089b38c9d405a5820236ea",
       "n": "Camiseta Immortal Warrior No Days Off",
       "s": "Printify",
       "img": "https://images.printify.com/mockup/6b089b38c9d405a5820236ea/12124/102005/immortal-warrior-no-days-off-tee.jpg?camera_label=front-2",
       "c": "hombre/camiseta",
       "pr": 28.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0c86e25593bee60b0bb47e",
+      "n": "Sudadera corta Beast Mode Red",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c86e25593bee60b0bb47e/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b089511a6afac34150de014",
+      "n": "Sudadera con Capucha Elite",
+      "s": "Printify",
+      "img": "https://images.printify.com/mockup/6b089511a6afac34150de014/72716/16566/tough-bitch-elite-cropped-hoodie.jpg?camera_label=front",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b089a07db66d9659e068f9a",
+      "n": "Sudadera Corta Queen Of Iron",
+      "s": "Printify",
+      "img": "https://images.printify.com/mockup/6b089a07db66d9659e068f9a/72716/16566/tough-bitch-queen-of-iron-cropped-hoodie.jpg?camera_label=front",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0c830b5593bee60b0baed9",
+      "n": "Sudadera Cropped Beast Mode",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c830b5593bee60b0baed9/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0c83d7ad1e50676208a567",
+      "n": "Sudadera con Capucha Crop Negra",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0c83d7ad1e50676208a567/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 61.99,
       "why": "Ya no está en el proveedor"
     },
     {
@@ -910,69 +1090,6 @@
       "c": "hombre/camiseta",
       "pr": 97.99,
       "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
-    },
-    {
-      "id": "printify-6b0e1b5d693dc3d55a046719",
-      "n": "Pieza Tough Bitch Built",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e1b5d693dc3d55a046719/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
-      "c": "hombre/camiseta",
-      "pr": 97.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
-    },
-    {
-      "id": "printify-6b0e2999dcfb7a0e5808c972",
-      "n": "Pieza Tough Bitch Built",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e2999dcfb7a0e5808c972/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
-      "c": "hombre/camiseta",
-      "pr": 97.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
-    },
-    {
-      "id": "printify-6b0e374d065c1d56f00b5682",
-      "n": "Pieza Tough Bitch Built",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e374d065c1d56f00b5682/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
-      "c": "hombre/camiseta",
-      "pr": 97.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
-    },
-    {
-      "id": "printify-6b0e44f852de3f08940e2f5e",
-      "n": "Pieza Tough Bitch Built",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e44f852de3f08940e2f5e/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
-      "c": "hombre/camiseta",
-      "pr": 97.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
-    },
-    {
-      "id": "printify-6b0cc74d00d0f805430645bb-navy",
-      "n": "Bolsa de deporte Bunny Pink · Azul Marino",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0cc74d00d0f805430645bb/149524/126539/bunny-pink-gear-gym-bag.jpg?camera_label=back",
-      "c": "decor",
-      "pr": 62.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0d513e171e03d42d08c4e2-navy",
-      "n": "Bolsa de deporte Bunny Violet · Azul Marino",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0d513e171e03d42d08c4e2/149524/126539/bunny-violet-gear-gym-bag.jpg?camera_label=back",
-      "c": "decor",
-      "pr": 62.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0da3fc3c05d2886604a466-navy",
-      "n": "Bolsa de deporte Immortal Warrior · Azul Marino",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0da3fc3c05d2886604a466/149524/126539/immortal-warrior-stay-hungry-gym-bag.jpg?camera_label=back",
-      "c": "decor",
-      "pr": 62.99,
-      "why": "Ya no está en el proveedor"
     },
     {
       "id": "printify-tarro-de-cristal-con-diseno-de-diamante-y-pajita",
@@ -1072,6 +1189,42 @@
       "c": "decor",
       "pr": 38.99,
       "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e1b5d693dc3d55a046719",
+      "n": "Pieza Tough Bitch Built",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e1b5d693dc3d55a046719/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
+      "c": "hombre/camiseta",
+      "pr": 97.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
+    {
+      "id": "printify-6b0e2999dcfb7a0e5808c972",
+      "n": "Pieza Tough Bitch Built",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e2999dcfb7a0e5808c972/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
+      "c": "hombre/camiseta",
+      "pr": 97.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
+    {
+      "id": "printify-6b0e374d065c1d56f00b5682",
+      "n": "Pieza Tough Bitch Built",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e374d065c1d56f00b5682/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
+      "c": "hombre/camiseta",
+      "pr": 97.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
+    {
+      "id": "printify-6b0e44f852de3f08940e2f5e",
+      "n": "Pieza Tough Bitch Built",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e44f852de3f08940e2f5e/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
+      "c": "hombre/camiseta",
+      "pr": 97.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
     },
     {
       "id": "printify-correa-de-reloj-apple-watch-daz-1-black-matte",
@@ -1197,6 +1350,42 @@
       "img": "assets/products/shop/4fb4319d18f7940c4067.jpg",
       "c": "decor",
       "pr": 43.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0cc74d00d0f805430645bb-navy",
+      "n": "Bolsa de deporte Bunny Pink · Azul Marino",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0cc74d00d0f805430645bb/149524/126539/bunny-pink-gear-gym-bag.jpg?camera_label=back",
+      "c": "decor",
+      "pr": 62.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0d513e171e03d42d08c4e2-navy",
+      "n": "Bolsa de deporte Bunny Violet · Azul Marino",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0d513e171e03d42d08c4e2/149524/126539/bunny-violet-gear-gym-bag.jpg?camera_label=back",
+      "c": "decor",
+      "pr": 62.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0da3fc3c05d2886604a466-navy",
+      "n": "Bolsa de deporte Immortal Warrior · Azul Marino",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0da3fc3c05d2886604a466/149524/126539/immortal-warrior-stay-hungry-gym-bag.jpg?camera_label=back",
+      "c": "decor",
+      "pr": 62.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0d51260ac83d31eb0a3e40",
+      "n": "Sudadera Cropped Negra",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0d51260ac83d31eb0a3e40/72716/16566/bunny-pink-joggers-cropped-hoodie.jpg?camera_label=front",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 61.99,
       "why": "Ya no está en el proveedor"
     },
     {
@@ -1696,25 +1885,64 @@
     }
   ],
   "log": [
-    "Dirección de la tienda: https://dazpremiumfit.com",
-    "CSV leído: interestprint_dpf.csv",
-    "CSV leído: shopify_productos.csv",
-    "CSV leído: telegram.csv",
-    "CSV leído: wish4.csv",
-    "Printify: 921 piezas leídas",
-    "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 70 s",
-    "Productos en catálogo: 1357 · a la vista: 1227 · archivados: 114",
-    "⏱ catálogo, precios y limpieza: 0 s",
-    "Stripe: ventas leídas de 0 productos",
-    "⏱ ventas, visitas y cupones: 0 s",
-    "Campaña activa: gala-invierno · 67 ofertas · 24 regalos",
-    "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
-    "IA: 4 productos revisados (fotos, guía de tallas y textos) · quedan 292",
-    "⏱ revisión con IA: 206 s",
-    "⏱ vigilante: 0 s",
-    "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: enlace normal listo para printify-6b1e0e7c169905b56408e739",
+    "Stripe: enlace normal listo para printify-6b1deb3c696e4381640bc9a4",
+    "Stripe: enlace normal listo para printify-6b1df99dca98d998900b1f11",
+    "Stripe: enlace normal listo para printify-6b1e0764fa757b2e1e037634",
+    "Stripe: enlace normal listo para printify-6b1e0e6d988ba7ea890873c6",
+    "Stripe: enlace normal listo para printify-6b1deb4cfa757b2e1e03567d-black",
+    "Stripe: enlace normal listo para printify-6b1deb4cfa757b2e1e03567d-graphite-heather-black",
+    "Stripe: enlace normal listo para printify-6b1df9a8623f8cb90e0e5eec-black",
+    "Stripe: enlace normal listo para printify-6b1df9a8623f8cb90e0e5eec-graphite-heather-black",
+    "Stripe: enlace normal listo para printify-6b1e076f27fbe52bf8095135-black",
+    "Stripe: enlace normal listo para printify-6b1e076f27fbe52bf8095135-graphite-heather-black",
+    "Stripe: enlace normal listo para printify-6b1e0e76dfbb2acbc30f6e81-black",
+    "Stripe: enlace normal listo para printify-6b1e0e76dfbb2acbc30f6e81-graphite-heather-black",
+    "Stripe: enlace normal listo para printify-6b1deb5a59a8f3512c0a8a6a",
+    "Stripe: enlace normal listo para printify-6b1df9b4696e4381640bd922",
+    "Stripe: enlace normal listo para printify-6b1e0779bc3a51341e08968f",
+    "Stripe: enlace normal listo para printify-6b1e0e8259a8f3512c0ab4a7",
+    "Stripe: enlace de oferta listo para printify-6b0da3f0affc1ce584012c89",
+    "Stripe: enlace de oferta listo para printify-6b0de3a0ec79e9c1cb0d7036",
+    "Stripe: enlace de oferta listo para printify-6b0dda46e81b410377044265",
+    "Stripe: enlace de oferta listo para printify-6b0df185bf4144e0b407b6cd",
+    "Stripe: enlace de oferta listo para printify-6b0e0a3b52de3f08940dd466",
+    "Stripe: enlace de oferta listo para printify-6b0cc7331f8ab9ae6d07fef5",
+    "Stripe: enlace de oferta listo para printify-6b0db8e27d7e816e1102b875",
+    "Stripe: enlace de oferta listo para printify-6b0da3f2affc1ce584012c91",
+    "Stripe: enlace de oferta listo para printify-6b0db8d8dbdcca7fb1074001",
+    "Stripe: enlace de oferta listo para printify-6b0e0dc5bf4144e0b407de1c",
+    "Stripe: enlace de oferta listo para printify-6b0dffab97debc985c0dc099",
+    "Stripe: enlace de oferta listo para printify-6b0da40ecc2dd86855067750",
+    "Stripe: enlace de oferta listo para printify-6b0daefac5d5ba90940632a2",
+    "Stripe: enlace de oferta listo para printify-6b0da3b3c5d5ba909406227d-black",
+    "Stripe: enlace de oferta listo para printify-6b0db8a8bf4144e0b40760e5-black",
+    "Stripe: enlace de oferta listo para printify-6b0daf402140564520011b19",
+    "Stripe: enlace de oferta listo para printify-6b0db8a8bf4144e0b40760e5-white",
+    "Stripe: enlace de oferta listo para printify-6b0db8ce2f74cb416d0e288b",
+    "Stripe: enlace de oferta listo para printify-6b0db8f6510fb7756a0436e7",
+    "Stripe: enlace de oferta listo para printify-6b0d512117a46588d4059ebf",
+    "Stripe: enlace de oferta listo para printify-6b0db8ba7d7e816e1102b83c",
+    "Stripe: enlace de oferta listo para printify-6b0dd580dbdcca7fb1076e64",
+    "Stripe: enlace de oferta listo para printify-6b0daf4fbf4144e0b407535a",
+    "Stripe: enlace de oferta listo para printify-6b0cc745f353bdbec60e9285",
+    "Stripe: enlace de oferta listo para printify-6b0daf67cc2dd86855068864",
+    "Stripe: enlace de oferta listo para printify-6b0da3e3c5d5ba90940622bb",
+    "Stripe: enlace de oferta listo para printify-6b0daf0ebe2abdd51303f43e",
+    "Stripe: enlace de oferta listo para printify-6b0da3c0cc2dd86855067702",
+    "Stripe: enlace de oferta listo para printify-6b0daf047d7e816e1102a9e6",
+    "Stripe: enlace de oferta listo para printify-6b0d512f25d50c51760a1094",
+    "Stripe: enlace de oferta listo para printify-6b0daf21be2abdd51303f463",
+    "Stripe: enlace de oferta listo para printify-6b0da3d02140564520010a2f",
+    "Stripe: enlace de oferta listo para printify-6b0cc750c50f9eb93904e4a2",
+    "Stripe: enlace de oferta listo para printify-6b0da3fe9146a521ce0952c0",
+    "Stripe: enlace de oferta listo para printify-6b0db8c15271e393210d9d56",
+    "Stripe: enlace de oferta listo para printify-6b0db8f2f8e9f21d2b0741db",
+    "Stripe: enlace de oferta listo para printify-6b0da39e8423b620e00651e1-black",
+    "Stripe: enlace de oferta listo para printify-6b0da39e8423b620e00651e1-white",
+    "Stripe: enlace de oferta listo para printify-6b0da3b3c5d5ba909406227d-white",
+    "Stripe: 75 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 33 s",
     "Cambio actualizado: 1 USD = 0.9242 EUR",
     "Listo."
   ]
