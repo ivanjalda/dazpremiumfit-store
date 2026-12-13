@@ -17743,6 +17743,35 @@
         "llamativo": 1.0
       },
       "fecha": "2026-12-13"
+    },
+    "v3|https://images-api.printify.com/mockup/6b14b022ab3cebe7290edca0/91238/60831/tough-bitch-unstoppable-grace-4-leggings.jpg?camera_label=person-back|1|0|0": {
+      "ok": false,
+      "motivo": "el diseño está mal colocado, se corta de forma poco profesional y el mockup carece de cabeza",
+      "nota": 4.3,
+      "criterios": {
+        "composicion": 4.0,
+        "nitidez": 6.0,
+        "sin_distorsion": 4.0,
+        "encuadre": 5.0,
+        "armonia_color": 4.0,
+        "modelo": 3.0,
+        "llamativo": 4.0
+      },
+      "fecha": "2026-12-13"
+    },
+    "v3|https://images-api.printify.com/mockup/6b14b022ab3cebe7290edca0/91238/59765/tough-bitch-unstoppable-grace-4-leggings.jpg?camera_label=front|1|0|0": {
+      "ok": false,
+      "motivo": "el diseño del número se corta bruscamente en los bordes laterales",
+      "nota": 6.1,
+      "criterios": {
+        "composicion": 6.0,
+        "nitidez": 8.0,
+        "sin_distorsion": 5.0,
+        "encuadre": 7.0,
+        "armonia_color": 6.0,
+        "llamativo": 5.0
+      },
+      "fecha": "2026-12-13"
     }
   }
 }
