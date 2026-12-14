@@ -15,7 +15,7 @@
 | assets/products/shop/10882ce43f1fa45c7abf.jpg | 209 | jpg |
 | assets/products/shop/00c0094c7e8f566999be.jpg | 208 | jpg |
 | assets/products/shop/80341ac6087e6b1e3a3a.jpg | 208 | jpg |
-| assets/products/shop/bd22b703cc431b9f0cfc.jpg | 206 | jpg |
 | assets/products/shop/431bb99cf590eab4d13d.jpg | 206 | jpg |
+| assets/products/shop/bd22b703cc431b9f0cfc.jpg | 206 | jpg |
 
 — Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)

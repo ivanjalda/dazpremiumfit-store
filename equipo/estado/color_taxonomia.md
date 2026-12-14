@@ -1,8 +1,8 @@
 # Ordenador de colores
 
-**35 nombres de color distintos se reducen a 11 colores base; 11 nombres sin reconocer.**
+**40 nombres de color distintos se reducen a 10 colores base; 19 nombres sin reconocer.**
 
 ## Acciones
-- Mapear colores nuevos: Forest Green, Dark Smoke Grey, True Red, True Royal, Dark Heather
+- Mapear colores nuevos: True Royal, Dark Heather, Dark Smoke Grey, Charcoal, multicolor
 
 — Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)

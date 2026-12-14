@@ -1,19 +1,19 @@
 # Revisor de títulos para escaparates
 
-**149 de 153 títulos no llevan la fórmula completa de escaparate ({'género': 136, 'largo': 83, 'color': 75}).**
+**131 de 138 títulos no llevan la fórmula completa de escaparate ({'género': 120, 'color': 63, 'largo': 75}).**
 
 ## Acciones
-- Mejorar título de «Yoga Tough Bitch Tee» → «DAZ Premium Fit women's Yoga Tough Bitch Tee»
+- Mejorar título de «Long-Sleeve Immortal Tee · Gold» → «DAZ Premium Fit men's Long-Sleeve Immortal Tee · Gold»
 
 | Actual | Propuesto | Falta |
 |---|---|---|
-| Yoga Tough Bitch Tee | DAZ Premium Fit women's Yoga Tough Bitch Tee | género,largo |
-| Fútbol Immortal Set | DAZ Premium Fit men's Fútbol Immortal Set | género,largo |
-| Fútbol Cuello Set · Gold | DAZ Premium Fit men's Fútbol Cuello Set · Gold | género,largo |
-| Yoga Tough Bitch Tee · Gold | DAZ Premium Fit women's Yoga Tough Bitch Tee · Gold | género,largo |
 | Long-Sleeve Immortal Tee · Gold | DAZ Premium Fit men's Long-Sleeve Immortal Tee · Gold | género |
-| Ribbed Yoga Set | DAZ Premium Fit women's Ribbed Yoga Set | género,largo |
-| Emblem Golden Ambition Shorts · Gold | DAZ Premium Fit women's Emblem Golden Ambition Shorts · Gold | género |
-| Basketball Immortal Set | DAZ Premium Fit men's Basketball Immortal Set | género,largo |
+| Discipline Long Sleeve Tee | DAZ Premium Fit men's Discipline Long Sleeve Tee -Red | género,color,largo |
+| Red Beast Mode Windbreaker | DAZ Premium Fit men's Red Beast Mode Windbreaker -Red | género,largo |
+| Tough Bitch Lift Hat · Purple | DAZ Premium Fit women's Tough Bitch Lift Hat · Purple -Purpl | género,largo |
+| Discipline Over Motivation Compression T | DAZ Premium Fit men's Discipline Over Motivation Compression | género |
+| Immortal Warrior Power Tee | DAZ Premium Fit men's Immortal Warrior Power Tee | género,largo |
+| Immortal Warrior Compression Tights · Bl | DAZ Premium Fit men's Immortal Warrior Compression Tights ·  | género |
+| Dark Heather Snapback Hat | DAZ Premium Fit men's Dark Heather Snapback Hat | género,largo |
 
 — Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)

@@ -2,31 +2,32 @@
  "motor": "estacionalidad_catalogo",
  "grupo": "ventas",
  "nombre": "Vigilante de la temporada",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-14",
  "ok": true,
- "seg": 0.3,
+ "seg": 0.2,
  "ventas": true,
- "resumen": "21 de 153 piezas fuera de temporada en el mes 12; 3 de las 15 que se empujan hoy están fuera de temporada.",
+ "resumen": "18 de 138 piezas fuera de temporada en el mes 12; 4 de las 15 que se empujan hoy están fuera de temporada.",
  "acciones": [
-  "Cambiar «Plume High-Waisted Performance Skirt» por una pieza de temporada como «DPF Monogram Cropped Sweatshirt»"
+  "Cambiar «Tough Double-Layer Shorts» por una pieza de temporada como «DPF Monogram Cropped Sweatshirt»"
  ],
  "necesita_dueno": [],
  "datos": {
-  "fuera_de_temporada": 21,
+  "fuera_de_temporada": 18,
   "empujadas_fuera": [
+   "interestprint-action-painting-i-mila-blau-elastic-waist-double-layered-active-shorts",
+   "printify-6b09087f1d99e97edf0dc891-hydrangea",
    "interestprint-design-womens-high-waist-layered-sport-skirt",
-   "printify-6b09087f1d99e97edf0dc891-blue-jean",
-   "printify-6b0c831f78a4245a520de9c3-blue-jean"
+   "interestprint-immortal-warrior-short-1-mens-all-over-print-baggy-shorts-model-l37"
   ],
   "de_temporada_sugeridas": [
    "interestprint-design-womens-cropped-crew-neck-sun-protection-shirt",
-   "printful-484188638-black-camo",
-   "printify-6b0c831d45fbfa325208e429",
-   "printify-6b14affe181163dae20b5738",
-   "printify-6b0e1aebf8e856821b07ec88",
-   "printify-6b0d5133a1f4668df6049df0",
-   "printify-6b0c85664d4072425d0c3dd7",
-   "printify-6b0a4313cefbb1b2e907a6fb"
+   "printify-6b0a4313cefbb1b2e907a6fb",
+   "printify-6b0da3f0affc1ce584012c89",
+   "printify-6b0da3f2affc1ce584012c91",
+   "printify-6b13671dd944034244067aaf",
+   "printify-6b0c8c6bef831803ba052d0d",
+   "printify-6b0daf35d3674341e90dc515",
+   "printful-484206291-grey"
   ]
  },
  "firma": "— Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)"

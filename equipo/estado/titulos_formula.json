@@ -2,21 +2,21 @@
  "motor": "titulos_formula",
  "grupo": "escaparate",
  "nombre": "Revisor de títulos para escaparates",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-14",
  "ok": true,
- "seg": 0.0,
+ "seg": 0.1,
  "ventas": true,
- "resumen": "149 de 153 títulos no llevan la fórmula completa de escaparate ({'género': 136, 'largo': 83, 'color': 75}).",
+ "resumen": "131 de 138 títulos no llevan la fórmula completa de escaparate ({'género': 120, 'color': 63, 'largo': 75}).",
  "acciones": [
-  "Mejorar título de «Yoga Tough Bitch Tee» → «DAZ Premium Fit women's Yoga Tough Bitch Tee»"
+  "Mejorar título de «Long-Sleeve Immortal Tee · Gold» → «DAZ Premium Fit men's Long-Sleeve Immortal Tee · Gold»"
  ],
  "necesita_dueno": [],
  "datos": {
-  "incompletos": 149,
+  "incompletos": 131,
   "por_falta": {
-   "género": 136,
-   "largo": 83,
-   "color": 75
+   "género": 120,
+   "color": 63,
+   "largo": 75
   }
  },
  "firma": "— Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)"

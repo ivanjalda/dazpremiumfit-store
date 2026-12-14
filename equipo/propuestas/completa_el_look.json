@@ -1,7 +1,24 @@
 {
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "nota": "Solo enlaces entre piezas del mismo negocio; sin descuentos.",
  "looks": [
+  {
+   "pieza": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
+   "nombre": "DPF 144 Tank Top",
+   "completa": [
+    {
+     "id": "printify-6b09087f1d99e97edf0dc891-hydrangea",
+     "nombre": "DPF Essential Sweat Shorts · Hydrangea",
+     "precio": 52.99
+    },
+    {
+     "id": "printify-6b0da3f0affc1ce584012c89",
+     "nombre": "Immortal Warrior Hoodie",
+     "precio": 44.0
+    }
+   ],
+   "suma_usd": 119.98
+  },
   {
    "pieza": "interestprint-design-womens-cropped-crew-neck-sun-protection-shirt",
    "nombre": "DPF Monogram Cropped Sweatshirt",
@@ -104,8 +121,8 @@
    "nombre": "DPF Essential Sweat Shorts · Hydrangea",
    "completa": [
     {
-     "id": "interestprint-design-washed-drop-shoulder-t-shirt",
-     "nombre": "Immortal Mindset T-Shirt",
+     "id": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
+     "nombre": "DPF 144 Tank Top",
      "precio": 22.99
     },
     {
@@ -233,8 +250,8 @@
    "nombre": "Immortal Warrior Shorts · Black",
    "completa": [
     {
-     "id": "interestprint-design-washed-drop-shoulder-t-shirt",
-     "nombre": "Immortal Mindset T-Shirt",
+     "id": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
+     "nombre": "DPF 144 Tank Top",
      "precio": 22.99
     },
     {
@@ -263,26 +280,21 @@
    "suma_usd": 140.99
   },
   {
-   "pieza": "printify-6b0db904bf4144e0b4076165",
-   "nombre": "Tough Bitch Bunny Sweatshirt · Black",
+   "pieza": "printify-6b0db8e5ec79e9c1cb0d3209",
+   "nombre": "Immortal Warrior Tiger Tee · Navy",
    "completa": [
     {
-     "id": "printify-6b089526d4c50971c20329b9",
-     "nombre": "Tough Bitch White Tee",
-     "precio": 43.0
+     "id": "printify-6b09087f1d99e97edf0dc891-hydrangea",
+     "nombre": "DPF Essential Sweat Shorts · Hydrangea",
+     "precio": 52.99
     },
     {
-     "id": "interestprint-descarga-93-womens-wide-waist-yoga-cropped-leggings",
-     "nombre": "Kaleido Yoga Leggings",
-     "precio": 26.99
-    },
-    {
-     "id": "printify-6b120e7d48746bfff90598db",
-     "nombre": "Glutes And Glory Snapback Cap",
-     "precio": 31.99
+     "id": "printify-6b0da3f0affc1ce584012c89",
+     "nombre": "Immortal Warrior Hoodie",
+     "precio": 44.0
     }
    ],
-   "suma_usd": 163.97
+   "suma_usd": 158.98
   },
   {
    "pieza": "printify-6b0f6ba615fe140531057cdf-white",
@@ -294,8 +306,8 @@
      "precio": 52.99
     },
     {
-     "id": "interestprint-design-washed-drop-shoulder-t-shirt",
-     "nombre": "Immortal Mindset T-Shirt",
+     "id": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
+     "nombre": "DPF 144 Tank Top",
      "precio": 22.99
     }
    ],
@@ -319,33 +331,26 @@
    "suma_usd": 111.98
   },
   {
-   "pieza": "printify-6b0da3f0affc1ce584012c89",
-   "nombre": "Immortal Warrior Hoodie",
+   "pieza": "printify-6b0a4313cefbb1b2e907a6fb",
+   "nombre": "Tough Bitch Cropped Hoodie",
    "completa": [
     {
-     "id": "interestprint-design-washed-drop-shoulder-t-shirt",
-     "nombre": "Immortal Mindset T-Shirt",
-     "precio": 22.99
+     "id": "printify-6b089526d4c50971c20329b9",
+     "nombre": "Tough Bitch White Tee",
+     "precio": 43.0
     },
     {
-     "id": "printify-6b09087f1d99e97edf0dc891-hydrangea",
-     "nombre": "DPF Essential Sweat Shorts · Hydrangea",
-     "precio": 52.99
-    }
-   ],
-   "suma_usd": 119.98
-  },
-  {
-   "pieza": "printify-6b09088dc87e8df47b098636-hunter",
-   "nombre": "DPF Essential Gym Bag · Hunter",
-   "completa": [
+     "id": "interestprint-descarga-93-womens-wide-waist-yoga-cropped-leggings",
+     "nombre": "Kaleido Yoga Leggings",
+     "precio": 26.99
+    },
     {
-     "id": "printify-6b10be3f12c8b0f54f1070e8-black",
-     "nombre": "Emblem Die Water Bottle · Black",
-     "precio": 47.99
+     "id": "printify-6b120e7d48746bfff90598db",
+     "nombre": "Glutes And Glory Snapback Cap",
+     "precio": 31.99
     }
    ],
-   "suma_usd": 110.98
+   "suma_usd": 163.97
   }
  ]
 }

@@ -1,10 +1,10 @@
-# DAZ Premium Fit · reenganche a 30 días (2026-12-10)
+# DAZ Premium Fit · reenganche a 30 días (2026-12-14)
 
 Novedades a mostrar:
-- Yoga Tough Bitch Tee ($21.99) — https://dazpremiumfit.com/p/interestprint-interestprint-dpf-yoga-top-yj037-bunny-violet/?utm_source=email&utm_medium=reenganche&utm_campaign=dia30
-- Emblem Golden Ambition Shorts · Gold ($57.99) — https://dazpremiumfit.com/p/printify-6b18a426b845db90f10a57ba/?utm_source=email&utm_medium=reenganche&utm_campaign=dia30
-- Fútbol Cuello Set · Gold ($21.99) — https://dazpremiumfit.com/p/interestprint-interestprint-dpf-vneck-soccer-suit-tiger-gold/?utm_source=email&utm_medium=reenganche&utm_campaign=dia30
-- Fútbol Immortal Set ($22.99) — https://dazpremiumfit.com/p/interestprint-interestprint-dpf-soccer-suit-warrior-black/?utm_source=email&utm_medium=reenganche&utm_campaign=dia30
+- Red Beast Mode Windbreaker ($62.99) — https://dazpremiumfit.com/p/printify-6b13671dd944034244067aaf/?utm_source=email&utm_medium=reenganche&utm_campaign=dia30
+- Discipline Over Motivation Compression Top · True Royal ($70.99) — https://dazpremiumfit.com/p/printify-6b13672f7d5c933dc90b3e97-true-royal/?utm_source=email&utm_medium=reenganche&utm_campaign=dia30
+- Tough Bitch Strength Shorts · Black ($33.99) — https://dazpremiumfit.com/p/printify-6b120e8d2c8516006e0c13ff/?utm_source=email&utm_medium=reenganche&utm_campaign=dia30
+- Immortal Warrior Compression Tights · Black ($92.99) — https://dazpremiumfit.com/p/printify-6b120e4ddece4750ce02ac65-black/?utm_source=email&utm_medium=reenganche&utm_campaign=dia30
 
 ## Día 30: It has been a while — here is what is new
 Cuatro novedades reales de los últimos días

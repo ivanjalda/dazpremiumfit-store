@@ -2,69 +2,69 @@
  "motor": "presupuesto_minutos",
  "grupo": "guardia",
  "nombre": "Contador de minutos de Actions",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "ok": true,
- "seg": 10.6,
+ "seg": 9.1,
  "ventas": false,
- "resumen": "≈37426 minutos de Actions en 7 días (≈5347 min/día) en 13 flujos activos; el mayor: Médico (mantenimiento cada hora) y mejora diaria (≈23193 min).",
+ "resumen": "≈36533 minutos de Actions en 7 días (≈5219 min/día) en 13 flujos activos; el mayor: Médico (mantenimiento cada hora) y mejora diaria (≈22227 min).",
  "acciones": [
-  "Revisar Médico (mantenimiento cada hora) y mejora diaria: ≈23193 min en 7 días (215 ejecuciones de 107.9 min)"
+  "Revisar Médico (mantenimiento cada hora) y mejora diaria: ≈22227 min en 7 días (207 ejecuciones de 107.4 min)"
  ],
  "necesita_dueno": [],
  "datos": {
-  "total_min_7d": 37426,
+  "total_min_7d": 36533,
   "flujos": [
    [
     "Médico (mantenimiento cada hora) y mejora diaria",
-    215,
-    107.9,
-    23193
+    207,
+    107.4,
+    22227
    ],
    [
     "Bot de Telegram (siempre escuchando)",
-    214,
-    50.7,
-    10859
+    213,
+    50.5,
+    10764
    ],
    [
     "Tienda cada hora (bot, diseños, productos y pedi",
-    202,
-    12.4,
-    2505
+    195,
+    13.8,
+    2683
    ],
    [
     "Publicar en redes (Facebook, Instagram, Threads ",
-    228,
-    2.9,
-    657
+    219,
+    2.8,
+    613
    ],
    [
     "Motor diario DPF",
-    13,
-    11.3,
-    147
+    14,
+    13.4,
+    188
    ],
    [
     "Publicar la web",
-    63,
+    52,
     0.8,
-    50
+    41
    ],
    [
     "Director (informa a YARVIS)",
-    28,
+    32,
     0.4,
-    10
+    12
    ],
    [
     "Capa de aprendizaje (puntúa motores y propone ca",
-    4,
+    5,
     0.7,
     3
    ],
    [
     "Equipo Podium (motores diarios)",
-    5,
+    6,
     0.4,
     2
    ],

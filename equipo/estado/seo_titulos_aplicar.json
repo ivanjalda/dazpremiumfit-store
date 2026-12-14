@@ -2,21 +2,21 @@
  "motor": "seo_titulos_aplicar",
  "grupo": "escaparate",
  "nombre": "Aplicador de títulos SEO",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "ok": true,
- "seg": 0.3,
+ "seg": 0.6,
  "ventas": true,
- "resumen": "89 fichas con título/descripción/alt reescritos y verificados en vivo; 90 rechazadas por calidad.",
+ "resumen": "79 fichas con título/descripción/alt reescritos y verificados en vivo; 100 rechazadas por calidad.",
  "acciones": [
-  "Rechazadas (82): el producto ya no está a la venta",
-  "Rechazadas (8): el título no lleva la marca"
+  "Rechazadas (95): el producto ya no está a la venta",
+  "Rechazadas (5): el título no lleva la marca"
  ],
  "necesita_dueno": [],
  "datos": {
-  "aplicados": 89,
+  "aplicados": 79,
   "rechazados": {
-   "el producto ya no está a la venta": 82,
-   "el título no lleva la marca": 8
+   "el producto ya no está a la venta": 95,
+   "el título no lleva la marca": 5
   },
   "propuestos": 179
  },

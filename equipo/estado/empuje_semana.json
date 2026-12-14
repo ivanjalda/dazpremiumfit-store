@@ -2,17 +2,24 @@
  "motor": "empuje_semana",
  "grupo": "ventas",
  "nombre": "Selector de la semana",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "ok": true,
- "seg": 0.1,
+ "seg": 0.3,
  "ventas": true,
  "resumen": "12 productos para empujar esta semana en 8 categorías.",
  "acciones": [
-  "Destacar «DPF Monogram Cropped Sweatshirt» en portada, correo y redes"
+  "Destacar «DPF 144 Tank Top» en portada, correo y redes"
  ],
  "necesita_dueno": [],
  "datos": {
   "destacar": [
+   {
+    "id": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
+    "nombre": "DPF 144 Tank Top",
+    "precio": 22.99,
+    "categoria": "t-shirts",
+    "margen_usd": 2.23
+   },
    {
     "id": "interestprint-design-womens-cropped-crew-neck-sun-protection-shirt",
     "nombre": "DPF Monogram Cropped Sweatshirt",
@@ -89,13 +96,6 @@
     "precio": 25.99,
     "categoria": "tops and blouses",
     "margen_usd": 1.81
-   },
-   {
-    "id": "interestprint-action-painting-i-mila-blau-elastic-waist-double-layered-active-shorts",
-    "nombre": "Tough Double-Layer Shorts",
-    "precio": 29.99,
-    "categoria": "shorts",
-    "margen_usd": 2.05
    }
   ]
  },
