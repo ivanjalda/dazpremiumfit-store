@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-13 18:25 UTC",
+  "updated": "2026-12-14 08:16 UTC",
   "totals": {
-    "catalogo": 1377,
-    "a_la_vista": 1226,
-    "disenos_a_la_vista": 985,
+    "catalogo": 1404,
+    "a_la_vista": 1253,
+    "disenos_a_la_vista": 1003,
     "ocultos": 151,
-    "ia_revisados": 1052,
-    "ia_pendientes": 311,
-    "con_boton_de_pago": 1226,
+    "ia_revisados": 1170,
+    "ia_pendientes": 220,
+    "con_boton_de_pago": 1253,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 53,
     "ventas_30_dias": 0,
@@ -18,11 +18,12 @@
   },
   "reasons": {
     "Ya no está en el proveedor": 135,
-    "Esperando la IA": 16
+    "Oculto": 14,
+    "Esperando la IA": 2
   },
   "suppliers": {
     "Printify": {
-      "visibles": 925,
+      "visibles": 952,
       "ocultos": 100
     },
     "InterestPrint": {
@@ -39,11 +40,6 @@
     }
   },
   "guard": [
-    {
-      "date": "2026-12-07",
-      "n": 0,
-      "fixes": []
-    },
     {
       "date": "2026-12-08",
       "n": 0,
@@ -91,6 +87,11 @@
     },
     {
       "date": "2026-12-13",
+      "n": 0,
+      "fixes": []
+    },
+    {
+      "date": "2026-12-14",
       "n": 0,
       "fixes": []
     }
@@ -589,7 +590,7 @@
     },
     {
       "id": "printify-6b18a4409d8513157710fee1-black",
-      "n": "Bolso Immortal Warrior Stay · Negro",
+      "n": "Mochila Immortal Warrior Stay Hungry · Negro",
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b18a4409d8513157710fee1/242256/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
@@ -598,7 +599,7 @@
     },
     {
       "id": "printify-6b18a4409d8513157710fee1-dark-grey-black",
-      "n": "Bolso Immortal Warrior Stay · Dark Grey/ Black",
+      "n": "Mochila Immortal Warrior Stay Hungry · Dark Grey/ Black",
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b18a4409d8513157710fee1/242257/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
@@ -607,7 +608,7 @@
     },
     {
       "id": "printify-6b18b295f1d10165df060329-black",
-      "n": "Bolso Immortal Warrior Stay · Negro",
+      "n": "Mochila Immortal Warrior Stay Hungry · Negro",
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b18b295f1d10165df060329/242256/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
@@ -616,7 +617,7 @@
     },
     {
       "id": "printify-6b18b295f1d10165df060329-dark-grey-black",
-      "n": "Bolso Immortal Warrior Stay · Dark Grey/ Black",
+      "n": "Mochila Immortal Warrior Stay Hungry · Dark Grey/ Black",
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b18b295f1d10165df060329/242257/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
@@ -670,7 +671,7 @@
     },
     {
       "id": "printify-6b1754790b3945659f0eb4b2-black",
-      "n": "Bolso Immortal Warrior Born · Negro",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Negro",
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b1754790b3945659f0eb4b2/242256/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
@@ -679,7 +680,7 @@
     },
     {
       "id": "printify-6b1754790b3945659f0eb4b2-dark-grey-black",
-      "n": "Bolso Immortal Warrior Born · Dark Grey/ Black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b1754790b3945659f0eb4b2/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
@@ -688,7 +689,7 @@
     },
     {
       "id": "printify-6b17639970ceb635a100df9d-black",
-      "n": "Bolso Immortal Warrior Born · Negro",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Negro",
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b17639970ceb635a100df9d/242256/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
@@ -697,7 +698,7 @@
     },
     {
       "id": "printify-6b17639970ceb635a100df9d-dark-grey-black",
-      "n": "Bolso Immortal Warrior Born · Dark Grey/ Black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b17639970ceb635a100df9d/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
@@ -706,7 +707,7 @@
     },
     {
       "id": "printify-6b17717b3de8e0524c0c0b9a-black",
-      "n": "Bolso Immortal Warrior Born · Negro",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Negro",
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b17717b3de8e0524c0c0b9a/242256/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
@@ -715,7 +716,7 @@
     },
     {
       "id": "printify-6b17717b3de8e0524c0c0b9a-dark-grey-black",
-      "n": "Bolso Immortal Warrior Born · Dark Grey/ Black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b17717b3de8e0524c0c0b9a/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
@@ -742,7 +743,7 @@
     },
     {
       "id": "printify-6b160347cde078f568107976-black",
-      "n": "Bolso Emblem Lift Training · Negro",
+      "n": "Mochila de Entrenamiento DPF Lift Heavy · Negro",
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b160347cde078f568107976/242256/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
@@ -751,7 +752,7 @@
     },
     {
       "id": "printify-6b160347cde078f568107976-dark-grey-black",
-      "n": "Bolso Emblem Lift Training · Dark Grey/ Black",
+      "n": "Mochila de Entrenamiento DPF Lift Heavy · Dark Grey/ Black",
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b160347cde078f568107976/242257/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
@@ -760,21 +761,21 @@
     },
     {
       "id": "printify-6b135f89bd6cc083700b3e58",
-      "n": "Pieza Tough Bitch Built",
+      "n": "Mat de Entrenamiento Tough Bitch",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b135f89bd6cc083700b3e58/74936/20992/tough-bitch-built-different-10-training-mat.jpg?camera_label=lifestyle",
+      "img": "https://images-api.printify.com/mockup/6b135f89bd6cc083700b3e58/74936/20993/tough-bitch-built-different-10-training-mat.jpg?camera_label=context",
       "c": "hombre/camiseta",
       "pr": 110.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+      "why": "Oculto"
     },
     {
       "id": "printify-6b13673dc43806d05c0fd516",
-      "n": "Pieza Tough Bitch Built",
+      "n": "Alfombrilla de Entrenamiento Tough Bitch",
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b13673dc43806d05c0fd516/74936/20992/tough-bitch-built-different-10-training-mat.jpg?camera_label=lifestyle",
       "c": "hombre/camiseta",
       "pr": 110.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+      "why": "Oculto"
     },
     {
       "id": "printify-6b0db8c465d44e4fdb0b4e7c",
@@ -796,111 +797,21 @@
     },
     {
       "id": "printify-6b120e3304085129d102fb66",
-      "n": "Pieza Emblem Sweat Slay",
+      "n": "Esterilla de Entrenamiento Dpf Emblem",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b120e3304085129d102fb66/74936/20992/dpf-emblem-sweat-slay-repeat-10-training-mat.jpg?camera_label=lifestyle",
+      "img": "https://images-api.printify.com/mockup/6b120e3304085129d102fb66/74936/20679/dpf-emblem-sweat-slay-repeat-10-training-mat.jpg?camera_label=front",
       "c": "hombre/camiseta",
       "pr": 110.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+      "why": "Oculto"
     },
     {
       "id": "printify-6b121cf924573cbcb50671bb",
-      "n": "Pieza Emblem Sweat Slay",
+      "n": "Esterilla de Entrenamiento DPF Emblem",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b121cf924573cbcb50671bb/74936/20992/dpf-emblem-sweat-slay-repeat-10-training-mat.jpg?camera_label=lifestyle",
+      "img": "https://images-api.printify.com/mockup/6b121cf924573cbcb50671bb/74936/20679/dpf-emblem-sweat-slay-repeat-10-training-mat.jpg?camera_label=front",
       "c": "hombre/camiseta",
       "pr": 110.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
-    },
-    {
-      "id": "printify-6b0daf46510fb7756a042932",
-      "n": "Sudadera con capucha corta",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0daf46510fb7756a042932/72716/16566/bunny-pink-joggers-cropped-hoodie.jpg?camera_label=front",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 61.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0daf33f8e9f21d2b0733f7",
-      "n": "Sudadera Corta Unstoppable",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0daf33f8e9f21d2b0733f7/72716/16566/tough-bitch-unstoppable-cropped-hoodie.jpg?camera_label=front",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 61.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0db904bf4144e0b4076165",
-      "n": "Sudadera Tough Bitch Bunny · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0db904bf4144e0b4076165/72716/16566/tough-bitch-bunny-gold-cropped-hoodie.jpg?camera_label=front",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 61.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0cc73db322007ecc01fcd3",
-      "n": "Sudadera corta Elegance in Motion",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0cc73db322007ecc01fcd3/72716/16566/tough-bitch-elegance-in-motion-cropped-hoodie.jpg?camera_label=front",
-      "c": "mujer/chaqueta-sudadera-sueter",
-      "pr": 61.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b10be4bb3077906f80efe15",
-      "n": "Pieza Emblem Sweat Slay",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10be4bb3077906f80efe15/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
-      "c": "hombre/camiseta",
-      "pr": 110.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
-    },
-    {
-      "id": "printify-6b10cc4c880d9c08ef0b1ac8",
-      "n": "Pieza Emblem Sweat Slay",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10cc4c880d9c08ef0b1ac8/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
-      "c": "hombre/camiseta",
-      "pr": 110.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
-    },
-    {
-      "id": "printify-6b10da5e9168ead975109a2e",
-      "n": "Pieza Emblem Sweat Slay",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10da5e9168ead975109a2e/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
-      "c": "hombre/camiseta",
-      "pr": 110.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
-    },
-    {
-      "id": "printify-6b10e88534cb734f74033d40",
-      "n": "Pieza Emblem Sweat Slay",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10e88534cb734f74033d40/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
-      "c": "hombre/camiseta",
-      "pr": 110.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
-    },
-    {
-      "id": "printify-6b10f68f3b166503c904e68b",
-      "n": "Pieza Emblem Sweat Slay",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10f68f3b166503c904e68b/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
-      "c": "hombre/camiseta",
-      "pr": 110.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
-    },
-    {
-      "id": "printify-6b1104398712c7ce330f6e7a",
-      "n": "Pieza Emblem Sweat Slay",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b1104398712c7ce330f6e7a/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
-      "c": "hombre/camiseta",
-      "pr": 110.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+      "why": "Oculto"
     },
     {
       "id": "printify-6b08950ad4c50971c2032998",
@@ -917,6 +828,15 @@
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b0ca13e5593bee60b0bd9dd/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front",
       "c": "hombre/chandal-sudaderas",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0daf46510fb7756a042932",
+      "n": "Sudadera con capucha corta",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0daf46510fb7756a042932/72716/16566/bunny-pink-joggers-cropped-hoodie.jpg?camera_label=front",
+      "c": "mujer/chaqueta-sudadera-sueter",
       "pr": 61.99,
       "why": "Ya no está en el proveedor"
     },
@@ -962,6 +882,24 @@
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b0ca952981a4f08b00f3fa0/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front",
       "c": "hombre/chandal-sudaderas",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0daf33f8e9f21d2b0733f7",
+      "n": "Sudadera Corta Unstoppable",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0daf33f8e9f21d2b0733f7/72716/16566/tough-bitch-unstoppable-cropped-hoodie.jpg?camera_label=front",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0db904bf4144e0b4076165",
+      "n": "Sudadera Tough Bitch Bunny · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0db904bf4144e0b4076165/72716/16566/tough-bitch-bunny-gold-cropped-hoodie.jpg?camera_label=front",
+      "c": "mujer/chaqueta-sudadera-sueter",
       "pr": 61.99,
       "why": "Ya no está en el proveedor"
     },
@@ -1047,6 +985,69 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b0cc73db322007ecc01fcd3",
+      "n": "Sudadera corta Elegance in Motion",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0cc73db322007ecc01fcd3/72716/16566/tough-bitch-elegance-in-motion-cropped-hoodie.jpg?camera_label=front",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10be4bb3077906f80efe15",
+      "n": "Esterilla de Entrenamiento Dpf Emblem",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10be4bb3077906f80efe15/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
+      "c": "hombre/camiseta",
+      "pr": 110.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printify-6b10cc4c880d9c08ef0b1ac8",
+      "n": "Esterilla de Entrenamiento Dpf Emblem",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10cc4c880d9c08ef0b1ac8/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
+      "c": "hombre/camiseta",
+      "pr": 110.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printify-6b10da5e9168ead975109a2e",
+      "n": "Pieza Emblem Sweat Slay",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10da5e9168ead975109a2e/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
+      "c": "hombre/camiseta",
+      "pr": 110.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
+    {
+      "id": "printify-6b10e88534cb734f74033d40",
+      "n": "Esterilla de Entrenamiento Dpf Emblem",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10e88534cb734f74033d40/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
+      "c": "hombre/camiseta",
+      "pr": 110.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printify-6b10f68f3b166503c904e68b",
+      "n": "Esterilla de Entrenamiento Dpf Emblem",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10f68f3b166503c904e68b/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
+      "c": "hombre/camiseta",
+      "pr": 110.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printify-6b1104398712c7ce330f6e7a",
+      "n": "Esterilla de Entrenamiento Dpf Emblem",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1104398712c7ce330f6e7a/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
+      "c": "hombre/camiseta",
+      "pr": 110.99,
+      "why": "Oculto"
+    },
+    {
       "id": "printify-6b089a07db66d9659e068f9a",
       "n": "Sudadera Corta Queen Of Iron",
       "s": "Printify",
@@ -1072,24 +1073,6 @@
       "c": "mujer/chaqueta-sudadera-sueter",
       "pr": 61.99,
       "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0f6bda57d40efe1c0f1a71",
-      "n": "Pieza Tough Bitch Queen",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0f6bda57d40efe1c0f1a71/71786/15497/tough-bitch-queen-of-iron-5-training-mat.jpg?camera_label=context-1",
-      "c": "hombre/camiseta",
-      "pr": 97.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
-    },
-    {
-      "id": "printify-6b0f7d78ab3469c587020a57",
-      "n": "Pieza Tough Bitch Queen",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0f7d78ab3469c587020a57/71786/15497/tough-bitch-queen-of-iron-5-training-mat.jpg?camera_label=context-1",
-      "c": "hombre/camiseta",
-      "pr": 97.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
     },
     {
       "id": "printify-tarro-de-cristal-con-diseno-de-diamante-y-pajita",
@@ -1191,40 +1174,22 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b0e1b5d693dc3d55a046719",
-      "n": "Pieza Tough Bitch Built",
+      "id": "printify-6b0f6bda57d40efe1c0f1a71",
+      "n": "Mat de Entrenamiento Queen of Iron",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e1b5d693dc3d55a046719/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
+      "img": "https://images-api.printify.com/mockup/6b0f6bda57d40efe1c0f1a71/71786/15497/tough-bitch-queen-of-iron-5-training-mat.jpg?camera_label=context-1",
       "c": "hombre/camiseta",
       "pr": 97.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+      "why": "Oculto"
     },
     {
-      "id": "printify-6b0e2999dcfb7a0e5808c972",
-      "n": "Pieza Tough Bitch Built",
+      "id": "printify-6b0f7d78ab3469c587020a57",
+      "n": "Mat de Entrenamiento Queen",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e2999dcfb7a0e5808c972/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
+      "img": "https://images-api.printify.com/mockup/6b0f7d78ab3469c587020a57/71786/15460/tough-bitch-queen-of-iron-5-training-mat.jpg?camera_label=front",
       "c": "hombre/camiseta",
       "pr": 97.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
-    },
-    {
-      "id": "printify-6b0e374d065c1d56f00b5682",
-      "n": "Pieza Tough Bitch Built",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e374d065c1d56f00b5682/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
-      "c": "hombre/camiseta",
-      "pr": 97.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
-    },
-    {
-      "id": "printify-6b0e44f852de3f08940e2f5e",
-      "n": "Pieza Tough Bitch Built",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e44f852de3f08940e2f5e/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
-      "c": "hombre/camiseta",
-      "pr": 97.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+      "why": "Oculto"
     },
     {
       "id": "printify-correa-de-reloj-apple-watch-daz-1-black-matte",
@@ -1353,6 +1318,60 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b0e1b5d693dc3d55a046719",
+      "n": "Mat de Entrenamiento Tough Bitch",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e1b5d693dc3d55a046719/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
+      "c": "hombre/camiseta",
+      "pr": 97.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printify-6b0e2999dcfb7a0e5808c972",
+      "n": "Esterilla Tough Bitch",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e2999dcfb7a0e5808c972/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
+      "c": "hombre/camiseta",
+      "pr": 97.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printify-6b0e374d065c1d56f00b5682",
+      "n": "Esterilla de Entrenamiento Tough Bitch",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e374d065c1d56f00b5682/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
+      "c": "hombre/camiseta",
+      "pr": 97.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printify-6b0e44f852de3f08940e2f5e",
+      "n": "Pieza Tough Bitch Built",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e44f852de3f08940e2f5e/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
+      "c": "hombre/camiseta",
+      "pr": 97.99,
+      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+    },
+    {
+      "id": "printify-6b089b42c9d405a5820236ee",
+      "n": "Camiseta de tirantes Queen of Iron",
+      "s": "Printify",
+      "img": "https://images.printify.com/mockup/6b089b42c9d405a5820236ee/251657/126156/tough-bitch-queen-of-iron-racerback-tank.jpg?camera_label=front",
+      "c": "mujer/camisetas-blusas-tops",
+      "pr": 34.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b09088dc87e8df47b098636-navy",
+      "n": "Bolsa de deporte esencial DPF · Azul Marino",
+      "s": "Printify",
+      "img": "https://images.printify.com/mockup/6b09088dc87e8df47b098636/149524/126539/dpf-essential-gym-bag.jpg?camera_label=back",
+      "c": "decor",
+      "pr": 62.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
       "id": "printify-6b0cc74d00d0f805430645bb-navy",
       "n": "Bolsa de deporte Bunny Pink · Azul Marino",
       "s": "Printify",
@@ -1380,37 +1399,19 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b0d51260ac83d31eb0a3e40",
-      "n": "Sudadera Cropped Negra",
+      "id": "printify-6b089b47867aed6ed008c5e1",
+      "n": "Sudadera corta Queen of Iron",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0d51260ac83d31eb0a3e40/72716/16566/bunny-pink-joggers-cropped-hoodie.jpg?camera_label=front",
+      "img": "https://images.printify.com/mockup/6b089b47867aed6ed008c5e1/72716/16566/tough-bitch-queen-of-iron-cropped-hoodie.jpg?camera_label=front",
       "c": "mujer/chaqueta-sudadera-sueter",
       "pr": 61.99,
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b089b42c9d405a5820236ee",
-      "n": "Camiseta de tirantes Queen of Iron",
+      "id": "printify-6b0d51260ac83d31eb0a3e40",
+      "n": "Sudadera Cropped Negra",
       "s": "Printify",
-      "img": "https://images.printify.com/mockup/6b089b42c9d405a5820236ee/251657/126156/tough-bitch-queen-of-iron-racerback-tank.jpg?camera_label=front",
-      "c": "mujer/camisetas-blusas-tops",
-      "pr": 34.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b09088dc87e8df47b098636-navy",
-      "n": "Bolsa de deporte esencial DPF · Azul Marino",
-      "s": "Printify",
-      "img": "https://images.printify.com/mockup/6b09088dc87e8df47b098636/149524/126539/dpf-essential-gym-bag.jpg?camera_label=back",
-      "c": "decor",
-      "pr": 62.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b089b47867aed6ed008c5e1",
-      "n": "Sudadera corta Queen of Iron",
-      "s": "Printify",
-      "img": "https://images.printify.com/mockup/6b089b47867aed6ed008c5e1/72716/16566/tough-bitch-queen-of-iron-cropped-hoodie.jpg?camera_label=front",
+      "img": "https://images-api.printify.com/mockup/6b0d51260ac83d31eb0a3e40/72716/16566/bunny-pink-joggers-cropped-hoodie.jpg?camera_label=front",
       "c": "mujer/chaqueta-sudadera-sueter",
       "pr": 61.99,
       "why": "Ya no está en el proveedor"
@@ -1885,25 +1886,64 @@
     }
   ],
   "log": [
-    "Dirección de la tienda: https://dazpremiumfit.com",
-    "CSV leído: interestprint_dpf.csv",
-    "CSV leído: shopify_productos.csv",
-    "CSV leído: telegram.csv",
-    "CSV leído: wish4.csv",
-    "Printify: 941 piezas leídas",
-    "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 62 s",
-    "Productos en catálogo: 1377 · a la vista: 1226 · archivados: 135",
-    "⏱ catálogo, precios y limpieza: 0 s",
-    "Stripe: ventas leídas de 0 productos",
-    "⏱ ventas, visitas y cupones: 0 s",
-    "Campaña activa: gala-invierno · 90 ofertas · 24 regalos",
-    "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
-    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 311",
-    "⏱ revisión con IA: 125 s",
-    "⏱ vigilante: 7 s",
+    "IA: fallo con printify-6b0e44f852de3f08940e2f5e: ",
+    "IA: tiempo de esta hora agotado; sigo en la próxima.",
+    "IA: 118 productos revisados (fotos, guía de tallas y textos) · quedan 220",
+    "⏱ revisión con IA: 1203 s",
+    "⏱ vigilante: 107 s",
+    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
+    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
     "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: enlace normal listo para printify-6b1f3cde9450a9b2f40ef5dd",
+    "Stripe: enlace normal listo para printify-6b1f4b33e6647f0b1103995a",
+    "Stripe: enlace normal listo para printify-6b1f58f41aa6d4566809ea59",
+    "Stripe: enlace normal listo para printify-6b1f66eba186780c070a324c",
+    "Stripe: enlace normal listo para printify-6b1f74dac1293ab3df043f67",
+    "Stripe: enlace normal listo para printify-6b1f8294dfc8a2af930e68a4",
+    "Stripe: enlace normal listo para printify-6b1f906f0806abbe85073dce",
+    "Stripe: enlace normal listo para printify-6b1f9e525f45f172650b81e3",
+    "Stripe: enlace normal listo para printify-6b1fa5e6483a8789fe00377b",
+    "Stripe: enlace normal listo para printify-6b1f3ceca47afbaffa0a5c09-black",
+    "Stripe: enlace normal listo para printify-6b1f3ceca47afbaffa0a5c09-graphite-heather-black",
+    "Stripe: enlace normal listo para printify-6b1f4b3c036852b5210b7597-black",
+    "Stripe: enlace normal listo para printify-6b1f4b3c036852b5210b7597-graphite-heather-black",
+    "Stripe: enlace normal listo para printify-6b1f58fbdd1af50c020096dd-black",
+    "Stripe: enlace normal listo para printify-6b1f58fbdd1af50c020096dd-graphite-heather-black",
+    "Stripe: enlace normal listo para printify-6b1f66f21aa6d4566809fd74-black",
+    "Stripe: enlace normal listo para printify-6b1f66f21aa6d4566809fd74-graphite-heather-black",
+    "Stripe: enlace normal listo para printify-6b1f74df806926d2f20b91ef-black",
+    "Stripe: enlace normal listo para printify-6b1f74df806926d2f20b91ef-graphite-heather-black",
+    "Stripe: enlace normal listo para printify-6b1f829c86cbd45f1e0802fa-black",
+    "Stripe: enlace normal listo para printify-6b1f829c86cbd45f1e0802fa-graphite-heather-black",
+    "Stripe: enlace normal listo para printify-6b1f907622670bcb7b02ed48-black",
+    "Stripe: enlace normal listo para printify-6b1f907622670bcb7b02ed48-graphite-heather-black",
+    "Stripe: enlace normal listo para printify-6b1f9e586db1e425240bbb64-black",
+    "Stripe: enlace normal listo para printify-6b1f9e586db1e425240bbb64-graphite-heather-black",
+    "Stripe: enlace normal listo para printify-6b1fa5ec53ccaab29405c5db-black",
+    "Stripe: enlace normal listo para printify-6b1fa5ec53ccaab29405c5db-graphite-heather-black",
+    "Stripe: enlace de oferta listo para printify-6b0e37675271e393210e57a3",
+    "Stripe: enlace de oferta listo para printify-6b0e450d52de3f08940e2f84",
+    "Stripe: enlace de oferta listo para printify-6b0e1b82187006c1f3072f78",
+    "Stripe: enlace de oferta listo para printify-6b0e29b5d3674341e90e7b88",
+    "Stripe: enlace de oferta listo para printify-6b0e371f52de3f08940e1879-black",
+    "Stripe: enlace de oferta listo para printify-6b0e1b1fdbdcca7fb107d1ea-black",
+    "Stripe: enlace de oferta listo para printify-6b0e296b3e54c7dbe705b62b-white",
+    "Stripe: enlace de oferta listo para printify-6b0e371f52de3f08940e1879-white",
+    "Stripe: enlace de oferta listo para printify-6b0e5289623134ad4b07f944",
+    "Stripe: enlace de oferta listo para printify-6b0e44d1a0fe8901c6061bf5-black",
+    "Stripe: enlace de oferta listo para printify-6b0e1afbf8e856821b07ecac",
+    "Stripe: enlace de oferta listo para printify-6b0e296b3e54c7dbe705b62b-black",
+    "Stripe: enlace de oferta listo para printify-6b0e1b1fdbdcca7fb107d1ea-white",
+    "Stripe: enlace de oferta listo para printify-6b0e44d1a0fe8901c6061bf5-white",
+    "Stripe: enlace de oferta listo para printify-6b0e294d693dc3d55a047cfa",
+    "Stripe: enlace de oferta listo para printify-6b0e3702f8e856821b0818ee",
+    "Stripe: enlace de oferta listo para printify-6b0e44b89376fbc4db0a1e89",
+    "Stripe: enlace de oferta listo para printify-6b0e1b68b3dbee131708f970",
+    "Stripe: enlace de oferta listo para printify-6b0e375301e50265350d8118",
+    "Stripe: enlace de oferta listo para printify-6b0e44fd9376fbc4db0a1ef2",
+    "Stripe: enlace de oferta listo para printify-6b0e299ff8e856821b0803dc",
+    "Stripe: 48 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 29 s",
     "Cambio actualizado: 1 USD = 0.9242 EUR",
     "Listo."
   ]

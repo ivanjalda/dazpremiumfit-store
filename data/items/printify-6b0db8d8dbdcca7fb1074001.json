@@ -1,5 +1,13 @@
 {
+ "ai_color": "black",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
  "ai_priority": true,
+ "ai_type": "crewneck",
+ "ai_ver": 2,
+ "art_note": "Clean, high-end studio lighting and lifestyle staging elevate the brand aesthetic.",
+ "art_score": 8,
  "atractivo": {
   "criterios": {
    "armonia_color": 7.0,
@@ -15,6 +23,7 @@
   "v": 3
  },
  "available": true,
+ "badge": "new",
  "blueprint_id": 49,
  "categories": [
   "hombre/chandal-sudaderas"
@@ -23,14 +32,14 @@
  "cg": "printify-6b0db8d8dbdcca7fb1074001",
  "color": "Black",
  "created": "2026-11-30",
- "desc_en": "Freedom of movement and attitude. A DAZ Premium Fit piece for bodybuilding, fitness and CrossFit.",
- "desc_es": "Diseño DPF para el gimnasio y para la calle. Cada unidad se fabrica solo cuando la pides.",
+ "desc_en": "Engineered for those who demand uncompromising performance. This piece combines a refined aesthetic with commanding presence. The precise cut offers absolute freedom of movement during the most intense training. Made to order to ensure ultimate exclusivity and sustainability. Available with worldwide shipping.",
+ "desc_es": "Diseñado para quienes exigen rendimiento sin concesiones. Esta pieza combina una estética depurada con una presencia imponente. El corte preciso ofrece libertad de movimiento absoluta durante el entrenamiento más intenso. Fabricado bajo pedido para garantizar la máxima exclusividad y sostenibilidad. Disponible con envíos a todo el mundo.",
+ "details_en": "· Made to order",
+ "details_es": "· Hecho a pedido",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0db8d8dbdcca7fb1074001/25459/98502/immortal-warrior-red-crewneck.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0db8d8dbdcca7fb1074001/25459/98503/immortal-warrior-red-crewneck.jpg?camera_label=back",
-  "https://images-api.printify.com/mockup/6b0db8d8dbdcca7fb1074001/25459/110127/immortal-warrior-red-crewneck.jpg?camera_label=size-chart",
-  "https://images-api.printify.com/mockup/6b0db8d8dbdcca7fb1074001/25459/100648/immortal-warrior-red-crewneck.jpg?camera_label=folded",
-  "https://images-api.printify.com/mockup/6b0db8d8dbdcca7fb1074001/25459/128101/immortal-warrior-red-crewneck.jpg?camera_label=folded-2"
+  "https://images-api.printify.com/mockup/6b0db8d8dbdcca7fb1074001/25459/100648/immortal-warrior-red-crewneck.jpg?camera_label=folded"
  ],
  "draft": false,
  "fam": "immortal-warrior-crewneck",
@@ -41,15 +50,16 @@
  "id": "printify-6b0db8d8dbdcca7fb1074001",
  "img_checked": "2026-12-08",
  "look": [
-  "printify-6b1ca70eb0f79b8c1a0a0e63",
+  "printify-6b1df9affa757b2e1e0365d1",
   "interestprint-interestprint-dpf-soccer-suit-warrior-black",
   "printify-6b19f79dad8c3056d00b420a",
-  "printify-6b1deb4cfa757b2e1e03567d-black"
+  "printify-6b1f3ceca47afbaffa0a5c09-black"
  ],
  "material": "",
- "name_en": "Immortal Warrior Sweatshirt · Black",
- "name_es": "Sudadera Immortal Warrior · Negro",
+ "name_en": "Immortal Warrior Red Black Crewneck",
+ "name_es": "Sudadera Immortal Warrior Roja Negra",
  "needs_review": false,
+ "needs_studio": false,
  "offer": {
   "campaign": "gala-invierno",
   "ends": "2026-12-31",
@@ -60,13 +70,120 @@
  },
  "page": true,
  "price_usd": 45.99,
- "rank": 116,
+ "rank": 47,
  "shipping_usd": 8.79,
  "shipping_worst_usd": 8.79,
  "shop_category": "",
  "shop_verified": false,
- "size_chart": null,
- "size_guide": [],
+ "size_chart": {
+  "headers": [
+   "Size",
+   "Width (in)",
+   "Length (in)",
+   "Sleeve length (in)",
+   "Width (cm)",
+   "Length (cm)",
+   "Sleeve length (cm)"
+  ],
+  "headers_es": [
+   "Talla",
+   "Ancho (in)",
+   "Largo (in)",
+   "Largo de manga (in)",
+   "Ancho (cm)",
+   "Largo (cm)",
+   "Largo de manga (cm)"
+  ],
+  "notes_en": "Please note that size chart measurements may vary by ±1.5 in (3.8 cm) due to manufacturing tolerances",
+  "notes_es": "Tenga en cuenta que las medidas de la tabla de tallas pueden variar en ±1.5 in (3.8 cm) debido a tolerancias de fabricación",
+  "rows": [
+   [
+    "XS",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "S",
+    "20.0",
+    "27.0",
+    "33.5",
+    "50.8",
+    "68.6",
+    "85.0"
+   ],
+   [
+    "M",
+    "22.0",
+    "28.0",
+    "34.5",
+    "55.9",
+    "71.1",
+    "87.6"
+   ],
+   [
+    "L",
+    "24.0",
+    "29.0",
+    "35.5",
+    "61.0",
+    "73.6",
+    "90.2"
+   ],
+   [
+    "XL",
+    "26.0",
+    "30.0",
+    "36.5",
+    "66.0",
+    "76.2",
+    "92.7"
+   ],
+   [
+    "2XL",
+    "28.0",
+    "31.0",
+    "37.5",
+    "71.1",
+    "78.7",
+    "96.3"
+   ],
+   [
+    "3XL",
+    "30.0",
+    "32.0",
+    "38.5",
+    "76.2",
+    "81.3",
+    "97.8"
+   ],
+   [
+    "4XL",
+    "32.0",
+    "33.0",
+    "39.5",
+    "81.3",
+    "83.8",
+    "100.3"
+   ],
+   [
+    "5XL",
+    "34.0",
+    "34.0",
+    "40.5",
+    "86.4",
+    "86.4",
+    "102.9"
+   ]
+  ],
+  "unit": "inches / centimeters"
+ },
+ "size_guide": [
+  "https://images-api.printify.com/mockup/6b0db8d8dbdcca7fb1074001/25459/110127/immortal-warrior-red-crewneck.jpg?camera_label=size-chart"
+ ],
  "sizes": [
   "2XL",
   "XL",
