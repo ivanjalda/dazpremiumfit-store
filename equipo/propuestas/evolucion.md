@@ -1,10 +1,19 @@
-# Evolución del equipo de motores · 2026-12-13
+# Evolución del equipo de motores · 2026-12-14
 
 > PROPUESTA (no se aplica sola, no se borra ningún motor). — Podium · equipo de BETELGEUSE (DAZ Premium Fit)
 
 Basado en `estado/aprendizaje.json` (puntuación de utilidad en las últimas 30 ejecuciones).
 
 ## Sustituciones y reformas (10 % peor de cada grupo)
+- **contacto_marca** (motor, 71/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+  - Sustituto posible `fuente_alternativa`: Añadir una segunda fuente de datos gratuita para contrastar la principal y avisar de discrepancias
+  - Sustituto posible `cuadro_de_mando_datos`: Panel único con frescura, cobertura y errores de cada conjunto de datos
+- **privacidad_coherencia** (motor, 71/100, área: Calidad y cumplimiento). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+  - Sustituto posible `revision_claims_ia`: Segunda revisión de cada texto generado por IA contra una lista de frases prohibidas antes de publicarlo
+  - Sustituto posible `auditoria_enlaces_afiliados`: Comprobar que cada enlace de afiliación lleve su aviso visible
+- **traduccion_paridad** (motor, 71/100, área: Mercados e idiomas). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+  - Sustituto posible `paridad_idiomas`: Revisar que cada página tenga su par ES/EN con el mismo contenido útil
+  - Sustituto posible `localizacion_ejemplos`: Adaptar ejemplos, monedas y fechas a cada mercado
 - **medico-y-mejora.yml** (workflow, 50/100, área: Fiabilidad y coste). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 
 ## Motores nuevos propuestos hoy para los huecos
