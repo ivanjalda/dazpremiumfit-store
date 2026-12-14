@@ -20,7 +20,8 @@
     "2026-12-10-1",
     "2026-12-11-1",
     "2026-12-12-1",
-    "2026-12-13-1"
+    "2026-12-13-1",
+    "2026-12-14-1"
   ],
   "used": [
     "printify-6b0c85743537f93c80067751",
@@ -80,7 +81,8 @@
     "interestprint-descarga-1-mens-all-over-print-tank-top-model-t46",
     "interestprint-descarga-93-womens-wide-waist-yoga-cropped-leggings",
     "interestprint-descarga-all-over-leggings-model-l01",
-    "interestprint-descarga-52-womens-high-waist-leggingsmodell44plus-size"
+    "interestprint-descarga-52-womens-high-waist-leggingsmodell44plus-size",
+    "printify-6b0894ffedc552ae350870fd"
   ],
   "log": [
     {
@@ -284,8 +286,16 @@
       ],
       "instagram_error": "sin Instagram conectado a la página",
       "facebook_error": "{\"error\":{\"message\":\"Unsupported post request. Object with ID '1491111907418427' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\":\"GraphMethodExceptio"
+    },
+    {
+      "slot": "2026-12-14-1",
+      "ids": [
+        "printify-6b0894ffedc552ae350870fd"
+      ],
+      "instagram_error": "sin Instagram conectado a la página",
+      "facebook_error": "{\"error\":{\"message\":\"Unsupported post request. Object with ID '1491111907418427' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\":\"GraphMethodExceptio"
     }
   ],
-  "last_ts": 1797163886.146739,
+  "last_ts": 1797246494.5669413,
   "last_err": "instagram_error: sin Instagram conectado a la página; facebook_error: {\"error\":{\"message\":\"Unsupported post request. Object with ID '1491111907418427' does not exist, cannot be loaded due to missing permissions, or does "
 }
