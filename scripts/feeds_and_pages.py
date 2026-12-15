@@ -286,7 +286,7 @@ def policy_pages(cfg, site):
 <p><b>Confección:</b> cada pieza se fabrica bajo pedido, entre 2 y 7 días laborables después del pago.</p>
 <p><b>Entrega:</b> envío internacional con seguimiento, normalmente entre 5 y 15 días laborables según el destino.</p>
 <p><b>Seguimiento:</b> recibirás el número de seguimiento por correo cuando salga tu pedido.</p>
-<p>Los impuestos o aranceles de importación fuera de EE. UU., si los hubiera, corren a cargo del comprador. Dudas: {m}</p>"""),
+<p><b>Países:</b> enviamos a Estados Unidos, Canadá, Reino Unido, la Unión Europea y la mayoría de los demás países. Los impuestos o aranceles de importación fuera de EE. UU., si los hubiera, corren a cargo del comprador. Dudas: {m}</p>"""),
         "policies/returns": ("Return &amp; Refund Policy · Devoluciones", f"""
 <h2>Return &amp; Refund Policy</h2>
 <p>Every piece is made to order just for you, so we cannot accept returns for change of mind or wrong size. Please check the size guide on each product page before ordering.</p>
