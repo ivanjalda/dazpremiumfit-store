@@ -1,65 +1,58 @@
 {
  "motor": "evolucion",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "firma": "— Podium · equipo de BETELGEUSE (DAZ Premium Fit)",
  "estado": "ok",
- "resumen": "4 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
+ "resumen": "6 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
  "sustituciones": [
   {
    "unidad": "contacto_marca",
    "tipo": "motor",
-   "score": 71,
+   "score": 70,
    "area": "Datos y producto",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
-   "sustitutos": [
-    {
-     "id": "fuente_alternativa",
-     "idea": "Añadir una segunda fuente de datos gratuita para contrastar la principal y avisar de discrepancias"
-    },
-    {
-     "id": "cuadro_de_mando_datos",
-     "idea": "Panel único con frescura, cobertura y errores de cada conjunto de datos"
-    }
-   ],
+   "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   },
   {
    "unidad": "privacidad_coherencia",
    "tipo": "motor",
-   "score": 71,
+   "score": 70,
    "area": "Calidad y cumplimiento",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
-   "sustitutos": [
-    {
-     "id": "revision_claims_ia",
-     "idea": "Segunda revisión de cada texto generado por IA contra una lista de frases prohibidas antes de publicarlo"
-    },
-    {
-     "id": "auditoria_enlaces_afiliados",
-     "idea": "Comprobar que cada enlace de afiliación lleve su aviso visible"
-    }
-   ],
+   "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   },
   {
    "unidad": "traduccion_paridad",
    "tipo": "motor",
-   "score": 71,
+   "score": 70,
    "area": "Mercados e idiomas",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
-   "sustitutos": [
-    {
-     "id": "paridad_idiomas",
-     "idea": "Revisar que cada página tenga su par ES/EN con el mismo contenido útil"
-    },
-    {
-     "id": "localizacion_ejemplos",
-     "idea": "Adaptar ejemplos, monedas y fechas a cada mercado"
-    }
-   ],
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "cuadro_datos",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "imagenes_vivas",
+   "tipo": "motor",
+   "score": 75,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   },
   {
