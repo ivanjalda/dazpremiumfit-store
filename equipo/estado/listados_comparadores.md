@@ -15,7 +15,7 @@
 
 | Catálogo | HTTP | Artículos vistos |
 |---|---|---|
-| feeds/catalogo-en.xml | 200 | 265 |
-| feeds/catalogo-es.xml | 200 | 260 |
+| feeds/catalogo-en.xml | 200 | 255 |
+| feeds/catalogo-es.xml | 200 | 250 |
 
 — Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)

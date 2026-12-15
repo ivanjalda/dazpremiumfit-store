@@ -2,9 +2,9 @@
  "motor": "listados_comparadores",
  "grupo": "ventas",
  "nombre": "Revisor de escaparates gratuitos",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-15",
  "ok": true,
- "seg": 0.9,
+ "seg": 0.6,
  "ventas": true,
  "resumen": "Catálogos accesibles; verificaciones de dominio que faltan: Meta (dominio).",
  "acciones": [
@@ -17,13 +17,13 @@
   "feeds": {
    "feeds/catalogo-en.xml": {
     "http": 200,
-    "items_vistos": 265,
-    "ultima_modificacion": "Thu, 10 Dec 2026 05:01:20 GMT"
+    "items_vistos": 255,
+    "ultima_modificacion": "Tue, 15 Dec 2026 11:10:41 GMT"
    },
    "feeds/catalogo-es.xml": {
     "http": 200,
-    "items_vistos": 260,
-    "ultima_modificacion": "Thu, 10 Dec 2026 05:01:20 GMT"
+    "items_vistos": 250,
+    "ultima_modificacion": "Tue, 15 Dec 2026 11:10:41 GMT"
    }
   },
   "verificaciones": {

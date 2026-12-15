@@ -2,71 +2,71 @@
  "motor": "presupuesto_minutos",
  "grupo": "guardia",
  "nombre": "Contador de minutos de Actions",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "ok": true,
- "seg": 9.1,
+ "seg": 9.4,
  "ventas": false,
- "resumen": "≈36533 minutos de Actions en 7 días (≈5219 min/día) en 13 flujos activos; el mayor: Médico (mantenimiento cada hora) y mejora diaria (≈22227 min).",
+ "resumen": "≈36818 minutos de Actions en 7 días (≈5260 min/día) en 13 flujos activos; el mayor: Médico (mantenimiento cada hora) y mejora diaria (≈21788 min).",
  "acciones": [
-  "Revisar Médico (mantenimiento cada hora) y mejora diaria: ≈22227 min en 7 días (207 ejecuciones de 107.4 min)"
+  "Revisar Médico (mantenimiento cada hora) y mejora diaria: ≈21788 min en 7 días (208 ejecuciones de 104.8 min)"
  ],
  "necesita_dueno": [],
  "datos": {
-  "total_min_7d": 36533,
+  "total_min_7d": 36818,
   "flujos": [
    [
     "Médico (mantenimiento cada hora) y mejora diaria",
-    207,
-    107.4,
-    22227
+    208,
+    104.8,
+    21788
    ],
    [
     "Bot de Telegram (siempre escuchando)",
-    213,
+    225,
     50.5,
-    10764
+    11370
    ],
    [
     "Tienda cada hora (bot, diseños, productos y pedi",
     195,
-    13.8,
-    2683
+    14.3,
+    2792
    ],
    [
     "Publicar en redes (Facebook, Instagram, Threads ",
-    219,
+    221,
     2.8,
-    613
+    621
    ],
    [
     "Motor diario DPF",
-    14,
-    13.4,
-    188
+    15,
+    13.2,
+    198
    ],
    [
     "Publicar la web",
-    52,
+    37,
     0.8,
-    41
+    29
    ],
    [
     "Director (informa a YARVIS)",
-    32,
+    35,
     0.4,
-    12
+    13
    ],
    [
     "Capa de aprendizaje (puntúa motores y propone ca",
-    5,
-    0.7,
-    3
+    6,
+    0.6,
+    4
    ],
    [
     "Equipo Podium (motores diarios)",
-    6,
+    7,
     0.4,
-    2
+    3
    ],
    [
     "Conectar TikTok (una sola vez)",

@@ -1,6 +1,6 @@
 # Contrastador de fuentes de precio
 
-**Precios coherentes entre catálogo, fichas y XML (753 artículos contrastados).**
+**Precios coherentes entre catálogo, fichas y XML (687 artículos contrastados).**
 
 | Producto | Catálogo | Fuente | Valor |
 |---|---|---|---|

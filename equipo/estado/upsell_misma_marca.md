@@ -7,11 +7,11 @@
 
 | Pieza | Completa con |
 |---|---|
-| DPF 144 Tank Top | DPF Essential Sweat Short + Immortal Warrior Hoodie |
-| DPF Monogram Cropped Sweatshirt | Tough Bitch White Tee + Kaleido Yoga Leggings + Glutes And Glory Snapback |
-| No Permission Sport Short Unitard · Red | Glutes And Glory Snapback + DPF Monogram Cropped Swea |
-| Immortal Mindset T-Shirt | DPF Essential Sweat Short + Immortal Warrior Hoodie |
-| No Permission Sport Short Unitard · Blac | Glutes And Glory Snapback + DPF Monogram Cropped Swea |
+| DPF 144 Tank Top | Immortal Warrior Shorts · + Beast Mode Black Cropped  |
+| DPF Monogram Cropped Sweatshirt | Printed Yoga Crop Top + Kaleido Yoga Leggings |
+| No Permission Sport Short Unitard · Red | DPF Monogram Cropped Swea |
+| Immortal Mindset T-Shirt | Immortal Warrior Shorts · + Beast Mode Black Cropped  |
+| No Permission Sport Short Unitard · Blac | DPF Monogram Cropped Swea |
 | Emblem Die Water Bottle · Black | Emblem Train Insane Bottl |
 
 — Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)

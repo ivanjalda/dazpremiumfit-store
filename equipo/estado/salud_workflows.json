@@ -2,9 +2,9 @@
  "motor": "salud_workflows",
  "grupo": "guardia",
  "nombre": "Médico de las ejecuciones",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "ok": true,
- "seg": 1.0,
+ "seg": 0.7,
  "ventas": false,
  "resumen": "21 ejecuciones recientes: 0 fallidas en 0 flujos.",
  "acciones": [],
@@ -17,22 +17,27 @@
     ""
    ],
    "Publicar en redes (Facebook, Instagram, Threads y TikTok)": [
-    6,
+    5,
     0,
     ""
    ],
    "Tienda cada hora (bot, diseños, productos y pedidos)": [
-    5,
+    4,
     0,
     ""
    ],
    "Bot de Telegram (siempre escuchando)": [
-    5,
+    6,
     0,
     ""
    ],
    "Médico (mantenimiento cada hora) y mejora diaria": [
     3,
+    0,
+    ""
+   ],
+   "Motor diario DPF": [
+    1,
     0,
     ""
    ],
