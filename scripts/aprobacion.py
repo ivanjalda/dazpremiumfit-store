@@ -3,7 +3,8 @@
 APROBACIÓN DEL DUEÑO POR TELEGRAM (productos nuevos) Y PUBLICACIÓN AUTOMÁTICA EN REDES CON «NO PUBLICAR».
 
 - Productos: cada producto nuevo que pasa el motor de calidad te llega a Telegram con su foto y dos botones:
-  ✅ Sí / ❌ No. Hasta tu «sí» no sale en la tienda. Si en 24 h no contestas, sale solo (la tienda nunca se para).
+  ✅ Sí / ❌ No. Hasta tu «sí» no sale en la tienda. Si en 24 h no contestas, sale solo, PERO SOLO si pasó el filtro
+  de producto (scripts/gate_producto.py: foto real, diseño sin caja, tamaño del logo, precio en banda, no repetido).
 - Redes (Instagram, Facebook, Threads y TikTok), regla nueva:
   1. Cada publicación pasa primero una REVISIÓN AUTOMÁTICA (scripts/revision_redes.py).
   2. Si la revisión encuentra algo, NO se publica y te llega un mensaje corto con el motivo.
@@ -57,10 +58,11 @@ def photo_of(p, site="https://dazpremiumfit.com"):
     return img if img.startswith("http") else f"{site}/{img.lstrip('/')}"
 
 
-def send_product(p):
+def send_product(p, v=None):
     secs = ", ".join(p.get("categories") or [])
+    chk = "\n✔ Foto real · diseño sin caja · logo bien dimensionado · precio en banda · no repetido" if v else ""
     cap = (f"🆕 Producto nuevo para la tienda\n\n{p.get('name_es', '')}\n{secs}\n"
-           f"Precio: {p.get('price_usd', 0):.2f} $\n\n¿Lo ponemos a la venta?")
+           f"Precio: {p.get('price_usd', 0):.2f} ${chk}\n\n¿Lo ponemos a la venta?")
     try:
         telegram("sendPhoto", {"chat_id": env("TELEGRAM_CHAT_ID"), "photo": photo_of(p), "caption": cap[:1000],
                                "reply_markup": buttons([[{"text": "✅ Sí", "callback_data": f"si:{p['id']}"[:64]},
@@ -71,38 +73,77 @@ def send_product(p):
         return False
 
 
-def apply_products(products, tag_hidden):
+def apply_products(products, tag_hidden, seco=None):
     """Lo llama el motor de calidad al final. tag_hidden(p, motivo) oculta un producto (se revisa cada hora).
+    NADA se propone ni sale solo a las 24 h sin pasar antes el filtro de producto (gate_producto.py):
+    foto real (no dibujo plano), diseño sin caja ni logo diminuto/gigante, precio dentro de la banda de su categoría,
+    no repetido y línea de marca coherente. Lo que no se puede verificar NO se propone.
+    seco=True (o DPF_APROBACION_SECO=1): no oculta, no manda nada a Telegram y no guarda decisiones; solo informa.
     Devuelve cuántos esperan tu «sí»."""
+    import gate_producto as gate
+    seco = (os.environ.get("DPF_APROBACION_SECO") == "1") if seco is None else seco
     ap = load()
+    ap.setdefault("auto", {})
     dec = ap["productos"]
     if not ap.get("inicio"):  # lo que ya estaba en la tienda antes de este sistema cuenta como aprobado
         for p in products:
             if str(p.get("created") or "") < TODAY:
                 dec.setdefault(p["id"], "si")
         ap["inicio"] = TODAY
+    gst = gate.cargar()
+    presupuesto = gate.presupuesto_ia()
     now = time.time()
     waiting, to_send = 0, []
+    vivos = [p for p in products if dec.get(p["id"]) == "si" and not p.get("hidden") and p.get("available") is not False]
+    informe = {"fecha": TODAY, "seco": bool(seco), "propuestos": [], "rechazados": [], "sin_verificar": [],
+               "aprobados_a_las_24h": [], "bloqueados_a_las_24h": []}
     for p in products:
         d = dec.get(p["id"])
         if d == "no":
-            p["hidden"], p["available"], p["hidden_reason"] = True, False, "rechazado por el dueño"
-            p["owner_lock"] = p.get("owner_lock") or TODAY
+            if not seco:
+                p["hidden"], p["available"], p["hidden_reason"] = True, False, "rechazado por el dueño"
+                p["owner_lock"] = p.get("owner_lock") or TODAY
             continue
         if d == "si" or p.get("hidden") or str(p.get("id", "")).startswith("productifi"):
             continue
         sent = ap["enviados"].get(p["id"])
-        if sent and now - sent > AUTO_PRODUCT_H * 3600:
-            dec[p["id"]] = "si"  # sin respuesta en 24 h: sale solo
+        v = gate.veredicto(gst, p, vivos, presupuesto)
+        nombre = (p.get("name_es") or p["id"])[:50]
+        if v["estado"] == "rechazado":
+            informe["rechazados"].append(f"{nombre} → {'; '.join(v['motivos'])[:140]}")
+            if not seco:
+                tag_hidden(p, gate.TAG + "; ".join(v["motivos"])[:160])
             continue
-        tag_hidden(p, "esperando tu sí en Telegram")
+        if v["estado"] == "sin_verificar":
+            informe["sin_verificar"].append(f"{nombre} → {'; '.join(v['motivos'])[:100]}")
+            if not seco:
+                tag_hidden(p, gate.TAG + "sin verificar (" + "; ".join(v["motivos"])[:100] + ")")
+            continue
+        if sent and now - sent > AUTO_PRODUCT_H * 3600:
+            # sin respuesta en 24 h: sale solo, pero SOLO porque ha pasado todas las comprobaciones (vigentes hoy)
+            informe["aprobados_a_las_24h"].append(nombre)
+            if not seco:
+                dec[p["id"]] = "si"
+                ap["auto"][p["id"]] = now
+            vivos.append(p)
+            continue
+        if not seco:
+            tag_hidden(p, "esperando tu sí en Telegram")
+        vivos.append(p)
         waiting += 1
+        informe["propuestos"].append(nombre)
         if not sent:
-            to_send.append(p)
+            to_send.append((p, v))
+    gst["ultimo_apply"] = informe
+    gate.guardar(gst)
+    if seco:
+        print(f"[aprobación][SECO] propondría {len(to_send)} · rechazados {len(informe['rechazados'])} · "
+              f"sin verificar {len(informe['sin_verificar'])} · saldrían a las 24 h {len(informe['aprobados_a_las_24h'])}")
+        return waiting
     if tg_ready() and to_send:
         n = 0
-        for p in to_send[:SEND_PER_RUN]:
-            if send_product(p):
+        for p, v in to_send[:SEND_PER_RUN]:
+            if send_product(p, v):
                 ap["enviados"][p["id"]] = now
                 n += 1
             time.sleep(1.1)
@@ -110,7 +151,7 @@ def apply_products(products, tag_hidden):
             try:
                 telegram("sendMessage", {"chat_id": env("TELEGRAM_CHAT_ID"),
                                          "text": f"Tienes {waiting} producto(s) nuevos esperando tu respuesta. "
-                                                 f"Si no contestas, salen solos en 24 horas.",
+                                                 f"Si no contestas, salen solos en 24 horas (solo si siguen pasando la revisión).",
                                          "reply_markup": buttons([[{"text": "✅ Sí a todos", "callback_data": "si:todos"}]])})
             except Exception:
                 pass
@@ -361,13 +402,19 @@ def decide(data):
         return "🚫 Cancelada. Esta publicación no saldrá nunca."
     pid = parts[1] if len(parts) > 1 else ""
     if pid == "todos":
-        n = 0
+        import gate_producto as gate
+        gst = gate.cargar()
+        n = sin = 0
         for k in list(ap["enviados"]):
             if k not in ap["productos"]:
-                ap["productos"][k] = "si"
-                n += 1
+                if gate.aprobado(k, gst):   # «Sí a todos» solo aprueba lo que sigue pasando el filtro
+                    ap["productos"][k] = "si"
+                    n += 1
+                else:
+                    sin += 1
         save(ap)
-        return f"✅ {n} producto(s) aprobados. Salen en la tienda en la próxima vuelta (máx. 1 hora)."
+        extra = f" {sin} se quedan esperando porque ya no pasan la revisión." if sin else ""
+        return f"✅ {n} producto(s) aprobados. Salen en la tienda en la próxima vuelta (máx. 1 hora).{extra}"
     ap["productos"][pid] = "si" if verdict == "si" else "no"
     save(ap)
     return ("✅ Aprobado. Sale en la tienda en la próxima vuelta (máx. 1 hora)." if verdict == "si"

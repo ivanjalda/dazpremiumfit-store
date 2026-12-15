@@ -340,7 +340,9 @@ SAME_PROMPT = """Image 1 is the official product photo. Image 2 is a new campaig
 Is the product in image 2 EXACTLY the same product as in image 1: same type, same cut, same colors, same print/pattern
 and same logo placement? Small changes of pose, light or wrinkles are fine; any change of design, color, print or logo is NOT.
 Also answer if image 2 looks like a real photograph (no deformed hands/faces, no garbled text).
-Answer ONLY JSON: {"same": true/false, "realistic": true/false, "reason": "short"}"""
+Also answer "watermark": true if image 2 shows ANY watermark, AI-tool logo or sparkle, stock-photo mark, text overlay or
+third-party brand logo (only the product's own DPF branding is allowed).
+Answer ONLY JSON: {"same": true/false, "realistic": true/false, "watermark": true/false, "reason": "short"}"""
 
 
 def same_product(orig_path, new_path):

@@ -1515,7 +1515,8 @@ def photo_studio(plist, cfg):
         with open(new, "wb") as f:
             f.write(img)
         check = ai_vision.same_product(orig, new) or {}
-        if not (check.get("same") and check.get("realistic", True)):
+        if not (check.get("same") and check.get("realistic", True)) or check.get("watermark") is not False:
+            # sin marca de agua ni marcas de herramientas de IA o de terceros; si el control no contesta, no se usa
             p["studio_fail"] = (p.get("studio_fail") or 0) + 1
             log(f"Estudio: foto descartada para {p['id']} ({check.get('reason', 'sin control')})")
             continue

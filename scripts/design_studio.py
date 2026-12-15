@@ -28,6 +28,7 @@ from datetime import datetime, timezone
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import diseno_reglas as dr  # noqa: E402  (PNG transparente sin caja, tamaño dentro de límites, sin marcas ajenas)
 import equilibrio_catalogo  # noqa: E402  (solo lectura de data/prioridades_diseno.json; sin archivo no cambia nada)
 import tendencias  # noqa: E402  (solo lectura de data/tendencias.json; sin archivo no cambia nada)
 
@@ -427,8 +428,20 @@ def main():
     for sec, gender, tpls, per_day in plan_hoy:
         while plan_done.get(sec, 0) < per_day + (1 if sec in extra else 0):
             n = len(state["made"])
-            rng = random.Random(f"dpf-sport-{n}-{today}-{sec}")
-            slogan, style, gender_d, art = make(rng, n, used, gender)
+            slogan = None
+            for intento in range(4):  # si un diseño no pasa las reglas (caja, borde, tamaño) se prueba otra frase/estilo
+                rng = random.Random(f"dpf-sport-{n}-{today}-{sec}" + (f"-r{intento}" if intento else ""))
+                slogan, style, gender_d, art = make(rng, n, used, gender)
+                art, _cambios = dr.limpiar_png(art)                 # solo letras/dibujo, recortado y con margen
+                ok, motivos = dr.validar_png(art)
+                if ok:
+                    break
+                print(f"[estudio] Diseño descartado ({slogan}, {style}): {'; '.join(motivos)}")
+                used.add(slogan)
+                slogan = None
+            if not slogan:
+                print(f"[estudio] {sec}: ningún diseño pasó las reglas hoy; se reintenta en la próxima vuelta.")
+                break
             edition = sum(1 for x in state["made"] if x.get("slogan") == slogan) + 1
             coll = COLLECTIONS["emblem"] if style == "escudo" else COLLECTIONS[gender_d]
             clean = slogan.replace(">", "over").replace("&", "and")

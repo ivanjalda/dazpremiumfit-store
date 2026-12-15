@@ -24,6 +24,7 @@ import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dz_common import NOW, ROOT, TODAY, env, load_json, notify, printify, printify_shop_id, save_json, slug  # noqa: E402
+import diseno_reglas as dr  # noqa: E402  (tamaños por tipo de prenda, PNG transparente, sin marcas ajenas)
 
 DESIGNS = os.path.join(ROOT, "disenos")
 EXTS = (".png", ".jpg", ".jpeg")
@@ -36,14 +37,40 @@ def log(msg):
 MAX_PER_MODEL = 3  # nunca más de 3 productos del mismo modelo (aunque cambie el color o el logo)
 
 
+def _tokens(t):
+    return re.findall(r"[a-z0-9]+", (t or "").lower())
+
+
+def _contiene(want, title):
+    """«men's low-top…» NO está dentro de «women's low-top…»: se compara por palabras completas y seguidas."""
+    w, t = _tokens(want), _tokens(title)
+    return bool(w) and any(t[i:i + len(w)] == w for i in range(len(t) - len(w) + 1))
+
+
+def _genero_ok(para, title):
+    """Un modelo de mujer nunca se usa para una plantilla de hombre (ni al revés). «unisex» vale para los dos."""
+    t = set(_tokens(title))
+    mujer = bool(t & {"women", "womens", "woman", "ladies", "girls", "kids", "youth"})
+    hombre = ("men" in t or "mens" in t) and not mujer
+    if para == "men":
+        return not mujer
+    if para == "women":
+        return not hombre
+    return True
+
+
 def candidates(tpl, catalog):
-    """Todos los modelos de Printify que sirven para esta plantilla, del más exacto al menos."""
+    """Todos los modelos de Printify que sirven para esta plantilla, del más exacto al menos.
+    Respeta el género de la plantilla (antes «Men's Low-Top…» encontraba el modelo de MUJER por estar dentro del texto)."""
     out = []
+    para = (tpl.get("para") or "").lower()
     for want in [tpl["buscar"]] + list(tpl.get("alternativas") or []):
         want = want.lower()
-        m = [b for b in catalog if want in b.get("title", "").lower()]
+        m = [b for b in catalog if _contiene(want, b.get("title", ""))]
         words = [w for w in want.replace("(", " ").replace(")", " ").split() if len(w) > 2]
-        m += [b for b in catalog if words and all(w in b.get("title", "").lower() for w in words)]
+        m += [b for b in catalog if words and all(w in _tokens(b.get("title", "")) or w in b.get("title", "").lower()
+                                                   for w in words)]
+        m = [b for b in m if _genero_ok(para, b.get("title", ""))]
         m.sort(key=lambda b: (b.get("title", "").lower() != want, len(b.get("title", ""))))
         for b in m:
             if b["id"] not in {x["id"] for x in out}:
@@ -55,7 +82,7 @@ def resolve_template(key, tpl, cache, catalog, full=None):
     """Encuentra en el catálogo de Printify el producto base, el taller y las variantes del color.
     Si un modelo ya tiene 3 productos, pasa al siguiente modelo parecido (variedad, no repetir)."""
     full = full or set()
-    if key in cache and cache[key].get("v") == 2 and cache[key].get("blueprint_id") not in full:
+    if key in cache and cache[key].get("v") == 3 and cache[key].get("blueprint_id") not in full:
         return cache[key]
     cands = candidates(tpl, catalog)
     if not cands:
@@ -91,7 +118,7 @@ def resolve_template(key, tpl, cache, catalog, full=None):
     position = "front" if "front" in positions else (positions[0] if positions else "front")
     cache[key] = {"blueprint_id": bp["id"], "blueprint": bp["title"], "provider_id": prov["id"],
                   "provider": prov.get("title", ""), "variant_ids": [v["id"] for v in chosen], "position": position,
-                  "positions": positions, "areas": areas, "v": 2}
+                  "positions": positions, "areas": areas, "v": 3, "para": tpl.get("para", "")}
     log(f"Plantilla '{key}' → {bp['title']} · {prov.get('title', '')} · {len(chosen)} variantes")
     return cache[key]
 
@@ -110,6 +137,14 @@ def aspect_of(path, default=0.85):
             return im.width / im.height
     except Exception:
         return default
+
+
+def _aspecto(path):
+    try:
+        im = diseno_limpio(path)
+        return im.width / im.height
+    except Exception:
+        return aspect_of(path)
 
 
 def place(aspect, area, max_w, max_h, top, x=0.5):
@@ -148,8 +183,10 @@ def brand_print_areas(r, tpl, design_id, design_aspect, registry, variant_ids):
         holders.append({"position": "back", "images": [dict(id=design_id,
                         **place(design_aspect, areas.get("back"), 0.80, 0.78, 0.07))]})
     else:
+        tipo = dr.tipo_de(tpl.get("tipo") or tpl.get("nombre_en") or "")
+        w = dr.ajustar(None, tipo)                      # ni diminuto ni gigante: ancho propio de cada prenda
         holders.append({"position": front, "images": [dict(id=design_id,
-                        **place(design_aspect, areas.get(front), 0.80, 0.74, 0.06))]})
+                        **place(design_aspect, areas.get(front), w, dr.alto_max(tipo), 0.06))]})
     return [{"variant_ids": variant_ids, "placeholders": holders}]
 
 
@@ -165,21 +202,38 @@ def line_of(fname):
         "men" if re.search(r"immortal|warrior|beast|tiger|built|discipline|fight|no-excuses|outwork", n) else "emblem"
 
 
-def full_bleed(design_path, aw, ah, line, with_design):
-    """Imagen del tamaño exacto del área: fondo de marca con textura suave + diseño centrado sin salirse."""
-    from PIL import Image, ImageDraw
+_DISENOS_LIMPIOS = {}
+
+
+def diseno_limpio(path):
+    """Diseño listo para imprimir: PNG transparente (solo letras / dibujo, SIN caja), recortado y validado.
+    Lanza RuntimeError si no se puede dejar bien (entonces ese diseño no se convierte en producto)."""
+    from PIL import Image
+    if dr and not dr.sin_marcas_ajenas(path):
+        raise RuntimeError(f"el nombre del archivo delata una herramienta de IA o un banco de imágenes: {os.path.basename(path)}")
+    if path not in _DISENOS_LIMPIOS:
+        im, cambios = dr.limpiar_png(Image.open(path))
+        ok, motivos = dr.validar_png(im)
+        if not ok:
+            raise RuntimeError("diseño no válido para imprimir: " + "; ".join(motivos))
+        if cambios:
+            log(f"Diseño {os.path.basename(path)} limpiado: {', '.join(cambios)}")
+        _DISENOS_LIMPIOS[path] = im
+    return _DISENOS_LIMPIOS[path]
+
+
+def full_bleed(design_path, aw, ah, line, with_design, tipo="accesorio"):
+    """Imagen del tamaño exacto del área: color de marca LISO (sin rayas: así no se ve un rectángulo ni costuras entre
+    zonas) + diseño transparente centrado, con el tamaño propio del tipo de prenda."""
+    from PIL import Image
     k = 2400 / max(aw, ah)
     W, H = max(64, int(aw * k)), max(64, int(ah * k))
     bg = Image.new("RGB", (W, H), BG[line])
-    d = ImageDraw.Draw(bg)
-    acc = ACCENT[line]
-    step = max(40, min(W, H) // 6)
-    for i in range(-H, W + H, step):  # líneas diagonales muy suaves (textura premium, no blanco)
-        d.line([(i, 0), (i + H, H)], fill=tuple(int(c * 0.11 + b * 0.89) for c, b in zip(acc, BG[line])), width=max(2, step // 12))
     if with_design:
-        art = Image.open(design_path).convert("RGBA")
+        art = diseno_limpio(design_path).convert("RGBA")
         narrow = W / H < 0.55
-        max_w, max_h = (0.92 * W, 0.48 * H) if narrow else (0.86 * W, 0.84 * H)  # grande: que se vea
+        pr = dr.PRESETS.get(tipo, dr.PRESETS["accesorio"])
+        max_w, max_h = (pr["w"] * W, pr["h"] * H) if narrow else (min(pr["max"], pr["w"] + 0.12) * W, 0.70 * H)
         r = min(max_w / art.width, max_h / art.height)
         art = art.resize((max(1, int(art.width * r)), max(1, int(art.height * r))), Image.LANCZOS)
         cy = int(H * 0.30) if narrow else H // 2      # en piernas: a la altura del muslo
@@ -187,20 +241,21 @@ def full_bleed(design_path, aw, ah, line, with_design):
     return bg
 
 
-def full_print_areas(r, design_path, registry, variant_ids, fname):
+def full_print_areas(r, design_path, registry, variant_ids, fname, tipo=None):
     """Todas las zonas de impresión cubiertas; el diseño en las caras principales, fondo de marca en el resto."""
     import io
     areas = r.get("areas") or {}
     positions = r.get("positions") or list(areas) or ["front"]
     line = line_of(fname)
+    tipo = tipo or dr.tipo_de(fname)
     up = registry.setdefault("full_uploads", {})
     holders = []
     for pos in positions:
         aw, ah = areas.get(pos) or [4000, 4800]
         main = not re.search(r"back|sleeve|hood|pocket|waist|strap|tongue|heel|lining|inside|label|side", pos)
-        key = f"v2|{fname}|{aw}x{ah}|{int(main)}|{line}"
+        key = f"v3|{fname}|{aw}x{ah}|{int(main)}|{line}|{tipo}"
         if key not in up:
-            img = full_bleed(design_path, aw, ah, line, main)
+            img = full_bleed(design_path, aw, ah, line, main, tipo)
             buf = io.BytesIO()
             img.save(buf, "JPEG", quality=90)
             up[key] = printify("/uploads/images.json", {"file_name": f"full-{len(up)}.jpg",
@@ -273,12 +328,14 @@ def logo_print_areas(r, tpl, registry, variant_ids):
     lg = tpl.get("logo") or {}
     asp = aspect_of(CHEST[k], 1.33)
     top = lg.get("top", 0.10)
-    w = min(0.9, max(0.6, lg.get("w", 0.4) * 1.8))  # logo grande y legible (antes casi no se veía)
+    tipo = dr.tipo_de(tpl.get("tipo") or tpl.get("nombre_en") or "")
+    # el emblema DPF: visible pero proporcionado (antes se forzaba >= 60 % del ancho: gorras y bolsas salían gigantes)
+    w = dr.ajustar(max(lg.get("w", 0.4) * 1.3, dr.PRESETS["pecho"]["min"]), tipo)
     if top == "center":
-        pl = place(asp, areas.get(pos), w, 0.8, 0.0)
+        pl = place(asp, areas.get(pos), w, dr.alto_max(tipo), 0.0)
         pl["y"] = 0.5
     else:
-        pl = place(asp, areas.get(pos), w, 0.45, float(top))
+        pl = place(asp, areas.get(pos), w, dr.alto_max(tipo), float(top))
     return [{"variant_ids": variant_ids, "placeholders": [{"position": pos, "images": [dict(id=chest_image(registry, k), **pl)]}]}]
 
 
@@ -293,7 +350,8 @@ def basic_areas(r, t, registry, variant_ids):
     """Prenda estampada entera (sin color): fondo de marca entero + emblema grande. Si no, logo grande."""
     em = emblem_file()
     if not t.get("color") and em:
-        return full_print_areas(r, os.path.join(DESIGNS, em), registry, variant_ids, em)
+        return full_print_areas(r, os.path.join(DESIGNS, em), registry, variant_ids, em,
+                                dr.tipo_de(t.get("tipo") or t.get("nombre_en") or ""))
     return logo_print_areas(r, t, registry, variant_ids)
 
 
@@ -320,7 +378,8 @@ def relayout_v4(registry, known, shop, budget=60):
             if kind == "basic":
                 pa = basic_areas(r, known[k], registry, vids)
             else:
-                pa = full_print_areas(r, os.path.join(DESIGNS, f), registry, vids, f)
+                pa = full_print_areas(r, os.path.join(DESIGNS, f), registry, vids, f,
+                                      dr.tipo_de(known[k].get("tipo") or k))
             printify(f"/shops/{shop}/products/{pid}.json", {"print_areas": pa}, method="PUT")
             if kind == "basic":
                 holder["layout"] = 4
@@ -533,8 +592,10 @@ def main():
         keys = [k for k in keys if k in known]
         try:
             if not entry.get("image_id"):
-                with open(os.path.join(DESIGNS, f), "rb") as fh:
-                    b64 = base64.b64encode(fh.read()).decode()
+                import io
+                buf = io.BytesIO()
+                diseno_limpio(os.path.join(DESIGNS, f)).save(buf, "PNG", optimize=True)   # transparente y validado
+                b64 = base64.b64encode(buf.getvalue()).decode()
                 up = printify("/uploads/images.json", {"file_name": f, "contents": b64})
                 entry["image_id"] = up["id"]
                 log(f"Diseño subido a Printify: {f}")
@@ -576,8 +637,9 @@ def main():
                     "blueprint_id": r["blueprint_id"],
                     "print_provider_id": r["provider_id"],
                     "variants": [{"id": v, "price": 4999, "is_enabled": True} for v in r["variant_ids"]],
-                    "print_areas": (full_print_areas(r, os.path.join(DESIGNS, f), registry, r["variant_ids"], f) if full else
-                                    brand_print_areas(r, t, entry["image_id"], aspect_of(os.path.join(DESIGNS, f)),
+                    "print_areas": (full_print_areas(r, os.path.join(DESIGNS, f), registry, r["variant_ids"], f,
+                                                     dr.tipo_de(t.get("tipo") or key)) if full else
+                                    brand_print_areas(r, t, entry["image_id"], _aspecto(os.path.join(DESIGNS, f)),
                                                       registry, r["variant_ids"])),
                 }
                 prod = printify(f"/shops/{shop}/products.json", body)

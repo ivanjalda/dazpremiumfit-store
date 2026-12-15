@@ -384,6 +384,29 @@ def main():
             for p in sorted(items, key=score, reverse=True)[MAX_SAME_MODEL:]:
                 drop(p, f"en espera: ya hay {MAX_SAME_MODEL} del mismo modelo")
 
+    # 3c) FILTRO DE PRODUCTO (gate_producto.py): lo ya rechazado se vuelve a ocultar (el motor recalcula «hidden» cada
+    #     hora) y se repasa lo que está a la vista (foto real, diseño sin caja, logo, línea de marca, repetidos).
+    #     Se oculta SIN borrar. El precio solo se avisa: nunca se toca.
+    try:
+        import gate_producto as gate
+
+        def ocultar_gate(p, why):
+            p["hidden"], p["available"], p["hidden_reason"] = True, False, why
+            out["filtro de producto"] += 1
+        if os.environ.get("DPF_APROBACION_SECO") != "1":   # en modo seco no se oculta nada
+            import aprobacion as _ap
+            decididos = _ap.load()["productos"]
+            gate.reaplicar_rechazos(products, gate.cargar(), ocultar_gate)
+            # solo lo que YA está en la tienda (lo nuevo lo juzga la aprobación, con el precio también como bloqueo)
+            en_tienda = [p for p in vis if not p.get("hidden") and decididos.get(p["id"]) == "si"]
+            rc = gate.revisar_catalogo(en_tienda, ocultar_gate)
+            log(f"filtro de producto: {rc['revisados']} revisados · {rc['rechazados']} no pasan · "
+                f"{rc['sin_verificar']} sin verificar · {rc['ocultados']} ocultados · "
+                f"{rc['fuera_de_banda']} con precio fuera de banda (solo aviso)")
+        vis = [p for p in vis if not p.get("hidden")]
+    except Exception as e:
+        log(f"filtro de producto: {str(e)[:150]}")
+
     # 4) lo nuevo que ha pasado la revisión te llega a Telegram: hasta tu «sí» no sale (24 h sin respuesta → sale)
     try:
         import aprobacion
