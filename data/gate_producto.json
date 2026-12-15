@@ -2064,6 +2064,19 @@
       "fecha": "2026-12-15",
       "precio_fuera_de_banda": true,
       "precio_bloquea": true
+    },
+    "printify-6b0db8f6510fb7756a0436e7": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 41.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $)",
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b0db8f6510fb7756a0436e7/77102/27570/tiger-gold-gear-water-bottle.jpg?camera_label=front",
+      "fecha": "2026-12-15",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
     }
   },
   "fotos": {},
@@ -2550,6 +2563,13 @@
       "margen": 20.6,
       "motivo": "precio 94.99 $ por encima de la banda de EE. UU. para shorts (22–42 $)",
       "fecha": "2026-12-15"
+    },
+    "printify-6b0db8f6510fb7756a0436e7": {
+      "nombre": "Termo Tiger Gear Water · Blanco",
+      "precio": 41.99,
+      "margen": 21.6,
+      "motivo": "precio 41.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $)",
+      "fecha": "2026-12-15"
     }
   },
   "ultimo_informe": {
@@ -2583,13 +2603,12 @@
     "seco": false,
     "propuestos": [],
     "rechazados": [
-      "Mat de Entrenamiento Tough Bitch → precio 110.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $); la foto no se pudo verificar (sin juez de IA disponible o sin cu",
-      "Esterilla de Entrenamiento Dpf Emblem → precio 110.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $); la foto no se pudo verificar (sin juez de IA disponible o sin cu",
-      "Shorts de Ciclista Elegance In Motion → precio 94.99 $ por encima de la banda de EE. UU. para shorts (22–42 $); la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      "Termo Tiger Gear Water · Blanco → precio 41.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $); la foto no se pudo verificar (sin juez de IA disponible o sin"
     ],
     "sin_verificar": [
       "Termo Immortal Warrior Lift · Plata → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
       "Zapatillas Immortal Warrior Tiger · Black Sole → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
+      "Zapatillas Tough Bitch Bunny · Black Sole → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
       "Gorro Emblem Earn Your · Azul Marino → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
       "Camiseta de tirantes Emblem Slay → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
       "Chaqueta con Cremallera Queen Of Iron → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
