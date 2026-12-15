@@ -14,6 +14,7 @@
   "v": 3
  },
  "available": true,
+ "badge": "new",
  "blueprint_id": 5483,
  "categories": [
   "decor"
@@ -35,15 +36,23 @@
  "id": "printify-6b0f6b74ab3469c58701ef7d-black",
  "img_checked": "2026-12-10",
  "look": [
-  "printify-6b1deb3c696e4381640bc9a4"
+  "printify-6b1f58f41aa6d4566809ea59"
  ],
  "material": "",
  "name_en": "Emblem Train Insane Bottle · Black",
  "name_es": "Termo Emblem Train Insane · Negro",
  "needs_review": false,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/7sY5kE3QUbGQ8ay22a1hi0d",
+  "pct": 6,
+  "price_usd": 45.0,
+  "ref_price_usd": 47.99
+ },
  "page": true,
  "price_usd": 47.99,
- "rank": 114,
+ "rank": 287,
  "shipping_usd": 10.99,
  "shipping_worst_usd": 10.99,
  "shop_category": "",
@@ -57,6 +66,7 @@
   "18187002231686027233"
  ],
  "source_title": "Dpf Emblem Train Insane 5 Water Bottle",
+ "stripe_offer_link": "https://buy.stripe.com/7sY5kE3QUbGQ8ay22a1hi0d",
  "stripe_payment_link": "https://buy.stripe.com/eVq00k736dOY62q8qy1h41J",
  "supplier": "Printify",
  "supplier_id": "6b0f6b74ab3469c58701ef7d-black",

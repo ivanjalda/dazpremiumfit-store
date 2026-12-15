@@ -27,6 +27,7 @@
   "v": 3
  },
  "available": true,
+ "badge": "new",
  "blueprint_id": 1691,
  "categories": [
   "hombre/gorro-bufanda"
@@ -53,9 +54,9 @@
  "id": "printify-6b0f6bb67486b201fc06eb48",
  "img_checked": "2026-12-10",
  "look": [
+  "printify-6b1fafb1bb86e4a00a0201f8-black",
   "interestprint-interestprint-dpf-soccer-suit-warrior-black",
   "printify-6b19f79dad8c3056d00b420a",
-  "printify-6b1f3ceca47afbaffa0a5c09-black",
   "printify-6b1754888ffd118fb90f7d88"
  ],
  "material": "",
@@ -63,9 +64,17 @@
  "name_es": "Gorro Immortal Warrior Stay Hungry",
  "needs_review": false,
  "needs_studio": true,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/7sY5kE5Z212c3Ui22a1hi0i",
+  "pct": 7,
+  "price_usd": 26.0,
+  "ref_price_usd": 27.99
+ },
  "page": true,
  "price_usd": 27.99,
- "rank": 9,
+ "rank": 15,
  "shipping_usd": 5.09,
  "shipping_worst_usd": 5.09,
  "shop_category": "",
@@ -79,6 +88,7 @@
   "22955878052399506373"
  ],
  "source_title": "Immortal Warrior Stay Hungry 3 Beanie",
+ "stripe_offer_link": "https://buy.stripe.com/7sY5kE5Z212c3Ui22a1hi0i",
  "stripe_payment_link": "https://buy.stripe.com/3cI7sM4UY12c4Ym7mu1h41D",
  "supplier": "Printify",
  "supplier_id": "6b0f6bb67486b201fc06eb48",
