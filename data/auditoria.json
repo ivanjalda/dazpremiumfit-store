@@ -1,9 +1,14 @@
 {
-  "fecha": "2026-12-15T19:01+00:00",
-  "articulos": 1292,
-  "excluir": [],
+  "fecha": "2026-12-15T20:59+00:00",
+  "articulos": 1340,
+  "excluir": [
+    "printify-6b0e44ab065c1d56f00b6e24"
+  ],
   "motivos": {
-    "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46": [
+    "printify-6b0e44ab065c1d56f00b6e24": [
+      "nombra otra marca (supreme)"
+    ],
+    "printify-6b0db8a8bf4144e0b40760e5-black": [
       "pieza oculta en la tienda"
     ],
     "printify-6b0f6b9e41c1cef1da044782-white": [
@@ -151,12 +156,6 @@
     },
     {
       "fecha": "2026-12-08",
-      "pieza": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
-      "instagram": "17918459301516298",
-      "facebook": "1491111907418427_122106465093566119"
-    },
-    {
-      "fecha": "2026-12-08",
       "pieza": "printify-6b14afe9cc995ef4ff062392",
       "instagram": "17919774849547225",
       "facebook": "1491111907418427_122107325487566119"
@@ -188,7 +187,7 @@
   ],
   "fuera": {
     "robots_google": true,
-    "catalogo_publicado": 646
+    "catalogo_publicado": 670
   },
   "fotos_ok": {
     "https://images-api.printify.com/mockup/6b135f6f1fc560002406be14/261737/160248/immortal-warrior-discipline-over-motivation-6-long-sleeve-tee.jpg?camera_label=front": "2026-12-07",
@@ -225,7 +224,7 @@
     "https://images-api.printify.com/mockup/6b0da404bf4144e0b40742a9/92334/74748/tough-bitch-2-womens-training-sneakers.jpg?camera_label=both-angle": "2026-12-07",
     "https://images-api.printify.com/mockup/6b0daf26cc2dd86855068802/92334/74748/tough-bitch-unstoppable-2-womens-training-sneakers.jpg?camera_label=both-angle": "2026-12-15",
     "https://images-api.printify.com/mockup/6b0daf67cc2dd86855068864/91871/60894/bunny-violet-set-leggings.jpg?camera_label=front": "2026-12-15",
-    "https://images-api.printify.com/mockup/6b0db8a8bf4144e0b40760e5/149563/120820/dpf-tiger-gold-training-sneakers.jpg?camera_label=left-and-right-top": "2026-12-07",
+    "https://images-api.printify.com/mockup/6b0db8a8bf4144e0b40760e5/149563/120820/dpf-tiger-gold-training-sneakers.jpg?camera_label=left-and-right-top": "2026-12-15",
     "https://images-api.printify.com/mockup/6b0db8e5ec79e9c1cb0d3209/32417/101889/immortal-warrior-tiger-tank-top.jpg?camera_label=front": "2026-12-15",
     "https://images-api.printify.com/mockup/6b0cc73a1f8ab9ae6d07feff/33869/101402/tough-bitch-elegance-in-motion-womens-tee.jpg?camera_label=front": "2026-12-15",
     "https://images-api.printify.com/mockup/6b0daf35d3674341e90dc515/31950/110719/tough-bitch-unstoppable-zip-jacket.jpg?camera_label=front-2": "2026-12-15",
@@ -497,7 +496,8 @@
     "https://images.printify.com/mockup/6b089511a6afac34150de014/72716/16566/tough-bitch-elite-cropped-hoodie.jpg?camera_label=front": "2026-12-15",
     "https://images-api.printify.com/mockup/6b0c8623c472ba26ef0fc667/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front": "2026-12-15",
     "https://images.printify.com/mockup/6b089a07db66d9659e068f9a/72716/16566/tough-bitch-queen-of-iron-cropped-hoodie.jpg?camera_label=front": "2026-12-15",
-    "https://images-api.printify.com/mockup/6b0c86e25593bee60b0bb47e/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front": "2026-12-15"
+    "https://images-api.printify.com/mockup/6b0c86e25593bee60b0bb47e/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front": "2026-12-15",
+    "https://images-api.printify.com/mockup/6b0c830b5593bee60b0baed9/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front": "2026-12-15"
   },
   "aviso": "2026-12-15"
 }
