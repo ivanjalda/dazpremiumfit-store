@@ -152,7 +152,13 @@
     catch (e) { return '$' + usd; }
   }
   function priceNow(p) { return p.offer && p.offer.price_usd ? p.offer.price_usd : p.price_usd; }
-  function addBizDays(d, n) { var x = new Date(d); while (n > 0) { x.setDate(x.getDate() + 1); var w = x.getDay(); if (w && w < 6) n--; } return x; }
+  function usHolidays(y) {  /* festivos federales de EE. UU. (sin reparto), regla de «observado»; igual que scripts/calendario_campanas.py */
+    var k = function (d) { return d.getFullYear() + '-' + d.getMonth() + '-' + d.getDate(); };
+    var obs = function (m, day) { var d = new Date(y, m, day), w = d.getDay(); if (w === 6) d.setDate(day - 1); if (w === 0) d.setDate(day + 1); return d; };
+    var nth = function (m, wd, n) { var d; if (n > 0) { d = new Date(y, m, 1); while (d.getDay() !== wd) d.setDate(d.getDate() + 1); d.setDate(d.getDate() + 7 * (n - 1)); } else { d = new Date(y, m + 1, 0); while (d.getDay() !== wd) d.setDate(d.getDate() - 1); } return d; };
+    return [obs(0, 1), nth(0, 1, 3), nth(1, 1, 3), nth(4, 1, -1), obs(5, 19), obs(6, 4), nth(8, 1, 1), nth(9, 1, 2), obs(10, 11), nth(10, 4, 4), obs(11, 25)].map(k);
+  }
+  function addBizDays(d, n) { var x = new Date(d), hol = {}; [x.getFullYear(), x.getFullYear() + 1].forEach(function (y) { usHolidays(y).forEach(function (h) { hol[h] = 1; }); }); while (n > 0) { x.setDate(x.getDate() + 1); var w = x.getDay(); if (w && w < 6 && !hol[x.getFullYear() + '-' + x.getMonth() + '-' + x.getDate()]) n--; } return x; }
   function etaDates() {   // misma fórmula que etaText() de app.js: hoy + 7 y + 22 días laborables
     var f = function (d) { return d.toLocaleDateString(L === 'es' ? 'es-ES' : 'en-US', { month: 'short', day: 'numeric' }); }, now = new Date();
     return [f(addBizDays(now, 7)), f(addBizDays(now, 22))];
