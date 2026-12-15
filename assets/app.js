@@ -11,6 +11,7 @@
   /* ---------- Textos ES / EN ---------- */
   const T = {
     es: {
+      tb1: 'Envío gratis', tb2: 'En todos los pedidos, directo a tu puerta', tb3: 'Pago 100 % seguro', tb4: 'Pago cifrado con Stripe', tb5: 'Reposición gratis', tb6: '¿Pieza dañada o equivocada? Otra gratis o todo tu dinero en 30 días', tb7: 'Calidad premium', tb8: 'Ropa de entrenamiento y suplementos esenciales',
       topbar: 'Envío gratis a EE. UU. y a todo el mundo · Hecho bajo pedido · Pago seguro',
       colors: 'colores', color: 'Color',
       hero_eyebrow: 'Marca deportiva americana · Registrada en EE. UU.',
@@ -80,8 +81,9 @@
       d_make: 'Detalles de confección', d_guide: 'Guía de tallas', d_ship: 'Envío y devoluciones', d_ship_t: 'Confección en 2–7 días laborables y envío internacional con seguimiento en 5–15 días laborables. Devolución o reposición gratuita si la pieza llega defectuosa.', d_material: 'Material', d_color: 'Color', d_made: 'Confeccionada bajo demanda, solo para ti.', zoom: 'Toca la imagen para ampliarla', camp_off: 'Ahora no hay ninguna campaña activa.'
     },
     en: {
+      tb1: 'Free shipping', tb2: 'On every order, straight to your door', tb3: '100% secure checkout', tb4: 'Encrypted payment with Stripe', tb5: 'Free replacement', tb6: 'Damaged or wrong item? Free replacement or full refund within 30 days', tb7: 'Premium standards', tb8: 'Training apparel and essential supplements',
       topbar: 'Free shipping to the USA · Made to order · Secure checkout',
-      colors: 'colours', color: 'Colour',
+      colors: 'colors', color: 'Color',
       hero_eyebrow: 'American sportswear brand · Registered in the USA',
       tr1_t: 'Free shipping', tr1_d: 'On every order, worldwide',
       tr2_t: 'Built to perform', tr2_d: 'Technical apparel made to order',
@@ -286,7 +288,7 @@
   /* ---------- Textos fijos y botones ---------- */
   function applyStatic() {
     document.documentElement.lang = S.lang;
-    $$('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
+    $$('[data-i18n]').forEach(el => { const v = t(el.dataset.i18n); if (v !== el.dataset.i18n) el.textContent = v; });
     $$('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
     $$('[data-i18n-aria]').forEach(el => { el.setAttribute('aria-label', t(el.dataset.i18nAria)); });
     $('#langBtn').innerHTML = S.lang === 'es' ? '<b>ES</b> | EN' : 'ES | <b>EN</b>';
