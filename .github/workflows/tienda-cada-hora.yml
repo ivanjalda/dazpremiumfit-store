@@ -36,6 +36,8 @@ jobs:
       GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      CALIDAD_FOTOS: "60"     # la nota de atractivo mira menos fotos por vuelta: el filtro de producto necesita cuota de Gemini
+      GATE_AI_BUDGET: "40"
       META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
       INTERESTPRINT_APPKEY: ${{ secrets.INTERESTPRINT_APPKEY }}
       INTERESTPRINT_APPSECRET: ${{ secrets.INTERESTPRINT_APPSECRET }}
