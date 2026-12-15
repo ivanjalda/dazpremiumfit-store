@@ -1,17 +1,17 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-15 09:56 UTC",
+  "updated": "2026-12-15 15:29 UTC",
   "totals": {
-    "catalogo": 1428,
-    "a_la_vista": 1291,
-    "disenos_a_la_vista": 1033,
+    "catalogo": 1440,
+    "a_la_vista": 1303,
+    "disenos_a_la_vista": 1039,
     "ocultos": 137,
     "ia_revisados": 1170,
-    "ia_pendientes": 244,
-    "con_boton_de_pago": 1291,
+    "ia_pendientes": 256,
+    "con_boton_de_pago": 1303,
     "sin_boton_de_pago": 0,
-    "seccion_dudosa": 57,
+    "seccion_dudosa": 53,
     "ventas_30_dias": 0,
     "visitas_30_dias": 0,
     "fotos_de_campana": 0
@@ -22,7 +22,7 @@
   },
   "suppliers": {
     "Printify": {
-      "visibles": 990,
+      "visibles": 1002,
       "ocultos": 86
     },
     "InterestPrint": {
@@ -98,38 +98,6 @@
   "top_sales": [],
   "top_views": [],
   "review": [
-    {
-      "id": "printify-6b120e3304085129d102fb66",
-      "n": "Esterilla de Entrenamiento Dpf Emblem",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b120e3304085129d102fb66/74936/20679/dpf-emblem-sweat-slay-repeat-10-training-mat.jpg?camera_label=front",
-      "c": "hombre/camiseta",
-      "pr": 110.99
-    },
-    {
-      "id": "printify-6b121cf924573cbcb50671bb",
-      "n": "Esterilla de Entrenamiento DPF Emblem",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b121cf924573cbcb50671bb/74936/20679/dpf-emblem-sweat-slay-repeat-10-training-mat.jpg?camera_label=front",
-      "c": "hombre/camiseta",
-      "pr": 110.99
-    },
-    {
-      "id": "printify-6b10f68f3b166503c904e68b",
-      "n": "Esterilla de Entrenamiento Dpf Emblem",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10f68f3b166503c904e68b/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
-      "c": "hombre/camiseta",
-      "pr": 110.99
-    },
-    {
-      "id": "printify-6b1104398712c7ce330f6e7a",
-      "n": "Esterilla de Entrenamiento Dpf Emblem",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b1104398712c7ce330f6e7a/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
-      "c": "hombre/camiseta",
-      "pr": 110.99
-    },
     {
       "id": "productifi-hyaluronic-acid-serum",
       "n": "Suero de Ácido Hialurónico",
@@ -1796,21 +1764,35 @@
     "CSV leído: shopify_productos.csv",
     "CSV leído: telegram.csv",
     "CSV leído: wish4.csv",
-    "Printify: 987 piezas leídas",
+    "Printify: 999 piezas leídas",
     "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 61 s",
-    "Productos en catálogo: 1428 · a la vista: 1291 · archivados: 135",
+    "⏱ lectura de proveedores: 88 s",
+    "Productos en catálogo: 1440 · a la vista: 1303 · archivados: 135",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
     "Campaña activa: gala-invierno · 126 ofertas · 24 regalos",
+    "IA: fallo con printify-6b1fafb1bb86e4a00a0201f8-black: gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually te",
     "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-flash-latest: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For )",
-    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 244",
-    "⏱ revisión con IA: 163 s",
-    "⏱ vigilante: 13 s",
+    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 256",
+    "⏱ revisión con IA: 194 s",
+    "⏱ vigilante: 16 s",
     "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
-    "Cambio actualizado: 1 USD = 0.9299 EUR",
+    "Stripe: enlace normal listo para printify-6b215cbd9a84451ada0b9f8d-black-sole",
+    "Stripe: enlace normal listo para printify-6b215cbd9a84451ada0b9f8d-white-sole",
+    "Stripe: enlace normal listo para printify-6b215cc5c9110a163a00ef34-black-sole",
+    "Stripe: enlace normal listo para printify-6b215cc5c9110a163a00ef34-white-sole",
+    "Stripe: enlace normal listo para printify-6b215ccbdb36b107b6079426-black-sole",
+    "Stripe: enlace normal listo para printify-6b215ccbdb36b107b6079426-white-sole",
+    "Stripe: enlace normal listo para printify-6b215cd185d1fdff2c02d1af-black-sole",
+    "Stripe: enlace normal listo para printify-6b215cd185d1fdff2c02d1af-white-sole",
+    "Stripe: enlace normal listo para printify-6b215cd75232263a2e00923b-black-sole",
+    "Stripe: enlace normal listo para printify-6b215cd75232263a2e00923b-white-sole",
+    "Stripe: enlace normal listo para printify-6b215cdcf39a2e616f0bff8d-black-sole",
+    "Stripe: enlace normal listo para printify-6b215cdcf39a2e616f0bff8d-white-sole",
+    "Stripe: 12 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 8 s",
+    "Cambio actualizado: 1 USD = 0.9317 EUR",
     "Listo."
   ]
 }

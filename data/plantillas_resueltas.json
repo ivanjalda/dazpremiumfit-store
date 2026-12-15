@@ -1394,7 +1394,8 @@
         1875
       ]
     },
-    "v": 2
+    "v": 3,
+    "para": "women"
   },
   "bolsa-cuerdas": {
     "blueprint_id": 414,
@@ -3397,5 +3398,48 @@
       ]
     },
     "v": 2
+  },
+  "zapatillas-hombre-malla": {
+    "blueprint_id": 1072,
+    "blueprint": "Men's Mesh Sneakers",
+    "provider_id": 90,
+    "provider": "Smart Printee",
+    "variant_ids": [
+      80914,
+      80915,
+      80916,
+      80917,
+      80918,
+      80919,
+      80920,
+      80921,
+      80922,
+      80923,
+      80924,
+      80925,
+      80926,
+      80927,
+      80928,
+      80929,
+      80930,
+      80931
+    ],
+    "position": "left_shoe",
+    "positions": [
+      "left_shoe",
+      "right_shoe"
+    ],
+    "areas": {
+      "left_shoe": [
+        1944,
+        1875
+      ],
+      "right_shoe": [
+        1944,
+        1875
+      ]
+    },
+    "v": 3,
+    "para": "men"
   }
 }

@@ -6087,6 +6087,60 @@
       },
       "date": "2026-12-15",
       "layout": 3
+    },
+    "2026-12-15_immortal-warrior-tiger-gold__zapatillas-hombre-malla.png": {
+      "status": "hecho",
+      "products": {
+        "zapatillas-hombre-malla": "6b215cbd9a84451ada0b9f8d"
+      },
+      "image_id": "6b215cbaa6e7b9ac0bb4fdec",
+      "layout": 3,
+      "date": "2026-12-15"
+    },
+    "2026-12-15_immortal-warrior-tiger-red__zapatillas-hombre-malla.png": {
+      "status": "hecho",
+      "products": {
+        "zapatillas-hombre-malla": "6b215cc5c9110a163a00ef34"
+      },
+      "image_id": "6b215cc1d36b8a863fa4691b",
+      "layout": 3,
+      "date": "2026-12-15"
+    },
+    "2026-12-15_immortal-warrior-tiger-white__zapatillas-hombre-malla.png": {
+      "status": "hecho",
+      "products": {
+        "zapatillas-hombre-malla": "6b215ccbdb36b107b6079426"
+      },
+      "image_id": "6b215cc8ed34d7468d32aa64",
+      "layout": 3,
+      "date": "2026-12-15"
+    },
+    "2026-12-15_tough-bitch-bunny-gold__zapatillas-mujer.png": {
+      "status": "hecho",
+      "products": {
+        "zapatillas-mujer": "6b215cd185d1fdff2c02d1af"
+      },
+      "image_id": "6b215cce2888671473ae627e",
+      "layout": 3,
+      "date": "2026-12-15"
+    },
+    "2026-12-15_tough-bitch-bunny-pink__zapatillas-mujer.png": {
+      "status": "hecho",
+      "products": {
+        "zapatillas-mujer": "6b215cd75232263a2e00923b"
+      },
+      "image_id": "6b215cd4cd5c7f25c20d98ca",
+      "layout": 3,
+      "date": "2026-12-15"
+    },
+    "2026-12-15_tough-bitch-bunny-violet__zapatillas-mujer.png": {
+      "status": "hecho",
+      "products": {
+        "zapatillas-mujer": "6b215cdcf39a2e616f0bff8d"
+      },
+      "image_id": "6b215cda988b28bbe2233aa8",
+      "layout": 3,
+      "date": "2026-12-15"
     }
   },
   "chest": {
@@ -6475,7 +6529,13 @@
     "v2|2026-12-14_immortal-warrior-born-to-fight-11__botella-calcetines.png|2602x1333|1|men": "6b1f3cddd2dcad508307322d",
     "v2|2026-12-14_immortal-warrior-train-insane-16__bolsa-gimnasio-mochila.png|1200x1800|1|men": "6b1f3ceb58245cdb00e7281e",
     "v2|2026-12-15_immortal-warrior-lift-heavy-11__botella-calcetines.png|2602x1333|1|men": "6b208ebed6fe33ad55b0f425",
-    "v2|2026-12-15_immortal-warrior-no-excuses-13__bolsa-gimnasio-mochila.png|1200x1800|1|men": "6b208ec477c69b41302dd65d"
+    "v2|2026-12-15_immortal-warrior-no-excuses-13__bolsa-gimnasio-mochila.png|1200x1800|1|men": "6b208ec477c69b41302dd65d",
+    "v3|2026-12-15_immortal-warrior-tiger-gold__zapatillas-hombre-malla.png|1944x1875|1|men|calzado": "6b215cbc22a31c8575771694",
+    "v3|2026-12-15_immortal-warrior-tiger-red__zapatillas-hombre-malla.png|1944x1875|1|men|calzado": "6b215cc47eff38459c3ad2eb",
+    "v3|2026-12-15_immortal-warrior-tiger-white__zapatillas-hombre-malla.png|1944x1875|1|men|calzado": "6b215cca317849dccb6f6aa6",
+    "v3|2026-12-15_tough-bitch-bunny-gold__zapatillas-mujer.png|1944x1875|1|women|calzado": "6b215cd0451a45e518daee5a",
+    "v3|2026-12-15_tough-bitch-bunny-pink__zapatillas-mujer.png|1944x1875|1|women|calzado": "6b215cd6380bc1f2a9bcff12",
+    "v3|2026-12-15_tough-bitch-bunny-violet__zapatillas-mujer.png|1944x1875|1|women|calzado": "6b215cdc20c5c611b9610500"
   },
   "color_count": {
     "gorra": {
@@ -6864,7 +6924,7 @@
     "1574": 1,
     "5665": 5,
     "947": 3,
-    "1219": 3,
+    "1219": 6,
     "414": 2,
     "588": 3,
     "6494": 3,
@@ -6922,6 +6982,7 @@
     "887": 3,
     "1724": 3,
     "1139": 3,
-    "5074": 3
+    "5074": 3,
+    "1072": 3
   }
 }
