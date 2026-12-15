@@ -186,3 +186,16 @@ def test_estudio_genera_png_transparentes_sin_caja():
         _, _, _, art = design_studio.make(random.Random(n), n * 2, set(), "men")
         art, _ = dr.limpiar_png(art)
         assert art.mode == "RGBA" and dr.validar_png(art)[0]
+
+
+def test_interruptor_juez(monkeypatch):
+    import gate_producto as g
+    llamadas = []
+    monkeypatch.setattr(g, "_foto_b64", lambda u: llamadas.append(u) or "x")
+    monkeypatch.setattr(g, "_gemini", lambda b: None)
+    monkeypatch.setattr(g, "_openai_vision", lambda *a, **k: None)
+    g._FALLOS_SEGUIDOS[0] = 0
+    for i in range(6):
+        assert g.juzgar_foto(f"http://x/{i}.jpg", {}, [100]) is None
+    assert len(llamadas) == 3
+    g._FALLOS_SEGUIDOS[0] = 0
