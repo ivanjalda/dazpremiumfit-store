@@ -83,6 +83,13 @@ JUEZ = ("You are the quality director of a premium US sportswear brand. Look ONL
         "completa=true if the whole product is visible and not cropped.")
 
 _PROV_FALLO = set()             # proveedores de visión que ya fallaron en esta vuelta
+DIAG = {}                       # por qué no se pudo verificar (contadores para el informe)
+
+
+def _diag(k, detalle=""):
+    DIAG[k] = DIAG.get(k, 0) + 1
+    if DIAG[k] <= 2:
+        log(f"diagnóstico {k}: {str(detalle)[:220]}")
 _MODELOS_OR = ["google/gemma-3-27b-it:free", "meta-llama/llama-3.2-11b-vision-instruct:free",
                "qwen/qwen2.5-vl-32b-instruct:free"]
 _MODELOS_GROQ = ["meta-llama/llama-4-scout-17b-16e-instruct", "meta-llama/llama-4-maverick-17b-128e-instruct"]
@@ -251,9 +258,10 @@ def _gemini(b64):
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0}})
         if out is None:
             _PROV_FALLO.add("gemini")          # cuota agotada o sin respuesta: no se insiste en esta vuelta
+            _diag("gemini_sin_respuesta", f"{getattr(ai_vision, 'LAST_ERROR', '')} · día agotado={getattr(ai_vision, 'DAY_LIMIT_HIT', None)}")
         return out
     except Exception as e:
-        log(f"gemini: {str(e)[:100]}")
+        _diag("gemini_excepcion", e)
         _PROV_FALLO.add("gemini")
         return None
 
@@ -304,7 +312,7 @@ def juzgar_foto(url, cache, presupuesto):
     try:
         b64 = _foto_b64(url)
     except Exception as e:
-        log(f"foto no descargable: {str(e)[:80]}")
+        _diag("foto_no_descargable", f"{url[:80]} {e}")
         return None
     presupuesto[0] -= 1
     out, juez = _gemini(b64), "gemini"
@@ -316,10 +324,12 @@ def juzgar_foto(url, cache, presupuesto):
                                    env("OPENROUTER_API_KEY"), _MODELOS_OR, b64,
                                    {"HTTP-Referer": "https://dazpremiumfit.com", "X-Title": "DPF gate"}), "openrouter"
     if not out:
+        _diag("nadie_pudo_juzgar", f"claves: gemini={bool(env('GEMINI_API_KEY'))} groq={bool(env('GROQ_API_KEY'))} openrouter={bool(env('OPENROUTER_API_KEY'))}")
         return None
     real, plano, caja = out.get("realista"), out.get("plano"), out.get("caja")
     logo, marca = str(out.get("logo") or "").lower(), out.get("marca_ajena")
     if not all(isinstance(x, bool) for x in (real, plano, caja, marca)) or logo not in ("pequeno", "correcto", "enorme"):
+        _diag("respuesta_rara", json.dumps(out)[:200])
         return None                            # respuesta rara: no se fía → sin verificar
     mot = []
     if not real or plano:
@@ -525,6 +535,7 @@ def revisar_catalogo(products, ocultar, seco=False, presupuesto=None, tope_ocult
         res["ocultados"] += 1
     res["frenados"] = max(0, len(cand) - limite)
     res["fuera_de_banda"] = len(st["fuera_de_banda"])
+    res["diagnostico"] = dict(DIAG)
     guardar(st)
     return res
 

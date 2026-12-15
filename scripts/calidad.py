@@ -32,6 +32,8 @@ NOW = datetime.now(timezone.utc)
 TODAY = NOW.strftime("%Y-%m-%d")
 MAX_SAME_GARMENT = 2   # mismo modelo y color
 MAX_SAME_MODEL = 3     # mismo modelo, cualquier color o logo
+MAX_SAME_MODEL_CALZADO = 6      # zapatillas de marca (tigre / conejo): son 2 colores de suela por diseño
+MODELOS_CALZADO = {"bp1219", "bp1072", "bp2768"}
 CHECK_V = 3            # versión de la revisión (al subirla se vuelve a mirar todo). 3 = nota de atractivo
 NOTA_MINIMA_DEFECTO = 7.0   # mínimo para publicar si config.json no dice otra cosa
 MAX_FOTOS_REVISADAS = 3     # fotos de un mismo producto que se miran como máximo (la principal + 2)
@@ -380,9 +382,10 @@ def main():
     for p in vis:
         model[model_of(p, tpl_names)].append(p)
     for m, items in model.items():
-        if m and len(items) > MAX_SAME_MODEL:
-            for p in sorted(items, key=score, reverse=True)[MAX_SAME_MODEL:]:
-                drop(p, f"en espera: ya hay {MAX_SAME_MODEL} del mismo modelo")
+        lim = MAX_SAME_MODEL_CALZADO if m in MODELOS_CALZADO else MAX_SAME_MODEL
+        if m and len(items) > lim:
+            for p in sorted(items, key=score, reverse=True)[lim:]:
+                drop(p, f"en espera: ya hay {lim} del mismo modelo")
 
     # 3c) FILTRO DE PRODUCTO (gate_producto.py): lo ya rechazado se vuelve a ocultar (el motor recalcula «hidden» cada
     #     hora) y se repasa lo que está a la vista (foto real, diseño sin caja, logo, línea de marca, repetidos).

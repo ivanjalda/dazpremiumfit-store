@@ -35,6 +35,8 @@ def log(msg):
 
 
 MAX_PER_MODEL = 3  # nunca más de 3 productos del mismo modelo (aunque cambie el color o el logo)
+# calzado de marca (tigre = hombre, conejo = mujer): hasta 6 diseños por modelo (zapatilla robusta de malla / piel)
+MAX_BY_BP = {1219: 6, 1072: 6, 2768: 6}
 
 
 def _tokens(t):
@@ -582,7 +584,7 @@ def main():
         log(f"Arreglo de diseños pendiente: {str(ex)[:160]}")
     save_json("disenos.json", registry)
     mc = model_counts(registry, cache)
-    full_models = lambda: {int(b) for b, n in mc.items() if n >= MAX_PER_MODEL}
+    full_models = lambda: {int(b) for b, n in mc.items() if n >= MAX_BY_BP.get(int(b), MAX_PER_MODEL)}
     for f in pending:
         if created_total >= limit:
             break
