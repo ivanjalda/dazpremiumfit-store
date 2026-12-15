@@ -1,10 +1,12 @@
 {
-  "fecha": "2026-12-15T15:03+00:00",
-  "articulos": 1374,
-  "excluir": [],
+  "fecha": "2026-12-15T15:59+00:00",
+  "articulos": 1330,
+  "excluir": [
+    "printify-6b0e44ab065c1d56f00b6e24"
+  ],
   "motivos": {
-    "printify-6b10f6a04c73e0ae93050eda-true-royal": [
-      "pieza oculta en la tienda"
+    "printify-6b0e44ab065c1d56f00b6e24": [
+      "nombra otra marca (supreme)"
     ],
     "printify-6b0f6b9e41c1cef1da044782-white": [
       "pieza oculta en la tienda"
@@ -121,6 +123,12 @@
     },
     {
       "fecha": "2026-12-06",
+      "pieza": "printify-6b0f6ba615fe140531057cdf-white",
+      "instagram": "18138536884670751",
+      "facebook": "1491111907418427_122104632663566119"
+    },
+    {
+      "fecha": "2026-12-06",
       "pieza": "printify-6b10f6bc60d166c9390b4822",
       "instagram": "18138536884670751",
       "facebook": "1491111907418427_122104632663566119"
@@ -176,7 +184,7 @@
   ],
   "fuera": {
     "robots_google": true,
-    "catalogo_publicado": 687
+    "catalogo_publicado": 665
   },
   "fotos_ok": {
     "https://images-api.printify.com/mockup/6b135f6f1fc560002406be14/261737/160248/immortal-warrior-discipline-over-motivation-6-long-sleeve-tee.jpg?camera_label=front": "2026-12-07",
@@ -482,7 +490,9 @@
     "https://images-api.printify.com/mockup/6b10f6a04c73e0ae93050eda/157970/146413/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=front-side": "2026-12-15",
     "https://images-api.printify.com/mockup/6b11045c7f90fedd960aa372/221410/146242/immortal-warrior-outwork-everyone-3-windbreaker.jpg?camera_label=back": "2026-12-15",
     "https://images-api.printify.com/mockup/6b0f6bc515fe140531057d03/91323/67032/tough-bitch-elegance-in-motion-2-womens-training-shorts.jpg?camera_label=person-front": "2026-12-15",
-    "https://images.printify.com/mockup/6b089511a6afac34150de014/72716/16566/tough-bitch-elite-cropped-hoodie.jpg?camera_label=front": "2026-12-15"
+    "https://images.printify.com/mockup/6b089511a6afac34150de014/72716/16566/tough-bitch-elite-cropped-hoodie.jpg?camera_label=front": "2026-12-15",
+    "https://images-api.printify.com/mockup/6b0c8623c472ba26ef0fc667/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front": "2026-12-15",
+    "https://images.printify.com/mockup/6b089a07db66d9659e068f9a/72716/16566/tough-bitch-queen-of-iron-cropped-hoodie.jpg?camera_label=front": "2026-12-15"
   },
   "aviso": "2026-12-15"
 }
