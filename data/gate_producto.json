@@ -2177,6 +2177,30 @@
       "fecha": "2026-12-15",
       "precio_fuera_de_banda": false,
       "precio_bloquea": true
+    },
+    "printify-6b0c830b5593bee60b0baed9": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b0c830b5593bee60b0baed9/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front",
+      "fecha": "2026-12-15",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": false
+    },
+    "printify-6b215cd75232263a2e00923b-white-sole": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b215cd75232263a2e00923b/92343/74749/tough-bitch-bunny-pink-womens-training-sneakers.jpg?camera_label=both-angle",
+      "fecha": "2026-12-15",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": true
     }
   },
   "fotos": {},
@@ -2716,15 +2740,13 @@
     "fecha": "2026-12-15",
     "seco": false,
     "propuestos": [],
-    "rechazados": [
-      "Esterilla de Entrenamiento Dpf Emblem → precio 110.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $); la foto no se pudo verificar (sin juez de IA disponible o sin cu",
-      "Zapatillas Immortal Warrior 2 · Negro → calzado de mujer (modelo de proveedor de mujer) en la sección de hombre; la foto no se pudo verificar (sin juez de IA disponible o sin cuota"
-    ],
+    "rechazados": [],
     "sin_verificar": [
       "Termo Immortal Warrior Lift · Plata → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
-      "Zapatillas Immortal Warrior Tiger · Black Sole → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
-      "Zapatillas Immortal Warrior Tiger · Black Sole → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
-      "Zapatillas Tough Bitch Bunny · Black Sole → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
+      "Zapatillas de Entrenamiento Immortal Warrior · Bla → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
+      "Zapatillas de Entrenamiento Immortal Warrior · Bla → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
+      "Zapatillas Tough Bitch Bunny · White Sole → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
+      "Gorro Emblem Earn Your · Azul Marino → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
       "Camiseta de tirantes Emblem Slay → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
       "Chaqueta con Cremallera Queen Of Iron → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
     ],
