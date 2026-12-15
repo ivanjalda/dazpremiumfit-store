@@ -2013,6 +2013,57 @@
       "fecha": "2026-12-15",
       "precio_fuera_de_banda": false,
       "precio_bloquea": true
+    },
+    "printify-6b0c86e25593bee60b0bb47e": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b0c86e25593bee60b0bb47e/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front",
+      "fecha": "2026-12-15",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": false
+    },
+    "printify-6b135f89bd6cc083700b3e58": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 110.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $)",
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b135f89bd6cc083700b3e58/74936/20993/tough-bitch-built-different-10-training-mat.jpg?camera_label=context",
+      "fecha": "2026-12-15",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
+    },
+    "printify-6b10cc4c880d9c08ef0b1ac8": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 110.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $)",
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b10cc4c880d9c08ef0b1ac8/74936/20993/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=context",
+      "fecha": "2026-12-15",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
+    },
+    "printify-6b0f7d6dfb460b59d902c926": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 94.99 $ por encima de la banda de EE. UU. para shorts (22–42 $)",
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b0f7d6dfb460b59d902c926/400176/145440/tough-bitch-elegance-in-motion-2-biker-shorts.jpg?camera_label=back",
+      "fecha": "2026-12-15",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
     }
   },
   "fotos": {},
@@ -2478,6 +2529,27 @@
       "margen": 20.5,
       "motivo": "precio 60.99 $ por encima de la banda de EE. UU. para leggings/mallas (28–55 $)",
       "fecha": "2026-12-15"
+    },
+    "printify-6b135f89bd6cc083700b3e58": {
+      "nombre": "Mat de Entrenamiento Tough Bitch",
+      "precio": 110.99,
+      "margen": 42.2,
+      "motivo": "precio 110.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $)",
+      "fecha": "2026-12-15"
+    },
+    "printify-6b10cc4c880d9c08ef0b1ac8": {
+      "nombre": "Esterilla de Entrenamiento Dpf Emblem",
+      "precio": 110.99,
+      "margen": 42.2,
+      "motivo": "precio 110.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $)",
+      "fecha": "2026-12-15"
+    },
+    "printify-6b0f7d6dfb460b59d902c926": {
+      "nombre": "Shorts de Ciclista Elegance In Motion",
+      "precio": 94.99,
+      "margen": 20.6,
+      "motivo": "precio 94.99 $ por encima de la banda de EE. UU. para shorts (22–42 $)",
+      "fecha": "2026-12-15"
     }
   },
   "ultimo_informe": {
@@ -2511,14 +2583,13 @@
     "seco": false,
     "propuestos": [],
     "rechazados": [
-      "Zapatillas Immortal Warrior Iron Never Lies 3 · Bl → calzado de mujer (modelo de proveedor de mujer) en la sección de hombre; la foto no se pudo verificar (sin juez de IA disponible o sin cuota",
-      "Zapatillas Emblem Lift Heavy 2 · Negro → calzado de mujer (modelo de proveedor de mujer) en la sección de hombre; la foto no se pudo verificar (sin juez de IA disponible o sin cuota",
-      "Camiseta Manga Larga Immortal Warrior → repetido: mismo modelo y diseño que «Camiseta de Manga Larga Immortal Warrior»; la foto no se pudo verificar (sin juez de IA disponible o si"
+      "Mat de Entrenamiento Tough Bitch → precio 110.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $); la foto no se pudo verificar (sin juez de IA disponible o sin cu",
+      "Esterilla de Entrenamiento Dpf Emblem → precio 110.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $); la foto no se pudo verificar (sin juez de IA disponible o sin cu",
+      "Shorts de Ciclista Elegance In Motion → precio 94.99 $ por encima de la banda de EE. UU. para shorts (22–42 $); la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
     ],
     "sin_verificar": [
       "Termo Immortal Warrior Lift · Plata → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
       "Zapatillas Immortal Warrior Tiger · Black Sole → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
-      "Zapatillas Tough Bitch Bunny · Black Sole → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
       "Gorro Emblem Earn Your · Azul Marino → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
       "Camiseta de tirantes Emblem Slay → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
       "Chaqueta con Cremallera Queen Of Iron → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
