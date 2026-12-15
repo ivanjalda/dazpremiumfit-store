@@ -20656,6 +20656,92 @@
         "llamativo": 1.0
       },
       "fecha": "2026-12-15"
+    },
+    "v3|https://images-api.printify.com/mockup/6b135f89bd6cc083700b3e58/74936/20993/tough-bitch-built-different-10-training-mat.jpg?camera_label=context|0|0|0": {
+      "ok": true,
+      "motivo": "renderizado artificial plano y falta de un logotipo o diseño distintivo de marca",
+      "nota": 7.1,
+      "criterios": {
+        "composicion": 7.0,
+        "nitidez": 8.0,
+        "sin_distorsion": 8.0,
+        "encuadre": 7.0,
+        "armonia_color": 7.0,
+        "llamativo": 5.0
+      },
+      "fecha": "2026-12-15"
+    },
+    "v3|https://images-api.printify.com/mockup/6b10cc4c880d9c08ef0b1ac8/74936/20993/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=context|0|0|0": {
+      "ok": true,
+      "motivo": "Falta un logotipo de marca visible y el encuadre cenital cenital es plano.",
+      "nota": 7.1,
+      "criterios": {
+        "composicion": 7.0,
+        "nitidez": 8.0,
+        "sin_distorsion": 9.0,
+        "encuadre": 6.0,
+        "armonia_color": 7.0,
+        "llamativo": 5.0
+      },
+      "fecha": "2026-12-15"
+    },
+    "v3|https://images-api.printify.com/mockup/6b10f68360d166c9390b471c/116425/109990/dpf-emblem-earn-your-body-5-beanie.jpg?camera_label=person-1-back|0|1|0": {
+      "ok": false,
+      "motivo": "se ve la parte trasera de la gorra sin el logo principal y con fondo transparente poco profesional",
+      "nota": 4.8,
+      "criterios": {
+        "composicion": 3.0,
+        "nitidez": 8.0,
+        "sin_distorsion": 7.0,
+        "encuadre": 4.0,
+        "armonia_color": 5.0,
+        "modelo": 3.0,
+        "llamativo": 2.0
+      },
+      "fecha": "2026-12-15"
+    },
+    "v3|https://images-api.printify.com/mockup/6b10f68360d166c9390b471c/116425/109382/dpf-emblem-earn-your-body-5-beanie.jpg?camera_label=front|0|1|0": {
+      "ok": false,
+      "motivo": "El logotipo bordado es demasiado pequeño y pierde impacto visual.",
+      "nota": 6.6,
+      "criterios": {
+        "composicion": 6.0,
+        "nitidez": 7.0,
+        "sin_distorsion": 8.0,
+        "encuadre": 8.0,
+        "armonia_color": 7.0,
+        "llamativo": 3.0
+      },
+      "fecha": "2026-12-15"
+    },
+    "v3|https://images-api.printify.com/mockup/6b10be4424970dfabc07180c/171930/121555/dpf-emblem-sweat-slay-repeat-3-racerback-tank.jpg?camera_label=left-chest|0|0|0": {
+      "ok": false,
+      "motivo": "Es un dibujo técnico plano sin diseño ni aspecto de producto real para tienda.",
+      "nota": 5.9,
+      "criterios": {
+        "composicion": 3.0,
+        "nitidez": 8.0,
+        "sin_distorsion": 10.0,
+        "encuadre": 6.0,
+        "armonia_color": 5.0,
+        "llamativo": 2.0
+      },
+      "fecha": "2026-12-15"
+    },
+    "v3|https://images-api.printify.com/mockup/6b10be389a01d340b505e84b/116425/109990/dpf-emblem-earn-your-body-5-beanie.jpg?camera_label=person-1-back|0|1|0": {
+      "ok": false,
+      "motivo": "la gorra se muestra de espaldas y no se ve el logo principal",
+      "nota": 4.1,
+      "criterios": {
+        "composicion": 3.0,
+        "nitidez": 6.0,
+        "sin_distorsion": 5.0,
+        "encuadre": 4.0,
+        "armonia_color": 5.0,
+        "modelo": 4.0,
+        "llamativo": 2.0
+      },
+      "fecha": "2026-12-15"
     }
   }
 }
