@@ -262,7 +262,7 @@
     "_nota": "Calibrado el 08/12/2026 con las primeras 220 fotos revisadas: media 5,4; con mínimo 7 se ocultaría el 94 % del catálogo. Se oculta por debajo de 4,5 (fallos reales: texto cortado, artefactos, estampado mal puesto). La nota ordena el catálogo (lo más atractivo primero). Subir el mínimo hacia 7 cuando haya fotos mejores (decisión del dueño)."
   },
   "ai": {
-    "model": "gemini-2.5-flash-lite",
+    "model": "gemini-3.5-flash-lite",
     "enrich_per_run": 150,
     "pause_seconds": 5,
     "minutes_per_run": 20
@@ -316,7 +316,7 @@
   "studio": {
     "enabled": true,
     "per_run": 12,
-    "model": "gemini-2.5-flash-image",
+    "model": "gemini-3.1-flash-image",
     "blocked_on": "2026-12-16",
     "blocked_reason": "bloqueado: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://a"
   },
