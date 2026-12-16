@@ -2487,6 +2487,31 @@
       "fecha": "2026-12-16",
       "precio_fuera_de_banda": false,
       "precio_bloquea": true
+    },
+    "printify-6b215cd185d1fdff2c02d1af-white-sole": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b215cd185d1fdff2c02d1af/92343/74749/tough-bitch-bunny-gold-womens-training-sneakers.jpg?camera_label=both-angle",
+      "fecha": "2026-12-16",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": true
+    },
+    "printify-6b0e44e6a0fe8901c6061c33-dark-smoke-grey": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 89.99 $ por encima de la banda de EE. UU. para compresion (28–58 $)",
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b0e44e6a0fe8901c6061c33/157167/118869/immortal-warrior-no-excuses-2-compression-top.jpg?camera_label=front-side",
+      "fecha": "2026-12-16",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
     }
   },
   "fotos": {
@@ -3856,6 +3881,13 @@
       "margen": 27.4,
       "motivo": "precio 62.99 $ por encima de la banda de EE. UU. para mochila/bolsa (22–60 $)",
       "fecha": "2026-12-16"
+    },
+    "printify-6b0e44e6a0fe8901c6061c33-dark-smoke-grey": {
+      "nombre": "Compresión Immortal Warrior No Excuses 2 · Dark Smoke Grey",
+      "precio": 89.99,
+      "margen": 20.5,
+      "motivo": "precio 89.99 $ por encima de la banda de EE. UU. para compresion (28–58 $)",
+      "fecha": "2026-12-16"
     }
   },
   "ultimo_informe": {
@@ -3890,11 +3922,13 @@
     "propuestos": [
       "Zapatillas de Entrenamiento Immortal Warrior · Bla",
       "Zapatillas Immortal Warrior Tiger · Black Sole",
-      "Zapatillas Tough Bitch Bunny · White Sole",
       "Zapatillas Tough Bitch Bunny · Black Sole"
     ],
-    "rechazados": [],
+    "rechazados": [
+      "Compresión Immortal Warrior No Excuses 2 · Dark Sm → precio 89.99 $ por encima de la banda de EE. UU. para compresion (28–58 $); la foto no se pudo verificar (sin juez de IA disponible o sin cu"
+    ],
     "sin_verificar": [
+      "Zapatillas Tough Bitch Bunny · White Sole → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
       "Shorts Tough Bitch Glutes · Negro → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
     ],
     "aprobados_a_las_24h": [],
