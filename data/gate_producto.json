@@ -3128,6 +3128,33 @@
       "fecha": "2026-12-16",
       "precio_fuera_de_banda": true,
       "precio_bloquea": true
+    },
+    "printify-6b14affa181163dae20b572e": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "dibujo plano o render digital (detector de píxeles)"
+      ],
+      "avisos": [
+        "precio 92.99 $ por encima de la banda de EE. UU. para compresion (28–58 $)"
+      ],
+      "foto": "https://images-api.printify.com/mockup/6b14affa181163dae20b572e/401791/148252/immortal-warrior-iron-never-lies-5-compression-tights.jpg?camera_label=back-left-leg",
+      "fecha": "2026-12-16",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": false
+    },
+    "printify-6b0e44ef065c1d56f00b6ec7-seam-thread-color-automatically-matched-to-design": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 67.99 $ por encima de la banda de EE. UU. para compresion (28–58 $)",
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b0e44ef065c1d56f00b6ec7/72432/8382/immortal-warrior-train-insane-3-compression-tights.jpg?camera_label=front",
+      "fecha": "2026-12-16",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
     }
   },
   "fotos": {
@@ -4656,6 +4683,20 @@
         "logo": "pequeno",
         "marca_ajena": false
       }
+    },
+    "https://images-api.printify.com/mockup/6b14affa181163dae20b572e/401791/147216/immortal-warrior-iron-never-lies-5-compression-tights.jpg?camera_label=back": {
+      "v": 1,
+      "ok": false,
+      "motivo": "dibujo plano o render digital (detector de píxeles)",
+      "juez": "pixeles",
+      "fecha": "2026-12-16"
+    },
+    "https://images-api.printify.com/mockup/6b14affa181163dae20b572e/401791/148252/immortal-warrior-iron-never-lies-5-compression-tights.jpg?camera_label=back-left-leg": {
+      "v": 1,
+      "ok": false,
+      "motivo": "dibujo plano o render digital (detector de píxeles)",
+      "juez": "pixeles",
+      "fecha": "2026-12-16"
     }
   },
   "fuera_de_banda": {
@@ -5484,6 +5525,13 @@
       "margen": 27.9,
       "motivo": "precio 42.99 $ por encima de la banda de EE. UU. para shorts (22–42 $)",
       "fecha": "2026-12-16"
+    },
+    "printify-6b0e44ef065c1d56f00b6ec7-seam-thread-color-automatically-matched-to-design": {
+      "nombre": "Mallas Immortal Warrior Train Insane · Seam Thread Color Automatically Matched To Design",
+      "precio": 67.99,
+      "margen": 32.1,
+      "motivo": "precio 67.99 $ por encima de la banda de EE. UU. para compresion (28–58 $)",
+      "fecha": "2026-12-16"
     }
   },
   "ultimo_informe": {
@@ -5528,15 +5576,12 @@
     "propuestos": [
       "Zapatillas de Entrenamiento Immortal Warrior · Bla",
       "Zapatillas Immortal Warrior Tiger · Black Sole",
-      "Zapatillas Tough Bitch Bunny · White Sole",
-      "Zapatillas Tough Bitch Bunny · Black Sole"
+      "Zapatillas Tough Bitch Bunny · White Sole"
     ],
-    "rechazados": [],
-    "sin_verificar": [
-      "Zapatillas Immortal Warrior Born · Negro → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
-      "Camiseta Tough Bitch Bunny · Rojo → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
-      "Camiseta Tirantes Tough Bitch Bunny → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+    "rechazados": [
+      "Mallas Immortal Warrior Train Insane · Seam Thread → precio 67.99 $ por encima de la banda de EE. UU. para compresion (28–58 $); la foto no se pudo verificar (sin juez de IA disponible o sin cu"
     ],
+    "sin_verificar": [],
     "aprobados_a_las_24h": [],
     "bloqueados_a_las_24h": []
   }
