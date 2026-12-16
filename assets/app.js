@@ -489,7 +489,9 @@
       for (const p of top) { const k = p.cg || p.fam || p.id; if (seen.has(k) || !imgs(p)[0]) continue; seen.add(k); win.push(p); if (win.length === 5) break; }
       hero = `<div class="hero-mosaic">${win.map(p => `<img src="${esc(imgs(p)[0])}" alt="" loading="eager">`).join('')}</div>`;
     }
-    const sel = varied(picks(S.camp.gifts && S.camp.gifts.length ? S.camp.gifts : S.camp.offers), 4);
+    /* si la guardia del catálogo ocultó regalos elegidos (antes quedaba 1 de 24), se completa con las ofertas visibles */
+    const gpool = picks(S.camp.gifts);
+    const sel = varied(gpool.length >= 4 ? gpool : gpool.concat(picks(S.camp.offers).filter(p => !gpool.includes(p))), 4);
     const used = new Set(sel.map(p => p.cg || p.id));  /* nada se repite en la portada */
     const free = p => !used.has(p.cg || p.id) && imgs(p)[0];
     const men = top.find(p => only(p, 'hombre') && free(p));
