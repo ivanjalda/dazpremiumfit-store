@@ -530,7 +530,7 @@
         "fecha": "2026-12-16",
         "foto": "https://images-api.printify.com/mockup/6b20b96e7a14ae396a0277aa/87246/57450/immortal-warrior-lift-heavy-11-water-bottle.jpg?camera_label=front"
       },
-      "hidden_reason": "calidad: gate: sin verificar (la foto no se pudo verificar (sin juez de IA disponible o sin cuota))"
+      "hidden_reason": "calidad: foto no pasa la revisión: Es un mockup genérico de botella y el diseño no cubre la prenda entera."
     },
     {
       "id": "printify-6b1f58f41aa6d4566809ea59",
@@ -4534,8 +4534,8 @@
       "images_model": [],
       "visual_verified": false,
       "display_images": [
-        "https://images-api.printify.com/mockup/6b21e1a2b4badc5d670b6f9d/149563/120820/immortal-warrior-born-to-fight-14-training-sneakers.jpg?camera_label=left-and-right-top",
         "https://images-api.printify.com/mockup/6b21e1a2b4badc5d670b6f9d/149563/120833/immortal-warrior-born-to-fight-14-training-sneakers.jpg?camera_label=left-shoe-outside",
+        "https://images-api.printify.com/mockup/6b21e1a2b4badc5d670b6f9d/149563/120820/immortal-warrior-born-to-fight-14-training-sneakers.jpg?camera_label=left-and-right-top",
         "https://images-api.printify.com/mockup/6b21e1a2b4badc5d670b6f9d/149563/120834/immortal-warrior-born-to-fight-14-training-sneakers.jpg?camera_label=left-shoe-inside",
         "https://images-api.printify.com/mockup/6b21e1a2b4badc5d670b6f9d/149563/120827/immortal-warrior-born-to-fight-14-training-sneakers.jpg?camera_label=right-shoe-inside"
       ],
@@ -4580,7 +4580,21 @@
         "calzado-hombre/zapatillas-hombre"
       ],
       "page": false,
-      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
+      "atractivo": {
+        "nota": 7.3,
+        "criterios": {
+          "composicion": 7.0,
+          "nitidez": 8.0,
+          "sin_distorsion": 9.0,
+          "encuadre": 8.0,
+          "armonia_color": 6.0,
+          "llamativo": 5.0
+        },
+        "v": 3,
+        "fecha": "2026-12-16",
+        "foto": "https://images-api.printify.com/mockup/6b21e1a2b4badc5d670b6f9d/149563/120833/immortal-warrior-born-to-fight-14-training-sneakers.jpg?camera_label=left-shoe-outside"
+      },
+      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
       "id": "printify-6b21e1a2b4badc5d670b6f9d-white",
@@ -4665,9 +4679,9 @@
       "images_model": [],
       "visual_verified": false,
       "display_images": [
+        "https://images-api.printify.com/mockup/6b21e1a2b4badc5d670b6f9d/149606/120834/immortal-warrior-born-to-fight-14-training-sneakers.jpg?camera_label=left-shoe-inside",
         "https://images-api.printify.com/mockup/6b21e1a2b4badc5d670b6f9d/149606/120820/immortal-warrior-born-to-fight-14-training-sneakers.jpg?camera_label=left-and-right-top",
         "https://images-api.printify.com/mockup/6b21e1a2b4badc5d670b6f9d/149606/120833/immortal-warrior-born-to-fight-14-training-sneakers.jpg?camera_label=left-shoe-outside",
-        "https://images-api.printify.com/mockup/6b21e1a2b4badc5d670b6f9d/149606/120834/immortal-warrior-born-to-fight-14-training-sneakers.jpg?camera_label=left-shoe-inside",
         "https://images-api.printify.com/mockup/6b21e1a2b4badc5d670b6f9d/149606/120827/immortal-warrior-born-to-fight-14-training-sneakers.jpg?camera_label=right-shoe-inside"
       ],
       "available": false,
@@ -4711,7 +4725,21 @@
         "calzado-hombre/zapatillas-hombre"
       ],
       "page": false,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "atractivo": {
+        "nota": 7.8,
+        "criterios": {
+          "composicion": 8.0,
+          "nitidez": 8.0,
+          "sin_distorsion": 9.0,
+          "encuadre": 9.0,
+          "armonia_color": 7.0,
+          "llamativo": 5.0
+        },
+        "v": 3,
+        "fecha": "2026-12-16",
+        "foto": "https://images-api.printify.com/mockup/6b21e1a2b4badc5d670b6f9d/149606/120834/immortal-warrior-born-to-fight-14-training-sneakers.jpg?camera_label=left-shoe-inside"
+      },
+      "hidden_reason": "calidad: gate: logo o diseño diminuto o prenda lisa"
     },
     {
       "id": "printify-6b1ca7219b4f81664e0cba9d",
@@ -5769,7 +5797,21 @@
       "stripe_price_cents": 3499,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "atractivo": {
+        "nota": 7.4,
+        "criterios": {
+          "composicion": 7.0,
+          "nitidez": 8.0,
+          "sin_distorsion": 9.0,
+          "encuadre": 8.0,
+          "armonia_color": 7.0,
+          "llamativo": 5.0
+        },
+        "v": 3,
+        "fecha": "2026-12-16",
+        "foto": "https://images-api.printify.com/mockup/6b20c7357a14ae396a028a34/87246/57450/immortal-warrior-lift-heavy-11-water-bottle.jpg?camera_label=front"
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: Es un mockup digital genérico, no una prenda textil estampada entera."
     },
     {
       "id": "printify-6b20d2b6427b60158d07493a",
@@ -5853,7 +5895,21 @@
       "stripe_price_cents": 3499,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "atractivo": {
+        "nota": 7.4,
+        "criterios": {
+          "composicion": 7.0,
+          "nitidez": 8.0,
+          "sin_distorsion": 9.0,
+          "encuadre": 8.0,
+          "armonia_color": 7.0,
+          "llamativo": 5.0
+        },
+        "v": 3,
+        "fecha": "2026-12-16",
+        "foto": "https://images-api.printify.com/mockup/6b20d2b6427b60158d07493a/87246/57450/immortal-warrior-lift-heavy-11-water-bottle.jpg?camera_label=front"
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: Es un mockup básico de botella y la imagen está cortada en los laterales del diseño."
     },
     {
       "id": "printify-6b20d5bab1a5ade93f0c651d",
@@ -5937,7 +5993,21 @@
       "stripe_price_cents": 3499,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "atractivo": {
+        "nota": 7.4,
+        "criterios": {
+          "composicion": 7.0,
+          "nitidez": 8.0,
+          "sin_distorsion": 9.0,
+          "encuadre": 8.0,
+          "armonia_color": 7.0,
+          "llamativo": 5.0
+        },
+        "v": 3,
+        "fecha": "2026-12-16",
+        "foto": "https://images-api.printify.com/mockup/6b20d5bab1a5ade93f0c651d/87246/57450/immortal-warrior-lift-heavy-11-water-bottle.jpg?camera_label=front"
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: Es un mockup básico de botella y la imagen está cortada en la parte inferior."
     },
     {
       "id": "printify-6b1b586153a560b56e0da3e5",
@@ -6524,7 +6594,21 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: gate: sin verificar (la foto no se pudo verificar (sin juez de IA disponible o sin cuota))"
+      "atractivo": {
+        "nota": 7.9,
+        "criterios": {
+          "composicion": 8.0,
+          "nitidez": 8.0,
+          "sin_distorsion": 8.0,
+          "encuadre": 9.0,
+          "armonia_color": 7.0,
+          "llamativo": 7.0
+        },
+        "v": 3,
+        "fecha": "2026-12-16",
+        "foto": "https://images-api.printify.com/mockup/6b215cbd9a84451ada0b9f8d/80914/59688/immortal-warrior-tiger-gold-mesh-training-sneakers.jpg?camera_label=left-and-right-angle"
+      },
+      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
     },
     {
       "id": "printify-6b215cbd9a84451ada0b9f8d-white-sole",
@@ -6690,6 +6774,20 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
+      "atractivo": {
+        "nota": 7.9,
+        "criterios": {
+          "composicion": 8.0,
+          "nitidez": 8.0,
+          "sin_distorsion": 9.0,
+          "encuadre": 9.0,
+          "armonia_color": 7.0,
+          "llamativo": 6.0
+        },
+        "v": 3,
+        "fecha": "2026-12-16",
+        "foto": "https://images-api.printify.com/mockup/6b215cbd9a84451ada0b9f8d/80915/64445/immortal-warrior-tiger-gold-mesh-training-sneakers.jpg?camera_label=left-and-right-angle"
+      },
       "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
@@ -6856,7 +6954,21 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: gate: sin verificar (la foto no se pudo verificar (sin juez de IA disponible o sin cuota))"
+      "atractivo": {
+        "nota": 8.8,
+        "criterios": {
+          "composicion": 9.0,
+          "nitidez": 9.0,
+          "sin_distorsion": 9.0,
+          "encuadre": 9.0,
+          "armonia_color": 9.0,
+          "llamativo": 8.0
+        },
+        "v": 3,
+        "fecha": "2026-12-16",
+        "foto": "https://images-api.printify.com/mockup/6b215cc5c9110a163a00ef34/80914/59688/immortal-warrior-tiger-red-mesh-training-sneakers.jpg?camera_label=left-and-right-angle"
+      },
+      "hidden_reason": "calidad: esperando tu sí en Telegram"
     },
     {
       "id": "printify-6b215cc5c9110a163a00ef34-white-sole",
@@ -6980,6 +7092,20 @@
       "fixed_cats": [
         "calzado-hombre/zapatillas-hombre"
       ],
+      "atractivo": {
+        "nota": 7.7,
+        "criterios": {
+          "composicion": 8.0,
+          "nitidez": 8.0,
+          "sin_distorsion": 7.0,
+          "encuadre": 9.0,
+          "armonia_color": 7.0,
+          "llamativo": 7.0
+        },
+        "v": 3,
+        "fecha": "2026-12-16",
+        "foto": "https://images-api.printify.com/mockup/6b215cc5c9110a163a00ef34/80915/64445/immortal-warrior-tiger-red-mesh-training-sneakers.jpg?camera_label=left-and-right-angle"
+      },
       "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
@@ -7104,7 +7230,21 @@
       "fixed_cats": [
         "calzado-hombre/zapatillas-hombre"
       ],
-      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
+      "atractivo": {
+        "nota": 8.8,
+        "criterios": {
+          "composicion": 9.0,
+          "nitidez": 9.0,
+          "sin_distorsion": 9.0,
+          "encuadre": 9.0,
+          "armonia_color": 9.0,
+          "llamativo": 8.0
+        },
+        "v": 3,
+        "fecha": "2026-12-16",
+        "foto": "https://images-api.printify.com/mockup/6b215ccbdb36b107b6079426/80914/59688/immortal-warrior-tiger-white-mesh-training-sneakers.jpg?camera_label=left-and-right-angle"
+      },
+      "hidden_reason": "calidad: esperando tu sí en Telegram"
     },
     {
       "id": "printify-6b215ccbdb36b107b6079426-white-sole",
@@ -7228,6 +7368,20 @@
       "fixed_cats": [
         "calzado-hombre/zapatillas-hombre"
       ],
+      "atractivo": {
+        "nota": 8.1,
+        "criterios": {
+          "composicion": 8.0,
+          "nitidez": 9.0,
+          "sin_distorsion": 8.0,
+          "encuadre": 9.0,
+          "armonia_color": 7.0,
+          "llamativo": 7.0
+        },
+        "v": 3,
+        "fecha": "2026-12-16",
+        "foto": "https://images-api.printify.com/mockup/6b215ccbdb36b107b6079426/80915/64445/immortal-warrior-tiger-white-mesh-training-sneakers.jpg?camera_label=left-and-right-angle"
+      },
       "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
@@ -7347,7 +7501,21 @@
       "stripe_price_cents": 7599,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
-      "hidden_reason": "calidad: gate: sin verificar (la foto no se pudo verificar (sin juez de IA disponible o sin cuota))"
+      "atractivo": {
+        "nota": 8.6,
+        "criterios": {
+          "composicion": 9.0,
+          "nitidez": 9.0,
+          "sin_distorsion": 9.0,
+          "encuadre": 8.0,
+          "armonia_color": 8.0,
+          "llamativo": 8.0
+        },
+        "v": 3,
+        "fecha": "2026-12-16",
+        "foto": "https://images-api.printify.com/mockup/6b215cd185d1fdff2c02d1af/92334/74748/tough-bitch-bunny-gold-womens-training-sneakers.jpg?camera_label=both-angle"
+      },
+      "hidden_reason": "calidad: gate: logo o diseño diminuto o prenda lisa"
     },
     {
       "id": "printify-6b215cd185d1fdff2c02d1af-white-sole",
@@ -7466,6 +7634,20 @@
       "stripe_price_cents": 7599,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
+      "atractivo": {
+        "nota": 8.4,
+        "criterios": {
+          "composicion": 8.0,
+          "nitidez": 9.0,
+          "sin_distorsion": 9.0,
+          "encuadre": 9.0,
+          "armonia_color": 8.0,
+          "llamativo": 7.0
+        },
+        "v": 3,
+        "fecha": "2026-12-16",
+        "foto": "https://images-api.printify.com/mockup/6b215cd185d1fdff2c02d1af/92343/74749/tough-bitch-bunny-gold-womens-training-sneakers.jpg?camera_label=both-angle"
+      },
       "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
@@ -7585,7 +7767,21 @@
       "stripe_price_cents": 7599,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
-      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
+      "atractivo": {
+        "nota": 7.3,
+        "criterios": {
+          "composicion": 7.0,
+          "nitidez": 8.0,
+          "sin_distorsion": 7.0,
+          "encuadre": 8.0,
+          "armonia_color": 8.0,
+          "llamativo": 6.0
+        },
+        "v": 3,
+        "fecha": "2026-12-16",
+        "foto": "https://images-api.printify.com/mockup/6b215cd75232263a2e00923b/92334/74748/tough-bitch-bunny-pink-womens-training-sneakers.jpg?camera_label=both-angle"
+      },
+      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
       "id": "printify-6b215cd75232263a2e00923b-white-sole",
@@ -7704,7 +7900,21 @@
       "stripe_price_cents": 7599,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "atractivo": {
+        "nota": 7.5,
+        "criterios": {
+          "composicion": 8.0,
+          "nitidez": 8.0,
+          "sin_distorsion": 7.0,
+          "encuadre": 8.0,
+          "armonia_color": 7.0,
+          "llamativo": 7.0
+        },
+        "v": 3,
+        "fecha": "2026-12-16",
+        "foto": "https://images-api.printify.com/mockup/6b215cd75232263a2e00923b/92343/74749/tough-bitch-bunny-pink-womens-training-sneakers.jpg?camera_label=both-angle"
+      },
+      "hidden_reason": "calidad: esperando tu sí en Telegram"
     },
     {
       "id": "printify-6b215cdcf39a2e616f0bff8d-black-sole",
@@ -7823,7 +8033,21 @@
       "stripe_price_cents": 7599,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
-      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
+      "atractivo": {
+        "nota": 8.4,
+        "criterios": {
+          "composicion": 9.0,
+          "nitidez": 9.0,
+          "sin_distorsion": 9.0,
+          "encuadre": 8.0,
+          "armonia_color": 8.0,
+          "llamativo": 7.0
+        },
+        "v": 3,
+        "fecha": "2026-12-16",
+        "foto": "https://images-api.printify.com/mockup/6b215cdcf39a2e616f0bff8d/92334/74748/tough-bitch-bunny-violet-womens-training-sneakers.jpg?camera_label=both-angle"
+      },
+      "hidden_reason": "calidad: esperando tu sí en Telegram"
     },
     {
       "id": "printify-6b215cdcf39a2e616f0bff8d-white-sole",
@@ -7942,6 +8166,20 @@
       "stripe_price_cents": 7599,
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
+      "atractivo": {
+        "nota": 8.2,
+        "criterios": {
+          "composicion": 8.0,
+          "nitidez": 9.0,
+          "sin_distorsion": 8.0,
+          "encuadre": 9.0,
+          "armonia_color": 8.0,
+          "llamativo": 7.0
+        },
+        "v": 3,
+        "fecha": "2026-12-16",
+        "foto": "https://images-api.printify.com/mockup/6b215cdcf39a2e616f0bff8d/92343/74749/tough-bitch-bunny-violet-womens-training-sneakers.jpg?camera_label=both-angle"
+      },
       "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
@@ -13509,7 +13747,7 @@
       },
       "hidden": false,
       "score": 19.95,
-      "rank": 122,
+      "rank": 123,
       "img_checked": "2026-12-15",
       "fam": "camiseta-manga-larga",
       "cg": "t-camiseta-manga-larga-immortal-warrior",
@@ -22945,7 +23183,7 @@
       },
       "hidden": false,
       "score": 15.7,
-      "rank": 94,
+      "rank": 95,
       "img_checked": "2026-12-14",
       "fam": "immortal-warrior-discipline",
       "cg": "printify-6b14aff2d1aef8d80203668c",
@@ -31568,7 +31806,7 @@
         "assets/products/shop/9bf3a05528d956ea04cf.jpg",
         "assets/products/shop/c1c541a2ce4a0d972925.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 22.99,
         "2026-11-26": 22.99,
@@ -31593,7 +31831,7 @@
         "2026-12-15": 22.99,
         "2026-12-16": 22.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 13.4,
       "rank": 13,
       "ai_fail": 1,
@@ -31675,7 +31913,8 @@
         "v": 3,
         "fecha": "2026-12-16",
         "foto": "assets/products/shop/b35e72910206eebb65d9.jpg"
-      }
+      },
+      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
     },
     {
       "id": "interestprint-descarga-55-womens-high-waist-pockets-yoga-leggings",
@@ -32460,7 +32699,7 @@
       },
       "hidden": false,
       "score": 13.29,
-      "rank": 13,
+      "rank": 14,
       "img_checked": "2026-11-25",
       "fam": "premium-fit-tough",
       "cg": "t-daz-premium-fit-tough-plaid-leggings-de-cintura-alta-a-cuadros",
@@ -32694,7 +32933,7 @@
       },
       "hidden": false,
       "score": 13.2,
-      "rank": 80,
+      "rank": 81,
       "ai_fail": 1,
       "fam": "premium-fit-immortal",
       "cg": "t-daz-premium-fit-immortal-mindset-abstract",
@@ -34669,7 +34908,7 @@
       },
       "hidden": false,
       "score": 13.06,
-      "rank": 66,
+      "rank": 67,
       "img_checked": "2026-11-25",
       "fam": "women-s-crop",
       "cg": "t-design-women-s-crop-rugby-jersey",
@@ -34882,7 +35121,7 @@
         "assets/products/shop/57d8f8352a34121dd0bf.jpg",
         "assets/products/shop/6a9e10f9df8273d317e5.jpg"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-25": 22.99,
         "2026-11-26": 22.99,
@@ -34907,7 +35146,7 @@
         "2026-12-15": 22.99,
         "2026-12-16": 22.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 12.97,
       "rank": 25,
       "badge": null,
@@ -34993,8 +35232,7 @@
         "v": 3,
         "fecha": "2026-12-16",
         "foto": "assets/products/shop/f2a19a4795e47ca1246c.jpg"
-      },
-      "hidden_reason": "calidad: en espera: ya hay 3 del mismo modelo"
+      }
     },
     {
       "id": "interestprint-design-womens-cropped-crew-neck-sun-protection-shirt",
@@ -35179,7 +35417,7 @@
       },
       "hidden": false,
       "score": 12.94,
-      "rank": 14,
+      "rank": 15,
       "ai_fail": 1,
       "fam": "sudadera-corta-mujer",
       "cg": "t-sudadera-corta-de-mujer-dpf-monogram-de-cuello-redondo",
@@ -38716,7 +38954,7 @@
         "assets/products/shop/bd8b2ba7638e7c7387b2.jpg",
         "assets/products/shop/09258698654fab5c3cd7.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 25.99,
         "2026-11-26": 25.99,
@@ -38741,9 +38979,9 @@
         "2026-12-15": 25.99,
         "2026-12-16": 25.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 12.39,
-      "rank": 74,
+      "rank": 75,
       "fam": "conjunto-blanco-yoga",
       "cg": "t-conjunto-de-yoga-dpf-tough-bitch",
       "look": [
@@ -38818,7 +39056,8 @@
         "v": 3,
         "fecha": "2026-12-16",
         "foto": "assets/products/shop/e03861061293738e5131.jpg"
-      }
+      },
+      "hidden_reason": "gate: logo o diseño diminuto o prenda lisa"
     },
     {
       "id": "printify-6b13672f7d5c933dc90b3e97-true-royal",
@@ -39403,7 +39642,7 @@
       },
       "hidden": false,
       "score": 12.33,
-      "rank": 21,
+      "rank": 22,
       "ai_fail": 2,
       "ai_priority": true,
       "fam": "premium-fit-immortal",
@@ -39787,7 +40026,7 @@
       "display_images": [
         "https://files.cdn.printful.com/files/bc8/bc8b6de1fd173109b81bf68255ccf287_preview.png"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 90.99,
         "2026-11-26": 90.99,
@@ -39812,9 +40051,9 @@
         "2026-12-15": 90.99,
         "2026-12-16": 90.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 12.32,
-      "rank": 73,
+      "rank": 74,
       "img_checked": "2026-12-11",
       "fam": "sudadera-capucha-mujer",
       "cg": "printful-484206291",
@@ -39901,7 +40140,8 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/00weVe9be9yIcqO8qy1hc3h"
-      }
+      },
+      "hidden_reason": "gate: marca de agua o marca de terceros visible"
     },
     {
       "id": "interestprint-conjunto-violeta-tough-bitch-womens-short-yoga-setmodelsets-03",
@@ -40046,7 +40286,7 @@
         "assets/products/shop/830c8a65e84a53903d50.jpg",
         "assets/products/shop/e5ab6a02ac7613212b3c.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 25.99,
         "2026-11-26": 25.99,
@@ -40071,7 +40311,7 @@
         "2026-12-15": 25.99,
         "2026-12-16": 25.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 12.29,
       "rank": 30,
       "fam": "conjunto-violeta-camiseta",
@@ -40158,7 +40398,8 @@
         "v": 3,
         "fecha": "2026-12-16",
         "foto": "assets/products/shop/008fe7dca0fd7b05e2e4.jpg"
-      }
+      },
+      "hidden_reason": "gate: logo o diseño diminuto o prenda lisa"
     },
     {
       "id": "interestprint-descarga-43-all-over-print-high-waist-leggings-with-pockets-modell56",
@@ -40934,7 +41175,7 @@
       },
       "hidden": false,
       "score": 12.24,
-      "rank": 83,
+      "rank": 84,
       "ai_priority": true,
       "fam": "top",
       "cg": "t-top-dpf",
@@ -43164,7 +43405,7 @@
       },
       "hidden": false,
       "score": 11.87,
-      "rank": 22,
+      "rank": 23,
       "fam": "mono-corto-deportivo",
       "cg": "t-mono-corto-deportivo-dpf-no-permission-con-espalda-abierta",
       "look": [
@@ -43952,7 +44193,7 @@
       },
       "hidden": false,
       "score": 11.71,
-      "rank": 86,
+      "rank": 87,
       "img_checked": "2026-11-25",
       "fam": "women-s-v",
       "cg": "t-design-women-s-v-neck-long-sleeve-sun-protection-top",
@@ -44189,7 +44430,7 @@
       },
       "hidden": false,
       "score": 11.71,
-      "rank": 57,
+      "rank": 58,
       "img_checked": "2026-11-25",
       "fam": "premium-fit-immortal",
       "cg": "t-daz-premium-fit-immortal-warrior-pantalon-corto-de-hombre",
@@ -44350,7 +44591,7 @@
       },
       "hidden": false,
       "score": 11.71,
-      "rank": 108,
+      "rank": 109,
       "img_checked": "2026-12-11",
       "fam": "emblem-pr-or",
       "cg": "printify-6b10be3f12c8b0f54f1070e8",
@@ -44466,7 +44707,7 @@
         "https://images-api.printify.com/mockup/6b136721810e52639207af70/402534/147206/immortal-warrior-beast-mode-6-compression-tights.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b136721810e52639207af70/402534/147208/immortal-warrior-beast-mode-6-compression-tights.jpg?camera_label=back-left-leg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-05": 92.99,
         "2026-12-06": 92.99,
@@ -44481,9 +44722,9 @@
         "2026-12-15": 92.99,
         "2026-12-16": 92.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 11.7,
-      "rank": 102,
+      "rank": 103,
       "ai_priority": true,
       "img_checked": "2026-12-13",
       "fam": "immortal-warrior-beast",
@@ -44567,7 +44808,8 @@
         "fecha": "2026-12-16",
         "foto": "https://images-api.printify.com/mockup/6b136721810e52639207af70/402534/147202/immortal-warrior-beast-mode-6-compression-tights.jpg?camera_label=front-left-leg"
       },
-      "badge": "new"
+      "badge": "new",
+      "hidden_reason": "calidad: foto no pasa la revisión: Diseño demasiado pequeño y mal centrado, parece un mockup básico de baja calidad."
     },
     {
       "id": "printify-6b135f730248b45b7c0503b2-black",
@@ -45397,7 +45639,7 @@
       },
       "hidden": false,
       "score": 11.57,
-      "rank": 20,
+      "rank": 21,
       "fam": "mono-corto-deportivo",
       "cg": "t-mono-corto-deportivo-dpf-no-permission-con-espalda-abierta",
       "look": [
@@ -47179,7 +47421,7 @@
       },
       "hidden": false,
       "score": 11.18,
-      "rank": 62,
+      "rank": 63,
       "fam": "descarga-sleeveless-yoga",
       "cg": "t-descarga-sleeveless-yoga-crop-active-tank-tops",
       "look": [
@@ -47593,7 +47835,7 @@
         "https://images-api.printify.com/mockup/6b0cc74d00d0f805430645bb/149521/126538/bunny-pink-gear-gym-bag.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b0cc74d00d0f805430645bb/149521/126539/bunny-pink-gear-gym-bag.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-30": 62.99,
         "2026-12-01": 62.99,
@@ -47613,7 +47855,7 @@
         "2026-12-15": 62.99,
         "2026-12-16": 62.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 11.14,
       "rank": 39,
       "art_score": 6,
@@ -47677,7 +47919,8 @@
         "fecha": "2026-12-16",
         "foto": "https://images-api.printify.com/mockup/6b0cc74d00d0f805430645bb/149521/126538/bunny-pink-gear-gym-bag.jpg?camera_label=front"
       },
-      "badge": null
+      "badge": null,
+      "hidden_reason": "gate: logo o diseño diminuto o prenda lisa"
     },
     {
       "id": "printify-6b0da3fc3c05d2886604a466-maroon",
@@ -47752,7 +47995,7 @@
       },
       "hidden": false,
       "score": 11.14,
-      "rank": 18,
+      "rank": 19,
       "art_score": 8,
       "art_note": "Clean, high-end studio product photography with professional lighting on a neutral background.",
       "needs_studio": false,
@@ -50152,7 +50395,7 @@
       },
       "hidden": false,
       "score": 10.8,
-      "rank": 132,
+      "rank": 133,
       "img_checked": "2026-12-16",
       "fam": "mono-yoga-tough",
       "cg": "t-mono-de-yoga-tough-bitch-violeta",
@@ -50265,7 +50508,7 @@
         "https://images-api.printify.com/mockup/6b135f5e1fc560002406bdf6/402534/147206/immortal-warrior-beast-mode-6-compression-tights.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b135f5e1fc560002406bdf6/402534/147208/immortal-warrior-beast-mode-6-compression-tights.jpg?camera_label=back-left-leg"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-05": 92.99,
         "2026-12-06": 92.99,
@@ -50280,7 +50523,7 @@
         "2026-12-15": 92.99,
         "2026-12-16": 92.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 10.8,
       "rank": 334,
       "badge": "new",
@@ -50627,7 +50870,7 @@
         "https://images.printify.com/mockup/6b0b79dd725699232002ce02/24639/101889/immortal-warrior-built-not-born-tank-top.jpg?camera_label=front",
         "https://images.printify.com/mockup/6b0b79dd725699232002ce02/24639/101892/immortal-warrior-built-not-born-tank-top.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-29": 33.99,
         "2026-11-30": 33.99,
@@ -50648,7 +50891,7 @@
         "2026-12-15": 33.99,
         "2026-12-16": 33.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 10.77,
       "rank": 56,
       "art_score": 5,
@@ -51662,7 +51905,7 @@
         "https://images-api.printify.com/mockup/6b120e6348746bfff90598a3/157967/146413/immortal-warrior-power-never-rests-3-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b120e6348746bfff90598a3/157967/146414/immortal-warrior-power-never-rests-3-compression-top.jpg?camera_label=back-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-04": 70.99,
         "2026-12-05": 70.99,
@@ -51678,9 +51921,9 @@
         "2026-12-15": 70.99,
         "2026-12-16": 70.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 10.67,
-      "rank": 103,
+      "rank": 104,
       "ai_priority": true,
       "img_checked": "2026-12-12",
       "fam": "immortal-warrior-power",
@@ -51753,7 +51996,8 @@
         "foto": "https://images-api.printify.com/mockup/6b120e6348746bfff90598a3/157967/146413/immortal-warrior-power-never-rests-3-compression-top.jpg?camera_label=front-side"
       },
       "gender": "unisex",
-      "badge": "new"
+      "badge": "new",
+      "hidden_reason": "calidad: foto no pasa la revisión: diseño cuadrado superpuesto artificialmente que parece un parche de baja calidad"
     },
     {
       "id": "printify-6b135f9f0248b45b7c0503df-black",
@@ -52172,7 +52416,7 @@
       },
       "hidden": false,
       "score": 10.62,
-      "rank": 90,
+      "rank": 91,
       "ai_priority": true,
       "img_checked": "2026-11-25",
       "fam": "yoga-top-a6k",
@@ -53456,7 +53700,7 @@
       },
       "hidden": false,
       "score": 10.41,
-      "rank": 72,
+      "rank": 73,
       "art_score": 3,
       "art_note": "Flat lay product shots with basic supplier styling and mockup aesthetic.",
       "needs_studio": true,
@@ -54033,7 +54277,7 @@
       },
       "hidden": false,
       "score": 10.39,
-      "rank": 68,
+      "rank": 69,
       "art_score": 4,
       "art_note": "Flat supplier mockup images lack lifestyle depth and professional lighting.",
       "needs_studio": true,
@@ -55392,7 +55636,7 @@
       },
       "hidden": false,
       "score": 10.28,
-      "rank": 15,
+      "rank": 16,
       "art_score": 8,
       "art_note": "Clean, high-end studio lighting and crisp angles showcase the silhouette and details effectively.",
       "needs_studio": false,
@@ -55557,7 +55801,7 @@
         "https://images-api.printify.com/mockup/6b0daf26cc2dd86855068802/92334/74752/tough-bitch-unstoppable-2-womens-training-sneakers.jpg?camera_label=both-top",
         "https://images-api.printify.com/mockup/6b0daf26cc2dd86855068802/92334/74756/tough-bitch-unstoppable-2-womens-training-sneakers.jpg?camera_label=left-inside"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-30": 75.99,
         "2026-12-01": 75.99,
@@ -55577,9 +55821,9 @@
         "2026-12-15": 75.99,
         "2026-12-16": 75.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 10.28,
-      "rank": 16,
+      "rank": 17,
       "art_score": 8,
       "art_note": "Clean studio product photography with professional lighting and sharp focus on structural details.",
       "needs_studio": false,
@@ -55661,7 +55905,8 @@
         "fecha": "2026-12-16",
         "foto": "https://images-api.printify.com/mockup/6b0daf26cc2dd86855068802/92334/74748/tough-bitch-unstoppable-2-womens-training-sneakers.jpg?camera_label=both-angle"
       },
-      "badge": null
+      "badge": null,
+      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
     },
     {
       "id": "printify-6b0892576d0e8a542403d39d",
@@ -56457,7 +56702,7 @@
         "https://images-api.printify.com/mockup/6b10da7234cb734f740329ab/157969/146413/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b10da7234cb734f740329ab/157969/146414/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=back-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 70.99,
         "2026-12-04": 70.99,
@@ -56474,9 +56719,9 @@
         "2026-12-15": 70.99,
         "2026-12-16": 70.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 10.27,
-      "rank": 85,
+      "rank": 86,
       "ai_priority": true,
       "fam": "immortal-warrior-no",
       "cg": "printify-6b10da7234cb734f740329ab",
@@ -56563,7 +56808,8 @@
       },
       "stripe_offer_link": "https://buy.stripe.com/eVq28s1IM7qAaiG9uC1hi3v",
       "stripe_offer_link_id": "plink_1Un7AaLJVU4oTPuXk6KBPesm",
-      "stripe_offer_cents": 6700
+      "stripe_offer_cents": 6700,
+      "hidden_reason": "calidad: foto no pasa la revisión: Diseño en caja sobre fondo rojo poco integrado y de aspecto amateur."
     },
     {
       "id": "printify-6b0de3a0ec79e9c1cb0d7036",
@@ -56654,7 +56900,7 @@
       },
       "hidden": false,
       "score": 10.26,
-      "rank": 113,
+      "rank": 114,
       "img_checked": "2026-12-16",
       "fam": "tough-bitch-bunny",
       "cg": "printify-6b0de3a0ec79e9c1cb0d7036",
@@ -56797,7 +57043,7 @@
       },
       "hidden": false,
       "score": 10.26,
-      "rank": 114,
+      "rank": 115,
       "img_checked": "2026-12-09",
       "fam": "tough-bitch-strong",
       "cg": "printify-6b0e37675271e393210e57a3",
@@ -59877,7 +60123,7 @@
       },
       "hidden": false,
       "score": 10.11,
-      "rank": 110,
+      "rank": 111,
       "img_checked": "2026-12-10",
       "fam": "emblem-train-insane",
       "cg": "printify-6b0f6b74ab3469c58701ef7d",
@@ -61216,7 +61462,7 @@
       },
       "hidden": false,
       "score": 10.06,
-      "rank": 117,
+      "rank": 118,
       "img_checked": "2026-12-10",
       "fam": "emblem-strength-meets",
       "cg": "printify-6b0f6b6bd44f481a6a0d18d4",
@@ -63107,7 +63353,7 @@
       },
       "hidden": false,
       "score": 9.99,
-      "rank": 91,
+      "rank": 92,
       "fam": "descarga-cross-back",
       "cg": "t-descarga-cross-back-pocket-sport-dress",
       "look": [
@@ -63274,7 +63520,7 @@
       },
       "hidden": false,
       "score": 9.98,
-      "rank": 119,
+      "rank": 120,
       "img_checked": "2026-12-09",
       "fam": "tough-bitch-strong",
       "cg": "printify-6b0e29b85271e393210e4262",
@@ -67018,7 +67264,7 @@
         "https://images-api.printify.com/mockup/6b121cff89019b9a830bc6de/45665/478/immortal-warrior-born-to-fight-3-compression-tights.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b121cff89019b9a830bc6de/45665/545/immortal-warrior-born-to-fight-3-compression-tights.jpg?camera_label=back-side"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-04": 43.99,
         "2026-12-05": 43.99,
@@ -67034,7 +67280,7 @@
         "2026-12-15": 43.99,
         "2026-12-16": 43.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 9.89,
       "rank": 420,
       "badge": "new",
@@ -67536,7 +67782,7 @@
       },
       "hidden": false,
       "score": 9.87,
-      "rank": 58,
+      "rank": 59,
       "art_score": 5,
       "art_note": "Clean studio product shots, but the graphic mockup rendering reduces the overall premium feel.",
       "needs_studio": true,
@@ -67825,7 +68071,7 @@
       },
       "hidden": false,
       "score": 9.87,
-      "rank": 23,
+      "rank": 24,
       "ai_priority": true,
       "img_checked": "2026-12-08",
       "fam": "immortal-warrior-crewneck",
@@ -69775,7 +70021,7 @@
       },
       "hidden": false,
       "score": 9.84,
-      "rank": 89,
+      "rank": 90,
       "fam": "abstract-organic-pattern",
       "cg": "t-abstract-organic-pattern-design-background-free-vector-front-zip-racer-back-sports",
       "look": [
@@ -72127,7 +72373,7 @@
       },
       "hidden": false,
       "score": 9.79,
-      "rank": 120,
+      "rank": 121,
       "fam": "conjunto-tough-bitch",
       "cg": "t-conjunto-tough-bitch-women-s-short-yoga-set-modelsets",
       "look": [
@@ -72697,7 +72943,7 @@
         "https://images-api.printify.com/mockup/6b10e897b0080b8f790d334d/157969/146413/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b10e897b0080b8f790d334d/157969/146414/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=back-side"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-03": 70.99,
         "2026-12-04": 70.99,
@@ -72714,7 +72960,7 @@
         "2026-12-15": 70.99,
         "2026-12-16": 70.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 9.77,
       "rank": 449,
       "badge": "new",
@@ -74465,7 +74711,7 @@
       },
       "hidden": false,
       "score": 9.69,
-      "rank": 100,
+      "rank": 101,
       "badge": null,
       "art_score": 2,
       "art_note": "Flat vector mockup style graphics that lack realism and high-end studio photography standards.",
@@ -77768,7 +78014,7 @@
       },
       "hidden": false,
       "score": 9.58,
-      "rank": 84,
+      "rank": 85,
       "ai_priority": true,
       "img_checked": "2026-12-08",
       "fam": "tough-bitch-bunny",
@@ -79928,7 +80174,7 @@
       },
       "hidden": false,
       "score": 9.49,
-      "rank": 56,
+      "rank": 57,
       "art_score": 5,
       "art_note": "Clean studio product photography, but the lifestyle shot feels composited and marketplace-oriented.",
       "needs_studio": true,
@@ -80088,7 +80334,7 @@
       },
       "hidden": false,
       "score": 9.49,
-      "rank": 77,
+      "rank": 78,
       "art_score": 3,
       "art_note": "Mockup style photography reduces brand prestige.",
       "needs_studio": true,
@@ -81853,7 +82099,7 @@
         "https://images-api.printify.com/mockup/6b10be389a01d340b505e84b/116425/109382/dpf-emblem-earn-your-body-5-beanie.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b10be389a01d340b505e84b/116425/109401/dpf-emblem-earn-your-body-5-beanie.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 27.99,
         "2026-12-04": 27.99,
@@ -81870,9 +82116,9 @@
         "2026-12-15": 27.99,
         "2026-12-16": 27.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 9.47,
-      "rank": 59,
+      "rank": 60,
       "img_checked": "2026-12-11",
       "fam": "emblem-earn-your",
       "cg": "printify-6b10be389a01d340b505e84b",
@@ -81921,7 +82167,8 @@
       },
       "stripe_offer_link": "https://buy.stripe.com/eVq14odru5is0I6cGO1hi3I",
       "stripe_offer_link_id": "plink_1Un7AiLJVU4oTPuXZIzb87yQ",
-      "stripe_offer_cents": 2600
+      "stripe_offer_cents": 2600,
+      "hidden_reason": "calidad: foto no pasa la revisión: el logo es demasiado pequeño y no destaca en la prenda"
     },
     {
       "id": "printify-6b10e87860d166c9390b2ef0",
@@ -82051,7 +82298,7 @@
       "stripe_offer_link": "https://buy.stripe.com/cNifZi5Z2eT29eC0Y61hi3J",
       "stripe_offer_link_id": "plink_1Un7AiLJVU4oTPuXy5YUbddJ",
       "stripe_offer_cents": 2600,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: El logo es demasiado pequeño, está descentrado hacia la izquierda y la calidad general parece un mockup digital básico e"
     },
     {
       "id": "printify-6b10f6a04c73e0ae93050eda-true-royal",
@@ -83719,7 +83966,7 @@
       "ai_done": true,
       "gender": "unisex",
       "badge": "new",
-      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
+      "hidden_reason": "calidad: foto no pasa la revisión: Es una silueta completamente negra sin diseño, marca ni aspecto profesional."
     },
     {
       "id": "printify-6b0899f655d595d88e0a00d7",
@@ -87543,7 +87790,7 @@
       "stripe_offer_link": "https://buy.stripe.com/fZufZicnq8uEduS7mu1hi3L",
       "stripe_offer_link_id": "plink_1Un7AjLJVU4oTPuXazCoP5Rn",
       "stripe_offer_cents": 6700,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: Parece un mockup básico con un cuadrado negro flotando sobre la camiseta en lugar de un diseño integrado de marca deport"
     },
     {
       "id": "printify-6b10da8d3b166503c904ba46",
@@ -87615,7 +87862,7 @@
         "https://images-api.printify.com/mockup/6b10da8d3b166503c904ba46/400176/145436/tough-bitch-glutes-and-glory-6-biker-shorts.jpg?camera_label=front-right-leg",
         "https://images-api.printify.com/mockup/6b10da8d3b166503c904ba46/400176/145440/tough-bitch-glutes-and-glory-6-biker-shorts.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 94.99,
         "2026-12-04": 94.99,
@@ -87632,9 +87879,9 @@
         "2026-12-15": 94.99,
         "2026-12-16": 94.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 9.36,
-      "rank": 96,
+      "rank": 97,
       "ai_priority": true,
       "fam": "tough-bitch-glutes",
       "cg": "printify-6b10da8d3b166503c904ba46",
@@ -87712,7 +87959,8 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "women",
-      "badge": "new"
+      "badge": "new",
+      "hidden_reason": "calidad: foto no pasa la revisión: el logotipo está colocado en una esquina inferior de manera asimétrica y parece un mock-up plano básico"
     },
     {
       "id": "printify-6b10e89bb0080b8f790d3359",
@@ -91420,7 +91668,7 @@
       },
       "hidden": false,
       "score": 9.17,
-      "rank": 125,
+      "rank": 126,
       "img_checked": "2026-12-10",
       "fam": "emblem-train-insane",
       "cg": "printify-6b0f6b787432ec888f0448f7",
@@ -91796,7 +92044,7 @@
       "stripe_offer_link": "https://buy.stripe.com/3cI7sM1IMfX6bmKcGO1hi3N",
       "stripe_offer_link_id": "plink_1Un7AlLJVU4oTPuX0LwkQfHe",
       "stripe_offer_cents": 6700,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: Mockup básico de camiseta blanca con un parche cuadrado impreso, aspecto amateur."
     },
     {
       "id": "printify-6b10cc3f075c2a42bb028adf",
@@ -91926,7 +92174,7 @@
       "stripe_offer_link": "https://buy.stripe.com/4gMbJ2cnq4eo8ayfT01hi3O",
       "stripe_offer_link_id": "plink_1Un7AlLJVU4oTPuXmuouBNHm",
       "stripe_offer_cents": 2600,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: el logo es demasiado pequeño y está descentrado hacia la izquierda"
     },
     {
       "id": "printify-6b10cc602f092f163c087b7a-dark-smoke-grey",
@@ -92108,7 +92356,7 @@
       "stripe_offer_link": "https://buy.stripe.com/9B65kE87a7qA2QegX41hi3P",
       "stripe_offer_link_id": "plink_1Un7AmLJVU4oTPuXJrTcQwUo",
       "stripe_offer_cents": 6700,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: parece un diseño rectangular plano pegado artificialmente sobre una camiseta lisa"
     },
     {
       "id": "printify-6b10cc602f092f163c087b7a-white",
@@ -92282,7 +92530,7 @@
       "stripe_offer_link": "https://buy.stripe.com/eVq28safi6mwfD0ayG1hi3Q",
       "stripe_offer_link_id": "plink_1Un7AmLJVU4oTPuXroM9Ityf",
       "stripe_offer_cents": 6700,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: Mockup básico de camiseta blanca con un cuadrado impreso en el pecho, sin calidad de marca de lujo"
     },
     {
       "id": "printify-6b10e897b0080b8f790d334d-white",
@@ -92456,7 +92704,7 @@
       "stripe_offer_link": "https://buy.stripe.com/6oU28sdru6mw9eC8qy1hi3R",
       "stripe_offer_link_id": "plink_1Un7AnLJVU4oTPuXnMOTx1HN",
       "stripe_offer_cents": 6700,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: Mockup básico de camiseta blanca con un parche cuadrado impreso, carece de calidad de marca de lujo."
     },
     {
       "id": "printify-6b10f6a04c73e0ae93050eda-white",
@@ -92630,7 +92878,7 @@
       "stripe_offer_link": "https://buy.stripe.com/00w28sgDG8uE9eC7mu1hi3S",
       "stripe_offer_link_id": "plink_1Un7AoLJVU4oTPuXF6PaXAN6",
       "stripe_offer_cents": 6700,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: Mockup básico de camiseta blanca con un parche cuadrado estampado que no cumple con el estándar de prenda enteramente im"
     },
     {
       "id": "printify-6b11042b880d9c08ef0b7624",
@@ -92760,7 +93008,7 @@
       "stripe_offer_link": "https://buy.stripe.com/dRmcN6cnqcKU62q7mu1hi3T",
       "stripe_offer_link_id": "plink_1Un7AoLJVU4oTPuXPp6sTgMs",
       "stripe_offer_cents": 2600,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: el logo es demasiado pequeño y el texto resulta ilegible"
     },
     {
       "id": "printify-6b110450b39962257a1047a4-black",
@@ -92900,7 +93148,7 @@
       "stripe_offer_link": "https://buy.stripe.com/7sYbJ2cnq4eoeyW6iq1hi3U",
       "stripe_offer_link_id": "plink_1Un7ApLJVU4oTPuX4E3jaX4I",
       "stripe_offer_cents": 6700,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: El diseño está pegado como un parche cuadrado sobre una camiseta lisa, aspecto amateur."
     },
     {
       "id": "printify-6b110450b39962257a1047a4-white",
@@ -93074,7 +93322,7 @@
       "stripe_offer_link": "https://buy.stripe.com/6oU8wQ7365is4Ym7mu1hi3V",
       "stripe_offer_link_id": "plink_1Un7ApLJVU4oTPuXER2JnQr2",
       "stripe_offer_cents": 6700,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: Mockup básico de camiseta blanca con un parche rectangular impreso, aspecto amateur."
     },
     {
       "id": "printify-6b0daf402140564520011b19",
@@ -93458,7 +93706,7 @@
         "https://images-api.printify.com/mockup/6b10be9412c8b0f54f107183/84654/53177/tough-bitch-no-pain-no-gain-5-leggings.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b10be9412c8b0f54f107183/84654/53178/tough-bitch-no-pain-no-gain-5-leggings.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 60.99,
         "2026-12-04": 60.99,
@@ -93475,9 +93723,9 @@
         "2026-12-15": 60.99,
         "2026-12-16": 60.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 9.15,
-      "rank": 63,
+      "rank": 64,
       "fam": "tough-bitch-no",
       "cg": "printify-6b10be9412c8b0f54f107183",
       "look": [
@@ -93527,7 +93775,8 @@
       },
       "stripe_offer_link": "https://buy.stripe.com/3cIcN6dru7qA2QefT01hi3W",
       "stripe_offer_link_id": "plink_1Un7AqLJVU4oTPuXMBrEeg6l",
-      "stripe_offer_cents": 5700
+      "stripe_offer_cents": 5700,
+      "hidden_reason": "calidad: foto no pasa la revisión: el texto principal se corta y deforma en la entrepierna"
     },
     {
       "id": "printify-6b110474a8484659460d8ed8",
@@ -93674,7 +93923,7 @@
       "stripe_offer_link": "https://buy.stripe.com/7sYcN6afi26g3Ui5em1hi3X",
       "stripe_offer_link_id": "plink_1Un7ArLJVU4oTPuXaKNKy7bq",
       "stripe_offer_cents": 5700,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: el diseño está cortado y mal alineado en la entrepierna"
     },
     {
       "id": "printify-6b0c8c63dbfd1f3d4f0a47d9",
@@ -94403,7 +94652,7 @@
       "stripe_offer_link": "https://buy.stripe.com/4gMbJ2fzC12cbmK7mu1hi3Y",
       "stripe_offer_link_id": "plink_1Un7ArLJVU4oTPuXDtR14gwX",
       "stripe_offer_cents": 4500,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: No es una prenda textil y el diseño está aplicado en bloque sobre una botella en lugar de cubrirla por completo."
     },
     {
       "id": "printify-6b0c831f78a4245a520de9c3-blue-jean",
@@ -95086,7 +95335,7 @@
       "stripe_offer_link": "https://buy.stripe.com/28E5kE0EIfX6bmKcGO1hi3Z",
       "stripe_offer_link_id": "plink_1Un7AsLJVU4oTPuXCZoFj2td",
       "stripe_offer_cents": 6700,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: Diseño en caja poco profesional que parece un parche pegado en lugar de una prenda estampada de calidad."
     },
     {
       "id": "printify-6b0b79df68f01f44170ffe46",
@@ -95895,7 +96144,7 @@
         "foto": "https://images-api.printify.com/mockup/6b10be62683ba99dde0d5725/122859/110614/immortal-warrior-no-excuses-4-long-sleeve-tee.jpg?camera_label=front"
       },
       "gender": "unisex",
-      "hidden_reason": "calidad: gate: sin verificar (la foto no se pudo verificar (sin juez de IA disponible o sin cuota))"
+      "hidden_reason": "calidad: foto no pasa la revisión: es un mock-up plano y digital de baja calidad, no una foto real de producto"
     },
     {
       "id": "printify-6b10f69ce8cc31330f009b6f",
@@ -96066,7 +96315,7 @@
         "foto": "https://images-api.printify.com/mockup/6b10f69ce8cc31330f009b6f/122859/110614/immortal-warrior-no-excuses-4-long-sleeve-tee.jpg?camera_label=front"
       },
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: es un mockup plano de diseño gráfico y no una fotografía real de producto de calidad"
     },
     {
       "id": "printify-6b0cc73a1f8ab9ae6d07feff",
@@ -96229,7 +96478,7 @@
       },
       "hidden": false,
       "score": 9.0,
-      "rank": 69,
+      "rank": 70,
       "art_score": 4,
       "art_note": "Flat mockup renders lack campaign depth and dynamic styling.",
       "needs_studio": true,
@@ -96394,7 +96643,7 @@
       },
       "hidden": false,
       "score": 9.0,
-      "rank": 67,
+      "rank": 68,
       "art_score": 5,
       "art_note": "Clean digital flat mockups showing the gym towel design, but lacking real studio lighting or lifestyle context.",
       "needs_studio": true,
@@ -97796,7 +98045,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: es un diseño plano tipo mockup vectorial básico, carece de realismo fotográfico y calidad de marca de lujo"
     },
     {
       "id": "printify-6b0e296b3e54c7dbe705b62b-white",
@@ -98268,7 +98517,7 @@
       },
       "hidden": false,
       "score": 8.9,
-      "rank": 121,
+      "rank": 122,
       "img_checked": "2026-12-08",
       "fam": "tough-bitch-bunny",
       "cg": "printify-6b0db8fedbdcca7fb107402b",
@@ -98385,7 +98634,7 @@
         "https://images-api.printify.com/mockup/6b110443880d9c08ef0b763d/45665/478/immortal-warrior-discipline-over-motivation-5-compression-tights.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b110443880d9c08ef0b763d/45665/545/immortal-warrior-discipline-over-motivation-5-compression-tights.jpg?camera_label=back-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 43.99,
         "2026-12-04": 43.99,
@@ -98402,9 +98651,9 @@
         "2026-12-15": 43.99,
         "2026-12-16": 43.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 8.89,
-      "rank": 79,
+      "rank": 80,
       "ai_priority": true,
       "fam": "immortal-warrior-discipline",
       "cg": "printify-6b110443880d9c08ef0b763d",
@@ -98487,7 +98736,8 @@
         "foto": "https://images-api.printify.com/mockup/6b110443880d9c08ef0b763d/45665/477/immortal-warrior-discipline-over-motivation-5-compression-tights.jpg?camera_label=front"
       },
       "gender": "men",
-      "badge": "new"
+      "badge": "new",
+      "hidden_reason": "calidad: foto no pasa la revisión: Mockup digital plano y aburrido sin ningún atractivo visual ni logotipo visible"
     },
     {
       "id": "printify-6b089526d4c50971c20329b9",
@@ -98693,7 +98943,7 @@
       },
       "hidden": false,
       "score": 8.88,
-      "rank": 61,
+      "rank": 62,
       "art_score": 5,
       "art_note": "Clean studio product shots with flat graphic placement, standard e-commerce presentation.",
       "needs_studio": true,
@@ -98963,7 +99213,7 @@
         "foto": "https://images-api.printify.com/mockup/6b10cc47683ba99dde0d6e4d/171930/121539/dpf-emblem-sweat-slay-repeat-3-racerback-tank.jpg?camera_label=front"
       },
       "gender": "women",
-      "hidden_reason": "calidad: gate: sin verificar (la foto no se pudo verificar (sin juez de IA disponible o sin cuota))"
+      "hidden_reason": "calidad: foto no pasa la revisión: Es un diseño vectorial plano tipo mockup sin realismo de tienda."
     },
     {
       "id": "printify-6b110434b39962257a10478b",
@@ -99137,7 +99387,7 @@
         "foto": "https://images-api.printify.com/mockup/6b110434b39962257a10478b/171930/121539/dpf-emblem-sweat-slay-repeat-3-racerback-tank.jpg?camera_label=front"
       },
       "gender": "women",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: Es un diseño vectorial plano (mockup) básico sobre fondo blanco, no una fotografía real de producto ni de campaña."
     },
     {
       "id": "printify-6b0f7d1efb460b59d902c897",
@@ -99415,7 +99665,7 @@
       "stripe_offer_link": "https://buy.stripe.com/7sY00kgDG9yI3Ui22a1hi40",
       "stripe_offer_link_id": "plink_1Un7AsLJVU4oTPuX7AVgeNUa",
       "stripe_offer_cents": 6700,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: El diseño gráfico se ve como un parche cuadrado pegado sobre una camiseta azul lisa, dando aspecto de baja calidad."
     },
     {
       "id": "printify-6b10da7234cb734f740329ab-white",
@@ -99589,7 +99839,7 @@
       "stripe_offer_link": "https://buy.stripe.com/00w00kdrudOY1MaeOW1hi41",
       "stripe_offer_link_id": "plink_1Un7AtLJVU4oTPuXsLHvhCev",
       "stripe_offer_cents": 6700,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: Parece una impresión cuadrada básica pegada sobre una camiseta blanca sin estampar, aspecto amateur y de baja calidad."
     },
     {
       "id": "printify-6b0db8f6510fb7756a0436e7",
@@ -100029,7 +100279,7 @@
       "stripe_offer_link": "https://buy.stripe.com/cNi4gAcnqfX676ucGO1hi42",
       "stripe_offer_link_id": "plink_1Un7AuLJVU4oTPuXwnVNYyPF",
       "stripe_offer_cents": 5700,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: el texto principal se corta bruscamente en el centro de las mallas"
     },
     {
       "id": "printify-6b110455ee38dcdf870482e1",
@@ -100212,7 +100462,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: Es una silueta plana y negra sin ningún diseño, logo ni fotografía de producto real."
     },
     {
       "id": "printify-6b0da3d7c5d5ba90940622a9",
@@ -100597,7 +100847,7 @@
       },
       "hidden": false,
       "score": 8.83,
-      "rank": 115,
+      "rank": 116,
       "art_score": 2,
       "art_note": "The images are flat supplier mockups rather than professional campaign or studio shots.",
       "needs_studio": true,
@@ -100909,7 +101159,7 @@
       },
       "hidden": false,
       "score": 8.83,
-      "rank": 111,
+      "rank": 112,
       "ai_priority": true,
       "img_checked": "2026-12-10",
       "fam": "emblem-unstoppable-snapback",
@@ -101450,7 +101700,7 @@
       "stripe_offer_link": "https://buy.stripe.com/8x25kE5Z23akcqOcGO1hi43",
       "stripe_offer_link_id": "plink_1Un7AuLJVU4oTPuXPzyo2AXT",
       "stripe_offer_cents": 4500,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: No es una prenda de ropa, es una botella y el diseño está mal recortado con un bloque negro."
     },
     {
       "id": "printify-6b089a056a219864bc0f18e4",
@@ -103296,7 +103546,7 @@
         "foto": "https://images-api.printify.com/mockup/6b10be5ba8484659460d20dc/45665/477/immortal-warrior-discipline-over-motivation-5-compression-tights.jpg?camera_label=front"
       },
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: Mockup plano digital básico sin atractivo visual ni realismo para una marca de lujo"
     },
     {
       "id": "printify-6b10e88a880d9c08ef0b41e3",
@@ -103474,7 +103724,7 @@
         "foto": "https://images-api.printify.com/mockup/6b10e88a880d9c08ef0b41e3/45665/477/immortal-warrior-discipline-over-motivation-4-compression-tights.jpg?camera_label=front"
       },
       "gender": "men",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: Mockup plano digital básico sin atractivo visual ni realismo para una marca de lujo"
     },
     {
       "id": "printify-6b0df1817d7e816e110309c8",
@@ -104862,7 +105112,7 @@
       "stripe_offer_link": "https://buy.stripe.com/fZudRafzC8uE3UicGO1hi44",
       "stripe_offer_link_id": "plink_1Un7AvLJVU4oTPuXPZwhHB5P",
       "stripe_offer_cents": 5700,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: El diseño está mal posicionado, cortándose de forma extraña en las piernas."
     },
     {
       "id": "printify-6b11045c7f90fedd960aa372",
@@ -104943,7 +105193,7 @@
         "https://images-api.printify.com/mockup/6b11045c7f90fedd960aa372/221410/146241/immortal-warrior-outwork-everyone-3-windbreaker.jpg?camera_label=right-chest",
         "https://images-api.printify.com/mockup/6b11045c7f90fedd960aa372/221410/146243/immortal-warrior-outwork-everyone-3-windbreaker.jpg?camera_label=left-sleeve"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 79.99,
         "2026-12-04": 79.99,
@@ -104960,9 +105210,9 @@
         "2026-12-15": 79.99,
         "2026-12-16": 79.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 8.75,
-      "rank": 104,
+      "rank": 105,
       "ai_priority": true,
       "fam": "immortal-warrior-outwork",
       "cg": "printify-6b11045c7f90fedd960aa372",
@@ -105049,7 +105299,8 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "badge": "new"
+      "badge": "new",
+      "hidden_reason": "calidad: foto no pasa la revisión: Es un dibujo plano vectorial sin logos ni acabado de calidad comercial para tienda."
     },
     {
       "id": "printify-6b089240c9d405a582022ee0",
@@ -107451,7 +107702,7 @@
       },
       "hidden": false,
       "score": 8.67,
-      "rank": 123,
+      "rank": 124,
       "img_checked": "2026-12-08",
       "fam": "bunny-violet-skirt",
       "cg": "printify-6b0db89a8d4172f518002e1b",
@@ -108294,7 +108545,7 @@
       "stripe_offer_link": "https://buy.stripe.com/6oUfZidru12c8ay9uC1hi45",
       "stripe_offer_link_id": "plink_1Un7AvLJVU4oTPuXkuEjs2nZ",
       "stripe_offer_cents": 5700,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: El diseño está mal posicionado, cortándose de forma extraña en las piernas de la prenda."
     },
     {
       "id": "printify-6b0c8322dbfd1f3d4f0a3ad9",
@@ -108549,7 +108800,7 @@
       },
       "hidden": false,
       "score": 8.63,
-      "rank": 112,
+      "rank": 113,
       "ai_priority": true,
       "img_checked": "2026-12-09",
       "fam": "emblem-queen-of",
@@ -109562,7 +109813,7 @@
       },
       "hidden": false,
       "score": 8.57,
-      "rank": 131,
+      "rank": 132,
       "img_checked": "2026-12-09",
       "fam": "immortal-warrior-discipline",
       "cg": "printify-6b0e1b22dbdcca7fb107d1ed",
@@ -110243,7 +110494,7 @@
       },
       "hidden": false,
       "score": 8.5,
-      "rank": 75,
+      "rank": 76,
       "art_score": 5,
       "art_note": "Basic flat product shots on neutral background lacking editorial depth.",
       "needs_studio": true,
@@ -110527,7 +110778,7 @@
       },
       "hidden": false,
       "score": 8.5,
-      "rank": 17,
+      "rank": 18,
       "ai_priority": true,
       "fam": "emblem-beast-mode",
       "cg": "printify-6b0e293adbdcca7fb107e8b1",
@@ -111032,7 +111283,7 @@
       },
       "hidden": false,
       "score": 8.49,
-      "rank": 107,
+      "rank": 108,
       "ai_priority": true,
       "img_checked": "2026-12-08",
       "fam": "tough-bitch-bunny",
@@ -111201,7 +111452,7 @@
       },
       "hidden": false,
       "score": 8.47,
-      "rank": 70,
+      "rank": 71,
       "art_score": 5,
       "art_note": "Clean studio product shots on invisible mannequin, lacks high-end model campaign imagery.",
       "needs_studio": true,
@@ -114163,7 +114414,7 @@
         "foto": "https://images-api.printify.com/mockup/6b10cc5c683ba99dde0d6e7c/122859/110614/immortal-warrior-no-excuses-4-long-sleeve-tee.jpg?camera_label=front"
       },
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: es un mock-up plano y digital de baja calidad con aspecto de diseño amateur"
     },
     {
       "id": "printify-6b0e2950ec79e9c1cb0dd305",
@@ -114259,7 +114510,7 @@
       },
       "hidden": false,
       "score": 8.41,
-      "rank": 124,
+      "rank": 125,
       "fam": "emblem-lift-like",
       "cg": "printify-6b0e2950ec79e9c1cb0dd305",
       "look": [
@@ -114395,7 +114646,7 @@
       },
       "hidden": false,
       "score": 8.41,
-      "rank": 105,
+      "rank": 106,
       "ai_priority": true,
       "img_checked": "2026-12-09",
       "fam": "immortal-warrior-train",
@@ -114561,7 +114812,7 @@
       },
       "hidden": false,
       "score": 8.4,
-      "rank": 98,
+      "rank": 99,
       "art_score": 3,
       "art_note": "Flat vector-style mockups lack texture, depth, and campaign atmosphere.",
       "needs_studio": true,
@@ -115112,7 +115363,7 @@
         "foto": "https://images-api.printify.com/mockup/6b10e8bc60d166c9390b2f4c/296394/136779/tough-bitch-queen-of-iron-6-zip-jacket.jpg?camera_label=left-chest"
       },
       "gender": "unisex",
-      "hidden_reason": "calidad: gate: sin verificar (la foto no se pudo verificar (sin juez de IA disponible o sin cuota))"
+      "hidden_reason": "calidad: foto no pasa la revisión: es un diseño vectorial básico y plano con el logo demasiado pequeño"
     },
     {
       "id": "printify-6b0db8b3f8e9f21d2b074189",
@@ -115595,7 +115846,7 @@
         "foto": "https://images-api.printify.com/mockup/6b10da63075c2a42bb029c32/45665/477/immortal-warrior-discipline-over-motivation-4-compression-tights.jpg?camera_label=front"
       },
       "gender": "men",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: mockup plano y aburrido con diseño apenas visible"
     },
     {
       "id": "printify-6b10e88e6a11cc24350348b3",
@@ -115773,7 +116024,7 @@
         "foto": "https://images-api.printify.com/mockup/6b10e88e6a11cc24350348b3/45665/477/immortal-warrior-discipline-over-motivation-5-compression-tights.jpg?camera_label=front"
       },
       "gender": "men",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: es un mockup plano de baja calidad sin atractivo visual ni modelo"
     },
     {
       "id": "printify-6b10f694880d9c08ef0b5b36",
@@ -115951,7 +116202,7 @@
         "foto": "https://images-api.printify.com/mockup/6b10f694880d9c08ef0b5b36/45665/477/immortal-warrior-discipline-over-motivation-4-compression-tights.jpg?camera_label=front"
       },
       "gender": "men",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: Mockup digital plano y plano, falta de atractivo visual y diseño muy oscuro"
     },
     {
       "id": "printify-6b0daf4fbf4144e0b407535a",
@@ -116048,7 +116299,7 @@
       },
       "hidden": false,
       "score": 8.38,
-      "rank": 92,
+      "rank": 93,
       "art_score": 3,
       "art_note": "The imagery relies on flat mockups and synthetic model composites that lack high-end campaign aesthetics.",
       "needs_studio": true,
@@ -116767,7 +117018,7 @@
       "stripe_offer_link": "https://buy.stripe.com/14A5kE5Z2cKUaiG4ai1hi47",
       "stripe_offer_link_id": "plink_1Un7AxLJVU4oTPuXLkQUOMa2",
       "stripe_offer_cents": 6700,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: El diseño está pegado en un recuadro artificial sobre la camiseta negra, lo que parece un mockup amateur."
     },
     {
       "id": "printify-6b0e1afbf8e856821b07ecac",
@@ -117248,7 +117499,7 @@
       "stripe_offer_link": "https://buy.stripe.com/4gMfZigDG7qAgH45em1hj00",
       "stripe_offer_link_id": "plink_1Un7AxLJVU4oTPuXE0WNb4xS",
       "stripe_offer_cents": 5700,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: El texto inferior está cortado bruscamente en los laterales por el corte de las perneras."
     },
     {
       "id": "printify-6b0e1b05dbdcca7fb107d1bd",
@@ -117490,7 +117741,7 @@
       },
       "hidden": false,
       "score": 8.32,
-      "rank": 81,
+      "rank": 82,
       "art_score": 4,
       "art_note": "Flat vector sketches lack the realism and depth expected for a high-end performance sportswear presentation.",
       "needs_studio": true,
@@ -117801,7 +118052,7 @@
       "stripe_offer_link": "https://buy.stripe.com/7sY9AU4UYh1a62qeOW1hj01",
       "stripe_offer_link_id": "plink_1Un7AyLJVU4oTPuXFS5AKLma",
       "stripe_offer_cents": 4500,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: El producto no es una prenda textil y el texto inferior está cortado."
     },
     {
       "id": "printify-6b0c862c981a4f08b00f0e15-true-navy",
@@ -117898,7 +118149,7 @@
       },
       "hidden": false,
       "score": 8.3,
-      "rank": 93,
+      "rank": 94,
       "art_score": 3,
       "art_note": "Flat vector mockups lack realism and do not meet high-end e-commerce standards.",
       "needs_studio": true,
@@ -118692,7 +118943,7 @@
         "foto": "https://images-api.printify.com/mockup/6b10f6c560d166c9390b483c/296394/136785/tough-bitch-queen-of-iron-6-zip-jacket.jpg?camera_label=back"
       },
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: Es un dibujo plano tipo vector sin diseño ni logo visible en la prenda."
     },
     {
       "id": "printify-6b10cc5112c8b0f54f10874f",
@@ -118870,7 +119121,7 @@
         "foto": "https://images-api.printify.com/mockup/6b10cc5112c8b0f54f10874f/45665/477/immortal-warrior-discipline-over-motivation-4-compression-tights.jpg?camera_label=front"
       },
       "gender": "men",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: render plano sobre fondo blanco con diseño muy oscuro y poco atractivo"
     },
     {
       "id": "printify-6b10cc55683ba99dde0d6e67",
@@ -119048,7 +119299,7 @@
         "foto": "https://images-api.printify.com/mockup/6b10cc55683ba99dde0d6e67/45665/477/immortal-warrior-discipline-over-motivation-5-compression-tights.jpg?camera_label=front"
       },
       "gender": "men",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: render plano y oscuro con patrón casi imperceptible, parece un error de impresión"
     },
     {
       "id": "printify-6b10f69760d166c9390b476b",
@@ -119226,7 +119477,7 @@
         "foto": "https://images-api.printify.com/mockup/6b10f69760d166c9390b476b/45665/477/immortal-warrior-discipline-over-motivation-5-compression-tights.jpg?camera_label=front"
       },
       "gender": "men",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: mockup plano y aburrido con diseño apenas visible y falta de realismo"
     },
     {
       "id": "printify-6b0c862fa1a9e69c94096ab0",
@@ -119874,7 +120125,7 @@
       },
       "hidden": false,
       "score": 8.24,
-      "rank": 126,
+      "rank": 127,
       "img_checked": "2026-12-09",
       "fam": "tough-bitch-no",
       "cg": "printify-6b0e89b42eef35e31909de92",
@@ -120015,7 +120266,7 @@
       },
       "hidden": false,
       "score": 8.23,
-      "rank": 87,
+      "rank": 88,
       "art_score": 3,
       "art_note": "Flat vector-style technical drawings instead of professional studio photography.",
       "needs_studio": true,
@@ -122510,7 +122761,7 @@
       "stripe_offer_link": "https://buy.stripe.com/14AaEYfzC12c2Qe22a1hj02",
       "stripe_offer_link_id": "plink_1Un7AyLJVU4oTPuXUOHV8QMK",
       "stripe_offer_cents": 6700,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: El diseño está pegado como un cuadrado flotante sobre la camiseta negra, dando aspecto de diseño casero y poco profesion"
     },
     {
       "id": "printify-6b0e1b0cb3dbee131708f8ef-white",
@@ -123132,7 +123383,7 @@
       },
       "hidden": false,
       "score": 8.13,
-      "rank": 88,
+      "rank": 89,
       "art_score": 3,
       "art_note": "Flat vector-like product representations lack the high-end photographic depth and realism required for a luxury performance sportswear brand.",
       "needs_studio": true,
@@ -123926,7 +124177,7 @@
         "https://images-api.printify.com/mockup/6b10cc7ab39962257a0fee37/91323/72509/tough-bitch-glutes-and-glory-6-womens-training-shorts.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b10cc7ab39962257a0fee37/91323/66104/tough-bitch-glutes-and-glory-6-womens-training-shorts.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 33.99,
         "2026-12-04": 33.99,
@@ -123943,9 +124194,9 @@
         "2026-12-15": 33.99,
         "2026-12-16": 33.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 8.11,
-      "rank": 78,
+      "rank": 79,
       "img_checked": "2026-12-11",
       "fam": "tough-bitch-glutes",
       "cg": "printify-6b10cc7ab39962257a0fee37",
@@ -123983,7 +124234,8 @@
         "fecha": "2026-12-16",
         "foto": "https://images-api.printify.com/mockup/6b10cc7ab39962257a0fee37/91323/67032/tough-bitch-glutes-and-glory-6-womens-training-shorts.jpg?camera_label=person-front"
       },
-      "badge": "new"
+      "badge": "new",
+      "hidden_reason": "calidad: foto no pasa la revisión: El texto gigante se corta bruscamente en la costura central y la mano izquierda tiene una forma antinatural."
     },
     {
       "id": "printify-6b0db8c725fae169a1093002",
@@ -125247,7 +125499,7 @@
       "stripe_offer_link": "https://buy.stripe.com/7sYbJ25Z2h1a9eC4ai1hj03",
       "stripe_offer_link_id": "plink_1Un7AzLJVU4oTPuXlOe4QBV3",
       "stripe_offer_cents": 6700,
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: El diseño está pegado como un cuadrado flotante sobre la camiseta negra, dando aspecto de diseño amateur de baja calidad"
     },
     {
       "id": "printify-6b14afee956796e797046de4-true-royal",
@@ -125575,7 +125827,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: El logotipo es demasiado pequeño y está mal colocado, parece una plantilla básica sin calidad de marca de lujo."
     },
     {
       "id": "printify-6b0db8f99376fbc4db09501a",
@@ -125672,7 +125924,7 @@
       },
       "hidden": false,
       "score": 8.04,
-      "rank": 60,
+      "rank": 61,
       "img_checked": "2026-12-08",
       "fam": "tiger-joggers-men",
       "cg": "printify-6b0db8f99376fbc4db09501a",
@@ -126302,7 +126554,7 @@
         "foto": "https://images-api.printify.com/mockup/6b11044bee38dcdf870482d3/122859/110614/immortal-warrior-no-excuses-4-long-sleeve-tee.jpg?camera_label=front"
       },
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: Es un mockup plano digital de baja calidad con aspecto de diseño amateur, no una fotografía real de producto de lujo."
     },
     {
       "id": "printify-6b14afda56ec1994e306db8b-deep-red",
@@ -128154,7 +128406,7 @@
       },
       "hidden": false,
       "score": 7.99,
-      "rank": 97,
+      "rank": 98,
       "art_score": 3,
       "art_note": "Flat vector mockups instead of real photography, lacking editorial depth.",
       "needs_studio": true,
@@ -128600,7 +128852,7 @@
         "fecha": "2026-12-16",
         "foto": "https://images-api.printify.com/mockup/6b10be56a8484659460d20d1/45665/477/immortal-warrior-discipline-over-motivation-4-compression-tights.jpg?camera_label=front"
       },
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: render plano sobre fondo blanco, aspecto genérico y poco atractivo sin modelo"
     },
     {
       "id": "printify-6b0daf67cc2dd86855068864",
@@ -128697,7 +128949,7 @@
       },
       "hidden": false,
       "score": 7.98,
-      "rank": 99,
+      "rank": 100,
       "art_score": 3,
       "art_note": "Flat-looking digital mockup composite on a mannequin and model, lacking true campaign depth.",
       "needs_studio": true,
@@ -129250,7 +129502,7 @@
       },
       "hidden": false,
       "score": 7.97,
-      "rank": 24,
+      "rank": 25,
       "art_score": 5,
       "art_note": "Mockup photography lacks high-end campaign lighting and styling, appearing standard and marketplace-driven.",
       "needs_studio": true,
@@ -129656,7 +129908,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "women",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: Es un boceto técnico plano en lugar de una foto de producto real, con un diseño diminuto y sin estampar completamente."
     },
     {
       "id": "printify-6b10f6b916e64a4db80491fe",
@@ -129826,7 +130078,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "women",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: Es un boceto vectorial plano y no una fotografía real de producto, con un diseño demasiado pequeño y apagado."
     },
     {
       "id": "printify-6b121d4b89019b9a830bc72b",
@@ -130487,7 +130739,7 @@
         "fecha": "2026-12-16",
         "foto": "https://images-api.printify.com/mockup/6b0e2983dcfb7a0e5808c942/157167/118869/immortal-warrior-no-excuses-2-compression-top.jpg?camera_label=front-side"
       },
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: gate: precio 89.99 $ por encima de la banda de EE. UU. para compresion (28–58 $); la foto es un dibujo/render plano, no una foto real; el diseño sale sobre una caja ("
     },
     {
       "id": "printify-6b0e6e3de7071b792a0b2e1f",
@@ -130970,7 +131222,7 @@
       },
       "hidden": false,
       "score": 7.92,
-      "rank": 127,
+      "rank": 128,
       "img_checked": "2026-12-09",
       "fam": "immortal-warrior-built",
       "cg": "printify-6b0e2962509affb3c9003c94",
@@ -131139,7 +131391,7 @@
         "fecha": "2026-12-16",
         "foto": "https://images-api.printify.com/mockup/6b10be8b9a01d340b505e893/91323/67032/tough-bitch-glutes-and-glory-6-womens-training-shorts.jpg?camera_label=person-front"
       },
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: El texto gigante se corta de forma poco profesional en la costura central y la imagen tiene aspecto de renderizado de ba"
     },
     {
       "id": "printify-6b10da8ab0080b8f790d202f",
@@ -131270,7 +131522,7 @@
         "fecha": "2026-12-16",
         "foto": "https://images-api.printify.com/mockup/6b10da8ab0080b8f790d202f/91323/67032/tough-bitch-glutes-and-glory-6-womens-training-shorts.jpg?camera_label=person-front"
       },
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: Mockup generado por IA con texto truncado y distorsionado en las costuras"
     },
     {
       "id": "printify-6b10f6b516e64a4db80491f4",
@@ -131401,7 +131653,7 @@
         "fecha": "2026-12-16",
         "foto": "https://images-api.printify.com/mockup/6b10f6b516e64a4db80491f4/91323/67032/tough-bitch-glutes-and-glory-6-womens-training-shorts.jpg?camera_label=person-front"
       },
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: El texto se corta bruscamente en la costura central y la imagen muestra claros defectos de generación por IA en las mano"
     },
     {
       "id": "printify-6b11046bee38dcdf87048321",
@@ -131532,7 +131784,7 @@
         "fecha": "2026-12-16",
         "foto": "https://images-api.printify.com/mockup/6b11046bee38dcdf87048321/91323/67032/tough-bitch-glutes-and-glory-6-womens-training-shorts.jpg?camera_label=person-front"
       },
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: esperando tu sí en Telegram"
     },
     {
       "id": "printify-6b0a4311cc80e1f59c068564",
@@ -132033,7 +132285,7 @@
       },
       "hidden": false,
       "score": 7.89,
-      "rank": 65,
+      "rank": 66,
       "img_checked": "2026-12-08",
       "fam": "tough-bitch-bunny",
       "cg": "printify-6b0dc6ad25fae169a10945cd",
@@ -132162,7 +132414,7 @@
       },
       "hidden": false,
       "score": 7.88,
-      "rank": 109,
+      "rank": 110,
       "ai_priority": true,
       "img_checked": "2026-12-10",
       "fam": "emblem-strength-meets",
@@ -133922,7 +134174,7 @@
       },
       "hidden": false,
       "score": 7.8,
-      "rank": 95,
+      "rank": 96,
       "ai_priority": true,
       "fam": "tough-bitch-zip",
       "cg": "printify-6b0e44f4065c1d56f00b6ed4",
@@ -134733,7 +134985,7 @@
       },
       "hidden": false,
       "score": 7.79,
-      "rank": 118,
+      "rank": 119,
       "art_score": 2,
       "art_note": "Flat vector mockups lack realism and do not meet premium e-commerce standards.",
       "needs_studio": true,
@@ -135795,7 +136047,7 @@
       },
       "hidden": false,
       "score": 7.75,
-      "rank": 101,
+      "rank": 102,
       "ai_priority": true,
       "img_checked": "2026-12-10",
       "fam": "immortal-warrior-forged",
@@ -136316,7 +136568,7 @@
       },
       "hidden": false,
       "score": 7.73,
-      "rank": 130,
+      "rank": 131,
       "img_checked": "2026-12-10",
       "fam": "immortal-warrior-lift",
       "cg": "printify-6b0f7d5257d40efe1c0f35f4",
@@ -137860,7 +138112,7 @@
       },
       "hidden": false,
       "score": 7.65,
-      "rank": 64,
+      "rank": 65,
       "fam": "emblem-lift-like",
       "cg": "printify-6b0e294d693dc3d55a047cfa",
       "look": [
@@ -140268,7 +140520,7 @@
         "foto": "https://images-api.printify.com/mockup/6b10da66b0080b8f790d1fdf/45665/477/immortal-warrior-discipline-over-motivation-5-compression-tights.jpg?camera_label=front"
       },
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: gate: logo o diseño diminuto o prenda lisa"
     },
     {
       "id": "printify-6b0f7d397432ec888f0462a7",
@@ -140749,7 +141001,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "women",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
     },
     {
       "id": "printify-6b10e8af3b166503c904ce2b",
@@ -140998,7 +141250,7 @@
       },
       "hidden": false,
       "score": 7.45,
-      "rank": 71,
+      "rank": 72,
       "art_score": 6,
       "art_note": "Clean studio product shots, but lacks dynamic lifestyle or model imagery.",
       "needs_studio": true,
@@ -141312,7 +141564,7 @@
       },
       "hidden": false,
       "score": 7.43,
-      "rank": 19,
+      "rank": 20,
       "art_score": 5,
       "art_note": "Clean studio product shots are adequate, but model shots look like digital mockups.",
       "needs_studio": true,
@@ -141959,7 +142211,7 @@
       },
       "hidden": false,
       "score": 7.42,
-      "rank": 133,
+      "rank": 134,
       "img_checked": "2026-12-10",
       "fam": "immortal-warrior-train",
       "cg": "printify-6b0f7d5fd44f481a6a0d33bb",
@@ -143123,7 +143375,7 @@
       },
       "hidden": false,
       "score": 7.3,
-      "rank": 106,
+      "rank": 107,
       "art_score": 3,
       "art_note": "Flat vector illustrations lack realism and visual depth, reducing brand appeal.",
       "needs_studio": true,
@@ -143490,7 +143742,7 @@
       },
       "hidden": false,
       "score": 7.29,
-      "rank": 76,
+      "rank": 77,
       "img_checked": "2026-12-09",
       "fam": "tough-bitch-queen",
       "cg": "printify-6b0e4507065c1d56f00b6f09",
@@ -144383,7 +144635,7 @@
         "https://images-api.printify.com/mockup/6b0f6bd1bc09cd488c0ce2eb/84654/53177/tough-bitch-golden-energy-2-leggings.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b0f6bd1bc09cd488c0ce2eb/84654/53178/tough-bitch-golden-energy-2-leggings.jpg?camera_label=back"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-02": 60.99,
         "2026-12-03": 60.99,
@@ -144401,7 +144653,7 @@
         "2026-12-15": 60.99,
         "2026-12-16": 60.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 7.25,
       "rank": 72,
       "badge": "new",
@@ -144453,8 +144705,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/3cI00kgDG26g76u7mu1hi0X"
-      },
-      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
+      }
     },
     {
       "id": "printify-6b0c862660a1a77fdc055977",
@@ -147142,7 +147393,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: gate: la foto es un dibujo/render plano, no una foto real; logo o diseño diminuto o prenda lisa"
     },
     {
       "id": "printify-6b0e374d065c1d56f00b5682",
@@ -147705,7 +147956,7 @@
       },
       "hidden": false,
       "score": 7.08,
-      "rank": 116,
+      "rank": 117,
       "art_score": 3,
       "art_note": "Flat-applied graphics and basic digital mockups lack the sophistication of high-end sportswear campaigns.",
       "needs_studio": true,
@@ -148070,7 +148321,7 @@
       },
       "hidden": false,
       "score": 7.01,
-      "rank": 134,
+      "rank": 135,
       "img_checked": "2026-12-10",
       "fam": "tough-bitch-golden",
       "cg": "printify-6b0f9491ab3469c587022cd4",
@@ -149232,7 +149483,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
     },
     {
       "id": "printify-6b0daf147d7e816e1102aa0b",
@@ -151487,7 +151738,7 @@
       },
       "hidden": false,
       "score": 6.72,
-      "rank": 135,
+      "rank": 136,
       "img_checked": "2026-12-08",
       "fam": "bunny-violet-skirt",
       "cg": "printify-6b0db895d3674341e90dd256",
@@ -155299,7 +155550,7 @@
         "fecha": "2026-12-16",
         "foto": "https://images-api.printify.com/mockup/6b0f6bc97432ec888f044957/400176/145440/tough-bitch-elegance-in-motion-2-biker-shorts.jpg?camera_label=back"
       },
-      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
+      "hidden_reason": "calidad: gate: precio 94.99 $ por encima de la banda de EE. UU. para shorts (22–42 $); la foto es un dibujo/render plano, no una foto real; el diseño sale sobre una caja (rect"
     },
     {
       "id": "printify-6b0e2983dcfb7a0e5808c942-black",
@@ -155827,7 +156078,7 @@
       },
       "hidden": false,
       "score": 6.11,
-      "rank": 82,
+      "rank": 83,
       "img_checked": "2026-12-10",
       "fam": "tough-bitch-elegance",
       "cg": "printify-6b0f6bc515fe140531057d03",
@@ -161877,7 +162128,7 @@
       },
       "hidden": false,
       "score": 5.61,
-      "rank": 128,
+      "rank": 129,
       "art_score": 6,
       "art_note": "Clean product render on dark background, but lacks high-end campaign lighting and depth.",
       "needs_studio": true,
@@ -164041,7 +164292,7 @@
       },
       "hidden": false,
       "score": 5.55,
-      "rank": 137,
+      "rank": 138,
       "art_score": 3,
       "art_note": "The image appears as a basic digital render with a generic composited product design against a flat black background.",
       "needs_studio": true,
@@ -181990,7 +182241,7 @@
       },
       "hidden": false,
       "score": 5.14,
-      "rank": 129,
+      "rank": 130,
       "art_score": 6,
       "art_note": "Clean studio product shot on a dark background, simple vector-style rendering.",
       "needs_studio": true,
@@ -196760,7 +197011,7 @@
       },
       "hidden": false,
       "score": 3.0,
-      "rank": 136,
+      "rank": 137,
       "fam": "advanced-whey-protein",
       "cg": "t-advanced-whey-protein-chocolate",
       "look": [
@@ -208806,7 +209057,21 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
+      "atractivo": {
+        "nota": 7.1,
+        "criterios": {
+          "composicion": 6.0,
+          "nitidez": 8.0,
+          "sin_distorsion": 9.0,
+          "encuadre": 8.0,
+          "armonia_color": 7.0,
+          "llamativo": 4.0
+        },
+        "v": 3,
+        "fecha": "2026-12-16",
+        "foto": "https://images-api.printify.com/mockup/6b0f6ba615fe140531057cdf/150756/120836/immortal-warrior-iron-never-lies-3-training-sneakers.jpg?camera_label=left-and-right-top"
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: render 3D básico con diseño poco llamativo y aspecto de mockup de catálogo genérico"
     },
     {
       "id": "printify-6b0da3aeefc40294550ce54e-true-red",

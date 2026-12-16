@@ -370,25 +370,27 @@
     },
     "2026-12-16": {
       "apartados": {
-        "foto no pasa la revisión": 242,
-        "repetido": 267,
-        "en espera": 98,
-        "esperando tu sí": 0
+        "foto principal cambiada": 2,
+        "foto no pasa la revisión": 307,
+        "repetido": 211,
+        "en espera": 94,
+        "filtro de producto": 4,
+        "esperando tu sí": 5
       },
-      "a_la_vista": 198,
+      "a_la_vista": 186,
       "ejemplos": [
+        "Termo Immortal Warrior Lift · Plata → foto no pasa la revisión: Es un mockup digital genérico, no una prenda textil estampada entera.",
+        "Termo Immortal Warrior Lift · Plata → foto no pasa la revisión: Es un mockup básico de botella y la imagen está cortada en los laterales del diseño.",
+        "Termo Immortal Warrior Lift · Plata → foto no pasa la revisión: Es un mockup básico de botella y la imagen está cortada en la parte inferior.",
+        "Zapatillas Immortal Warrior Iron Never Lies 3 · Ne → foto no pasa la revisión: render 3D básico con diseño poco llamativo y aspecto de mockup de catálogo genérico",
         "Termo Immortal Warrior Born · Plata → foto no pasa la revisión: El producto es un accesorio (botella) y no una prenda textil, y el diseño ocupa una zona central delimitada en lugar de ",
         "Termo Immortal Warrior Lift · Plata → foto no pasa la revisión: Es un mockup básico de botella y la imagen está cortada en los laterales del diseño.",
         "Termo Immortal Warrior Lift · Plata → foto no pasa la revisión: Es un mockup digital genérico de una botella, no una prenda textil estampada.",
+        "Termo Immortal Warrior Lift · Plata → foto no pasa la revisión: Es un mockup genérico de botella y el diseño no cubre la prenda entera.",
         "Termo Immortal Warrior Lift · Plata → foto no pasa la revisión: Es un render genérico de una botella con una etiqueta rectangular pegada en lugar de una prenda textil estampada entera.",
         "Botella Immortal Warrior → foto no pasa la revisión: Es un mockup básico y el diseño ocupa una pequeña zona central en lugar de cubrir toda la botella.",
         "Botella Immortal Warrior → foto no pasa la revisión: el producto no es una prenda textil y el diseño está limitado a una etiqueta central",
-        "Botella Immortal Warrior → foto no pasa la revisión: El producto es una botella y no una prenda, y el diseño ocupa una zona limitada en lugar de cubrir toda la superficie.",
-        "Botella de Agua Immortal Warrior → foto no pasa la revisión: es un mockup básico y la botella no está completamente cubierta de diseño",
-        "Botella Immortal Warrior → foto no pasa la revisión: es un mockup básico y la botella no está completamente cubierta por el diseño",
-        "Botella Immortal Warrior → foto no pasa la revisión: El producto es una botella y no una prenda, y el diseño ocupa solo una sección central.",
-        "Botella de Agua Immortal Warrior → foto no pasa la revisión: No es una prenda textil y el objeto es un render plano con fondo blanco simple.",
-        "Botella Immortal Warrior → foto no pasa la revisión: No es una prenda estampada entera y el render de la botella sobre fondo blanco se ve poco profesional."
+        "Botella Immortal Warrior → foto no pasa la revisión: El producto es una botella y no una prenda, y el diseño ocupa una zona limitada en lugar de cubrir toda la superficie."
       ]
     }
   },
@@ -397,13 +399,13 @@
     "version": 3,
     "fecha": "2026-12-16",
     "nota_minima": 4.5,
-    "revisados": 729,
-    "de": 747,
-    "pendientes": 18,
-    "vueltas_que_faltan": 1,
-    "nota_media": 5.92,
+    "revisados": 748,
+    "de": 748,
+    "pendientes": 0,
+    "vueltas_que_faltan": 0,
+    "nota_media": 5.97,
     "ocultos_por_atractivo": 0,
     "frenados": 0,
-    "sin_poder_mirar": 421
+    "sin_poder_mirar": 342
   }
 }
