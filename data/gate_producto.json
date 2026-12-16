@@ -2388,6 +2388,31 @@
       "fecha": "2026-12-16",
       "precio_fuera_de_banda": true,
       "precio_bloquea": true
+    },
+    "printify-6b0e44b45271e393210e6cda-black": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "calzado de mujer (modelo de proveedor de mujer) en la sección de hombre"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b0e44b45271e393210e6cda/150756/120836/dpf-emblem-lift-heavy-2-training-sneakers.jpg?camera_label=left-and-right-top",
+      "fecha": "2026-12-16",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": false
+    },
+    "printify-6b120e3304085129d102fb66": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 110.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $)",
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b120e3304085129d102fb66/74936/20679/dpf-emblem-sweat-slay-repeat-10-training-mat.jpg?camera_label=front",
+      "fecha": "2026-12-16",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
     }
   },
   "fotos": {},
@@ -2930,6 +2955,13 @@
       "margen": 42.2,
       "motivo": "precio 110.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $)",
       "fecha": "2026-12-16"
+    },
+    "printify-6b120e3304085129d102fb66": {
+      "nombre": "Esterilla de Entrenamiento Dpf Emblem",
+      "precio": 110.99,
+      "margen": 42.2,
+      "motivo": "precio 110.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $)",
+      "fecha": "2026-12-16"
     }
   },
   "ultimo_informe": {
@@ -2962,7 +2994,9 @@
     "fecha": "2026-12-16",
     "seco": false,
     "propuestos": [],
-    "rechazados": [],
+    "rechazados": [
+      "Esterilla de Entrenamiento Dpf Emblem → precio 110.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $); la foto no se pudo verificar (sin juez de IA disponible o sin cu"
+    ],
     "sin_verificar": [
       "Termo Immortal Warrior Lift · Plata → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
       "Zapatillas de Entrenamiento Immortal Warrior · Bla → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
