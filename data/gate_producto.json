@@ -3115,6 +3115,19 @@
       "fecha": "2026-12-16",
       "precio_fuera_de_banda": true,
       "precio_bloquea": false
+    },
+    "printify-6b0e1b7952de3f08940dee72": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 42.99 $ por encima de la banda de EE. UU. para shorts (22–42 $)",
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b0e1b7952de3f08940dee72/86209/56694/tough-bitch-queen-of-iron-2-womens-training-shorts.jpg?camera_label=person-front",
+      "fecha": "2026-12-16",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
     }
   },
   "fotos": {
@@ -5464,6 +5477,13 @@
       "margen": 20.5,
       "motivo": "precio 89.99 $ por encima de la banda de EE. UU. para compresion (28–58 $)",
       "fecha": "2026-12-16"
+    },
+    "printify-6b0e1b7952de3f08940dee72": {
+      "nombre": "Shorts Tough Bitch Queen",
+      "precio": 42.99,
+      "margen": 27.9,
+      "motivo": "precio 42.99 $ por encima de la banda de EE. UU. para shorts (22–42 $)",
+      "fecha": "2026-12-16"
     }
   },
   "ultimo_informe": {
@@ -5511,7 +5531,9 @@
       "Zapatillas Tough Bitch Bunny · White Sole",
       "Zapatillas Tough Bitch Bunny · Black Sole"
     ],
-    "rechazados": [],
+    "rechazados": [
+      "Shorts Tough Bitch Queen → precio 42.99 $ por encima de la banda de EE. UU. para shorts (22–42 $); la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+    ],
     "sin_verificar": [
       "Zapatillas Immortal Warrior Born · Negro → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
       "Camiseta Tough Bitch Bunny · Rojo → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
