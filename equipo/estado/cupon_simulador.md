@@ -1,20 +1,20 @@
 # Simulador del cupón de bienvenida
 
-**Cupón CIRCULO10 (10 %): 122 de 122 productos quedan bajo las reglas de margen de la propia web y 69 perderían dinero.**
+**Cupón CIRCULO10 (10 %): 60 de 60 productos quedan bajo las reglas de margen de la propia web y 34 perderían dinero.**
 
 ## Acciones
-- Excluir del cupón home decor (17 de 17 piezas bajo el mínimo)
-- Excluir del cupón shorts (13 de 13 piezas bajo el mínimo)
+- Excluir del cupón t-shirts (12 de 12 piezas bajo el mínimo)
+- Excluir del cupón home decor (10 de 10 piezas bajo el mínimo)
 
 | Categoría | Piezas fuera de regla | Con coste |
 |---|---|---|
-| home decor | 17 | 17 |
-| shorts | 13 | 13 |
 | t-shirts | 12 | 12 |
-| workout tops | 12 | 12 |
-| leggings | 9 | 9 |
-| jackets and sweaters | 9 | 9 |
-| tops and blouses | 8 | 8 |
-| hats and scarves | 8 | 8 |
+| home decor | 10 | 10 |
+| shorts | 7 | 7 |
+| dresses and jumpsuits | 6 | 6 |
+| tops and blouses | 5 | 5 |
+| hoodies and sweatshirts | 4 | 4 |
+| workout tops | 4 | 4 |
+| leggings | 3 | 3 |
 
 — Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)

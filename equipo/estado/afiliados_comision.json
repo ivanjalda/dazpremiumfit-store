@@ -6,48 +6,42 @@
  "ok": true,
  "seg": 0.0,
  "ventas": true,
- "resumen": "1 de 13 categorías permiten una comisión ≥5 % sin perder dinero.",
+ "resumen": "3 de 8 categorías permiten una comisión ≥5 % sin perder dinero.",
  "acciones": [
-  "Ofrecer afiliación en «hoodies and sweatshirts» al 6.3 %"
+  "Ofrecer afiliación en «workout tops» al 7.1 %"
  ],
  "necesita_dueno": [],
  "datos": {
   "categorias": [
    {
-    "cat": "hoodies and sweatshirts",
-    "n": 5,
-    "margen_pct": 18.0,
-    "comision_pct": 6.3
-   },
-   {
-    "cat": "hats and scarves",
-    "n": 8,
-    "margen_pct": 13.3,
-    "comision_pct": 4.7
-   },
-   {
     "cat": "workout tops",
-    "n": 12,
-    "margen_pct": 13.0,
-    "comision_pct": 4.6
+    "n": 4,
+    "margen_pct": 20.2,
+    "comision_pct": 7.1
    },
    {
-    "cat": "leggings",
-    "n": 9,
-    "margen_pct": 12.1,
-    "comision_pct": 4.2
-   },
-   {
-    "cat": "jackets and sweaters",
-    "n": 9,
-    "margen_pct": 11.9,
-    "comision_pct": 4.1
+    "cat": "hoodies and sweatshirts",
+    "n": 4,
+    "margen_pct": 17.5,
+    "comision_pct": 6.1
    },
    {
     "cat": "home decor",
-    "n": 17,
-    "margen_pct": 9.7,
-    "comision_pct": 3.4
+    "n": 10,
+    "margen_pct": 14.8,
+    "comision_pct": 5.2
+   },
+   {
+    "cat": "leggings",
+    "n": 3,
+    "margen_pct": 10.1,
+    "comision_pct": 3.5
+   },
+   {
+    "cat": "t-shirts",
+    "n": 12,
+    "margen_pct": 9.3,
+    "comision_pct": 3.3
    },
    {
     "cat": "dresses and jumpsuits",
@@ -56,40 +50,16 @@
     "comision_pct": 3.3
    },
    {
-    "cat": "matching sets",
-    "n": 3,
-    "margen_pct": 9.0,
-    "comision_pct": 3.2
-   },
-   {
-    "cat": "t-shirts",
-    "n": 12,
-    "margen_pct": 8.7,
-    "comision_pct": 3.0
-   },
-   {
     "cat": "tops and blouses",
-    "n": 7,
+    "n": 4,
     "margen_pct": 8.3,
     "comision_pct": 2.9
    },
    {
-    "cat": "pants",
-    "n": 8,
-    "margen_pct": 8.1,
-    "comision_pct": 2.8
-   },
-   {
-    "cat": "skirts",
-    "n": 7,
-    "margen_pct": 7.6,
-    "comision_pct": 2.7
-   },
-   {
     "cat": "shorts",
-    "n": 13,
-    "margen_pct": 7.5,
-    "comision_pct": 2.6
+    "n": 7,
+    "margen_pct": 7.1,
+    "comision_pct": 2.5
    }
   ]
  },

@@ -6,10 +6,10 @@
  "ok": true,
  "seg": 0.0,
  "ventas": true,
- "resumen": "Cupón CIRCULO10 (10 %): 122 de 122 productos quedan bajo las reglas de margen de la propia web y 69 perderían dinero.",
+ "resumen": "Cupón CIRCULO10 (10 %): 60 de 60 productos quedan bajo las reglas de margen de la propia web y 34 perderían dinero.",
  "acciones": [
-  "Excluir del cupón home decor (17 de 17 piezas bajo el mínimo)",
-  "Excluir del cupón shorts (13 de 13 piezas bajo el mínimo)"
+  "Excluir del cupón t-shirts (12 de 12 piezas bajo el mínimo)",
+  "Excluir del cupón home decor (10 de 10 piezas bajo el mínimo)"
  ],
  "necesita_dueno": [],
  "datos": {
@@ -17,49 +17,49 @@
    {
     "codigo": "CIRCULO10",
     "pct": 10.0,
-    "pierden_dinero": 69,
-    "productos_fuera_de_regla": 122,
-    "con_coste": 122,
+    "pierden_dinero": 34,
+    "productos_fuera_de_regla": 60,
+    "con_coste": 60,
     "peores": [
-     [
-      "home decor",
-      17,
-      17
-     ],
-     [
-      "shorts",
-      13,
-      13
-     ],
      [
       "t-shirts",
       12,
       12
      ],
      [
-      "workout tops",
-      12,
-      12
+      "home decor",
+      10,
+      10
      ],
      [
-      "leggings",
-      9,
-      9
+      "shorts",
+      7,
+      7
      ],
      [
-      "jackets and sweaters",
-      9,
-      9
+      "dresses and jumpsuits",
+      6,
+      6
      ],
      [
       "tops and blouses",
-      8,
-      8
+      5,
+      5
      ],
      [
-      "hats and scarves",
-      8,
-      8
+      "hoodies and sweatshirts",
+      4,
+      4
+     ],
+     [
+      "workout tops",
+      4,
+      4
+     ],
+     [
+      "leggings",
+      3,
+      3
      ]
     ]
    }

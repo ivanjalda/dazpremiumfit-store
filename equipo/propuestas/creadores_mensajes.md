@@ -1,16 +1,16 @@
 # DAZ Premium Fit · mensajes de colaboración (borrador; se envían a mano)
 
 ## gym and bodybuilding training
-Hi! I love your content about gym and bodybuilding training. I work at DAZ Premium Fit and thought our DPF Monogram Cropped Sweatshirt could fit your style. Would you like us to send you a piece to try, with no obligation? If you like it, we can talk about an affiliate link. — DAZ Premium Fit team, info@dazpremiumfit.com
+Hi! I love your content about gym and bodybuilding training. I work at DAZ Premium Fit and thought our DPF 144 Tank Top could fit your style. Would you like us to send you a piece to try, with no obligation? If you like it, we can talk about an affiliate link. — DAZ Premium Fit team, info@dazpremiumfit.com
 
 ## women's workout and leggings
-Hi! I love your content about women's workout and leggings. I work at DAZ Premium Fit and thought our DPF Monogram Cropped Sweatshirt could fit your style. Would you like us to send you a piece to try, with no obligation? If you like it, we can talk about an affiliate link. — DAZ Premium Fit team, info@dazpremiumfit.com
+Hi! I love your content about women's workout and leggings. I work at DAZ Premium Fit and thought our DPF 144 Tank Top could fit your style. Would you like us to send you a piece to try, with no obligation? If you like it, we can talk about an affiliate link. — DAZ Premium Fit team, info@dazpremiumfit.com
 
 ## calisthenics and home workouts
-Hi! I love your content about calisthenics and home workouts. I work at DAZ Premium Fit and thought our DPF Monogram Cropped Sweatshirt could fit your style. Would you like us to send you a piece to try, with no obligation? If you like it, we can talk about an affiliate link. — DAZ Premium Fit team, info@dazpremiumfit.com
+Hi! I love your content about calisthenics and home workouts. I work at DAZ Premium Fit and thought our DPF 144 Tank Top could fit your style. Would you like us to send you a piece to try, with no obligation? If you like it, we can talk about an affiliate link. — DAZ Premium Fit team, info@dazpremiumfit.com
 
 ## fitness gift guides
-Hi! I love your content about fitness gift guides. I work at DAZ Premium Fit and thought our DPF Monogram Cropped Sweatshirt could fit your style. Would you like us to send you a piece to try, with no obligation? If you like it, we can talk about an affiliate link. — DAZ Premium Fit team, info@dazpremiumfit.com
+Hi! I love your content about fitness gift guides. I work at DAZ Premium Fit and thought our DPF 144 Tank Top could fit your style. Would you like us to send you a piece to try, with no obligation? If you like it, we can talk about an affiliate link. — DAZ Premium Fit team, info@dazpremiumfit.com
 
 
 ## Directorios y alianzas de la Dirección

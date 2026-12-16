@@ -1,21 +1,21 @@
 # Contador de minutos de Actions
 
-**≈36271 minutos de Actions en 7 días (≈5182 min/día) en 15 flujos activos; el mayor: Médico (mantenimiento cada hora) y mejora diaria (≈22222 min).**
+**≈37919 minutos de Actions en 7 días (≈5417 min/día) en 17 flujos activos; el mayor: Médico (mantenimiento cada hora) y mejora diaria (≈12808 min).**
 
 ## Acciones
-- Revisar Médico (mantenimiento cada hora) y mejora diaria: ≈22222 min en 7 días (203 ejecuciones de 109.5 min)
+- Revisar Médico (mantenimiento cada hora) y mejora diaria: ≈12808 min en 7 días (218 ejecuciones de 58.8 min)
 
 | Flujo | Ejecuciones 7 d | Mediana min | Minutos ≈ |
 |---|---|---|---|
-| Médico (mantenimiento cada hora) y mejora diaria | 203 | 109.5 | 22222 |
-| Bot de Telegram (siempre escuchando) | 220 | 50.6 | 11139 |
-| Tienda cada hora (bot, diseños, productos y pedi | 191 | 10.9 | 2087 |
-| Publicar en redes (Facebook, Instagram, Threads  | 217 | 2.7 | 586 |
-| Motor diario DPF | 14 | 12.7 | 178 |
-| Publicar la web | 33 | 0.8 | 27 |
-| Director (informa a YARVIS) | 36 | 0.3 | 13 |
-| Filtro de producto (pruebas en seco, limpieza de | 3 | 3.5 | 10 |
-| Capa de aprendizaje (puntúa motores y propone ca | 7 | 0.7 | 5 |
-| Equipo Podium (motores diarios) | 8 | 0.5 | 4 |
+| Médico (mantenimiento cada hora) y mejora diaria | 218 | 58.8 | 12808 |
+| Tienda cada hora (bot, diseños, productos y pedi | 208 | 59.4 | 12350 |
+| Bot de Telegram (siempre escuchando) | 239 | 50.6 | 12101 |
+| Motor diario DPF | 16 | 21.8 | 349 |
+| Publicar en redes (Facebook, Instagram, Threads  | 234 | 1.0 | 230 |
+| Publicar la web | 41 | 0.9 | 37 |
+| Director (informa a YARVIS) | 39 | 0.4 | 14 |
+| Filtro de producto (pruebas en seco, limpieza de | 4 | 3.5 | 14 |
+| Capa de aprendizaje (puntúa motores y propone ca | 8 | 0.7 | 6 |
+| InterestPrint DAZ Premium Fit (30 productos nuev | 2 | 2.7 | 5 |
 
 — Podium · Guardia, equipo de BETELGEUSE (DAZ Premium Fit)

@@ -1,6 +1,6 @@
 # Cuadro de mando de los datos
 
-**50 archivos de datos: 0 ilegibles, 1 sin actualizar >7 días, 1 de más de 2 MB.**
+**51 archivos de datos: 0 ilegibles, 1 sin actualizar >7 días, 1 de más de 2 MB.**
 
 ## Acciones
 - Revisar por qué fichas_plataformas.json no se actualiza (8 días)

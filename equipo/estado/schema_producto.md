@@ -1,9 +1,10 @@
 # Auditor de datos estructurados de producto
 
-**125 fichas con Product; campos que más faltan: shippingDetails (125), hasMerchantReturnPolicy (125), priceValidUntil (125).**
+**125 fichas con Product; campos que más faltan: hasMerchantReturnPolicy (125), priceValidUntil (125), color (125).**
 
 ## Acciones
 - Añadir «hasMerchantReturnPolicy» al generador de fichas (125 fichas)
+- Añadir «priceValidUntil» al generador de fichas (125 fichas)
 
 | Campo | Fichas con el campo |
 |---|---|
@@ -13,7 +14,7 @@
 | brand | 125 |
 | price | 125 |
 | availability | 125 |
-| shippingDetails | 0 |
+| shippingDetails | 125 |
 | hasMerchantReturnPolicy | 0 |
 | priceValidUntil | 0 |
 | color | 0 |

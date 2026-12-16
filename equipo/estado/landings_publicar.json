@@ -6,13 +6,13 @@
  "ok": true,
  "seg": 0.1,
  "ventas": true,
- "resumen": "3 páginas de búsqueda publicadas en vivo en /find/ (0 nuevas hoy, 0 retiradas); borradores rechazados: {'menos de 4 productos': 2}.",
+ "resumen": "0 páginas de búsqueda publicadas en vivo en /find/ (0 nuevas hoy, 3 retiradas); borradores rechazados: {'menos de 4 productos': 2}.",
  "acciones": [],
  "necesita_dueno": [],
  "datos": {
-  "publicadas": 3,
+  "publicadas": 0,
   "nuevas": 0,
-  "retiradas": 0,
+  "retiradas": 3,
   "rechazos": {
    "menos de 4 productos": 2
   }

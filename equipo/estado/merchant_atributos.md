@@ -1,17 +1,17 @@
 # Preparador de Google Merchant
 
-**99 % de los productos listos para listados gratuitos de Google; faltas más frecuentes: material (97), color (6), descripción (6).**
+**98 % de los productos listos para listados gratuitos de Google; faltas más frecuentes: material (37), color (3), tallas (3).**
 
 ## Acciones
-- Completar material en 97 productos
-- Completar color en 6 productos
-- Completar descripción en 6 productos
+- Completar material en 37 productos
+- Completar color en 3 productos
+- Completar tallas en 3 productos
 
 | Atributo que falta | Productos |
 |---|---|
-| material | 97 |
-| color | 6 |
-| descripción | 6 |
+| material | 37 |
+| color | 3 |
 | tallas | 3 |
+| descripción | 2 |
 
 — Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)

@@ -6,17 +6,17 @@
  "ok": true,
  "seg": 0.7,
  "ventas": true,
- "resumen": "67 fichas con título/descripción/alt reescritos y verificados en vivo; 112 rechazadas por calidad.",
+ "resumen": "32 fichas con título/descripción/alt reescritos y verificados en vivo; 147 rechazadas por calidad.",
  "acciones": [
-  "Rechazadas (108): el producto ya no está a la venta",
-  "Rechazadas (4): el título no lleva la marca"
+  "Rechazadas (144): el producto ya no está a la venta",
+  "Rechazadas (3): el título no lleva la marca"
  ],
  "necesita_dueno": [],
  "datos": {
-  "aplicados": 67,
+  "aplicados": 32,
   "rechazados": {
-   "el producto ya no está a la venta": 108,
-   "el título no lleva la marca": 4
+   "el producto ya no está a la venta": 144,
+   "el título no lleva la marca": 3
   },
   "propuestos": 179
  },

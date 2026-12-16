@@ -4,21 +4,21 @@
  "nombre": "Preparador de Google Merchant",
  "fecha": "2026-12-16",
  "ok": true,
- "seg": 0.7,
+ "seg": 0.5,
  "ventas": true,
- "resumen": "99 % de los productos listos para listados gratuitos de Google; faltas más frecuentes: material (97), color (6), descripción (6).",
+ "resumen": "98 % de los productos listos para listados gratuitos de Google; faltas más frecuentes: material (37), color (3), tallas (3).",
  "acciones": [
-  "Completar material en 97 productos",
-  "Completar color en 6 productos",
-  "Completar descripción en 6 productos"
+  "Completar material en 37 productos",
+  "Completar color en 3 productos",
+  "Completar tallas en 3 productos"
  ],
  "necesita_dueno": [],
  "datos": {
-  "listos_pct": 99.2,
+  "listos_pct": 98.3,
   "faltas": {
-   "color": 6,
-   "material": 97,
-   "descripción": 6,
+   "color": 3,
+   "material": 37,
+   "descripción": 2,
    "tallas": 3
   }
  },
