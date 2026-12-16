@@ -126,6 +126,20 @@ def seo_aplicado(pid):
     return _SEO["d"].get(pid, {})
 
 
+# Envío a EE. UU. para Google (lo mismo que dice policies/shipping: gratis, confección 2-7 días
+# laborables y entrega 5-15 días laborables). Así Google puede enseñar «Envío gratis» junto al precio.
+_LAB = {"@type": "OpeningHoursSpecification", "dayOfWeek": [
+    "https://schema.org/" + d for d in ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday")]}
+SHIPPING_LD = {
+    "@type": "OfferShippingDetails",
+    "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "USD"},
+    "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "US"},
+    "deliveryTime": {"@type": "ShippingDeliveryTime", "businessDays": _LAB,
+                     "handlingTime": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 7, "unitCode": "DAY"},
+                     "transitTime": {"@type": "QuantitativeValue", "minValue": 5, "maxValue": 15, "unitCode": "DAY"}},
+}
+
+
 def product_page(p, site, cat_names):
     name_es, name_en = p.get("name_es", ""), p.get("name_en", "")
     price = (p.get("offer") or {}).get("price_usd", p["price_usd"])
@@ -137,7 +151,8 @@ def product_page(p, site, cat_names):
         "description": p.get("desc_en", "")[:500], "sku": p["id"], "brand": {"@type": "Brand", "name": "DAZ Premium Fit"},
         "category": cat[1],
         "offers": {"@type": "Offer", "url": url, "priceCurrency": "USD", "price": f"{price:.2f}",
-                   "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition"},
+                   "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition",
+                   "shippingDetails": SHIPPING_LD},
     }
     sizes = " · ".join(esc(s) for s in p.get("sizes", []))
     buy = (p.get("offer") or {}).get("payment_link") or p.get("stripe_payment_link") or ""
