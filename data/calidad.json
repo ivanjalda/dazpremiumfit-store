@@ -370,16 +370,14 @@
     },
     "2026-12-16": {
       "apartados": {
-        "foto no pasa la revisión": 226,
-        "foto principal cambiada": 2,
-        "repetido": 265,
-        "en espera": 98,
-        "filtro de producto": 9,
+        "foto no pasa la revisión": 242,
+        "repetido": 271,
+        "en espera": 96,
+        "filtro de producto": 5,
         "esperando tu sí": 0
       },
-      "a_la_vista": 125,
+      "a_la_vista": 130,
       "ejemplos": [
-        "Esterilla de Entrenamiento Dpf Emblem → foto no pasa la revisión: Es un mockup plano y básico sobre fondo blanco, carece del realismo y atractivo visual de una campaña de lujo.",
         "Termo Immortal Warrior Born · Plata → foto no pasa la revisión: El producto es un accesorio (botella) y no una prenda textil, y el diseño ocupa una zona central delimitada en lugar de ",
         "Termo Immortal Warrior Lift · Plata → foto no pasa la revisión: Es un mockup básico de botella y la imagen está cortada en los laterales del diseño.",
         "Termo Immortal Warrior Lift · Plata → foto no pasa la revisión: Es un mockup digital genérico de una botella, no una prenda textil estampada.",
@@ -390,7 +388,8 @@
         "Botella de Agua Immortal Warrior → foto no pasa la revisión: es un mockup básico y la botella no está completamente cubierta de diseño",
         "Botella Immortal Warrior → foto no pasa la revisión: es un mockup básico y la botella no está completamente cubierta por el diseño",
         "Botella Immortal Warrior → foto no pasa la revisión: El producto es una botella y no una prenda, y el diseño ocupa solo una sección central.",
-        "Botella de Agua Immortal Warrior → foto no pasa la revisión: No es una prenda textil y el objeto es un render plano con fondo blanco simple."
+        "Botella de Agua Immortal Warrior → foto no pasa la revisión: No es una prenda textil y el objeto es un render plano con fondo blanco simple.",
+        "Botella Immortal Warrior → foto no pasa la revisión: No es una prenda estampada entera y el render de la botella sobre fondo blanco se ve poco profesional."
       ]
     }
   },
@@ -399,13 +398,13 @@
     "version": 3,
     "fecha": "2026-12-16",
     "nota_minima": 4.5,
-    "revisados": 715,
-    "de": 733,
-    "pendientes": 18,
+    "revisados": 730,
+    "de": 750,
+    "pendientes": 20,
     "vueltas_que_faltan": 1,
-    "nota_media": 5.94,
+    "nota_media": 5.93,
     "ocultos_por_atractivo": 0,
     "frenados": 0,
-    "sin_poder_mirar": 411
+    "sin_poder_mirar": 422
   }
 }
