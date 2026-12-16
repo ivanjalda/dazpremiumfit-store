@@ -5,11 +5,11 @@
 Basado en `estado/aprendizaje.json` (puntuación de utilidad en las últimas 30 ejecuciones).
 
 ## Sustituciones y reformas (10 % peor de cada grupo)
-- **contacto_marca** (motor, 69/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **privacidad_coherencia** (motor, 69/100, área: Calidad y cumplimiento). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **traduccion_paridad** (motor, 69/100, área: Mercados e idiomas). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **cuadro_datos** (motor, 70/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **imagenes_vivas** (motor, 74/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **contacto_marca** (motor, 73/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **privacidad_coherencia** (motor, 73/100, área: Calidad y cumplimiento). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **traduccion_paridad** (motor, 73/100, área: Mercados e idiomas). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **cuadro_datos** (motor, 74/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **imagenes_vivas** (motor, 76/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 - **medico-y-mejora.yml** (workflow, 50/100, área: Fiabilidad y coste). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 
 ## Motores nuevos propuestos hoy para los huecos

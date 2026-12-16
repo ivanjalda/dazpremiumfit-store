@@ -5,9 +5,9 @@
  "ventana_ejecuciones": 30,
  "minimo_para_puntuar": 5,
  "fuente_workflows": "API de GitHub Actions",
- "resumen": "120 unidades vigiladas (106 motores + 14 workflows) · 52 puntuadas · 68 nuevas sin datos suficientes · puntuación media 90 · 10 % peor: contacto_marca, privacidad_coherencia, traduccion_paridad, cuadro_datos, imagenes_vivas, medico-y-mejora.yml",
+ "resumen": "122 unidades vigiladas (106 motores + 16 workflows) · 52 puntuadas · 70 nuevas sin datos suficientes · puntuación media 90 · 10 % peor: contacto_marca, privacidad_coherencia, traduccion_paridad, cuadro_datos, imagenes_vivas, medico-y-mejora.yml",
  "estado": "ok",
- "unidades": 120,
+ "unidades": 122,
  "evaluadas": 52,
  "nuevas": [
   "afiliados_comision",
@@ -77,17 +77,19 @@
   "c16-seo-diario.yml",
   "conectar-tiktok.yml",
   "dpf-diario.yml",
-  "gate-producto.yml"
+  "fabrica-motores.yml",
+  "gate-producto.yml",
+  "interestprint-subida.yml"
  ],
  "media": 90,
  "bottom10": [
   {
    "id": "contacto_marca",
    "tipo": "motor",
-   "n": 7,
-   "score": 69,
+   "n": 8,
+   "score": 73,
    "fiab": 1.0,
-   "prod": 0.14,
+   "prod": 0.25,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -95,10 +97,10 @@
   {
    "id": "privacidad_coherencia",
    "tipo": "motor",
-   "n": 7,
-   "score": 69,
+   "n": 8,
+   "score": 73,
    "fiab": 1.0,
-   "prod": 0.14,
+   "prod": 0.25,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -106,27 +108,16 @@
   {
    "id": "traduccion_paridad",
    "tipo": "motor",
-   "n": 7,
-   "score": 69,
+   "n": 8,
+   "score": 73,
    "fiab": 1.0,
-   "prod": 0.14,
+   "prod": 0.25,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
   },
   {
    "id": "cuadro_datos",
-   "tipo": "motor",
-   "n": 6,
-   "score": 70,
-   "fiab": 1.0,
-   "prod": 0.17,
-   "efic": 1.0,
-   "valor": 0.5,
-   "nivel": "medio"
-  },
-  {
-   "id": "imagenes_vivas",
    "tipo": "motor",
    "n": 7,
    "score": 74,
@@ -137,9 +128,20 @@
    "nivel": "medio"
   },
   {
+   "id": "imagenes_vivas",
+   "tipo": "motor",
+   "n": 8,
+   "score": 76,
+   "fiab": 1.0,
+   "prod": 0.38,
+   "efic": 1.0,
+   "valor": 0.5,
+   "nivel": "alto"
+  },
+  {
    "id": "medico-y-mejora.yml",
    "tipo": "workflow",
-   "n": 25,
+   "n": 27,
    "score": 50,
    "fiab": 1.0,
    "prod": 0.0,
@@ -147,14 +149,14 @@
    "valor": 0.5,
    "nivel": "medio",
    "nombre": "Médico (mantenimiento cada hora) y mejora diaria",
-   "minutos_medios": 104.6
+   "minutos_medios": 89.2
   }
  ],
  "ranking": [
   {
    "id": "atribucion_simple",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -165,7 +167,7 @@
   {
    "id": "captacion_formulario",
    "tipo": "motor",
-   "n": 7,
+   "n": 8,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -176,7 +178,7 @@
   {
    "id": "coherencia_fuentes",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -187,7 +189,7 @@
   {
    "id": "cro_fichas",
    "tipo": "motor",
-   "n": 7,
+   "n": 8,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -198,7 +200,7 @@
   {
    "id": "cupon_simulador",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -209,7 +211,7 @@
   {
    "id": "empuje_semana",
    "tipo": "motor",
-   "n": 7,
+   "n": 8,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -220,7 +222,7 @@
   {
    "id": "fechas_clave",
    "tipo": "motor",
-   "n": 7,
+   "n": 8,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -231,7 +233,7 @@
   {
    "id": "feeds_salud",
    "tipo": "motor",
-   "n": 7,
+   "n": 8,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -242,7 +244,7 @@
   {
    "id": "ganchos_tiktok",
    "tipo": "motor",
-   "n": 7,
+   "n": 8,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -253,7 +255,7 @@
   {
    "id": "landings_publicar",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -264,7 +266,7 @@
   {
    "id": "llms_full",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -275,7 +277,7 @@
   {
    "id": "merchant_atributos",
    "tipo": "motor",
-   "n": 7,
+   "n": 8,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -286,7 +288,7 @@
   {
    "id": "paquetes_cruzadas",
    "tipo": "motor",
-   "n": 7,
+   "n": 8,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -297,7 +299,7 @@
   {
    "id": "pines_pinterest",
    "tipo": "motor",
-   "n": 7,
+   "n": 8,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -308,7 +310,7 @@
   {
    "id": "precios_coherencia",
    "tipo": "motor",
-   "n": 7,
+   "n": 8,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -319,7 +321,7 @@
   {
    "id": "seo_titulos_aplicar",
    "tipo": "motor",
-   "n": 7,
+   "n": 8,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -330,7 +332,7 @@
   {
    "id": "upsell_misma_marca",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -339,22 +341,9 @@
    "nivel": "alto"
   },
   {
-   "id": "publicar-redes.yml",
-   "tipo": "workflow",
-   "n": 30,
-   "score": 100,
-   "fiab": 1.0,
-   "prod": 1.0,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto",
-   "nombre": "Publicar en redes (Facebook, Instagram, Threads y TikTok)",
-   "minutos_medios": 2.6
-  },
-  {
    "id": "publicar-web.yml",
    "tipo": "workflow",
-   "n": 28,
+   "n": 30,
    "score": 100,
    "fiab": 1.0,
    "prod": null,
@@ -362,12 +351,12 @@
    "valor": 1.0,
    "nivel": "alto",
    "nombre": "Publicar la web",
-   "minutos_medios": 1.2
+   "minutos_medios": 1.1
   },
   {
    "id": "alt_imagenes",
    "tipo": "motor",
-   "n": 7,
+   "n": 8,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -378,7 +367,7 @@
   {
    "id": "canonicales",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -389,7 +378,7 @@
   {
    "id": "certificado_tls",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -400,7 +389,7 @@
   {
    "id": "cobro_publico",
    "tipo": "motor",
-   "n": 7,
+   "n": 8,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -411,7 +400,7 @@
   {
    "id": "descripciones_calidad",
    "tipo": "motor",
-   "n": 7,
+   "n": 8,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -422,7 +411,7 @@
   {
    "id": "historial_catalogo",
    "tipo": "motor",
-   "n": 7,
+   "n": 8,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -433,7 +422,7 @@
   {
    "id": "medico_fiabilidad",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -444,7 +433,7 @@
   {
    "id": "presupuesto_minutos",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -455,7 +444,7 @@
   {
    "id": "revision_claims",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -466,7 +455,7 @@
   {
    "id": "secretos_repo",
    "tipo": "motor",
-   "n": 7,
+   "n": 8,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -477,7 +466,7 @@
   {
    "id": "sitemap_cobertura",
    "tipo": "motor",
-   "n": 7,
+   "n": 8,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -488,7 +477,7 @@
   {
    "id": "sitemap_equipo",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -499,7 +488,7 @@
   {
    "id": "telemetria_visitas",
    "tipo": "motor",
-   "n": 7,
+   "n": 8,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -510,7 +499,7 @@
   {
    "id": "aprendizaje.yml",
    "tipo": "workflow",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -536,7 +525,7 @@
   {
    "id": "equipo-diario.yml",
    "tipo": "workflow",
-   "n": 7,
+   "n": 8,
    "score": 92,
    "fiab": 1.0,
    "prod": null,
@@ -562,40 +551,64 @@
   {
    "id": "salud_workflows",
    "tipo": "motor",
-   "n": 7,
-   "score": 86,
+   "n": 8,
+   "score": 88,
    "fiab": 1.0,
-   "prod": 0.71,
+   "prod": 0.75,
    "efic": 1.0,
    "valor": 0.5,
+   "nivel": "alto"
+  },
+  {
+   "id": "llms_robots",
+   "tipo": "motor",
+   "n": 8,
+   "score": 85,
+   "fiab": 1.0,
+   "prod": 0.5,
+   "efic": 1.0,
+   "valor": 1.0,
    "nivel": "alto"
   },
   {
    "id": "motor-diario.yml",
    "tipo": "workflow",
    "n": 30,
-   "score": 86,
+   "score": 85,
    "fiab": 1.0,
    "prod": 1.0,
-   "efic": 0.4,
+   "efic": 0.32,
    "valor": 0.5,
    "nivel": "alto",
    "nombre": "Motor diario DPF",
-   "minutos_medios": 13.2
+   "minutos_medios": 14.5
   },
   {
-   "id": "llms_robots",
-   "tipo": "motor",
-   "n": 7,
-   "score": 83,
+   "id": "publicar-redes.yml",
+   "tipo": "workflow",
+   "n": 30,
+   "score": 85,
    "fiab": 1.0,
-   "prod": 0.43,
+   "prod": 0.5,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "alto",
+   "nombre": "Publicar en redes (Facebook, Instagram, Threads y TikTok)",
+   "minutos_medios": 2.6
+  },
+  {
+   "id": "pagina_404",
+   "tipo": "motor",
+   "n": 8,
+   "score": 81,
+   "fiab": 1.0,
+   "prod": 0.38,
    "efic": 1.0,
    "valor": 1.0,
    "nivel": "alto"
   },
   {
-   "id": "pagina_404",
+   "id": "categorias_conversion",
    "tipo": "motor",
    "n": 7,
    "score": 79,
@@ -606,23 +619,12 @@
    "nivel": "alto"
   },
   {
-   "id": "categorias_conversion",
-   "tipo": "motor",
-   "n": 6,
-   "score": 75,
-   "fiab": 1.0,
-   "prod": 0.17,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto"
-  },
-  {
    "id": "embudo_dispositivo_fuente",
    "tipo": "motor",
-   "n": 6,
-   "score": 75,
+   "n": 7,
+   "score": 79,
    "fiab": 1.0,
-   "prod": 0.17,
+   "prod": 0.29,
    "efic": 1.0,
    "valor": 1.0,
    "nivel": "alto"
@@ -630,10 +632,10 @@
   {
    "id": "home_conversion",
    "tipo": "motor",
-   "n": 6,
-   "score": 75,
+   "n": 7,
+   "score": 79,
    "fiab": 1.0,
-   "prod": 0.17,
+   "prod": 0.29,
    "efic": 1.0,
    "valor": 1.0,
    "nivel": "alto"
@@ -641,12 +643,23 @@
   {
    "id": "marketplace_limites",
    "tipo": "motor",
-   "n": 6,
-   "score": 75,
+   "n": 7,
+   "score": 79,
    "fiab": 1.0,
-   "prod": 0.17,
+   "prod": 0.29,
    "efic": 1.0,
    "valor": 1.0,
+   "nivel": "alto"
+  },
+  {
+   "id": "imagenes_vivas",
+   "tipo": "motor",
+   "n": 8,
+   "score": 76,
+   "fiab": 1.0,
+   "prod": 0.38,
+   "efic": 1.0,
+   "valor": 0.5,
    "nivel": "alto"
   },
   {
@@ -660,10 +673,10 @@
    "valor": 1.0,
    "nivel": "alto",
    "nombre": "Bot de Telegram (siempre escuchando)",
-   "minutos_medios": 50.6
+   "minutos_medios": 50.7
   },
   {
-   "id": "imagenes_vivas",
+   "id": "cuadro_datos",
    "tipo": "motor",
    "n": 7,
    "score": 74,
@@ -674,23 +687,12 @@
    "nivel": "medio"
   },
   {
-   "id": "cuadro_datos",
-   "tipo": "motor",
-   "n": 6,
-   "score": 70,
-   "fiab": 1.0,
-   "prod": 0.17,
-   "efic": 1.0,
-   "valor": 0.5,
-   "nivel": "medio"
-  },
-  {
    "id": "contacto_marca",
    "tipo": "motor",
-   "n": 7,
-   "score": 69,
+   "n": 8,
+   "score": 73,
    "fiab": 1.0,
-   "prod": 0.14,
+   "prod": 0.25,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -698,10 +700,10 @@
   {
    "id": "privacidad_coherencia",
    "tipo": "motor",
-   "n": 7,
-   "score": 69,
+   "n": 8,
+   "score": 73,
    "fiab": 1.0,
-   "prod": 0.14,
+   "prod": 0.25,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -709,31 +711,18 @@
   {
    "id": "traduccion_paridad",
    "tipo": "motor",
-   "n": 7,
-   "score": 69,
+   "n": 8,
+   "score": 73,
    "fiab": 1.0,
-   "prod": 0.14,
+   "prod": 0.25,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
   },
   {
-   "id": "tienda-cada-hora.yml",
-   "tipo": "workflow",
-   "n": 30,
-   "score": 56,
-   "fiab": 1.0,
-   "prod": 0.0,
-   "efic": 0.38,
-   "valor": 0.5,
-   "nivel": "medio",
-   "nombre": "Tienda cada hora (bot, diseños, productos y pedidos)",
-   "minutos_medios": 13.5
-  },
-  {
    "id": "medico-y-mejora.yml",
    "tipo": "workflow",
-   "n": 25,
+   "n": 27,
    "score": 50,
    "fiab": 1.0,
    "prod": 0.0,
@@ -741,7 +730,20 @@
    "valor": 0.5,
    "nivel": "medio",
    "nombre": "Médico (mantenimiento cada hora) y mejora diaria",
-   "minutos_medios": 104.6
+   "minutos_medios": 89.2
+  },
+  {
+   "id": "tienda-cada-hora.yml",
+   "tipo": "workflow",
+   "n": 29,
+   "score": 50,
+   "fiab": 1.0,
+   "prod": 0.0,
+   "efic": 0.0,
+   "valor": 0.5,
+   "nivel": "medio",
+   "nombre": "Tienda cada hora (bot, diseños, productos y pedidos)",
+   "minutos_medios": 30.6
   }
  ]
 }
