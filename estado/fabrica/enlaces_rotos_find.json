@@ -1,0 +1,23 @@
+{
+ "estado": "aviso",
+ "resumen": "15 enlaces internos rotos en find",
+ "acciones": [
+  "Corregir o quitar los enlaces que apuntan a páginas que no existen"
+ ],
+ "muestra": [
+  "find/home-decor/index.html -> /shop/",
+  "find/home-decor/index.html -> /new/",
+  "find/home-decor/index.html -> /faq/",
+  "find/home-decor/index.html -> /shop/",
+  "find/index.html -> /shop/",
+  "find/index.html -> /new/",
+  "find/index.html -> /faq/",
+  "find/womens-shorts/index.html -> /shop/"
+ ],
+ "n": 15,
+ "segundos": 0.0,
+ "rol": "Ingeniería Web",
+ "motor": "enlaces_rotos_find",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · DAZ Premium Fit, Ingeniería Web"
+}
