@@ -22,7 +22,8 @@
     "2026-12-12-1",
     "2026-12-13-1",
     "2026-12-14-1",
-    "2026-12-15-1"
+    "2026-12-15-1",
+    "2026-12-16-1"
   ],
   "used": [
     "printify-6b0c85743537f93c80067751",
@@ -84,7 +85,8 @@
     "interestprint-descarga-all-over-leggings-model-l01",
     "interestprint-descarga-52-womens-high-waist-leggingsmodell44plus-size",
     "printify-6b0894ffedc552ae350870fd",
-    "printify-6b0f6b85e6e7301b2d03d3bc-seam-thread-color-automatically-matched-to-design"
+    "printify-6b0f6b85e6e7301b2d03d3bc-seam-thread-color-automatically-matched-to-design",
+    "printify-6b0e44ef065c1d56f00b6ec7-black-stitching"
   ],
   "log": [
     {
@@ -296,8 +298,16 @@
       ],
       "instagram_error": "sin Instagram conectado a la página",
       "facebook_error": "{\"error\":{\"message\":\"Unsupported post request. Object with ID '1491111907418427' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\":\"GraphMethodExceptio"
+    },
+    {
+      "slot": "2026-12-16-1",
+      "ids": [
+        "printify-6b0e44ef065c1d56f00b6ec7-black-stitching"
+      ],
+      "instagram_error": "sin Instagram conectado a la página",
+      "facebook_error": "{\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":464,\"fbtrace_id\":\"Axxn6IUkUZRkp90efc0bjV5\"}}"
     }
   ],
-  "last_ts": 1797246494.5669413,
-  "last_err": "instagram_error: sin Instagram conectado a la página; facebook_error: {\"error\":{\"message\":\"Unsupported post request. Object with ID '1491111907418427' does not exist, cannot be loaded due to missing permissions, or does "
+  "last_ts": 1797440613.1697798,
+  "last_err": "instagram_error: sin Instagram conectado a la página; facebook_error: {\"error\":{\"message\":\"Error validating access token: Sessions for the user are not allowed because the user is not a confirmed user.\",\"type\":\"OAuthExce"
 }
