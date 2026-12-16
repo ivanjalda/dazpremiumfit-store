@@ -1196,6 +1196,7 @@ def write_web_files(plist):
             x["img"] = imgs[0]
         lite.append(x)
     save_json("index.json", {"products": lite})
+    visibles = {x["id"] for x in lite}
     items_dir = os.path.join(DATA, "items")
     os.makedirs(items_dir, exist_ok=True)
     wanted = set()
@@ -1212,6 +1213,7 @@ def write_web_files(plist):
     for f in os.listdir(items_dir):
         if f.endswith(".json") and f not in wanted:
             os.remove(os.path.join(items_dir, f))
+    return visibles
 
 
 # ------------------------------------------------------------- Panel del dueño
@@ -1930,9 +1932,11 @@ def main():
     for p in plist:
         apply_offer(p, camp, cfg)
     campaign = {"active": False, "updated": TODAY}
-    if camp:
+
+    def armar_campana(pool):
+        """Ofertas y regalos de la campaña, elegidos solo entre las piezas de «pool»."""
         eff = lambda p: (p.get("offer") or {}).get("price_usd", p["price_usd"])
-        avail = [p for p in plist if p["available"]]
+        avail = [p for p in pool if p["available"]]
         def varied(items, n):
             fams, subs, out = set(), {}, []
             for q in items:
@@ -1952,6 +1956,10 @@ def main():
                     "discount_pct": camp.get("discount_pct", 0), "es": camp["es"], "en": camp["en"],
                     "offers": offers, "gifts": gifts, "selection": (offers + [g for g in gifts if g not in offers]) or [p["id"] for p in avail[:8]]}
         log(f"Campaña activa: {camp['id']} · {len(offers)} ofertas · {len(gifts)} regalos")
+        return campaign
+
+    if camp:
+        campaign = armar_campana(plist)
 
     ai_enrich(plist, cfg)
     stage("revisión con IA")
@@ -1981,7 +1989,12 @@ def main():
     update_fx(cfg)
     analytics["updated"] = NOW.strftime("%Y-%m-%dT%H:%M:%SZ")
     save_json("products.json", {"updated": analytics["updated"], "products": plist})
-    write_web_files(plist)
+    visibles = write_web_files(plist)
+    if camp and visibles:
+        # La portada y #/campana solo pueden enseñar lo que está en index.json: si la regla de la guardia
+        # (repetidos, género, lista del dueño) oculta piezas elegidas antes, se eligen entre las visibles.
+        # Antes quedaban 1 de 24 regalos y 36 de 180 ofertas en la web.
+        campaign = armar_campana([p for p in plist if p["id"] in visibles])
     save_json("campaign.json", campaign)
     save_json("store_analytics.json", analytics)
     save_json("config.json", cfg)
