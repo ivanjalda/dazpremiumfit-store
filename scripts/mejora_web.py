@@ -74,6 +74,30 @@ def cats_of(products):
     return count
 
 
+# Temporada en EE. UU. (hemisferio norte), la misma regla que el «Vigilante de la temporada» del equipo
+# (equipo/m_x2.py): en diciembre no se destacan shorts ni faldas en la portada, en julio no se destacan abrigos.
+TEMPORADA = (("pantalones-cortos", range(4, 10)), ("falda", range(3, 10)), ("bano", range(4, 9)), ("banador", range(4, 9)),
+             ("sandalias", range(4, 10)), ("chanclas", range(4, 10)),
+             ("abrigo", [9, 10, 11, 12, 1, 2, 3]), ("chaqueta", [9, 10, 11, 12, 1, 2, 3]),
+             ("gorro", [10, 11, 12, 1, 2, 3]), ("bufanda", [10, 11, 12, 1, 2, 3]), ("botas", [9, 10, 11, 12, 1, 2, 3]))
+
+
+def en_temporada(cat, mes=None):
+    """True si la sección se puede destacar este mes. Las que no tienen temporada (camisetas, leggings…) siempre."""
+    mes = mes or NOW.month
+    hoja = str(cat or "").split("/")[-1]
+    for clave, meses in TEMPORADA:
+        if clave in hoja:
+            return mes in meses
+    return True
+
+
+def de_temporada(ok, mes=None):
+    """Quita de las secciones elegibles las que están fuera de temporada; si no quedara ninguna, deja todas."""
+    filtrado = {c: n for c, n in ok.items() if en_temporada(c, mes)}
+    return filtrado if any("/" in c for c in filtrado) else ok
+
+
 def clean_txt(s, n):
     return re.sub(r"\s+", " ", str(s or "")).strip()[:n]
 
@@ -111,7 +135,7 @@ def fallback(ok, hist):
     if not big:
         return {"date": TODAY, "spotlight": [], "complete_look": True, "why": "rotación automática"}
     i = len(hist) % len(big)
-    pick = big[i:i + 2] or big[:2]
+    pick = (big + big)[i:i + 2] if len(big) > 1 else big  # al final de la lista vuelve al principio: siempre 2 secciones
     names = cat_names()
     nice = lambda c: c.split("/")[-1].replace("-", " ").capitalize()
     nm = lambda c, l: names.get(c, {}).get(l) or nice(c)
@@ -142,7 +166,7 @@ def main():
     name, style = brand()
     products = load_json("index.json", {"products": []}).get("products", [])
     count = cats_of(products)
-    ok = {c: n for c, n in count.items() if n >= 4}
+    ok = de_temporada({c: n for c, n in count.items() if n >= 4})
     stats = load_json("store_analytics.json", {})
     reunion = {}
     st = load_json("reunion.json", {})
