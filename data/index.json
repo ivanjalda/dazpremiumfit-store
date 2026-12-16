@@ -49,7 +49,7 @@
         "hombre/camiseta"
       ],
       "available": true,
-      "rank": 39,
+      "rank": 40,
       "created": "2026-12-06",
       "page": false,
       "supplier_id": "6b14afe9cc995ef4ff062392",
@@ -129,7 +129,7 @@
         "mujer/leggings"
       ],
       "available": true,
-      "rank": 38,
+      "rank": 39,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "descarga-all-over-leggings-model-l01",
@@ -140,6 +140,26 @@
       "img": "assets/products/shop/022411077f16167d2ae7.jpg"
     },
     {
+      "id": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
+      "name_es": "Camiseta de tirantes DPF 144",
+      "name_en": "DPF 144 Tank Top",
+      "price_usd": 22.99,
+      "categories": [
+        "hombre/camiseta",
+        "mujer/camisetas-deportivas"
+      ],
+      "available": true,
+      "rank": 8,
+      "created": "2026-11-25",
+      "page": true,
+      "supplier_id": "descarga-135-mens-all-over-print-tank-top-model-t46",
+      "fam": "premium-fit-camiseta",
+      "cg": "t-daz-premium-fit-dpf-camiseta-de-tirantes",
+      "color": "Black",
+      "art_score": 9,
+      "img": "assets/products/shop/b35e72910206eebb65d9.jpg"
+    },
+    {
       "id": "interestprint-descarga-52-womens-high-waist-leggingsmodell44plus-size",
       "name_es": "Leggings de Rendimiento a Cuadros Tough",
       "name_en": "Tough Plaid Performance Leggings",
@@ -148,7 +168,7 @@
         "mujer/leggings"
       ],
       "available": true,
-      "rank": 9,
+      "rank": 8,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "descarga-52-womens-high-waist-leggingsmodell44plus-size",
@@ -235,25 +255,6 @@
       "img": "assets/products/shop/bba6c167e5e3e40ca920.jpg"
     },
     {
-      "id": "interestprint-immortal-warrior-3-mens-all-over-print-tank-top-model-t57",
-      "name_es": "Camiseta sin mangas Immortal Warrior",
-      "name_en": "Immortal Warrior Tank Top",
-      "price_usd": 22.99,
-      "categories": [
-        "hombre/camiseta"
-      ],
-      "available": true,
-      "rank": 18,
-      "created": "2026-11-25",
-      "page": false,
-      "supplier_id": "immortal-warrior-3-mens-all-over-print-tank-top-model-t57",
-      "fam": "premium-fit-immortal",
-      "cg": "t-daz-premium-fit-immortal-warrior-oliva-camiseta-de-tirantes-de-hombre",
-      "color": "Olive",
-      "art_score": 8,
-      "img": "assets/products/shop/f2a19a4795e47ca1246c.jpg"
-    },
-    {
       "id": "interestprint-design-womens-cropped-crew-neck-sun-protection-shirt",
       "name_es": "Sudadera Cropped Monogram DPF",
       "name_en": "DPF Monogram Cropped Sweatshirt",
@@ -262,7 +263,7 @@
         "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
-      "rank": 10,
+      "rank": 9,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "design-womens-cropped-crew-neck-sun-protection-shirt",
@@ -300,7 +301,7 @@
         "hombre/camiseta"
       ],
       "available": true,
-      "rank": 15,
+      "rank": 14,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "design-washed-drop-shoulder-t-shirt",
@@ -376,7 +377,7 @@
         "mujer/vestidos-monos-petos"
       ],
       "available": true,
-      "rank": 16,
+      "rank": 15,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "sport-1-half-zip-backless-sport-jumpsuit",
@@ -461,7 +462,7 @@
         "mujer/vestidos-monos-petos"
       ],
       "available": true,
-      "rank": 14,
+      "rank": 13,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "sport-2-half-zip-backless-sport-jumpsuit",
@@ -539,7 +540,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 13,
+      "rank": 12,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0da3fc3c05d2886604a466-maroon",
@@ -627,6 +628,26 @@
       "fam": "mono-yoga-tough",
       "cg": "t-mono-de-yoga-tough-bitch-violeta",
       "img": "https://cdn.sdspod.com/out/2538/202612/0e46640a92fd27c33de12e7903c12e42.jpg"
+    },
+    {
+      "id": "printify-6b0b79dd725699232002ce02",
+      "name_es": "Camiseta sin mangas Immortal Warrior",
+      "name_en": "Immortal Warrior Tank Top",
+      "price_usd": 33.99,
+      "categories": [
+        "hombre/camiseta"
+      ],
+      "available": true,
+      "rank": 40,
+      "created": "2026-11-29",
+      "page": false,
+      "supplier_id": "6b0b79dd725699232002ce02",
+      "fam": "immortal-warrior-built",
+      "cg": "printify-6b0b79dd725699232002ce02",
+      "color": "Black",
+      "blueprint_id": 39,
+      "art_score": 5,
+      "img": "https://images.printify.com/mockup/6b0b79dd725699232002ce02/24639/101889/immortal-warrior-built-not-born-tank-top.jpg?camera_label=front"
     },
     {
       "id": "printify-6b09088dc87e8df47b098636-red",
@@ -746,7 +767,7 @@
         "calzado-mujer/zapatillas"
       ],
       "available": true,
-      "rank": 11,
+      "rank": 10,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0da404bf4144e0b40742a9-white-sole",
@@ -766,7 +787,7 @@
         "calzado-mujer/zapatillas"
       ],
       "available": true,
-      "rank": 12,
+      "rank": 11,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0daf26cc2dd86855068802-black-sole",
@@ -1099,7 +1120,7 @@
         "hombre/chandal-sudaderas"
       ],
       "available": true,
-      "rank": 17,
+      "rank": 16,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0db8d8dbdcca7fb1074001",
@@ -1367,24 +1388,24 @@
       "img": "https://images.printify.com/mockup/6b0894fcba427acd12096c87/12100/102005/immortal-warrior-white-edition-white-tee.jpg?camera_label=front-2"
     },
     {
-      "id": "printify-6b0e2966693dc3d55a047d21",
-      "name_es": "Mallas de compresión Immortal Warrior",
+      "id": "printify-6b0e44cd5271e393210e6d09",
+      "name_es": "Mallas de Compresión Immortal Warrior",
       "name_en": "Immortal Warrior Compression Tights",
       "price_usd": 63.99,
       "categories": [
         "hombre/mallas-leggings"
       ],
       "available": true,
-      "rank": 7,
+      "rank": 540,
       "created": "2026-12-01",
       "page": false,
-      "supplier_id": "6b0e2966693dc3d55a047d21",
+      "supplier_id": "6b0e44cd5271e393210e6d09",
       "fam": "immortal-warrior-discipline",
-      "cg": "printify-6b0e2966693dc3d55a047d21",
+      "cg": "printify-6b0e44cd5271e393210e6d09",
       "color": "Seam thread color automatically matched to design",
       "blueprint_id": 947,
       "art_score": 5,
-      "img": "https://images-api.printify.com/mockup/6b0e2966693dc3d55a047d21/78569/43989/immortal-warrior-discipline-over-motivation-2-compression-tights.jpg?camera_label=front"
+      "img": "https://images-api.printify.com/mockup/6b0e44cd5271e393210e6d09/78569/43989/immortal-warrior-discipline-over-motivation-2-compression-tights.jpg?camera_label=front"
     },
     {
       "id": "printify-6b10be679a01d340b505e870-black",
@@ -1607,7 +1628,7 @@
         "calzado-hombre/zapatillas-hombre"
       ],
       "available": true,
-      "rank": 132,
+      "rank": 38,
       "created": "2026-11-29",
       "page": false,
       "supplier_id": "6b0c83e35593bee60b0baf88-black",
@@ -1816,7 +1837,7 @@
         "mujer/vestidos-monos-petos"
       ],
       "available": true,
-      "rank": 18,
+      "rank": 17,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0daf4a510fb7756a042939",
@@ -1947,27 +1968,6 @@
       "img": "https://images-api.printify.com/mockup/6b0e44ef065c1d56f00b6ec7/112132/8382/immortal-warrior-train-insane-3-compression-tights.jpg?camera_label=front"
     },
     {
-      "id": "printify-6b0f7d2b15fe14053105976b-black-stitching",
-      "name_es": "Mallas de compresión Immortal Warrior · Black Stitching",
-      "name_en": "Immortal Warrior Compression Tights · Black Stitching",
-      "price_usd": 67.99,
-      "badge": "new",
-      "categories": [
-        "hombre/mallas-leggings"
-      ],
-      "available": true,
-      "rank": 74,
-      "created": "2026-12-02",
-      "page": false,
-      "supplier_id": "6b0f7d2b15fe14053105976b-black-stitching",
-      "fam": "immortal-warrior-born",
-      "cg": "printify-6b0f7d2b15fe14053105976b",
-      "color": "Black stitching",
-      "blueprint_id": 509,
-      "art_score": 3,
-      "img": "https://images-api.printify.com/mockup/6b0f7d2b15fe14053105976b/112132/8382/immortal-warrior-born-to-fight-2-compression-tights.jpg?camera_label=front"
-    },
-    {
       "id": "printify-6b0c83db45fbfa325208e4d8",
       "name_es": "Gorra Performance Tiger Gold",
       "name_en": "Tiger Gold Performance Cap",
@@ -2020,6 +2020,27 @@
       "cg": "printify-6b0e294d693dc3d55a047cfa",
       "blueprint_id": 1097,
       "img": "https://images-api.printify.com/mockup/6b0e294d693dc3d55a047cfa/84654/53177/dpf-emblem-lift-like-a-girl-4-leggings.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0f6b85e6e7301b2d03d3bc-black-stitching",
+      "name_es": "Mallas de Compresión Immortal Warrior · Black Stitching",
+      "name_en": "Immortal Warrior Compression Tights · Black Stitching",
+      "price_usd": 67.99,
+      "badge": "new",
+      "categories": [
+        "hombre/mallas-leggings"
+      ],
+      "available": true,
+      "rank": 815,
+      "created": "2026-12-02",
+      "page": false,
+      "supplier_id": "6b0f6b85e6e7301b2d03d3bc-black-stitching",
+      "fam": "immortal-warrior-born",
+      "cg": "printify-6b0f6b85e6e7301b2d03d3bc",
+      "color": "Black stitching",
+      "blueprint_id": 509,
+      "art_score": 4,
+      "img": "https://images-api.printify.com/mockup/6b0f6b85e6e7301b2d03d3bc/112132/8382/immortal-warrior-born-to-fight-2-compression-tights.jpg?camera_label=front"
     },
     {
       "id": "printify-6b0dc6a9f8e9f21d2b0757ef",
@@ -2157,6 +2178,52 @@
       "cg": "printify-6b0dc6b9dbdcca7fb107573a",
       "blueprint_id": 1110,
       "img": "https://images-api.printify.com/mockup/6b0dc6b9dbdcca7fb107573a/86201/55786/tough-bitch-bunny-purple-womens-training-shorts.jpg?camera_label=person-front"
+    },
+    {
+      "id": "printify-6b0e1b143e54c7dbe7059f05",
+      "name_es": "Jogger Immortal Warrior Built",
+      "name_en": "Immortal Warrior Built Joggers",
+      "price_usd": 56.99,
+      "categories": [
+        "hombre/pantalones"
+      ],
+      "available": true,
+      "rank": 898,
+      "created": "2026-12-01",
+      "page": false,
+      "supplier_id": "6b0e1b143e54c7dbe7059f05",
+      "fam": "immortal-warrior-built",
+      "cg": "printify-6b0e1b143e54c7dbe7059f05",
+      "color": "Dark Heather",
+      "blueprint_id": 6039,
+      "img": "https://images-api.printify.com/mockup/6b0e1b143e54c7dbe7059f05/263540/131173/immortal-warrior-built-not-born-2-mens-joggers.jpg?camera_label=front-left-leg"
+    },
+    {
+      "id": "printify-6b0e299ff8e856821b0803dc",
+      "name_es": "Camiseta Tough Bitch Lift · Negro",
+      "name_en": "Tough Bitch Lift Tee · Black",
+      "price_usd": 55.99,
+      "offer": {
+        "price_usd": 53.0,
+        "ref_price_usd": 55.99,
+        "pct": 5,
+        "campaign": "gala-invierno",
+        "ends": "2026-12-31",
+        "payment_link": "https://buy.stripe.com/8x27sM9beaCMbmK36e1hg3v"
+      },
+      "categories": [
+        "mujer/camisetas-deportivas"
+      ],
+      "available": true,
+      "rank": 900,
+      "created": "2026-12-01",
+      "page": false,
+      "supplier_id": "6b0e299ff8e856821b0803dc",
+      "fam": "tough-bitch-lift",
+      "cg": "printify-6b0e299ff8e856821b0803dc",
+      "color": "Black",
+      "blueprint_id": 6494,
+      "img": "https://images-api.printify.com/mockup/6b0e299ff8e856821b0803dc/284390/154479/tough-bitch-lift-like-a-girl-5-long-sleeve-crop-top.jpg?camera_label=left-chest"
     },
     {
       "id": "printify-6b135f730248b45b7c0503b2-true-red",
@@ -2900,26 +2967,6 @@
       "blueprint_id": 2928,
       "art_score": 3,
       "img": "https://images-api.printify.com/mockup/6b0e1b3f3e54c7dbe7059f44/157169/118869/immortal-warrior-no-excuses-2-compression-top.jpg?camera_label=front-side"
-    },
-    {
-      "id": "printify-6b0da3c3510fb7756a0417c3",
-      "name_es": "Mallas Emblem Strength Meets Beauty",
-      "name_en": "Emblem Strength Meets Beauty Leggings",
-      "price_usd": 70.99,
-      "categories": [
-        "mujer/leggings"
-      ],
-      "available": true,
-      "rank": 86,
-      "created": "2026-11-30",
-      "page": false,
-      "supplier_id": "6b0da3c3510fb7756a0417c3",
-      "fam": "emblem-strength-meets",
-      "cg": "printify-6b0da3c3510fb7756a0417c3",
-      "color": "Black",
-      "blueprint_id": 3934,
-      "art_score": 3,
-      "img": "https://images-api.printify.com/mockup/6b0da3c3510fb7756a0417c3/214131/138921/dpf-emblem-strength-meets-beauty-womens-leggings.jpg?camera_label=front-right-leg"
     }
   ]
 }

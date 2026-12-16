@@ -3019,6 +3019,60 @@
       "fecha": "2026-12-16",
       "precio_fuera_de_banda": true,
       "precio_bloquea": true
+    },
+    "printify-6b0e1b143e54c7dbe7059f05": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [
+        "precio 56.99 $ por encima de la banda de EE. UU. para joggers (35–52 $)"
+      ],
+      "foto": "https://images-api.printify.com/mockup/6b0e1b143e54c7dbe7059f05/263540/131173/immortal-warrior-built-not-born-2-mens-joggers.jpg?camera_label=front-left-leg",
+      "fecha": "2026-12-16",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": false
+    },
+    "printify-6b0e299ff8e856821b0803dc": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [
+        "precio 55.99 $ por encima de la banda de EE. UU. para top deportivo (22–45 $)"
+      ],
+      "foto": "https://images-api.printify.com/mockup/6b0e299ff8e856821b0803dc/284390/154479/tough-bitch-lift-like-a-girl-5-long-sleeve-crop-top.jpg?camera_label=left-chest",
+      "fecha": "2026-12-16",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": false
+    },
+    "printify-6b0e3762d3674341e90e90d3": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 42.99 $ por encima de la banda de EE. UU. para shorts (22–42 $)",
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b0e3762d3674341e90e90d3/86209/56694/tough-bitch-queen-of-iron-2-biker-shorts.jpg?camera_label=person-front",
+      "fecha": "2026-12-16",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
+    },
+    "printify-6b0e29ad509affb3c9003d18": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 42.99 $ por encima de la banda de EE. UU. para shorts (22–42 $)",
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b0e29ad509affb3c9003d18/86209/56694/tough-bitch-queen-of-iron-2-womens-training-shorts.jpg?camera_label=person-front",
+      "fecha": "2026-12-16",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
     }
   },
   "fotos": {
@@ -5319,6 +5373,34 @@
       "margen": 33.7,
       "motivo": "precio 26.99 $ por encima de la banda de EE. UU. para calcetines (10–22 $)",
       "fecha": "2026-12-16"
+    },
+    "printify-6b0e1b143e54c7dbe7059f05": {
+      "nombre": "Jogger Immortal Warrior Built",
+      "precio": 56.99,
+      "margen": 21.2,
+      "motivo": "precio 56.99 $ por encima de la banda de EE. UU. para joggers (35–52 $)",
+      "fecha": "2026-12-16"
+    },
+    "printify-6b0e299ff8e856821b0803dc": {
+      "nombre": "Camiseta Tough Bitch Lift · Negro",
+      "precio": 55.99,
+      "margen": 21.0,
+      "motivo": "precio 55.99 $ por encima de la banda de EE. UU. para top deportivo (22–45 $)",
+      "fecha": "2026-12-16"
+    },
+    "printify-6b0e3762d3674341e90e90d3": {
+      "nombre": "Shorts de Ciclismo Queen of Iron",
+      "precio": 42.99,
+      "margen": 27.9,
+      "motivo": "precio 42.99 $ por encima de la banda de EE. UU. para shorts (22–42 $)",
+      "fecha": "2026-12-16"
+    },
+    "printify-6b0e29ad509affb3c9003d18": {
+      "nombre": "Shorts Tough Bitch Queen",
+      "precio": 42.99,
+      "margen": 27.9,
+      "motivo": "precio 42.99 $ por encima de la banda de EE. UU. para shorts (22–42 $)",
+      "fecha": "2026-12-16"
     }
   },
   "ultimo_informe": {
@@ -5367,8 +5449,8 @@
       "Zapatillas Tough Bitch Bunny · Black Sole"
     ],
     "rechazados": [
-      "Compresión Immortal Warrior No Excuses 2 · Negro → precio 89.99 $ por encima de la banda de EE. UU. para compresion (28–58 $); la foto no se pudo verificar (sin juez de IA disponible o sin cu",
-      "Calcetines Immortal Warrior Discipline · Blanco → precio 26.99 $ por encima de la banda de EE. UU. para calcetines (10–22 $); la foto no se pudo verificar (sin juez de IA disponible o sin cu"
+      "Shorts de Ciclismo Queen of Iron → precio 42.99 $ por encima de la banda de EE. UU. para shorts (22–42 $); la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
+      "Shorts Tough Bitch Queen → precio 42.99 $ por encima de la banda de EE. UU. para shorts (22–42 $); la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
     ],
     "sin_verificar": [
       "Zapatillas Immortal Warrior Born · Negro → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
