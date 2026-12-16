@@ -785,25 +785,30 @@
     "v": 2
   },
   "mochila": {
-    "blueprint_id": 5074,
-    "blueprint": "Exec Backpack",
+    "blueprint_id": 5059,
+    "blueprint": "Cyber Backpack",
     "provider_id": 217,
     "provider": "Fulfill Engine",
     "variant_ids": [
-      242268,
-      242269
+      242227
     ],
-    "position": "front_bottom_dtf",
+    "position": "front_middle_dtf",
     "positions": [
+      "front_middle_dtf",
       "front_bottom_dtf"
     ],
     "areas": {
+      "front_middle_dtf": [
+        1050,
+        1500
+      ],
       "front_bottom_dtf": [
         1200,
-        1800
+        600
       ]
     },
-    "v": 2
+    "v": 3,
+    "para": "unisex"
   },
   "shorts-mujer": {
     "blueprint_id": 1724,
@@ -1006,31 +1011,33 @@
     "v": 2
   },
   "zapatillas-hombre": {
-    "blueprint_id": 2793,
-    "blueprint": "Women's Low-Top Leather Sneakers",
+    "blueprint_id": 2768,
+    "blueprint": "Men's Low-Top Leather Sneakers",
     "provider_id": 90,
     "provider": "Smart Printee",
     "variant_ids": [
-      150743,
-      150744,
-      150745,
-      150746,
-      150747,
-      150748,
-      150749,
-      150750,
-      150751,
-      150752,
-      150753,
-      150754,
-      150755,
-      150756,
-      150757,
-      150758,
-      150759,
-      150760,
-      150761,
-      150762
+      149563,
+      149564,
+      149565,
+      149566,
+      149567,
+      149568,
+      149569,
+      149570,
+      149571,
+      149572,
+      149573,
+      149606,
+      149607,
+      149608,
+      149609,
+      149610,
+      149611,
+      149612,
+      149613,
+      149614,
+      149615,
+      149616
     ],
     "position": "left_outside",
     "positions": [
@@ -1077,7 +1084,8 @@
         1369
       ]
     },
-    "v": 2
+    "v": 3,
+    "para": "men"
   },
   "biker-mujer": {
     "blueprint_id": 10754,
@@ -3437,6 +3445,37 @@
       "right_shoe": [
         1944,
         1875
+      ]
+    },
+    "v": 3,
+    "para": "men"
+  },
+  "shorts-hombre-aop": {
+    "blueprint_id": 1283,
+    "blueprint": " Men’s Sports Shorts (AOP)",
+    "provider_id": 47,
+    "provider": "Miami Sublimation",
+    "variant_ids": [
+      96413,
+      96414,
+      96415,
+      96416,
+      96417,
+      96418
+    ],
+    "position": "right_leg",
+    "positions": [
+      "right_leg",
+      "left_leg"
+    ],
+    "areas": {
+      "right_leg": [
+        4665,
+        3383
+      ],
+      "left_leg": [
+        4665,
+        3383
       ]
     },
     "v": 3,

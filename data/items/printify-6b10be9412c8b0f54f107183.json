@@ -14,6 +14,7 @@
   "v": 3
  },
  "available": true,
+ "badge": "new",
  "blueprint_id": 1097,
  "categories": [
   "mujer/leggings"
@@ -42,9 +43,17 @@
  "name_en": "Tough Bitch Pain Leggings",
  "name_es": "Leggings Tough Bitch Pain",
  "needs_review": false,
+ "offer": {
+  "campaign": "gala-invierno",
+  "ends": "2026-12-31",
+  "payment_link": "https://buy.stripe.com/3cIcN6dru7qA2QefT01hi3W",
+  "pct": 7,
+  "price_usd": 57.0,
+  "ref_price_usd": 60.99
+ },
  "page": true,
  "price_usd": 60.99,
- "rank": 62,
+ "rank": 169,
  "shipping_usd": 20.79,
  "shipping_worst_usd": 20.79,
  "shop_category": "",
@@ -70,6 +79,7 @@
   "61188493912137726344"
  ],
  "source_title": "Tough Bitch No Pain No Gain 5 Leggings",
+ "stripe_offer_link": "https://buy.stripe.com/3cIcN6dru7qA2QefT01hi3W",
  "stripe_payment_link": "https://buy.stripe.com/eVq8wQdrudOYaiGeOW1h710",
  "supplier": "Printify",
  "supplier_id": "6b10be9412c8b0f54f107183",
