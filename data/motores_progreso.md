@@ -1,0 +1,2 @@
+# Progreso de la fábrica de motores — DAZ Premium Fit
+- 2026-12-16: +12 motores nuevos → total 12/200  (DAZ Premium Fit)
