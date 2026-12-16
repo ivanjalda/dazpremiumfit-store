@@ -2461,6 +2461,32 @@
       "fecha": "2026-12-16",
       "precio_fuera_de_banda": true,
       "precio_bloquea": true
+    },
+    "printify-6b0db8eb52de3f08940d5e77": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [
+        "precio 62.99 $ por encima de la banda de EE. UU. para mochila/bolsa (22–60 $)"
+      ],
+      "foto": "https://images-api.printify.com/mockup/6b0db8eb52de3f08940d5e77/149523/126538/tiger-gold-gear-gym-bag.jpg?camera_label=front",
+      "fecha": "2026-12-16",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": false
+    },
+    "printify-6b10e8ac34cb734f74033d6b": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b10e8ac34cb734f74033d6b/91323/67032/tough-bitch-glutes-and-glory-6-womens-training-shorts.jpg?camera_label=person-front",
+      "fecha": "2026-12-16",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": true
     }
   },
   "fotos": {
@@ -3823,6 +3849,13 @@
       "margen": 20.6,
       "motivo": "precio 94.99 $ por encima de la banda de EE. UU. para shorts (22–42 $)",
       "fecha": "2026-12-16"
+    },
+    "printify-6b0db8eb52de3f08940d5e77": {
+      "nombre": "Bolsa de Gimnasio Tiger Gear Gym · Oro",
+      "precio": 62.99,
+      "margen": 27.4,
+      "motivo": "precio 62.99 $ por encima de la banda de EE. UU. para mochila/bolsa (22–60 $)",
+      "fecha": "2026-12-16"
     }
   },
   "ultimo_informe": {
@@ -3858,18 +3891,12 @@
       "Zapatillas de Entrenamiento Immortal Warrior · Bla",
       "Zapatillas Immortal Warrior Tiger · Black Sole",
       "Zapatillas Tough Bitch Bunny · White Sole",
-      "Zapatillas Tough Bitch Bunny · Black Sole",
-      "Shorts Tough Bitch Glutes · Negro"
+      "Zapatillas Tough Bitch Bunny · Black Sole"
     ],
-    "rechazados": [
-      "Zapatillas Immortal Warrior Born · Blanco → logo o diseño diminuto o prenda lisa",
-      "Zapatillas Tough Bitch Bunny · Black Sole → logo o diseño diminuto o prenda lisa",
-      "Compresión Immortal Warrior No Excuses · Dark Smok → precio 89.99 $ por encima de la banda de EE. UU. para compresion (28–58 $); la foto es un dibujo/render plano, no una foto real; el diseño s",
-      "Mallas de compresión Immortal Warrior → logo o diseño diminuto o prenda lisa",
-      "Rompevientos Immortal Warrior → la foto es un dibujo/render plano, no una foto real; logo o diseño diminuto o prenda lisa",
-      "Shorts de Ciclismo Elegance In Motion → precio 94.99 $ por encima de la banda de EE. UU. para shorts (22–42 $); la foto es un dibujo/render plano, no una foto real; el diseño sale "
+    "rechazados": [],
+    "sin_verificar": [
+      "Shorts Tough Bitch Glutes · Negro → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
     ],
-    "sin_verificar": [],
     "aprobados_a_las_24h": [],
     "bloqueados_a_las_24h": []
   }
