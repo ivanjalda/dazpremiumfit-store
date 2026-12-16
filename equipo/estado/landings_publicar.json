@@ -2,18 +2,20 @@
  "motor": "landings_publicar",
  "grupo": "escaparate",
  "nombre": "Publicador de páginas de búsqueda",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "ok": true,
  "seg": 0.1,
  "ventas": true,
- "resumen": "3 páginas de búsqueda publicadas en vivo en /find/ (0 nuevas hoy, 2 retiradas); borradores rechazados: ninguno.",
+ "resumen": "3 páginas de búsqueda publicadas en vivo en /find/ (0 nuevas hoy, 0 retiradas); borradores rechazados: {'menos de 4 productos': 2}.",
  "acciones": [],
  "necesita_dueno": [],
  "datos": {
   "publicadas": 3,
   "nuevas": 0,
-  "retiradas": 2,
-  "rechazos": {}
+  "retiradas": 0,
+  "rechazos": {
+   "menos de 4 productos": 2
+  }
  },
  "firma": "— Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)"
 }

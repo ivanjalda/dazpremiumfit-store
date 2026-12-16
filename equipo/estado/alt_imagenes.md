@@ -1,6 +1,6 @@
 # Guardián de textos alternativos
 
-**413 fotos revisadas: 0 sin alt, 5 con alt en español en página inglesa; 43 fichas con alt reescrito aplicado.**
+**387 fotos revisadas: 0 sin alt, 5 con alt en español en página inglesa; 42 fichas con alt reescrito aplicado.**
 
 ## Acciones
 - Corregir alt en 2 fichas (el generador lo arregla en la próxima vuelta)

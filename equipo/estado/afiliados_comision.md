@@ -1,21 +1,21 @@
 # Calculador del programa de afiliados
 
-**2 de 15 categorías permiten una comisión ≥5 % sin perder dinero.**
+**1 de 13 categorías permiten una comisión ≥5 % sin perder dinero.**
 
 ## Acciones
-- Ofrecer afiliación en «hoodies and sweatshirts» al 7.8 %
+- Ofrecer afiliación en «hoodies and sweatshirts» al 6.3 %
 
 | Categoría | Margen % | Comisión máx. % |
 |---|---|---|
-| hoodies and sweatshirts | 22.3 | 7.8 |
-| sneakers | 17.8 | 6.2 |
-| compression tights | 12.6 | 4.4 |
-| jackets and sweaters | 12.0 | 4.2 |
-| leggings | 10.3 | 3.6 |
-| tops and blouses | 10.3 | 3.6 |
-| workout tops | 10.1 | 3.5 |
+| hoodies and sweatshirts | 18.0 | 6.3 |
+| hats and scarves | 13.3 | 4.7 |
+| workout tops | 13.0 | 4.6 |
+| leggings | 12.1 | 4.2 |
+| jackets and sweaters | 11.9 | 4.1 |
+| home decor | 9.7 | 3.4 |
 | dresses and jumpsuits | 9.3 | 3.3 |
 | matching sets | 9.0 | 3.2 |
-| home decor | 9.2 | 3.2 |
+| t-shirts | 8.7 | 3.0 |
+| tops and blouses | 8.3 | 2.9 |
 
 — Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)

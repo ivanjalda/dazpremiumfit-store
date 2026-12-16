@@ -2,15 +2,15 @@
  "motor": "cobro_publico",
  "grupo": "observatorio",
  "nombre": "Comprobador del cobro",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "ok": true,
  "seg": 0.2,
  "ventas": false,
- "resumen": "130 de 130 fichas (100.0 %) con botón de pago de Stripe; 0 con enlace distinto al catálogo; 0 sin enlace.",
+ "resumen": "122 de 122 fichas (100.0 %) con botón de pago de Stripe; 0 con enlace distinto al catálogo; 0 sin enlace.",
  "acciones": [],
  "necesita_dueno": [],
  "datos": {
-  "con": 130,
+  "con": 122,
   "sin": 0,
   "pct": 100.0,
   "distinto": 0

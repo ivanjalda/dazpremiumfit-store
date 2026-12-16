@@ -2,20 +2,27 @@
  "motor": "cuadro_datos",
  "grupo": "observatorio",
  "nombre": "Cuadro de mando de los datos",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "ok": true,
- "seg": 0.1,
+ "seg": 0.2,
  "ventas": false,
- "resumen": "46 archivos de datos: 0 ilegibles, 0 sin actualizar >7 días, 1 de más de 2 MB.",
- "acciones": [],
+ "resumen": "50 archivos de datos: 0 ilegibles, 1 sin actualizar >7 días, 1 de más de 2 MB.",
+ "acciones": [
+  "Revisar por qué fichas_plataformas.json no se actualiza (8 días)"
+ ],
  "necesita_dueno": [],
  "datos": {
   "rotos": [],
-  "viejos": [],
+  "viejos": [
+   [
+    "fichas_plataformas.json",
+    8
+   ]
+  ],
   "grandes": [
    [
     "products.json",
-    10.4
+    10.6
    ]
   ]
  },

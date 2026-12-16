@@ -1,13 +1,12 @@
 # Planificador de Pinterest
 
-**15 pines listos para la semana en 3 tableros; 18 candidatos descartados por calidad o repetición.**
+**15 pines listos para la semana en 3 tableros; 24 candidatos descartados por calidad o repetición.**
 
 ## Acciones
 - Pasar los 3 primeros pines por la revisión de redes y programarlos
 
 | Tablero | Pin |
 |---|---|
-| Men's Bodybuilding Shirts | DPF 144 Tank Top / Men's T-shirts / DAZ Premium Fit |
 | Women's Gym Leggings | DPF Monogram Cropped Sweatshirt / Women's Jackets And Sweaters / DAZ Premium Fit |
 | Women's Gym Leggings | No Permission Sport Short Unitard · Red / Women's Dresses And Jumpsuits / DAZ Premium Fit |
 | Men's Bodybuilding Shirts | Immortal Mindset T-Shirt / Men's T-shirts / DAZ Premium Fit |
@@ -15,5 +14,6 @@
 | Women's Gym Leggings | Emblem Die Water Bottle · Black / Home Decor / DAZ Premium Fit |
 | Women's Gym Leggings | Emblem Train Insane Bottle · Black / Home Decor / DAZ Premium Fit |
 | Women's Gym Leggings | Kaleido Yoga Leggings / Women's Leggings / DAZ Premium Fit |
+| Women's Gym Leggings | Tough Plaid Performance Leggings / Women's Leggings / DAZ Premium Fit |
 
 — Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)

@@ -1,5 +1,5 @@
 # Comprobador del cobro
 
-**130 de 130 fichas (100.0 %) con botón de pago de Stripe; 0 con enlace distinto al catálogo; 0 sin enlace.**
+**122 de 122 fichas (100.0 %) con botón de pago de Stripe; 0 con enlace distinto al catálogo; 0 sin enlace.**
 
 — Podium · Observatorio, equipo de BETELGEUSE (DAZ Premium Fit)

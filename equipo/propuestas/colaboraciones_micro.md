@@ -1,4 +1,4 @@
-# DAZ Premium Fit · búsqueda de 20 micro-creadores (2026-12-10)
+# DAZ Premium Fit · búsqueda de 20 micro-creadores (2026-12-16)
 
 | Segmento | Instagram | TikTok | Pinterest |
 |---|---|---|---|

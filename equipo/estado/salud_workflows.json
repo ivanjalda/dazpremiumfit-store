@@ -2,7 +2,7 @@
  "motor": "salud_workflows",
  "grupo": "guardia",
  "nombre": "Médico de las ejecuciones",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "ok": true,
  "seg": 0.7,
  "ventas": false,
@@ -26,8 +26,13 @@
     0,
     ""
    ],
+   "Publicar la web": [
+    1,
+    0,
+    ""
+   ],
    "Bot de Telegram (siempre escuchando)": [
-    6,
+    5,
     0,
     ""
    ],
@@ -36,13 +41,8 @@
     0,
     ""
    ],
-   "Motor diario DPF": [
-    1,
-    0,
-    ""
-   ],
    "Director (informa a YARVIS)": [
-    1,
+    2,
     0,
     ""
    ]

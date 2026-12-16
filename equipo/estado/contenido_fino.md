@@ -1,9 +1,9 @@
 # Detector de contenido escaso
 
-**47 fichas con descripción <30 palabras y 0 páginas de búsqueda con <120 palabras visibles.**
+**33 fichas con descripción <30 palabras y 0 páginas de búsqueda con <120 palabras visibles.**
 
 ## Acciones
-- Ampliar la descripción de «Yoga Tough Bitch Tee»
+- Ampliar la descripción de «Long-Sleeve Immortal Tee · Gold»
 
 | Página | Palabras |
 |---|---|

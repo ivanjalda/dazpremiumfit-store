@@ -1,24 +1,7 @@
 {
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "nota": "Solo enlaces entre piezas del mismo negocio; sin descuentos.",
  "looks": [
-  {
-   "pieza": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
-   "nombre": "DPF 144 Tank Top",
-   "completa": [
-    {
-     "id": "interestprint-immortal-warrior-short-1-mens-all-over-print-baggy-shorts-model-l37",
-     "nombre": "Immortal Warrior Shorts · Black",
-     "precio": 28.99
-    },
-    {
-     "id": "printify-6b0c85664d4072425d0c3dd7",
-     "nombre": "Beast Mode Black Cropped Hoodie",
-     "precio": 61.99
-    }
-   ],
-   "suma_usd": 113.97
-  },
   {
    "pieza": "interestprint-design-womens-cropped-crew-neck-sun-protection-shirt",
    "nombre": "DPF Monogram Cropped Sweatshirt",
@@ -58,12 +41,12 @@
      "precio": 28.99
     },
     {
-     "id": "printify-6b0c85664d4072425d0c3dd7",
-     "nombre": "Beast Mode Black Cropped Hoodie",
-     "precio": 61.99
+     "id": "printify-6b0da3f0affc1ce584012c89",
+     "nombre": "Immortal Warrior Hoodie",
+     "precio": 44.0
     }
    ],
-   "suma_usd": 113.97
+   "suma_usd": 95.98
   },
   {
    "pieza": "interestprint-sport-1-half-zip-backless-sport-jumpsuit",
@@ -87,7 +70,7 @@
      "precio": 45.0
     }
    ],
-   "suma_usd": 92.99
+   "suma_usd": 90.0
   },
   {
    "pieza": "printify-6b0f6b74ab3469c58701ef7d-black",
@@ -96,10 +79,10 @@
     {
      "id": "printify-6b10be3f12c8b0f54f1070e8-black",
      "nombre": "Emblem Die Water Bottle · Black",
-     "precio": 47.99
+     "precio": 45.0
     }
    ],
-   "suma_usd": 92.99
+   "suma_usd": 90.0
   },
   {
    "pieza": "interestprint-descarga-93-womens-wide-waist-yoga-cropped-leggings",
@@ -203,22 +186,17 @@
    "nombre": "Immortal Warrior Shorts · Black",
    "completa": [
     {
-     "id": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
-     "nombre": "DPF 144 Tank Top",
+     "id": "interestprint-design-washed-drop-shoulder-t-shirt",
+     "nombre": "Immortal Mindset T-Shirt",
      "precio": 22.99
     },
     {
-     "id": "printify-6b0c85664d4072425d0c3dd7",
-     "nombre": "Beast Mode Black Cropped Hoodie",
-     "precio": 61.99
-    },
-    {
-     "id": "printify-6b0f6ba615fe140531057cdf-white",
-     "nombre": "Immortal Warrior Iron Never Lies 3 Sneakers · White",
-     "precio": 49.99
+     "id": "printify-6b0da3f0affc1ce584012c89",
+     "nombre": "Immortal Warrior Hoodie",
+     "precio": 44.0
     }
    ],
-   "suma_usd": 163.96
+   "suma_usd": 95.98
   },
   {
    "pieza": "printify-6b0daf047d7e816e1102a9e6",
@@ -227,27 +205,10 @@
     {
      "id": "printify-6b10be3f12c8b0f54f1070e8-black",
      "nombre": "Emblem Die Water Bottle · Black",
-     "precio": 47.99
+     "precio": 45.0
     }
    ],
-   "suma_usd": 140.99
-  },
-  {
-   "pieza": "printify-6b0f6ba615fe140531057cdf-white",
-   "nombre": "Immortal Warrior Iron Never Lies 3 Sneakers · White",
-   "completa": [
-    {
-     "id": "interestprint-immortal-warrior-short-1-mens-all-over-print-baggy-shorts-model-l37",
-     "nombre": "Immortal Warrior Shorts · Black",
-     "precio": 28.99
-    },
-    {
-     "id": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
-     "nombre": "DPF 144 Tank Top",
-     "precio": 22.99
-    }
-   ],
-   "suma_usd": 101.97
+   "suma_usd": 138.0
   },
   {
    "pieza": "printify-6b0db89a8d4172f518002e1b",
@@ -267,29 +228,12 @@
    "suma_usd": 89.97
   },
   {
-   "pieza": "printify-6b0c85664d4072425d0c3dd7",
-   "nombre": "Beast Mode Black Cropped Hoodie",
-   "completa": [
-    {
-     "id": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
-     "nombre": "DPF 144 Tank Top",
-     "precio": 22.99
-    },
-    {
-     "id": "interestprint-immortal-warrior-short-1-mens-all-over-print-baggy-shorts-model-l37",
-     "nombre": "Immortal Warrior Shorts · Black",
-     "precio": 28.99
-    }
-   ],
-   "suma_usd": 113.97
-  },
-  {
    "pieza": "printify-6b0da3f0affc1ce584012c89",
    "nombre": "Immortal Warrior Hoodie",
    "completa": [
     {
-     "id": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
-     "nombre": "DPF 144 Tank Top",
+     "id": "interestprint-design-washed-drop-shoulder-t-shirt",
+     "nombre": "Immortal Mindset T-Shirt",
      "precio": 22.99
     },
     {
@@ -310,12 +254,63 @@
      "precio": 28.99
     },
     {
-     "id": "printify-6b0c85664d4072425d0c3dd7",
-     "nombre": "Beast Mode Black Cropped Hoodie",
-     "precio": 61.99
+     "id": "printify-6b0da3f0affc1ce584012c89",
+     "nombre": "Immortal Warrior Hoodie",
+     "precio": 44.0
     }
    ],
-   "suma_usd": 124.97
+   "suma_usd": 106.98
+  },
+  {
+   "pieza": "printify-6b0da3f2affc1ce584012c91",
+   "nombre": "Immortal Warrior Power Never Rests Crewneck",
+   "completa": [
+    {
+     "id": "interestprint-design-washed-drop-shoulder-t-shirt",
+     "nombre": "Immortal Mindset T-Shirt",
+     "precio": 22.99
+    },
+    {
+     "id": "interestprint-immortal-warrior-short-1-mens-all-over-print-baggy-shorts-model-l37",
+     "nombre": "Immortal Warrior Shorts · Black",
+     "precio": 28.99
+    }
+   ],
+   "suma_usd": 94.98
+  },
+  {
+   "pieza": "interestprint-immortal-warrior4-mens-all-over-print-tank-top-model-t57",
+   "nombre": "Immortal Warrior Tank Top · White",
+   "completa": [
+    {
+     "id": "interestprint-immortal-warrior-short-1-mens-all-over-print-baggy-shorts-model-l37",
+     "nombre": "Immortal Warrior Shorts · Black",
+     "precio": 28.99
+    },
+    {
+     "id": "printify-6b0da3f0affc1ce584012c89",
+     "nombre": "Immortal Warrior Hoodie",
+     "precio": 44.0
+    }
+   ],
+   "suma_usd": 95.98
+  },
+  {
+   "pieza": "printify-6b0da3ab8423b620e0065202",
+   "nombre": "Immortal Warrior Long Sleeve Tee",
+   "completa": [
+    {
+     "id": "interestprint-immortal-warrior-short-1-mens-all-over-print-baggy-shorts-model-l37",
+     "nombre": "Immortal Warrior Shorts · Black",
+     "precio": 28.99
+    },
+    {
+     "id": "printify-6b0da3f0affc1ce584012c89",
+     "nombre": "Immortal Warrior Hoodie",
+     "precio": 44.0
+    }
+   ],
+   "suma_usd": 113.98
   }
  ]
 }
