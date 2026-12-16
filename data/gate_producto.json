@@ -3043,7 +3043,7 @@
       "avisos": [
         "precio 55.99 $ por encima de la banda de EE. UU. para top deportivo (22–45 $)"
       ],
-      "foto": "https://images-api.printify.com/mockup/6b0e299ff8e856821b0803dc/284390/154479/tough-bitch-lift-like-a-girl-5-long-sleeve-crop-top.jpg?camera_label=left-chest",
+      "foto": "https://images-api.printify.com/mockup/6b0e299ff8e856821b0803dc/284390/154483/tough-bitch-lift-like-a-girl-5-long-sleeve-crop-top.jpg?camera_label=back",
       "fecha": "2026-12-16",
       "precio_fuera_de_banda": true,
       "precio_bloquea": false
@@ -3073,6 +3073,48 @@
       "fecha": "2026-12-16",
       "precio_fuera_de_banda": true,
       "precio_bloquea": true
+    },
+    "printify-6b0e44cd5271e393210e6d09": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [
+        "precio 63.99 $ por encima de la banda de EE. UU. para compresion (28–58 $)"
+      ],
+      "foto": "https://images-api.printify.com/mockup/6b0e44cd5271e393210e6d09/78569/43989/immortal-warrior-discipline-over-motivation-2-compression-tights.jpg?camera_label=front",
+      "fecha": "2026-12-16",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": false
+    },
+    "printify-6b0f6b85e6e7301b2d03d3bc-black-stitching": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [
+        "precio 67.99 $ por encima de la banda de EE. UU. para compresion (28–58 $)"
+      ],
+      "foto": "https://images-api.printify.com/mockup/6b0f6b85e6e7301b2d03d3bc/112132/8382/immortal-warrior-born-to-fight-2-compression-tights.jpg?camera_label=front",
+      "fecha": "2026-12-16",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": false
+    },
+    "printify-6b0e1b3f3e54c7dbe7059f44-dark-smoke-grey": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [
+        "precio 89.99 $ por encima de la banda de EE. UU. para compresion (28–58 $)"
+      ],
+      "foto": "https://images-api.printify.com/mockup/6b0e1b3f3e54c7dbe7059f44/157167/118869/immortal-warrior-no-excuses-2-compression-top.jpg?camera_label=front-side",
+      "fecha": "2026-12-16",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": false
     }
   },
   "fotos": {
@@ -5401,6 +5443,27 @@
       "margen": 27.9,
       "motivo": "precio 42.99 $ por encima de la banda de EE. UU. para shorts (22–42 $)",
       "fecha": "2026-12-16"
+    },
+    "printify-6b0e44cd5271e393210e6d09": {
+      "nombre": "Mallas de Compresión Immortal Warrior",
+      "precio": 63.99,
+      "margen": 32.7,
+      "motivo": "precio 63.99 $ por encima de la banda de EE. UU. para compresion (28–58 $)",
+      "fecha": "2026-12-16"
+    },
+    "printify-6b0f6b85e6e7301b2d03d3bc-black-stitching": {
+      "nombre": "Mallas de Compresión Immortal Warrior · Black Stitching",
+      "precio": 67.99,
+      "margen": 32.1,
+      "motivo": "precio 67.99 $ por encima de la banda de EE. UU. para compresion (28–58 $)",
+      "fecha": "2026-12-16"
+    },
+    "printify-6b0e1b3f3e54c7dbe7059f44-dark-smoke-grey": {
+      "nombre": "Compresión Immortal Warrior No Excuses 2 · Dark Smoke Grey",
+      "precio": 89.99,
+      "margen": 20.5,
+      "motivo": "precio 89.99 $ por encima de la banda de EE. UU. para compresion (28–58 $)",
+      "fecha": "2026-12-16"
     }
   },
   "ultimo_informe": {
@@ -5448,10 +5511,7 @@
       "Zapatillas Tough Bitch Bunny · White Sole",
       "Zapatillas Tough Bitch Bunny · Black Sole"
     ],
-    "rechazados": [
-      "Shorts de Ciclismo Queen of Iron → precio 42.99 $ por encima de la banda de EE. UU. para shorts (22–42 $); la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
-      "Shorts Tough Bitch Queen → precio 42.99 $ por encima de la banda de EE. UU. para shorts (22–42 $); la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
-    ],
+    "rechazados": [],
     "sin_verificar": [
       "Zapatillas Immortal Warrior Born · Negro → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
       "Camiseta Tough Bitch Bunny · Rojo → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)",
