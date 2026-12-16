@@ -10,7 +10,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 25,
+      "rank": 22,
       "created": "2026-12-12",
       "page": false,
       "supplier_id": "6b1ca7127771576db50983d7",
@@ -31,7 +31,7 @@
         "hombre/camiseta"
       ],
       "available": true,
-      "rank": 91,
+      "rank": 66,
       "created": "2026-12-07",
       "page": true,
       "supplier_id": "interestprint-dpf-rugby-long-sleeve-tiger-gold",
@@ -49,7 +49,7 @@
         "hombre/camiseta"
       ],
       "available": true,
-      "rank": 45,
+      "rank": 38,
       "created": "2026-12-06",
       "page": false,
       "supplier_id": "6b14afe9cc995ef4ff062392",
@@ -70,7 +70,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 75,
+      "rank": 56,
       "created": "2026-12-06",
       "page": true,
       "supplier_id": "6b14aff2d1aef8d80203668c",
@@ -90,7 +90,7 @@
         "hombre/camiseta"
       ],
       "available": true,
-      "rank": 31,
+      "rank": 28,
       "created": "2026-12-05",
       "page": true,
       "supplier_id": "6b13672ce4aa8b799703fe9f",
@@ -110,7 +110,7 @@
         "mujer/leggings"
       ],
       "available": true,
-      "rank": 8,
+      "rank": 6,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "descarga-93-womens-wide-waist-yoga-cropped-leggings",
@@ -129,7 +129,7 @@
         "mujer/leggings"
       ],
       "available": true,
-      "rank": 44,
+      "rank": 37,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "descarga-all-over-leggings-model-l01",
@@ -140,6 +140,26 @@
       "img": "assets/products/shop/022411077f16167d2ae7.jpg"
     },
     {
+      "id": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
+      "name_es": "Camiseta de tirantes DPF 144",
+      "name_en": "DPF 144 Tank Top",
+      "price_usd": 22.99,
+      "categories": [
+        "hombre/camiseta",
+        "mujer/camisetas-deportivas"
+      ],
+      "available": true,
+      "rank": 10,
+      "created": "2026-11-25",
+      "page": true,
+      "supplier_id": "descarga-135-mens-all-over-print-tank-top-model-t46",
+      "fam": "premium-fit-camiseta",
+      "cg": "t-daz-premium-fit-dpf-camiseta-de-tirantes",
+      "color": "Black",
+      "art_score": 9,
+      "img": "assets/products/shop/b35e72910206eebb65d9.jpg"
+    },
+    {
       "id": "interestprint-descarga-52-womens-high-waist-leggingsmodell44plus-size",
       "name_es": "Leggings de Rendimiento a Cuadros Tough",
       "name_en": "Tough Plaid Performance Leggings",
@@ -148,7 +168,7 @@
         "mujer/leggings"
       ],
       "available": true,
-      "rank": 11,
+      "rank": 8,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "descarga-52-womens-high-waist-leggingsmodell44plus-size",
@@ -167,7 +187,7 @@
         "hombre/camiseta"
       ],
       "available": true,
-      "rank": 64,
+      "rank": 50,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "descarga-1-mens-all-over-print-tank-top-model-t46",
@@ -186,7 +206,7 @@
         "mujer/falda"
       ],
       "available": true,
-      "rank": 22,
+      "rank": 19,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "design-womens-high-waist-layered-sport-skirt",
@@ -205,7 +225,7 @@
         "hombre/camiseta"
       ],
       "available": true,
-      "rank": 36,
+      "rank": 33,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "immortal-warrior4-mens-all-over-print-tank-top-model-t57",
@@ -224,7 +244,7 @@
         "mujer/camisetas-blusas-tops"
       ],
       "available": true,
-      "rank": 55,
+      "rank": 46,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "design-womens-crop-rugby-jersey",
@@ -235,25 +255,6 @@
       "img": "assets/products/shop/bba6c167e5e3e40ca920.jpg"
     },
     {
-      "id": "interestprint-immortal-warrior-3-mens-all-over-print-tank-top-model-t57",
-      "name_es": "Camiseta sin mangas Immortal Warrior",
-      "name_en": "Immortal Warrior Tank Top",
-      "price_usd": 22.99,
-      "categories": [
-        "hombre/camiseta"
-      ],
-      "available": true,
-      "rank": 26,
-      "created": "2026-11-25",
-      "page": false,
-      "supplier_id": "immortal-warrior-3-mens-all-over-print-tank-top-model-t57",
-      "fam": "premium-fit-immortal",
-      "cg": "t-daz-premium-fit-immortal-warrior-oliva-camiseta-de-tirantes-de-hombre",
-      "color": "Olive",
-      "art_score": 8,
-      "img": "assets/products/shop/f2a19a4795e47ca1246c.jpg"
-    },
-    {
       "id": "interestprint-design-womens-cropped-crew-neck-sun-protection-shirt",
       "name_es": "Sudadera Cropped Monogram DPF",
       "name_en": "DPF Monogram Cropped Sweatshirt",
@@ -262,7 +263,7 @@
         "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
-      "rank": 12,
+      "rank": 9,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "design-womens-cropped-crew-neck-sun-protection-shirt",
@@ -281,7 +282,7 @@
         "mujer/camisetas-blusas-tops"
       ],
       "available": true,
-      "rank": 23,
+      "rank": 20,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "descarga-81-deep-v-neck-racerback-cutout-active-crop-tops",
@@ -300,7 +301,7 @@
         "hombre/camiseta"
       ],
       "available": true,
-      "rank": 18,
+      "rank": 14,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "design-washed-drop-shoulder-t-shirt",
@@ -319,7 +320,7 @@
         "mujer/pantalones-cortos"
       ],
       "available": true,
-      "rank": 24,
+      "rank": 21,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "action-painting-i-mila-blau-elastic-waist-double-layered-active-shorts",
@@ -338,7 +339,7 @@
         "mujer/camisetas-blusas-tops"
       ],
       "available": true,
-      "rank": 66,
+      "rank": 51,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "top-dpf",
@@ -357,7 +358,7 @@
         "hombre/pantalones-cortos"
       ],
       "available": true,
-      "rank": 26,
+      "rank": 23,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "immortal-warrior-short-1-mens-all-over-print-baggy-shorts-model-l37",
@@ -376,7 +377,7 @@
         "mujer/vestidos-monos-petos"
       ],
       "available": true,
-      "rank": 19,
+      "rank": 15,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "sport-1-half-zip-backless-sport-jumpsuit",
@@ -395,7 +396,7 @@
         "mujer/camisetas-blusas-tops"
       ],
       "available": true,
-      "rank": 68,
+      "rank": 52,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "design-womens-v-neck-long-sleeve-sun-protection-top",
@@ -414,7 +415,7 @@
         "hombre/pantalones-cortos"
       ],
       "available": true,
-      "rank": 48,
+      "rank": 40,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "immortal-warrior-short-2-mens-all-over-print-baggy-shorts-model-l37",
@@ -442,7 +443,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 81,
+      "rank": 57,
       "created": "2026-12-03",
       "page": true,
       "supplier_id": "6b10be3f12c8b0f54f1070e8-black",
@@ -461,7 +462,7 @@
         "mujer/vestidos-monos-petos"
       ],
       "available": true,
-      "rank": 17,
+      "rank": 13,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "sport-2-half-zip-backless-sport-jumpsuit",
@@ -480,7 +481,7 @@
         "hombre/camiseta"
       ],
       "available": true,
-      "rank": 32,
+      "rank": 29,
       "created": "2026-11-29",
       "page": true,
       "supplier_id": "6b0c8315981a4f08b00f09ee",
@@ -500,7 +501,7 @@
         "mujer/camisetas-blusas-tops"
       ],
       "available": true,
-      "rank": 52,
+      "rank": 43,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "descarga-83-sleeveless-yoga-crop-active-tank-tops",
@@ -519,7 +520,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 30,
+      "rank": 26,
       "created": "2026-11-27",
       "page": true,
       "supplier_id": "6b09088dc87e8df47b098636-hunter",
@@ -539,7 +540,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 15,
+      "rank": 12,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0da3fc3c05d2886604a466-maroon",
@@ -601,7 +602,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 83,
+      "rank": 59,
       "created": "2026-11-30",
       "page": false,
       "supplier_id": "6b0db8eb52de3f08940d5e77",
@@ -620,13 +621,33 @@
         "mujer/vestidos-monos-petos"
       ],
       "available": true,
-      "rank": 97,
+      "rank": 69,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "interestprint-dpf-yoga-jumpsuit-bunny-violet",
       "fam": "mono-yoga-tough",
       "cg": "t-mono-de-yoga-tough-bitch-violeta",
       "img": "https://cdn.sdspod.com/out/2538/202612/0e46640a92fd27c33de12e7903c12e42.jpg"
+    },
+    {
+      "id": "printify-6b0b79dd725699232002ce02",
+      "name_es": "Camiseta sin mangas Immortal Warrior",
+      "name_en": "Immortal Warrior Tank Top",
+      "price_usd": 33.99,
+      "categories": [
+        "hombre/camiseta"
+      ],
+      "available": true,
+      "rank": 46,
+      "created": "2026-11-29",
+      "page": false,
+      "supplier_id": "6b0b79dd725699232002ce02",
+      "fam": "immortal-warrior-built",
+      "cg": "printify-6b0b79dd725699232002ce02",
+      "color": "Black",
+      "blueprint_id": 39,
+      "art_score": 5,
+      "img": "https://images.printify.com/mockup/6b0b79dd725699232002ce02/24639/101889/immortal-warrior-built-not-born-tank-top.jpg?camera_label=front"
     },
     {
       "id": "printify-6b09088dc87e8df47b098636-red",
@@ -657,7 +678,7 @@
         "hombre/camiseta"
       ],
       "available": true,
-      "rank": 27,
+      "rank": 24,
       "created": "2026-11-29",
       "page": true,
       "supplier_id": "6b0c832778a4245a520de9d7",
@@ -698,7 +719,7 @@
         "hombre/camiseta"
       ],
       "available": true,
-      "rank": 57,
+      "rank": 47,
       "created": "2026-11-26",
       "page": true,
       "supplier_id": "6b0894ffedc552ae350870fd",
@@ -746,7 +767,7 @@
         "calzado-mujer/zapatillas"
       ],
       "available": true,
-      "rank": 13,
+      "rank": 10,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0da404bf4144e0b40742a9-white-sole",
@@ -766,7 +787,7 @@
         "calzado-mujer/zapatillas"
       ],
       "available": true,
-      "rank": 14,
+      "rank": 11,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0daf26cc2dd86855068802-black-sole",
@@ -794,7 +815,7 @@
         "hombre/chandal-sudaderas"
       ],
       "available": true,
-      "rank": 29,
+      "rank": 25,
       "created": "2026-11-28",
       "page": true,
       "supplier_id": "6b0a430acc80e1f59c06855c",
@@ -851,7 +872,7 @@
         "mujer/camisetas-deportivas"
       ],
       "available": true,
-      "rank": 380,
+      "rank": 60,
       "created": "2026-12-01",
       "page": false,
       "supplier_id": "6b0e450d52de3f08940e2f84",
@@ -871,7 +892,7 @@
         "mujer/camisetas-blusas-tops"
       ],
       "available": true,
-      "rank": 37,
+      "rank": 34,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0da3ab8423b620e0065202",
@@ -900,7 +921,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 82,
+      "rank": 58,
       "created": "2026-12-02",
       "page": true,
       "supplier_id": "6b0f6b74ab3469c58701ef7d-black",
@@ -928,7 +949,7 @@
         "mujer/camisetas-deportivas"
       ],
       "available": true,
-      "rank": 86,
+      "rank": 61,
       "created": "2026-12-02",
       "page": true,
       "supplier_id": "6b0f6b6bd44f481a6a0d18d4",
@@ -955,7 +976,7 @@
         "hombre/chandal-sudaderas"
       ],
       "available": true,
-      "rank": 83,
+      "rank": 27,
       "created": "2026-11-30",
       "page": false,
       "supplier_id": "6b0cc7331f8ab9ae6d07fef5",
@@ -983,7 +1004,7 @@
         "hombre/chandal-sudaderas"
       ],
       "available": true,
-      "rank": 42,
+      "rank": 36,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0db8e27d7e816e1102b875",
@@ -1023,7 +1044,7 @@
         "mujer/vestidos-monos-petos"
       ],
       "available": true,
-      "rank": 72,
+      "rank": 54,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "descarga-4-cross-back-pocket-sport-dress-1",
@@ -1050,7 +1071,7 @@
         "hombre/chandal-sudaderas"
       ],
       "available": true,
-      "rank": 33,
+      "rank": 30,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0da3f2affc1ce584012c91",
@@ -1071,7 +1092,7 @@
         "mujer/camisetas-deportivas"
       ],
       "available": true,
-      "rank": 34,
+      "rank": 31,
       "created": "2026-11-26",
       "page": true,
       "supplier_id": "6b08923855d595d88e09f999",
@@ -1099,7 +1120,7 @@
         "hombre/chandal-sudaderas"
       ],
       "available": true,
-      "rank": 20,
+      "rank": 16,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0db8d8dbdcca7fb1074001",
@@ -1119,7 +1140,7 @@
         "mujer/vestidos-monos-petos"
       ],
       "available": true,
-      "rank": 71,
+      "rank": 53,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "abstract-organic-pattern-design-background-_-free-vector-front-zip-racer-back-sports-skirt-shorts-set",
@@ -1158,7 +1179,7 @@
         "mujer/conjuntos"
       ],
       "available": true,
-      "rank": 89,
+      "rank": 64,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "conjunto-tough-bitch-womens-short-yoga-setmodelsets-03",
@@ -1246,7 +1267,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 47,
+      "rank": 39,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0da40ecc2dd86855067750",
@@ -1274,7 +1295,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 63,
+      "rank": 49,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0daefac5d5ba90940632a2",
@@ -1315,7 +1336,7 @@
         "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
-      "rank": 6,
+      "rank": 5,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0daf35d3674341e90dc515",
@@ -1355,7 +1376,7 @@
         "hombre/camiseta"
       ],
       "available": true,
-      "rank": 41,
+      "rank": 35,
       "created": "2026-11-26",
       "page": true,
       "supplier_id": "6b0894fcba427acd12096c87",
@@ -1375,7 +1396,7 @@
         "hombre/mallas-leggings"
       ],
       "available": true,
-      "rank": 9,
+      "rank": 7,
       "created": "2026-12-01",
       "page": false,
       "supplier_id": "6b0e2966693dc3d55a047d21",
@@ -1424,7 +1445,7 @@
         "mujer/camisetas-deportivas"
       ],
       "available": true,
-      "rank": 237,
+      "rank": 55,
       "created": "2026-11-29",
       "page": false,
       "supplier_id": "6b0b79e4dd73b80fc2039f3b",
@@ -1436,6 +1457,26 @@
       "img": "https://images.printify.com/mockup/6b0b79e4dd73b80fc2039f3b/251657/126156/tough-bitch-lift-like-a-girl-racerback-tank.jpg?camera_label=front"
     },
     {
+      "id": "printify-6b0c85743537f93c80067751",
+      "name_es": "Falda deportiva Bunny Gold",
+      "name_en": "Bunny Gold Sport Skirt",
+      "price_usd": 47.99,
+      "categories": [
+        "mujer/falda"
+      ],
+      "available": true,
+      "rank": 170,
+      "created": "2026-11-29",
+      "page": false,
+      "supplier_id": "6b0c85743537f93c80067751",
+      "fam": "bunny-skirt-sport",
+      "cg": "printify-6b0c85743537f93c80067751",
+      "color": "white",
+      "blueprint_id": 286,
+      "art_score": 5,
+      "img": "https://images-api.printify.com/mockup/6b0c85743537f93c80067751/43199/703/bunny-gold-skirt-sport-skirt.jpg?camera_label=back"
+    },
+    {
       "id": "printify-6b0cc73a1f8ab9ae6d07feff",
       "name_es": "Camiseta Elegance In Motion",
       "name_en": "Elegance In Motion Tee",
@@ -1444,7 +1485,7 @@
         "mujer/camisetas-deportivas"
       ],
       "available": true,
-      "rank": 58,
+      "rank": 48,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0cc73a1f8ab9ae6d07feff",
@@ -1454,6 +1495,26 @@
       "blueprint_id": 88,
       "art_score": 4,
       "img": "https://images-api.printify.com/mockup/6b0cc73a1f8ab9ae6d07feff/33869/101402/tough-bitch-elegance-in-motion-womens-tee.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0c83096203dbabd50fc592",
+      "name_es": "Camiseta Deportiva Beast Mode Negro",
+      "name_en": "Beast Mode Black Tank",
+      "price_usd": 34.99,
+      "categories": [
+        "hombre/camiseta"
+      ],
+      "available": true,
+      "rank": 249,
+      "created": "2026-11-29",
+      "page": false,
+      "supplier_id": "6b0c83096203dbabd50fc592",
+      "fam": "beast-mode-racerback",
+      "cg": "printify-6b0c83096203dbabd50fc592",
+      "color": "Black",
+      "blueprint_id": 1326,
+      "art_score": 3,
+      "img": "https://images-api.printify.com/mockup/6b0c83096203dbabd50fc592/251657/126156/beast-mode-red-racerback-tank.jpg?camera_label=front"
     },
     {
       "id": "printify-6b0db8a8bf4144e0b40760e5-white",
@@ -1492,7 +1553,7 @@
         "mujer/camisetas-deportivas"
       ],
       "available": true,
-      "rank": 90,
+      "rank": 65,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0db8fedbdcca7fb107402b",
@@ -1519,7 +1580,7 @@
         "mujer/camisetas-deportivas"
       ],
       "available": true,
-      "rank": 51,
+      "rank": 42,
       "created": "2026-11-26",
       "page": true,
       "supplier_id": "6b089526d4c50971c20329b9",
@@ -1608,24 +1669,83 @@
       "img": "https://images-api.printify.com/mockup/6b10f6a04c73e0ae93050eda/157968/146413/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=front-side"
     },
     {
-      "id": "printify-6b0c862c981a4f08b00f0e15-black",
-      "name_es": "Falda Short Bunny Gold · Negro",
+      "id": "printify-6b0c8c6fef831803ba052d18",
+      "name_es": "Pantalón Jogger Bunny Gold",
+      "name_en": "Bunny Gold Joggers",
+      "price_usd": 70.99,
+      "categories": [
+        "mujer/pantalones"
+      ],
+      "available": true,
+      "rank": 705,
+      "created": "2026-11-29",
+      "page": false,
+      "supplier_id": "6b0c8c6fef831803ba052d18",
+      "fam": "bunny-joggers-women",
+      "cg": "printify-6b0c8c6fef831803ba052d18",
+      "color": "Black",
+      "blueprint_id": 3460,
+      "art_score": 3,
+      "img": "https://images-api.printify.com/mockup/6b0c8c6fef831803ba052d18/195328/148591/bunny-gold-joggers-womens-joggers.jpg?camera_label=front-left-leg"
+    },
+    {
+      "id": "printify-6b0ca3707b9582003b0564c0-black",
+      "name_es": "Falda pantalón Bunny Gold · Negro",
       "name_en": "Bunny Gold Skort · Black",
       "price_usd": 53.99,
       "categories": [
         "mujer/falda"
       ],
-      "available": false,
-      "rank": 710,
+      "available": true,
+      "rank": 129,
       "created": "2026-11-29",
       "page": false,
-      "supplier_id": "6b0c862c981a4f08b00f0e15-black",
+      "supplier_id": "6b0ca3707b9582003b0564c0-black",
       "fam": "bunny-skirt-sport",
-      "cg": "printify-6b0c862c981a4f08b00f0e15",
+      "cg": "printify-6b0ca3707b9582003b0564c0",
       "color": "Black",
       "blueprint_id": 3949,
       "art_score": 2,
-      "img": "https://images-api.printify.com/mockup/6b0c862c981a4f08b00f0e15/215031/126219/bunny-gold-skirt-sport-skort.jpg?camera_label=front"
+      "img": "https://images-api.printify.com/mockup/6b0ca3707b9582003b0564c0/215031/126219/bunny-gold-skirt-sport-skort.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0db8dc2140564520012914",
+      "name_es": "Jogger Immortal Warrior Joggers · Negro",
+      "name_en": "Immortal Warrior Joggers Joggers · Black",
+      "price_usd": 58.99,
+      "categories": [
+        "hombre/pantalones"
+      ],
+      "available": true,
+      "rank": 158,
+      "created": "2026-11-30",
+      "page": false,
+      "supplier_id": "6b0db8dc2140564520012914",
+      "fam": "immortal-warrior-men",
+      "cg": "printify-6b0db8dc2140564520012914",
+      "color": "Black",
+      "blueprint_id": 1398,
+      "img": "https://images-api.printify.com/mockup/6b0db8dc2140564520012914/103934/201457/immortal-warrior-red-mens-joggers.jpg?camera_label=person-1"
+    },
+    {
+      "id": "printify-6b0dc6a5d3674341e90dea3c",
+      "name_es": "Gorra Tough Bitch Bunny Gold",
+      "name_en": "Tough Bitch Bunny Gold Cap",
+      "price_usd": 37.99,
+      "categories": [
+        "mujer/gorros-bufandas"
+      ],
+      "available": true,
+      "rank": 286,
+      "created": "2026-11-30",
+      "page": false,
+      "supplier_id": "6b0dc6a5d3674341e90dea3c",
+      "fam": "tough-bitch-bunny",
+      "cg": "printify-6b0dc6a5d3674341e90dea3c",
+      "color": "Black",
+      "blueprint_id": 10408,
+      "art_score": 3,
+      "img": "https://images-api.printify.com/mockup/6b0dc6a5d3674341e90dea3c/391147/162391/tough-bitch-bunny-gold-performance-cap.jpg?camera_label=front"
     },
     {
       "id": "printify-6b14afee956796e797046de4-true-royal",
@@ -1657,7 +1777,7 @@
         "hombre/pantalones"
       ],
       "available": true,
-      "rank": 50,
+      "rank": 41,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0db8f99376fbc4db09501a",
@@ -1717,7 +1837,7 @@
         "mujer/vestidos-monos-petos"
       ],
       "available": true,
-      "rank": 21,
+      "rank": 17,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0daf4a510fb7756a042939",
@@ -1758,7 +1878,7 @@
         "mujer/pantalones-cortos"
       ],
       "available": true,
-      "rank": 54,
+      "rank": 45,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0dc6ad25fae169a10945cd",
@@ -1788,6 +1908,46 @@
       "img": "https://images-api.printify.com/mockup/6b0c86eda1a9e69c94096b70/215032/126219/bunny-gold-skirt-sport-skort.jpg?camera_label=front"
     },
     {
+      "id": "printify-6b0c856d6203dbabd50fc8e2",
+      "name_es": "Shorts de entrenamiento Bunny Gold",
+      "name_en": "Bunny Gold Training Shorts",
+      "price_usd": 41.99,
+      "categories": [
+        "mujer/pantalones-cortos"
+      ],
+      "available": true,
+      "rank": 79,
+      "created": "2026-11-29",
+      "page": false,
+      "supplier_id": "6b0c856d6203dbabd50fc8e2",
+      "fam": "bunny-shorts-women",
+      "cg": "printify-6b0c856d6203dbabd50fc8e2",
+      "color": "white",
+      "blueprint_id": 1110,
+      "art_score": 3,
+      "img": "https://images-api.printify.com/mockup/6b0c856d6203dbabd50fc8e2/86201/55786/bunny-gold-shorts-womens-training-shorts.jpg?camera_label=person-front"
+    },
+    {
+      "id": "printify-6b09088a6d0e8a5424044b32",
+      "name_es": "Pantalón Jogger Essential",
+      "name_en": "Essential Jogger Pants",
+      "price_usd": 70.99,
+      "categories": [
+        "mujer/pantalones"
+      ],
+      "available": true,
+      "rank": 252,
+      "created": "2026-11-27",
+      "page": false,
+      "supplier_id": "6b09088a6d0e8a5424044b32",
+      "fam": "essential-women-s",
+      "cg": "printify-6b09088a6d0e8a5424044b32",
+      "color": "Black",
+      "blueprint_id": 3460,
+      "art_score": 3,
+      "img": "https://images.printify.com/mockup/6b09088a6d0e8a5424044b32/195328/148591/dpf-essential-womens-joggers.jpg?camera_label=front-left-leg"
+    },
+    {
       "id": "printify-6b0e44ef065c1d56f00b6ec7-black-stitching",
       "name_es": "Mallas Immortal Warrior Train Insane · Black Stitching",
       "name_en": "Immortal Warrior Train Insane Tights · Black Stitching",
@@ -1796,7 +1956,7 @@
         "hombre/mallas-leggings"
       ],
       "available": true,
-      "rank": 805,
+      "rank": 62,
       "created": "2026-12-01",
       "page": false,
       "supplier_id": "6b0e44ef065c1d56f00b6ec7-black-stitching",
@@ -1817,7 +1977,7 @@
         "hombre/mallas-leggings"
       ],
       "available": true,
-      "rank": 87,
+      "rank": 63,
       "created": "2026-12-02",
       "page": false,
       "supplier_id": "6b0f7d2b15fe14053105976b-black-stitching",
@@ -1827,6 +1987,34 @@
       "blueprint_id": 509,
       "art_score": 3,
       "img": "https://images-api.printify.com/mockup/6b0f7d2b15fe14053105976b/112132/8382/immortal-warrior-born-to-fight-2-compression-tights.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0c83db45fbfa325208e4d8",
+      "name_es": "Gorra Performance Tiger Gold",
+      "name_en": "Tiger Gold Performance Cap",
+      "price_usd": 34.99,
+      "offer": {
+        "price_usd": 33.0,
+        "ref_price_usd": 34.99,
+        "pct": 6,
+        "campaign": "gala-invierno",
+        "ends": "2026-12-31",
+        "payment_link": "https://buy.stripe.com/bJe3cw9beh1a1MacGO1he1D"
+      },
+      "categories": [
+        "hombre/gorro-bufanda"
+      ],
+      "available": true,
+      "rank": 347,
+      "created": "2026-11-29",
+      "page": false,
+      "supplier_id": "6b0c83db45fbfa325208e4d8",
+      "fam": "tiger-performance-cap",
+      "cg": "printify-6b0c83db45fbfa325208e4d8",
+      "color": "Black",
+      "blueprint_id": 10408,
+      "art_score": 2,
+      "img": "https://images-api.printify.com/mockup/6b0c83db45fbfa325208e4d8/391147/162391/dpf-tiger-gold-performance-cap.jpg?camera_label=front"
     },
     {
       "id": "printify-6b0e294d693dc3d55a047cfa",
@@ -1845,7 +2033,7 @@
         "mujer/leggings"
       ],
       "available": true,
-      "rank": 53,
+      "rank": 44,
       "created": "2026-12-01",
       "page": false,
       "supplier_id": "6b0e294d693dc3d55a047cfa",
@@ -1882,7 +2070,7 @@
         "mujer/pantalones-cortos"
       ],
       "available": true,
-      "rank": 35,
+      "rank": 32,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0da3a3ec79e9c1cb0d13ed",
@@ -1912,6 +2100,45 @@
       "blueprint_id": 2928,
       "art_score": 3,
       "img": "https://images-api.printify.com/mockup/6b0e37365271e393210e5755/157166/118869/immortal-warrior-no-excuses-2-compression-top.jpg?camera_label=front-side"
+    },
+    {
+      "id": "printify-6b0e1b5752de3f08940dee39",
+      "name_es": "Chaqueta Con Cierre Tough Bitch",
+      "name_en": "Tough Bitch 3 Zip Jacket",
+      "price_usd": 77.99,
+      "categories": [
+        "mujer/chaqueta-sudadera-sueter"
+      ],
+      "available": true,
+      "rank": 288,
+      "created": "2026-12-01",
+      "page": false,
+      "supplier_id": "6b0e1b5752de3f08940dee39",
+      "fam": "tough-bitch-zip",
+      "cg": "printify-6b0e1b5752de3f08940dee39",
+      "color": "Navy",
+      "blueprint_id": 6844,
+      "art_score": 3,
+      "img": "https://images-api.printify.com/mockup/6b0e1b5752de3f08940dee39/296394/136785/tough-bitch-3-zip-jacket.jpg?camera_label=back"
+    },
+    {
+      "id": "printify-6b0e5285a0fe8901c606373b",
+      "name_es": "Jogger Immortal Warrior Earn · Negro",
+      "name_en": "Immortal Warrior Earn Joggers · Black",
+      "price_usd": 49.99,
+      "categories": [
+        "hombre/pantalones"
+      ],
+      "available": true,
+      "rank": 409,
+      "created": "2026-12-01",
+      "page": false,
+      "supplier_id": "6b0e5285a0fe8901c606373b",
+      "fam": "immortal-warrior-earn",
+      "cg": "printify-6b0e5285a0fe8901c606373b",
+      "color": "Black",
+      "blueprint_id": 6847,
+      "img": "https://images-api.printify.com/mockup/6b0e5285a0fe8901c606373b/296479/136794/immortal-warrior-earn-your-body-3-mens-joggers.jpg?camera_label=front-left-leg"
     },
     {
       "id": "printify-6b0e37365271e393210e5755-true-red",
@@ -2037,6 +2264,81 @@
       "img": "https://images-api.printify.com/mockup/6b13672f7d5c933dc90b3e97/157969/146413/immortal-warrior-discipline-over-motivation-6-compression-top.jpg?camera_label=front-side"
     },
     {
+      "id": "printify-6b0d512f25d50c51760a1094",
+      "name_es": "Mallas Bunny Pink",
+      "name_en": "Bunny Pink Leggings",
+      "price_usd": 58.99,
+      "offer": {
+        "price_usd": 56.0,
+        "ref_price_usd": 58.99,
+        "pct": 5,
+        "campaign": "gala-invierno",
+        "ends": "2026-12-31",
+        "payment_link": "https://buy.stripe.com/3cI9AU3QUeT2gH4fT01hf23"
+      },
+      "categories": [
+        "mujer/leggings"
+      ],
+      "available": true,
+      "rank": 929,
+      "created": "2026-11-30",
+      "page": false,
+      "supplier_id": "6b0d512f25d50c51760a1094",
+      "fam": "bunny-set-leggings",
+      "cg": "printify-6b0d512f25d50c51760a1094",
+      "color": "white",
+      "blueprint_id": 1185,
+      "art_score": 5,
+      "img": "https://images-api.printify.com/mockup/6b0d512f25d50c51760a1094/91871/60894/bunny-pink-set-leggings.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0daf21be2abdd51303f463",
+      "name_es": "Top Corto Manga Larga",
+      "name_en": "Long Sleeve Crop Top",
+      "price_usd": 55.99,
+      "offer": {
+        "price_usd": 53.0,
+        "ref_price_usd": 55.99,
+        "pct": 5,
+        "campaign": "gala-invierno",
+        "ends": "2026-12-31",
+        "payment_link": "https://buy.stripe.com/6oUdRafzCdOYfD07mu1hf24"
+      },
+      "categories": [
+        "mujer/camisetas-blusas-tops"
+      ],
+      "available": true,
+      "rank": 373,
+      "created": "2026-11-30",
+      "page": false,
+      "supplier_id": "6b0daf21be2abdd51303f463",
+      "fam": "tough-bitch-strong",
+      "cg": "printify-6b0daf21be2abdd51303f463",
+      "color": "Black",
+      "blueprint_id": 6494,
+      "art_score": 3,
+      "img": "https://images-api.printify.com/mockup/6b0daf21be2abdd51303f463/284390/154483/tough-bitch-strong-is-sexy-long-sleeve-crop-top.jpg?camera_label=back"
+    },
+    {
+      "id": "printify-6b0db895d3674341e90dd256-white",
+      "name_es": "Falda Bunny Violet Sport · Blanco",
+      "name_en": "Bunny Violet Sport Skirt · White",
+      "price_usd": 107.99,
+      "categories": [
+        "mujer/falda"
+      ],
+      "available": true,
+      "rank": 416,
+      "created": "2026-11-30",
+      "page": false,
+      "supplier_id": "6b0db895d3674341e90dd256-white",
+      "fam": "bunny-violet-skirt",
+      "cg": "printify-6b0db895d3674341e90dd256",
+      "color": "White",
+      "blueprint_id": 3949,
+      "img": "https://images-api.printify.com/mockup/6b0db895d3674341e90dd256/215029/126219/bunny-violet-skirt-sport-skort.jpg?camera_label=front"
+    },
+    {
       "id": "productifi-wish4-2562",
       "name_es": "Creatina Monohidrato · 50 dosis (281 g)",
       "name_en": "Creatine Monohydrate · 50 servings (281 g)",
@@ -2045,7 +2347,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 94,
+      "rank": 67,
       "created": "2026-11-26",
       "page": true,
       "supplier_id": "wish4-2562",
@@ -2064,7 +2366,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 100,
+      "rank": 72,
       "created": "2026-11-26",
       "page": true,
       "supplier_id": "wish4-2564",
@@ -2083,7 +2385,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 95,
+      "rank": 68,
       "created": "2026-11-26",
       "page": true,
       "supplier_id": "wish4-2563",
@@ -2121,7 +2423,7 @@
       "img": "https://files.cdn.printful.com/files/daa/daae308633f15b4847cb974f8fbf5ac4_preview.png"
     },
     {
-      "id": "printify-6b0e3722f8e856821b081932",
+      "id": "printify-6b0e44d4a0fe8901c6061bf9",
       "name_es": "Calcetines Immortal Warrior Discipline · Blanco",
       "name_en": "Immortal Warrior Discipline Socks · White",
       "price_usd": 26.99,
@@ -2129,15 +2431,15 @@
         "decor"
       ],
       "available": true,
-      "rank": 1192,
+      "rank": 1193,
       "created": "2026-12-01",
       "page": false,
-      "supplier_id": "6b0e3722f8e856821b081932",
+      "supplier_id": "6b0e44d4a0fe8901c6061bf9",
       "fam": "immortal-warrior-discipline",
-      "cg": "printify-6b0e3722f8e856821b081932",
+      "cg": "printify-6b0e44d4a0fe8901c6061bf9",
       "color": "White",
       "blueprint_id": 574,
-      "img": "https://images-api.printify.com/mockup/6b0e3722f8e856821b081932/71924/50616/immortal-warrior-discipline-over-motivation-3-training-socks.jpg?camera_label=front"
+      "img": "https://images-api.printify.com/mockup/6b0e44d4a0fe8901c6061bf9/71924/50616/immortal-warrior-discipline-over-motivation-3-training-socks.jpg?camera_label=front"
     },
     {
       "id": "printify-6b0cc74d00d0f805430645bb-hunter",
@@ -2648,7 +2950,7 @@
         "mujer/leggings"
       ],
       "available": true,
-      "rank": 1306,
+      "rank": 71,
       "created": "2026-11-30",
       "page": false,
       "supplier_id": "6b0da3c3510fb7756a0417c3",
