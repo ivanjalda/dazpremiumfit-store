@@ -37,3 +37,9 @@ def test_indice_find_sin_enlaces_rotos():
     for u in set(re.findall(r'href="(/[^"?#]*)', open(f, encoding="utf-8").read())):
         destino = os.path.join(ROOT, u.strip("/"))
         assert u == "/" or os.path.isfile(destino) or os.path.isfile(os.path.join(destino, "index.html")), u
+
+
+def test_fotos_con_ruta_absoluta(monkeypatch):
+    monkeypatch.setattr(m_x2, "sitio", lambda: "https://dazpremiumfit.com", raising=False)
+    h = m_x2._tarjetas([{"id": "a", "img": "assets/products/shop/x.jpg", "name_en": "A", "price": 1.0}])
+    assert 'src="https://dazpremiumfit.com/assets/products/shop/x.jpg"' in h
