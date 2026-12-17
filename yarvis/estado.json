@@ -3,7 +3,7 @@
  "repo": "dazpremiumfit-store",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-17T05:42:20+00:00",
+ "actualizado": "2026-12-17T11:14:49+00:00",
  "dominio": "dazpremiumfit.com",
  "web": {
   "responde": true,
@@ -77,34 +77,44 @@
   ]
  },
  "ejecuciones": {
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T05:05:28Z",
-   "fallos_recientes": 0
-  },
   "publicar-redes.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T04:59:50Z",
+   "fecha": "2026-12-17T10:58:12Z",
+   "fallos_recientes": 0
+  },
+  "tienda-cada-hora.yml": {
+   "resultado": "cancelled",
+   "fecha": "2026-12-17T10:55:05Z",
+   "fallos_recientes": 0
+  },
+  "bot-telegram.yml": {
+   "resultado": "cancelled",
+   "fecha": "2026-12-17T10:47:52Z",
+   "fallos_recientes": 0
+  },
+  "medico-y-mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T10:55:06Z",
+   "fallos_recientes": 0
+  },
+  "fabrica-motores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T08:49:29Z",
    "fallos_recientes": 0
   },
   "publicar-web.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T04:24:40Z",
+   "fecha": "2026-12-17T08:45:12Z",
    "fallos_recientes": 0
   },
-  "bot-telegram.yml": {
+  "motor-diario.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T04:53:47Z",
+   "fecha": "2026-12-17T09:09:11Z",
    "fallos_recientes": 0
   },
-  "medico-y-mejora.yml": {
-   "resultado": "cancelled",
-   "fecha": "2026-12-17T04:51:49Z",
-   "fallos_recientes": 0
-  },
-  "tienda-cada-hora.yml": {
+  "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T04:52:39Z",
+   "fecha": "2026-12-17T05:42:28Z",
    "fallos_recientes": 0
   },
   "equipo-diario.yml": {
@@ -120,16 +130,6 @@
   "c16-seo-diario.yml": {
    "resultado": "success",
    "fecha": "2026-12-16T20:00:38Z",
-   "fallos_recientes": 0
-  },
-  "fabrica-motores.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T17:02:32Z",
-   "fallos_recientes": 0
-  },
-  "motor-diario.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T16:18:24Z",
    "fallos_recientes": 0
   }
  },
