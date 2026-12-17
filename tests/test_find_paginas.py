@@ -43,3 +43,22 @@ def test_fotos_con_ruta_absoluta(monkeypatch):
     monkeypatch.setattr(m_x2, "sitio", lambda: "https://dazpremiumfit.com", raising=False)
     h = m_x2._tarjetas([{"id": "a", "img": "assets/products/shop/x.jpg", "name_en": "A", "price": 1.0}])
     assert 'src="https://dazpremiumfit.com/assets/products/shop/x.jpg"' in h
+
+
+def test_version_es_con_hreflang_y_sin_traduccion_inventada():
+    """Turno 17/12 19:13: cada búsqueda con nombre en KW_ES tiene /find/<slug>/es/ enlazada en los dos sentidos."""
+    for slug, e in (m_x2.leer("equipo/memoria/landings_publicadas.json", {}) or {}).items():
+        es = os.path.join(ROOT, "find", slug, "es", "index.html")
+        if e["kw"].lower() not in m_x2.KW_ES:
+            assert not os.path.isfile(es)
+            continue
+        if not os.path.isfile(os.path.join(ROOT, "find", slug, "index.html")):
+            continue
+        h_es, h_en = open(es, encoding="utf-8").read(), open(os.path.join(ROOT, "find", slug, "index.html"), encoding="utf-8").read()
+        assert '<html lang="es">' in h_es and f'hreflang="en" href="https://dazpremiumfit.com/find/{slug}/"' in h_es
+        assert f'hreflang="es" href="https://dazpremiumfit.com/find/{slug}/es/"' in h_en
+        assert "?lang=es" in h_es and "Preguntas frecuentes" in h_es
+
+
+def test_faq_es_coincide_con_la_politica():
+    assert "no se aceptan devoluciones por cambio de opinión o de talla" in m_x2.FAQ_ES["Can I return it?"][1]

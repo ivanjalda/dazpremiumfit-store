@@ -429,28 +429,44 @@ def schema_sitio():
 
 
 # ================================================================== PÁGINAS NUEVAS EN VIVO (solo archivos propios del equipo)
-def _pagina(titulo, desc, ruta_url, h1, cuerpo, jsonld=None, noindex=False):
+def _pagina(titulo, desc, ruta_url, h1, cuerpo, jsonld=None, noindex=False, lang="en", alternas=None):
+    """alternas: {"en": "/find/x/", "es": "/find/x/es/"} para hreflang (versión en español, turno 17/12 19:13)."""
     m = marca()
+    es = lang == "es"
+    alt = "".join(f'<link rel="alternate" hreflang="{k}" href="{esc(sitio() + u)}">' for k, u in (alternas or {}).items())
+    if alternas and "en" in alternas:
+        alt += f'<link rel="alternate" hreflang="x-default" href="{esc(sitio() + alternas["en"])}">'
+    otro = ""
+    if alternas:
+        k = "en" if es else "es"
+        if k in alternas:
+            otro = f' &nbsp; <a href="{alternas[k]}" hreflang="{k}">{"In English" if es else "Español"}</a>'
+    envio = "Envío gratis en todos los pedidos, con seguimiento." if es else m["promesa_envio"]
     css = m.get("hoja_estilos", "/assets/style.css")
     canon = f"{sitio()}{ruta_url}"
     ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (jsonld or []))
     logo = f'<img src="{esc(m.get("logo", ""))}" alt="{esc(m["nombre"])}" width="48" height="48" style="border-radius:50%;vertical-align:middle;margin-right:10px">' if m.get("logo") else ""
     return f"""<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(titulo)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{esc(canon)}">
+<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(titulo)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{esc(canon)}">{alt}
 {'<meta name="robots" content="noindex">' if noindex else ''}<meta property="og:type" content="website"><meta property="og:title" content="{esc(titulo)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}">{f'<meta property="og:image" content="{esc(m["logo"])}">' if m.get("logo") else ''}
 <link rel="stylesheet" href="{css}">{ld}</head>
 <body><header style="padding:16px 20px;border-bottom:1px solid rgba(0,0,0,.08)"><a href="/" style="text-decoration:none;color:inherit;letter-spacing:.12em;text-transform:uppercase">{logo}{esc(m['nombre'])}</a>
-<nav style="float:right"><a href="/?lang=en&amp;cur=USD">Shop · Tienda</a> &nbsp; <a href="/find/">Searches</a> &nbsp; <a href="/policies/shipping/">Shipping</a></nav></header>
-<main style="width:100%;max-width:1400px;margin:0 auto;padding:32px 20px"><nav aria-label="Breadcrumb" style="font-size:.85rem;opacity:.7"><a href="/">Home</a> › {esc(h1)}</nav><h1>{esc(h1)}</h1>
+<nav style="float:right"><a href="/?lang={lang}&amp;cur=USD">{"Tienda" if es else "Shop · Tienda"}</a> &nbsp; <a href="/find/">{"Búsquedas" if es else "Searches"}</a> &nbsp; <a href="/policies/shipping/">{"Envíos" if es else "Shipping"}</a>{otro}</nav></header>
+<main style="width:100%;max-width:1400px;margin:0 auto;padding:32px 20px"><nav aria-label="Breadcrumb" style="font-size:.85rem;opacity:.7"><a href="/">{"Inicio" if es else "Home"}</a> › {esc(h1)}</nav><h1>{esc(h1)}</h1>
 {cuerpo}
-<p style="margin-top:40px;font-size:.85rem;opacity:.75">{esc(m['promesa_envio'])} · <a href="/policies/shipping/">Shipping</a> · <a href="/policies/returns/">Returns</a> · <a href="mailto:{esc(m['email'])}">{esc(m['email'])}</a></p></main></body></html>
+<p style="margin-top:40px;font-size:.85rem;opacity:.75">{esc(envio)} · <a href="/policies/shipping/">{"Envíos" if es else "Shipping"}</a> · <a href="/policies/returns/">{"Devoluciones" if es else "Returns"}</a> · <a href="mailto:{esc(m['email'])}">{esc(m['email'])}</a></p></main></body></html>
 """
 
 
-def _tarjetas(ps):
+def _nombre(p, lang="en"):
+    return (p.get("name_es") or p["name_en"]) if lang == "es" else p["name_en"]
+
+
+def _tarjetas(ps, lang="en"):
+    q = "?lang=es&amp;cur=USD" if lang == "es" else ""
     return '<div class="grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px;margin:24px 0">' + "".join(
-        f'<a class="card" href="/p/{p["id"]}/"><div class="img"><img src="{esc(absoluta(p["img"]))}" alt="{esc(p["name_en"])}" loading="lazy" width="400" height="400"></div><div class="info"><h3>{esc(p["name_en"])}</h3><p>${p["price"]:.2f}</p></div></a>' for p in ps) + "</div>"
+        f'<a class="card" href="/p/{p["id"]}/{q}"><div class="img"><img src="{esc(absoluta(p["img"]))}" alt="{esc(_nombre(p, lang))}" loading="lazy" width="400" height="400"></div><div class="info"><h3>{esc(_nombre(p, lang))}</h3><p>${p["price"]:.2f}</p></div></a>' for p in ps) + "</div>"
 
 
 def _lista_ld(ps, nombre, url):
@@ -471,6 +487,37 @@ def _slug(t):
 
 # Búsquedas que no se publican en /find/: «home decor» agrupa bolsas, botellas y suplementos (no es decoración).
 KW_NO_FIND = {"home decor"}
+
+# Versión en español de /find/ (turno 17/12 19:13): solo se publica si la búsqueda tiene su nombre en español aquí
+# (nada de traducción automática). La página vive en /find/<slug>/es/ y se retira junto con la inglesa.
+KW_ES = {"men's t-shirts": "Camisetas de hombre", "women's tops and blouses": "Tops y blusas de mujer"}
+# Respuestas con el mismo texto que ya usan las páginas /es/ y las políticas de la tienda.
+FAQ_ES = {"How long does delivery take?": ("¿Cuánto tarda en llegar?", "Cada pieza se hace bajo pedido en 2–7 días laborables y se envía con seguimiento. La entrega suele tardar 5–15 días laborables."),
+          "Can I return it?": ("¿Puedo devolverla?", "Si llega dañada, defectuosa o equivocada, escribe a info@dazpremiumfit.com en los 30 días siguientes a la entrega: te enviamos otra gratis o te devolvemos el dinero. Al ser piezas hechas bajo pedido, no se aceptan devoluciones por cambio de opinión o de talla."),
+          "How do I choose my size?": ("¿Cómo elijo mi talla?", "Cada ficha indica las tallas disponibles; revisa la guía de tallas antes de comprar.")}
+
+
+def _pagina_es(slug, e, ps, estado):
+    """Página en español de una búsqueda de /find/; devuelve su URL o None si no hay nombre en español."""
+    h1 = KW_ES.get(e["kw"].lower())
+    if not h1:
+        return None
+    m = marca()
+    url, url_en = f"/find/{slug}/es/", f"/find/{slug}/"
+    precios = [p["price"] for p in ps]
+    t = f"{h1} | {m['nombre_corto']}"[:65]
+    d = f"Compra {h1.lower()} en {m['nombre']}. Envío gratis con seguimiento. {len(ps)} piezas desde ${min(precios):.2f}."[:160]
+    faq = [FAQ_ES[q] for q, _ in e["faq"] if q in FAQ_ES]
+    intro = (f"{len(ps)} piezas de {h1.lower()}, de ${min(precios):.2f} a ${max(precios):.2f}. Cada pieza se hace bajo pedido para {m['nombre']} y se envía con seguimiento.")
+    rel = [f'<a href="/find/{k}/es/">{esc(KW_ES[v["kw"].lower()])}</a>' for k, v in list(estado.items())[:6] if k != slug and v["kw"].lower() in KW_ES]
+    cuerpo = (f"<p>{esc(intro)}</p>{_tarjetas(ps, 'es')}" + (("<h2>Preguntas frecuentes</h2>" + "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq)) if faq else "")
+              + (f"<p>Relacionado: {' · '.join(rel)}</p>" if rel else "") + '<p><a class="btn btn-solid" href="/es/">Ver toda la tienda en español</a></p>')
+    lista = {"@context": "https://schema.org", "@type": "ItemList", "name": h1, "url": f"{sitio()}{url}", "inLanguage": "es",
+             "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{sitio()}/p/{p['id']}/", "name": _nombre(p, "es")} for i, p in enumerate(ps)]}
+    migas = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": sitio() + "/"}, {"@type": "ListItem", "position": 2, "name": h1, "item": f"{sitio()}{url}"}]}
+    ld = [lista, migas] + ([{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}] if faq else [])
+    escribir(f"find/{slug}/es/index.html", _pagina(t, d, url, h1, cuerpo, ld, lang="es", alternas={"en": url_en, "es": url}))
+    return url
 
 
 def _kw_de(p):
@@ -549,13 +596,19 @@ def landings_publicar():
                  f". Every piece is made to order for {m['nombre']} and ships with tracking.")
         cuerpo = f"<p>{esc(intro)}</p>{_tarjetas(ps)}<h2>Frequently asked questions</h2>{faq_html}<p>Related: " + " · ".join(f'<a href="/find/{k}/">{esc(v["h1"])}</a>' for k, v in list(estado.items())[:6] if k != slug) + "</p><p><a class=\"btn btn-solid\" href=\"/?lang=en&amp;cur=USD\">See the full shop · Ver toda la tienda</a></p>"
         ld = [_lista_ld(ps, e["h1"], url), _migas(e["h1"], url), {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in e["faq"]]}]
-        escribir(f"find/{slug}/index.html", _pagina(e["title"], e["meta"], url, e["h1"], cuerpo, ld))
+        url_es = _pagina_es(slug, e, ps, estado)
+        if not url_es:
+            shutil.rmtree(ruta("find", slug, "es"), ignore_errors=True)
+        escribir(f"find/{slug}/index.html", _pagina(e["title"], e["meta"], url, e["h1"], cuerpo, ld, alternas={"en": url, "es": url_es} if url_es else None))
         publicadas += 1
     # El índice se rehace siempre: nunca enlaza a páginas retiradas y siempre lleva a las categorías reales de /shop/.
     hub = ("<ul>" + "".join(f'<li><a href="/find/{k}/">{esc(e["h1"])}</a> ({len(e["ids"])} pieces)</li>' for k, e in sorted(estado.items())) + "</ul>") if estado else ""
     tiendas = _tiendas_shop()
     if tiendas:
         hub += "<h2>Shop by category</h2><ul>" + "".join(f'<li><a href="{u}">{esc(t)}</a></li>' for u, t in tiendas) + "</ul>"
+    es_vivas = [(k, KW_ES[e['kw'].lower()]) for k, e in sorted(estado.items()) if e['kw'].lower() in KW_ES and os.path.isfile(ruta('find', k, 'es', 'index.html'))]
+    if es_vivas:
+        hub += '<h2 lang="es">En español</h2><ul lang="es">' + ''.join(f'<li><a href="/find/{k}/es/" hreflang="es">{esc(t)}</a></li>' for k, t in es_vivas) + '</ul>'
     hub += '<p><a class="btn btn-solid" href="/?lang=en&amp;cur=USD">See the full shop · Ver toda la tienda</a></p>'
     if True:
         escribir("find/index.html", _pagina(f"Shop by search | {m['nombre_corto']}"[:65], f"Find what you are looking for at {m['nombre']}: curated searches with real pieces. {m['promesa_envio']}"[:160], "/find/", "Shop by search", hub, [_migas("Shop by search", "/find/")]))
