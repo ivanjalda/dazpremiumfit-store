@@ -3488,6 +3488,33 @@
       "fecha": "2026-12-17",
       "precio_fuera_de_banda": false,
       "precio_bloquea": true
+    },
+    "printify-6b0f7d43d44f481a6a0d338d": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [
+        "precio 60.99 $ por encima de la banda de EE. UU. para manga larga (24–48 $)"
+      ],
+      "foto": "https://images-api.printify.com/mockup/6b0f7d43d44f481a6a0d338d/25046/103304/immortal-warrior-forged-in-discipline-2-long-sleeve-tee.jpg?camera_label=front",
+      "fecha": "2026-12-17",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": false
+    },
+    "printify-6b0e44f852de3f08940e2f5e": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 97.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $)",
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b0e44f852de3f08940e2f5e/71786/15495/tough-bitch-built-different-4-training-mat.jpg?camera_label=angle",
+      "fecha": "2026-12-17",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
     }
   },
   "fotos": {
@@ -6880,6 +6907,20 @@
       "margen": 20.0,
       "motivo": "precio 46.99 $ por encima de la banda de EE. UU. para camiseta (18–40 $)",
       "fecha": "2026-12-17"
+    },
+    "printify-6b0f7d43d44f481a6a0d338d": {
+      "nombre": "Camiseta de Manga Larga Immortal Warrior",
+      "precio": 60.99,
+      "margen": 20.0,
+      "motivo": "precio 60.99 $ por encima de la banda de EE. UU. para manga larga (24–48 $)",
+      "fecha": "2026-12-17"
+    },
+    "printify-6b0e44f852de3f08940e2f5e": {
+      "nombre": "Esterilla de Entrenamiento Tough Bitch",
+      "precio": 97.99,
+      "margen": 20.3,
+      "motivo": "precio 97.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $)",
+      "fecha": "2026-12-17"
     }
   },
   "ultimo_informe": {
@@ -6925,10 +6966,10 @@
       "Zapatillas de Entrenamiento Immortal Warrior · Neg",
       "Zapatillas de Entrenamiento Immortal Warrior · Whi"
     ],
-    "rechazados": [],
-    "sin_verificar": [
-      "Camiseta Tough Bitch Bunny · Rojo → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+    "rechazados": [
+      "Esterilla de Entrenamiento Tough Bitch → precio 97.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $); la foto no se pudo verificar (sin juez de IA disponible o sin cuo"
     ],
+    "sin_verificar": [],
     "aprobados_a_las_24h": [],
     "bloqueados_a_las_24h": []
   }
