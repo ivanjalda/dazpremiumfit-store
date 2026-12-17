@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-16 22:45 UTC",
+  "updated": "2026-12-17 07:57 UTC",
   "totals": {
     "catalogo": 1443,
-    "a_la_vista": 1306,
-    "disenos_a_la_vista": 1041,
-    "ocultos": 137,
-    "ia_revisados": 1173,
-    "ia_pendientes": 256,
-    "con_boton_de_pago": 1306,
+    "a_la_vista": 1301,
+    "disenos_a_la_vista": 1036,
+    "ocultos": 142,
+    "ia_revisados": 1248,
+    "ia_pendientes": 181,
+    "con_boton_de_pago": 1301,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 53,
     "ventas_30_dias": 0,
@@ -17,13 +17,13 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Ya no está en el proveedor": 135,
-    "Esperando la IA": 2
+    "Ya no está en el proveedor": 140,
+    "Oculto": 2
   },
   "suppliers": {
     "Printify": {
-      "visibles": 1005,
-      "ocultos": 86
+      "visibles": 1000,
+      "ocultos": 91
     },
     "InterestPrint": {
       "visibles": 78,
@@ -39,31 +39,6 @@
     }
   },
   "guard": [
-    {
-      "date": "2026-12-10",
-      "n": 19,
-      "fixes": [
-        "Termo Emblem Die Water · Negro: vuelve a la web",
-        "Termo Emblem Die Water · Negro: vuelve a la web",
-        "Termo Emblem Die Water · Negro: vuelve a la web",
-        "Termo Emblem Die Water · Negro: vuelve a la web",
-        "Termo Emblem Die Water · Negro: vuelve a la web",
-        "Termo Emblem Die Water · Negro: vuelve a la web",
-        "Termo Emblem Train Insane · Negro: vuelve a la web",
-        "Termo Immortal Warrior Discipline · Negro: vuelve a la web",
-        "Termo Immortal Warrior Discipline · Negro: vuelve a la web",
-        "Termo Immortal Warrior Discipline · Negro: vuelve a la web",
-        "Termo Immortal Warrior Discipline · Negro: vuelve a la web",
-        "Termo Emblem Train Insane · Negro: vuelve a la web",
-        "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black: oculto: repetido de printify-6b18a4409d8513157710fee1",
-        "Mochila Immortal Warrior Stay Hungry · Dark Grey/ Black: oculto: repetido de printify-6b18b295f1d10165df060329",
-        "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black: oculto: repetido de printify-6b1754790b3945659f0eb4b2",
-        "Mochila Immortal Warrior Training Black · Dark Grey/ Black: oculto: repetido de printify-6b17639970ceb635a100df9d",
-        "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black: oculto: repetido de printify-6b17717b3de8e0524c0c0b9a",
-        "Mochila de entrenamiento Emblem Lift Heavy · Dark Grey/ Black: oculto: repetido de printify-6b1600003c97228102058e2e",
-        "Mochila de Entrenamiento DPF Emblem Lift Heavy · Dark Grey/ Black: oculto: repetido de printify-6b160347cde078f568107976"
-      ]
-    },
     {
       "date": "2026-12-11",
       "n": 0,
@@ -91,6 +66,11 @@
     },
     {
       "date": "2026-12-16",
+      "n": 0,
+      "fixes": []
+    },
+    {
+      "date": "2026-12-17",
       "n": 0,
       "fixes": []
     }
@@ -651,78 +631,6 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b0e44d1a0fe8901c6061bf5",
-      "n": "Termo Immortal Warrior Discipline · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e44d1a0fe8901c6061bf5/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0e296b3e54c7dbe705b62b",
-      "n": "Termo Immortal Warrior Discipline · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e296b3e54c7dbe705b62b/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b1754790b3945659f0eb4b2-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b1754790b3945659f0eb4b2/242256/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b1754790b3945659f0eb4b2-dark-grey-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b1754790b3945659f0eb4b2/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b17639970ceb635a100df9d-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b17639970ceb635a100df9d/242256/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b17639970ceb635a100df9d-dark-grey-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b17639970ceb635a100df9d/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b17717b3de8e0524c0c0b9a-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b17717b3de8e0524c0c0b9a/242256/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b17717b3de8e0524c0c0b9a-dark-grey-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b17717b3de8e0524c0c0b9a/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
       "id": "printify-6b0db8c465d44e4fdb0b4e7c",
       "n": "Bolsa de Gimnasio Immortal Tiger Gear · Azul Marino",
       "s": "Printify",
@@ -738,6 +646,24 @@
       "img": "https://images-api.printify.com/mockup/6b0daf5f2140564520011b41/149524/126539/bunny-violet-gear-gym-bag.jpg?camera_label=back",
       "c": "decor",
       "pr": 62.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0da3ab8423b620e0065202",
+      "n": "Camiseta de Manga Larga Immortal Warrior",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0da3ab8423b620e0065202/24996/103304/dpf-emblem-immortal-warrior-long-sleeve-tee.jpg?camera_label=front",
+      "c": "hombre/camiseta",
+      "pr": 40.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e3732b3dbee13170923ba",
+      "n": "Camiseta de manga larga Immortal Warrior",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e3732b3dbee13170923ba/24996/103304/immortal-warrior-no-excuses-2-long-sleeve-tee.jpg?camera_label=front",
+      "c": "hombre/camiseta",
+      "pr": 40.99,
       "why": "Ya no está en el proveedor"
     },
     {
@@ -774,6 +700,15 @@
       "img": "https://images.printify.com/mockup/6b089b3e155f8bb8d10801c1/32920/98424/immortal-warrior-no-days-off-hoodie.jpg?camera_label=front",
       "c": "hombre/chandal-sudaderas",
       "pr": 46.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e44d1a0fe8901c6061bf5",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e44d1a0fe8901c6061bf5/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
       "why": "Ya no está en el proveedor"
     },
     {
@@ -831,6 +766,33 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b0e1b3b187006c1f3072f01",
+      "n": "Camiseta Manga Larga Immortal Warrior",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e1b3b187006c1f3072f01/24996/103304/immortal-warrior-no-excuses-2-long-sleeve-tee.jpg?camera_label=front",
+      "c": "hombre/camiseta",
+      "pr": 40.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e44e25271e393210e6d3f",
+      "n": "Camiseta Manga Larga Immortal Warrior",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e44e25271e393210e6d3f/24996/103304/immortal-warrior-no-excuses-2-long-sleeve-tee.jpg?camera_label=front",
+      "c": "hombre/camiseta",
+      "pr": 40.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e296b3e54c7dbe705b62b",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e296b3e54c7dbe705b62b/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
       "id": "printify-6b089b3b155f8bb8d10801be",
       "n": "Camiseta sin mangas Immortal Warrior",
       "s": "Printify",
@@ -849,39 +811,66 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b1600003c97228102058e2e-black",
-      "n": "Bolso Emblem Lift Training · Negro",
+      "id": "printify-6b1754790b3945659f0eb4b2-black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Negro",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b1600003c97228102058e2e/242256/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
+      "img": "https://images-api.printify.com/mockup/6b1754790b3945659f0eb4b2/242256/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
       "pr": 93.99,
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b1600003c97228102058e2e-dark-grey-black",
-      "n": "Bolso Emblem Lift Training · Dark Grey/ Black",
+      "id": "printify-6b1754790b3945659f0eb4b2-dark-grey-black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b1600003c97228102058e2e/242257/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
+      "img": "https://images-api.printify.com/mockup/6b1754790b3945659f0eb4b2/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
       "pr": 93.99,
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b160347cde078f568107976-black",
-      "n": "Mochila de Entrenamiento DPF Lift Heavy · Negro",
+      "id": "printify-6b17639970ceb635a100df9d-black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Negro",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b160347cde078f568107976/242256/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
+      "img": "https://images-api.printify.com/mockup/6b17639970ceb635a100df9d/242256/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
       "pr": 93.99,
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b160347cde078f568107976-dark-grey-black",
-      "n": "Mochila de Entrenamiento DPF Lift Heavy · Dark Grey/ Black",
+      "id": "printify-6b17639970ceb635a100df9d-dark-grey-black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b160347cde078f568107976/242257/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
+      "img": "https://images-api.printify.com/mockup/6b17639970ceb635a100df9d/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
       "pr": 93.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b17717b3de8e0524c0c0b9a-black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b17717b3de8e0524c0c0b9a/242256/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b17717b3de8e0524c0c0b9a-dark-grey-black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b17717b3de8e0524c0c0b9a/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e2980509affb3c9003cd5",
+      "n": "Camiseta Manga Larga Immortal Warrior",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e2980509affb3c9003cd5/24996/103304/immortal-warrior-no-excuses-2-long-sleeve-tee.jpg?camera_label=front",
+      "c": "hombre/camiseta",
+      "pr": 40.99,
       "why": "Ya no está en el proveedor"
     },
     {
@@ -984,13 +973,40 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b10da5e9168ead975109a2e",
-      "n": "Pieza Emblem Sweat Slay",
+      "id": "printify-6b1600003c97228102058e2e-black",
+      "n": "Mochila de Entrenamiento DPF Emblem · Negro",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10da5e9168ead975109a2e/74936/20992/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=lifestyle",
-      "c": "hombre/camiseta",
-      "pr": 110.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+      "img": "https://images-api.printify.com/mockup/6b1600003c97228102058e2e/242256/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b1600003c97228102058e2e-dark-grey-black",
+      "n": "Mochila de Entrenamiento DPF Emblem · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1600003c97228102058e2e/242257/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b160347cde078f568107976-black",
+      "n": "Mochila de Entrenamiento DPF Lift Heavy · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b160347cde078f568107976/242256/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b160347cde078f568107976-dark-grey-black",
+      "n": "Mochila de Entrenamiento DPF Lift Heavy · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b160347cde078f568107976/242257/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "printify-tarro-de-cristal-con-diseno-de-diamante-y-pajita",
@@ -1218,6 +1234,15 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b10da5e9168ead975109a2e",
+      "n": "Esterilla de Entrenamiento Emblem",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10da5e9168ead975109a2e/74936/20993/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=context",
+      "c": "hombre/camiseta",
+      "pr": 110.99,
+      "why": "Oculto"
+    },
+    {
       "id": "printify-6b089b42c9d405a5820236ee",
       "n": "Camiseta de tirantes Queen of Iron",
       "s": "Printify",
@@ -1282,12 +1307,12 @@
     },
     {
       "id": "printify-6b0e44f852de3f08940e2f5e",
-      "n": "Pieza Tough Bitch Built",
+      "n": "Esterilla de Entrenamiento Tough Bitch",
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b0e44f852de3f08940e2f5e/71786/15497/tough-bitch-built-different-4-training-mat.jpg?camera_label=context-1",
       "c": "hombre/camiseta",
       "pr": 97.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+      "why": "Oculto"
     },
     {
       "id": "printify-6b089b44c9d405a5820236f1",
@@ -1765,21 +1790,40 @@
     "CSV leído: telegram.csv",
     "CSV leído: wish4.csv",
     "Printify: 1002 piezas leídas",
-    "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 73 s",
-    "Productos en catálogo: 1443 · a la vista: 1306 · archivados: 135",
+    "Printful: 18 piezas (10 actualizadas ahora)",
+    "⏱ lectura de proveedores: 79 s",
+    "Productos en catálogo: 1443 · a la vista: 1301 · archivados: 140",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
-    "Campaña activa: gala-invierno · 180 ofertas · 24 regalos",
-    "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-2.5-flash-lite: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Pl)",
-    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 256",
-    "⏱ revisión con IA: 1311 s",
-    "⏱ vigilante: 22 s",
-    "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "Campaña activa: gala-invierno · 194 ofertas · 24 regalos",
+    "IA: fallo con printify-6b208ebfed8b2e2598072784: ",
+    "IA: fallo con printify-6b1a05f3900485685f0e3835: ",
+    "IA: tiempo de esta hora agotado; sigo en la próxima.",
+    "IA: 75 productos revisados (fotos, guía de tallas y textos) · quedan 181",
+    "⏱ revisión con IA: 1210 s",
+    "⏱ vigilante: 121 s",
+    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
+    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
+    "⏱ estudio de fotos: 1 s",
+    "Stripe: enlace de oferta listo para printify-6b121d2407f3ab9944053c4e-true-royal",
+    "Stripe: enlace de oferta listo para printify-6b121d2407f3ab9944053c4e-white",
+    "Stripe: enlace de oferta listo para printify-6b120e6348746bfff90598a3-dark-smoke-grey",
+    "Stripe: enlace de oferta listo para printify-6b120e6348746bfff90598a3-black",
+    "Stripe: enlace de oferta listo para printify-6b120e6348746bfff90598a3-white",
+    "Stripe: enlace de oferta listo para printify-6b120e7d48746bfff90598db",
+    "Stripe: enlace de oferta listo para printify-6b121d3d6ea8b3de3d0e92f3",
+    "Stripe: enlace de oferta listo para printify-6b121d2407f3ab9944053c4e-dark-smoke-grey",
+    "Stripe: enlace de oferta listo para printify-6b120e786a412cc10e0dd717",
+    "Stripe: enlace de oferta listo para printify-6b121d38dece4750ce02bd22",
+    "Stripe: enlace de oferta listo para printify-6b121d2407f3ab9944053c4e-black",
+    "Stripe: enlace de oferta listo para printify-6b120e6348746bfff90598a3-true-red",
+    "Stripe: enlace de oferta listo para printify-6b120e6348746bfff90598a3-true-royal",
+    "Stripe: enlace de oferta listo para printify-6b121d2407f3ab9944053c4e-true-red",
+    "Stripe: 14 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 6 s",
     "Cambio actualizado: 1 USD = 0.9342 EUR",
-    "Campaña activa: gala-invierno · 90 ofertas · 24 regalos",
+    "Campaña activa: gala-invierno · 92 ofertas · 24 regalos",
     "Listo."
   ]
 }

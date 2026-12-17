@@ -395,25 +395,27 @@
     },
     "2026-12-17": {
       "apartados": {
-        "foto no pasa la revisión": 399,
-        "repetido": 126,
-        "en espera": 77,
-        "esperando tu sí": 4
+        "foto no pasa la revisión": 410,
+        "foto principal cambiada": 4,
+        "repetido": 118,
+        "en espera": 82,
+        "filtro de producto": 38,
+        "esperando tu sí": 3
       },
-      "a_la_vista": 145,
+      "a_la_vista": 60,
       "ejemplos": [
-        "Termo Immortal Warrior Born · Plata → foto no pasa la revisión: El producto es un accesorio (botella) y no una prenda textil, y el diseño ocupa una zona central delimitada en lugar de ",
-        "Termo Immortal Warrior Lift · Plata → foto no pasa la revisión: Es un mockup básico de botella y la imagen está cortada en los laterales del diseño.",
-        "Termo Immortal Warrior Lift · Plata → foto no pasa la revisión: Es un mockup digital genérico, no una prenda textil estampada entera.",
-        "Termo Immortal Warrior Lift · Plata → foto no pasa la revisión: Es un mockup básico de botella y la imagen está cortada en los laterales del diseño.",
-        "Termo Immortal Warrior Lift · Plata → foto no pasa la revisión: Es un mockup básico de botella y la imagen está cortada en la parte inferior.",
-        "Termo Immortal Warrior Lift · Plata → foto no pasa la revisión: Es un mockup digital genérico de una botella, no una prenda textil estampada.",
-        "Termo Immortal Warrior Lift · Plata → foto no pasa la revisión: Es un mockup genérico de botella y el diseño no cubre la prenda entera.",
-        "Termo Immortal Warrior Lift · Plata → foto no pasa la revisión: Es un render genérico de una botella con una etiqueta rectangular pegada en lugar de una prenda textil estampada entera.",
-        "Botella Immortal Warrior → foto no pasa la revisión: Es un mockup básico y el diseño ocupa una pequeña zona central en lugar de cubrir toda la botella.",
-        "Botella Immortal Warrior → foto no pasa la revisión: el producto no es una prenda textil y el diseño está limitado a una etiqueta central",
-        "Botella Immortal Warrior → foto no pasa la revisión: El producto es una botella y no una prenda, y el diseño ocupa una zona limitada en lugar de cubrir toda la superficie.",
-        "Botella de Agua Immortal Warrior → foto no pasa la revisión: es un mockup básico y la botella no está completamente cubierta de diseño"
+        "Esterilla de Entrenamiento Dpf Emblem → foto no pasa la revisión: Es un mockup plano y básico sobre fondo blanco, carece del realismo y atractivo visual de una campaña de lujo.",
+        "Rompevientos Immortal Warrior → foto no pasa la revisión: es un dibujo vectorial plano sin marca, diseño ni nivel de calidad comercial",
+        "Shorts de Ciclista Elegance In Motion → foto no pasa la revisión: es un boceto plano incompleto, la prenda no está cubierta por un estampado y el diseño es demasiado pequeño y oscuro",
+        "Shorts de Ciclismo Elegance In Motion → foto no pasa la revisión: es un boceto plano técnico básico y no una foto real de campaña de lujo",
+        "Zapatillas Lift Heavy 2 · Blanco → foto no pasa la revisión: Mockup simple de calzado sin un diseño llamativo o logotipo visible que destaque.",
+        "Compresión Immortal Warrior No Excuses 2 · Blanco → foto no pasa la revisión: el diseño está limitado a un recuadro central y parches en las mangas, no cubre toda la prenda",
+        "Compresión Immortal Warrior No Excuses · Dark Smok → foto no pasa la revisión: parece un diseño pegado en formato cuadrado sobre una camiseta lisa, nada profesional",
+        "Shorts de Ciclista Queen Of Iron → foto no pasa la revisión: El diseño está mal posicionado, cortado bruscamente en los laterales y da una sensación poco profesional de impresión ba",
+        "Shorts Ciclistas Queen Of Iron → foto no pasa la revisión: el diseño está mal posicionado, cortado bruscamente en las costuras y la postura resulta extraña",
+        "Chaqueta Con Cremallera Tough Bitch → foto no pasa la revisión: es un boceto plano sin diseño ni logo visible en la prenda",
+        "Shorts Tough Bitch Queen → foto no pasa la revisión: Mockup generado por IA de baja calidad con diseño cortado en las costuras y mala colocación.",
+        "Bolsa de deporte Bunny Pink · Oro → foto no pasa la revisión: render 3D limpio pero sin branding visible ni suficiente atractivo visual"
       ]
     }
   },
@@ -422,13 +424,13 @@
     "version": 3,
     "fecha": "2026-12-17",
     "nota_minima": 4.5,
-    "revisados": 694,
-    "de": 698,
-    "pendientes": 4,
-    "vueltas_que_faltan": 1,
-    "nota_media": 5.97,
+    "revisados": 718,
+    "de": 718,
+    "pendientes": 0,
+    "vueltas_que_faltan": 0,
+    "nota_media": 5.99,
     "ocultos_por_atractivo": 0,
     "frenados": 0,
-    "sin_poder_mirar": 211
+    "sin_poder_mirar": 205
   }
 }
