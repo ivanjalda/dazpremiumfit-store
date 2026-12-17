@@ -397,12 +397,11 @@
       "apartados": {
         "foto no pasa la revisión": 601,
         "foto principal cambiada": 1,
-        "repetido": 36,
-        "en espera": 29,
-        "filtro de producto": 3,
-        "esperando tu sí": 2
+        "repetido": 37,
+        "en espera": 28,
+        "esperando tu sí": 0
       },
-      "a_la_vista": 103,
+      "a_la_vista": 107,
       "ejemplos": [
         "Botella Immortal Warrior → foto no pasa la revisión: El producto es un accesorio (botella) y no una prenda textil, y el diseño ocupa una zona central delimitada en lugar de ",
         "Botella Immortal Warrior Lift Heavy → foto no pasa la revisión: Es un mockup básico de botella y la imagen está cortada en los laterales del diseño.",
@@ -419,18 +418,18 @@
       ]
     }
   },
-  "last_report": "2026-12-16",
+  "last_report": "2026-12-17",
   "atractivo": {
     "version": 3,
     "fecha": "2026-12-17",
     "nota_minima": 4.5,
-    "revisados": 726,
-    "de": 727,
+    "revisados": 723,
+    "de": 724,
     "pendientes": 1,
     "vueltas_que_faltan": 1,
-    "nota_media": 5.97,
+    "nota_media": 5.96,
     "ocultos_por_atractivo": 0,
     "frenados": 0,
-    "sin_poder_mirar": 41
+    "sin_poder_mirar": 39
   }
 }
