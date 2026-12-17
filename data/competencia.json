@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "fuentes_respondieron": [
     "gymshark",
     "youngla",
@@ -25,7 +25,7 @@
       "palabras": {},
       "productos": {
         "productos_leidos": 250,
-        "nuevos": 231,
+        "nuevos": 169,
         "precios": {
           "shorts": {
             "n": 28,
@@ -98,7 +98,7 @@
         ]
       },
       "palabras": {
-        "training": 2,
+        "training": 3,
         "premium": 1,
         "winter": 1,
         "new": 1,
@@ -108,10 +108,16 @@
       },
       "productos": {
         "productos_leidos": 250,
-        "nuevos": 1,
+        "nuevos": 6,
         "precios": {
+          "leggings": {
+            "n": 43,
+            "min": 64.0,
+            "max": 70.0,
+            "mediana": 68.0
+          },
           "shorts": {
-            "n": 95,
+            "n": 98,
             "min": 36.0,
             "max": 68.0,
             "mediana": 48.0
@@ -122,14 +128,8 @@
             "max": 46.0,
             "mediana": 46.0
           },
-          "leggings": {
-            "n": 41,
-            "min": 64.0,
-            "max": 70.0,
-            "mediana": 68.0
-          },
           "sujetadores": {
-            "n": 32,
+            "n": 27,
             "min": 44.0,
             "max": 46.0,
             "mediana": 44.0
@@ -147,10 +147,10 @@
   "tabla_comparativa": {
     "camisetas": {
       "dpf": {
-        "n": 30,
+        "n": 25,
         "min": 20.99,
-        "max": 89.99,
-        "mediana": 35.99
+        "max": 92.99,
+        "mediana": 34.99
       },
       "competidores": {
         "gymshark": {
@@ -167,14 +167,14 @@
         }
       },
       "mediana_competidores": 41.0,
-      "dpf_vs_competencia_pct": -12.2
+      "dpf_vs_competencia_pct": -14.7
     },
     "leggings": {
       "dpf": {
-        "n": 13,
+        "n": 10,
         "min": 26.99,
         "max": 92.99,
-        "mediana": 58.99
+        "mediana": 62.49
       },
       "competidores": {
         "gymshark": {
@@ -184,21 +184,21 @@
           "mediana": 54.0
         },
         "alphalete": {
-          "n": 41,
+          "n": 43,
           "min": 64.0,
           "max": 70.0,
           "mediana": 68.0
         }
       },
       "mediana_competidores": 61.0,
-      "dpf_vs_competencia_pct": -3.3
+      "dpf_vs_competencia_pct": 2.4
     },
     "sudaderas": {
       "dpf": {
-        "n": 8,
+        "n": 6,
         "min": 20.99,
-        "max": 90.99,
-        "mediana": 46.99
+        "max": 46.99,
+        "mediana": 46.49
       },
       "competidores": {
         "gymshark": {
@@ -215,13 +215,13 @@
         }
       },
       "mediana_competidores": 66.0,
-      "dpf_vs_competencia_pct": -28.8
+      "dpf_vs_competencia_pct": -29.6
     },
     "shorts": {
       "dpf": {
-        "n": 17,
+        "n": 12,
         "min": 28.99,
-        "max": 94.99,
+        "max": 53.99,
         "mediana": 41.99
       },
       "competidores": {
@@ -232,7 +232,7 @@
           "mediana": 53.0
         },
         "alphalete": {
-          "n": 95,
+          "n": 98,
           "min": 36.0,
           "max": 68.0,
           "mediana": 48.0
@@ -242,12 +242,7 @@
       "dpf_vs_competencia_pct": -16.9
     },
     "sujetadores": {
-      "dpf": {
-        "n": 2,
-        "min": 26.99,
-        "max": 26.99,
-        "mediana": 26.99
-      },
+      "dpf": null,
       "competidores": {
         "gymshark": {
           "n": 14,
@@ -256,7 +251,7 @@
           "mediana": 41.0
         },
         "alphalete": {
-          "n": 32,
+          "n": 27,
           "min": 44.0,
           "max": 46.0,
           "mediana": 44.0
@@ -384,6 +379,19 @@
       "reversible": "se restaura el valor anterior de topbar en data/web_tuning.json",
       "antes": null,
       "fecha": "2026-12-16"
+    },
+    {
+      "tipo": "barra_superior_envio_gratis",
+      "texto_es": "Envío gratis sin mínimo, sin letra pequeña · otras marcas lo piden desde $120",
+      "prueba": {
+        "competidor": "Alphalete",
+        "umbral_envio_gratis_usd": 120,
+        "dpf_envio_gratis_minimo_usd": 0,
+        "fuente": "portada pública de Alphalete"
+      },
+      "reversible": "se restaura el valor anterior de topbar en data/web_tuning.json",
+      "antes": null,
+      "fecha": "2026-12-17"
     }
   ],
   "para_el_dueno": [],
@@ -744,6 +752,46 @@
         },
         "sujetadores": {
           "dpf": 26.99,
+          "competencia": null
+        }
+      }
+    },
+    {
+      "fecha": "2026-12-17",
+      "fuentes_ok": [
+        "gymshark",
+        "youngla",
+        "alphalete"
+      ],
+      "envio_gratis_usd": {
+        "gymshark": null,
+        "youngla": null,
+        "alphalete": 120
+      },
+      "nuevos": {
+        "gymshark": 169,
+        "youngla": null,
+        "alphalete": 6
+      },
+      "mediana_por_tipo": {
+        "camisetas": {
+          "dpf": 34.99,
+          "competencia": 41.0
+        },
+        "leggings": {
+          "dpf": 62.49,
+          "competencia": 61.0
+        },
+        "sudaderas": {
+          "dpf": 46.49,
+          "competencia": 66.0
+        },
+        "shorts": {
+          "dpf": 41.99,
+          "competencia": 50.5
+        },
+        "sujetadores": {
+          "dpf": null,
           "competencia": null
         }
       }
