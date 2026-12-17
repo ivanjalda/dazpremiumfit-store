@@ -441,7 +441,7 @@ def _pagina(titulo, desc, ruta_url, h1, cuerpo, jsonld=None, noindex=False):
 {'<meta name="robots" content="noindex">' if noindex else ''}<meta property="og:type" content="website"><meta property="og:title" content="{esc(titulo)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}">{f'<meta property="og:image" content="{esc(m["logo"])}">' if m.get("logo") else ''}
 <link rel="stylesheet" href="{css}">{ld}</head>
 <body><header style="padding:16px 20px;border-bottom:1px solid rgba(0,0,0,.08)"><a href="/" style="text-decoration:none;color:inherit;letter-spacing:.12em;text-transform:uppercase">{logo}{esc(m['nombre'])}</a>
-<nav style="float:right"><a href="/shop/">Shop · Tienda</a> &nbsp; <a href="/new/">New</a> &nbsp; <a href="/faq/">FAQ</a></nav></header>
+<nav style="float:right"><a href="/?lang=en&amp;cur=USD">Shop · Tienda</a> &nbsp; <a href="/find/">Searches</a> &nbsp; <a href="/policies/shipping/">Shipping</a></nav></header>
 <main style="width:100%;max-width:1400px;margin:0 auto;padding:32px 20px"><nav aria-label="Breadcrumb" style="font-size:.85rem;opacity:.7"><a href="/">Home</a> › {esc(h1)}</nav><h1>{esc(h1)}</h1>
 {cuerpo}
 <p style="margin-top:40px;font-size:.85rem;opacity:.75">{esc(m['promesa_envio'])} · <a href="/policies/shipping/">Shipping</a> · <a href="/policies/returns/">Returns</a> · <a href="mailto:{esc(m['email'])}">{esc(m['email'])}</a></p></main></body></html>
@@ -469,6 +469,40 @@ def _slug(t):
     return re.sub(r"[^a-z0-9]+", "-", t.lower().replace("'", "")).strip("-")
 
 
+# Búsquedas que no se publican en /find/: «home decor» agrupa bolsas, botellas y suplementos (no es decoración).
+KW_NO_FIND = {"home decor"}
+
+
+def _kw_de(p):
+    g, c = categoria_en(p["cat"])
+    return " ".join(x for x in (g, c) if x)
+
+
+def _rellenar(kw, ids, byid):
+    """Si una página se queda con menos de 4 piezas visibles, la completa con piezas reales de la misma
+    búsqueda que están hoy a la venta (en vez de retirarla), hasta 8."""
+    ps = [byid[i] for i in ids if i in byid]
+    if len(ps) >= 4:
+        return ps
+    vistos = {p["id"] for p in ps}
+    extra = sorted([p for p in byid.values() if p["id"] not in vistos and _kw_de(p) == kw], key=lambda p: (-(p.get("art") or 0), p.get("rank") or 999))
+    return (ps + extra)[:8]
+
+
+def _tiendas_shop():
+    """Páginas de categoría reales que ya existen en /shop/ (las genera landing_pages.py), para el índice /find/."""
+    out = []
+    base = ruta("shop")
+    if os.path.isdir(base):
+        for slug in sorted(os.listdir(base)):
+            f = os.path.join(base, slug, "index.html")
+            if os.path.isfile(f):
+                h1 = re.search(r"<h1>(.*?)</h1>", open(f, encoding="utf-8").read(), re.S)
+                if h1:
+                    out.append((f"/shop/{slug}/", _h.unescape(h1.group(1)).strip()))
+    return out
+
+
 @motor("landings_publicar", ES, "Publicador de páginas de búsqueda", "Publica en vivo, con filtro de calidad, las páginas de búsqueda que redactó el Redactor (título ≤65, descripción 70-160, inglés, ≥4 productos reales con foto y enlace de compra, sin título repetido) en /find/ y retira las que dejen de cumplirlo.",
        "propuestas/landings_borradores.json + catálogo → find/*/index.html", "diario", ventas=True)
 def landings_publicar():
@@ -480,9 +514,9 @@ def landings_publicar():
     nuevas, rechazadas = 0, collections.Counter()
     for b in borr:
         slug = _slug(b["kw"])
-        if slug in estado or len(estado) >= 40 or nuevas >= 5:
+        if slug in estado or len(estado) >= 40 or nuevas >= 5 or b["kw"].lower() in KW_NO_FIND:
             continue
-        ps = [byid[i] for i in b.get("productos", []) if i in byid]
+        ps = _rellenar(b["kw"], b.get("productos", []), byid)
         t = f"{_titulo_kw(b['kw'])} | {m['nombre_corto']}"
         d = (f"Shop {b['kw']} at {m['nombre']}. {m['promesa_envio']} {len(ps)} pieces from ${min((p['price'] for p in ps), default=0):.2f}.").replace("..", ".")[:160]
         if len(ps) < 4:
@@ -498,8 +532,9 @@ def landings_publicar():
             nuevas += 1
     publicadas, retiradas = 0, 0
     for slug, e in list(estado.items()):
-        ps = [byid[i] for i in e["ids"] if i in byid]
-        if len(ps) < 4:  # productos retirados: la página se retira sola
+        ps = _rellenar(e["kw"], e["ids"], byid)
+        e["ids"] = [p["id"] for p in ps]
+        if len(ps) < 4 or e["kw"].lower() in KW_NO_FIND:  # sin piezas suficientes: la página se retira sola
             shutil.rmtree(ruta("find", slug), ignore_errors=True)
             del estado[slug]
             retiradas += 1
@@ -512,12 +547,17 @@ def landings_publicar():
         tallas = sorted({x for p in ps for x in (p["sizes"] or []) if x in ORD}, key=ORD.index)
         intro = (f"Browse {len(ps)} {e['kw']}: prices from ${min(precios):.2f} to ${max(precios):.2f}" + (f", in {', '.join(colores[:4])}" if colores else "") + (f", sizes {tallas[0]} to {tallas[-1]}" if len(tallas) > 1 else "") +
                  f". Every piece is made to order for {m['nombre']} and ships with tracking.")
-        cuerpo = f"<p>{esc(intro)}</p>{_tarjetas(ps)}<h2>Frequently asked questions</h2>{faq_html}<p>Related: " + " · ".join(f'<a href="/find/{k}/">{esc(v["h1"])}</a>' for k, v in list(estado.items())[:6] if k != slug) + "</p><p><a class=\"btn btn-solid\" href=\"/shop/\">See the full shop · Ver toda la tienda</a></p>"
+        cuerpo = f"<p>{esc(intro)}</p>{_tarjetas(ps)}<h2>Frequently asked questions</h2>{faq_html}<p>Related: " + " · ".join(f'<a href="/find/{k}/">{esc(v["h1"])}</a>' for k, v in list(estado.items())[:6] if k != slug) + "</p><p><a class=\"btn btn-solid\" href=\"/?lang=en&amp;cur=USD\">See the full shop · Ver toda la tienda</a></p>"
         ld = [_lista_ld(ps, e["h1"], url), _migas(e["h1"], url), {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in e["faq"]]}]
         escribir(f"find/{slug}/index.html", _pagina(e["title"], e["meta"], url, e["h1"], cuerpo, ld))
         publicadas += 1
-    if estado:
-        hub = "<ul>" + "".join(f'<li><a href="/find/{k}/">{esc(e["h1"])}</a> ({len(e["ids"])} pieces)</li>' for k, e in sorted(estado.items())) + "</ul>"
+    # El índice se rehace siempre: nunca enlaza a páginas retiradas y siempre lleva a las categorías reales de /shop/.
+    hub = ("<ul>" + "".join(f'<li><a href="/find/{k}/">{esc(e["h1"])}</a> ({len(e["ids"])} pieces)</li>' for k, e in sorted(estado.items())) + "</ul>") if estado else ""
+    tiendas = _tiendas_shop()
+    if tiendas:
+        hub += "<h2>Shop by category</h2><ul>" + "".join(f'<li><a href="{u}">{esc(t)}</a></li>' for u, t in tiendas) + "</ul>"
+    hub += '<p><a class="btn btn-solid" href="/?lang=en&amp;cur=USD">See the full shop · Ver toda la tienda</a></p>'
+    if True:
         escribir("find/index.html", _pagina(f"Shop by search | {m['nombre_corto']}"[:65], f"Find what you are looking for at {m['nombre']}: curated searches with real pieces. {m['promesa_envio']}"[:160], "/find/", "Shop by search", hub, [_migas("Shop by search", "/find/")]))
     escribir("equipo/memoria/landings_publicadas.json", estado)
     return r(f"{publicadas} páginas de búsqueda publicadas en vivo en /find/ ({nuevas} nuevas hoy, {retiradas} retiradas); borradores rechazados: {dict(rechazadas) or 'ninguno'}.", [], {"publicadas": publicadas, "nuevas": nuevas, "retiradas": retiradas, "rechazos": dict(rechazadas)},
