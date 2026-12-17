@@ -2,35 +2,35 @@
  "motor": "presupuesto_minutos",
  "grupo": "guardia",
  "nombre": "Contador de minutos de Actions",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "ok": true,
- "seg": 14.6,
+ "seg": 11.5,
  "ventas": false,
- "resumen": "≈37919 minutos de Actions en 7 días (≈5417 min/día) en 17 flujos activos; el mayor: Médico (mantenimiento cada hora) y mejora diaria (≈12808 min).",
+ "resumen": "≈46229 minutos de Actions en 7 días (≈6604 min/día) en 17 flujos activos; el mayor: Médico (mantenimiento cada hora) y mejora diaria (≈16799 min).",
  "acciones": [
-  "Revisar Médico (mantenimiento cada hora) y mejora diaria: ≈12808 min en 7 días (218 ejecuciones de 58.8 min)"
+  "Revisar Médico (mantenimiento cada hora) y mejora diaria: ≈16799 min en 7 días (212 ejecuciones de 79.2 min)"
  ],
  "necesita_dueno": [],
  "datos": {
-  "total_min_7d": 37919,
+  "total_min_7d": 46229,
   "flujos": [
    [
     "Médico (mantenimiento cada hora) y mejora diaria",
-    218,
-    58.8,
-    12808
+    212,
+    79.2,
+    16799
    ],
    [
     "Tienda cada hora (bot, diseños, productos y pedi",
-    208,
-    59.4,
-    12350
+    204,
+    81.9,
+    16704
    ],
    [
     "Bot de Telegram (siempre escuchando)",
-    239,
+    238,
     50.6,
-    12101
+    12041
    ],
    [
     "Motor diario DPF",
@@ -40,21 +40,21 @@
    ],
    [
     "Publicar en redes (Facebook, Instagram, Threads ",
-    234,
-    1.0,
-    230
+    228,
+    1.1,
+    251
    ],
    [
     "Publicar la web",
-    41,
+    32,
     0.9,
-    37
+    30
    ],
    [
     "Director (informa a YARVIS)",
-    39,
+    41,
     0.4,
-    14
+    17
    ],
    [
     "Filtro de producto (pruebas en seco, limpieza de",
@@ -63,16 +63,16 @@
     14
    ],
    [
+    "InterestPrint DAZ Premium Fit (30 productos nuev",
+    3,
+    3.6,
+    11
+   ],
+   [
     "Capa de aprendizaje (puntúa motores y propone ca",
     8,
     0.7,
     6
-   ],
-   [
-    "InterestPrint DAZ Premium Fit (30 productos nuev",
-    2,
-    2.7,
-    5
    ],
    [
     "Equipo Podium (motores diarios)",
@@ -82,15 +82,15 @@
    ],
    [
     "Fábrica de motores",
-    1,
-    0.7,
-    1
+    2,
+    1.0,
+    2
    ],
    [
     "C16 SEO diario (IndexNow + mapa del sitio)",
-    2,
+    3,
     0.2,
-    0
+    1
    ],
    [
     "Conectar TikTok (una sola vez)",
@@ -106,7 +106,7 @@
    ],
    [
     "Aviso diario - encender el ordenador (InterestPr",
-    2,
+    3,
     0.1,
     0
    ],

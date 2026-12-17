@@ -2,20 +2,20 @@
  "motor": "aria_estructura",
  "grupo": "guardia",
  "nombre": "Auditor de estructura accesible",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-17",
  "ok": true,
- "seg": 0.1,
+ "seg": 0.0,
  "ventas": false,
- "resumen": "Estructura accesible: {'salto de títulos': 168, 'campo sin etiqueta': 168, 'sin lang': 1}.",
+ "resumen": "Estructura accesible: {'salto de títulos': 52, 'campo sin etiqueta': 48, 'sin lang': 1}.",
  "acciones": [
-  "Corregir «salto de títulos» en 168 páginas",
-  "Corregir «campo sin etiqueta» en 168 páginas"
+  "Corregir «salto de títulos» en 52 páginas",
+  "Corregir «campo sin etiqueta» en 48 páginas"
  ],
  "necesita_dueno": [],
  "datos": {
   "fallos": {
-   "salto de títulos": 168,
-   "campo sin etiqueta": 168,
+   "salto de títulos": 52,
+   "campo sin etiqueta": 48,
    "sin lang": 1
   }
  },

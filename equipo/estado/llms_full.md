@@ -1,5 +1,5 @@
 # Generador de la guía completa para IA
 
-**llms-full.txt actualizado: 58 piezas y 14 categorías.**
+**llms-full.txt actualizado: 42 piezas y 12 categorías.**
 
 — Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)

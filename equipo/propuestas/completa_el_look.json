@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "nota": "Solo enlaces entre piezas del mismo negocio; sin descuentos.",
  "looks": [
   {
@@ -136,6 +136,23 @@
    "suma_usd": 93.97
   },
   {
+   "pieza": "interestprint-immortal-warrior-3-mens-all-over-print-tank-top-model-t57",
+   "nombre": "Immortal Warrior Tank Top",
+   "completa": [
+    {
+     "id": "interestprint-immortal-warrior-short-1-mens-all-over-print-baggy-shorts-model-l37",
+     "nombre": "Immortal Warrior Shorts · Black",
+     "precio": 28.99
+    },
+    {
+     "id": "printify-6b0da3f2affc1ce584012c91",
+     "nombre": "Immortal Warrior Power Never Rests Crewneck",
+     "precio": 43.0
+    }
+   ],
+   "suma_usd": 94.98
+  },
+  {
    "pieza": "interestprint-design-womens-high-waist-layered-sport-skirt",
    "nombre": "Plume High-Waisted Performance Skirt",
    "completa": [
@@ -204,6 +221,23 @@
    "suma_usd": 94.98
   },
   {
+   "pieza": "printify-6b0f7d43d44f481a6a0d338d",
+   "nombre": "Immortal Warrior Long Sleeve Tee",
+   "completa": [
+    {
+     "id": "interestprint-immortal-warrior-short-1-mens-all-over-print-baggy-shorts-model-l37",
+     "nombre": "Immortal Warrior Shorts · Black",
+     "precio": 28.99
+    },
+    {
+     "id": "printify-6b0da3f2affc1ce584012c91",
+     "nombre": "Immortal Warrior Power Never Rests Crewneck",
+     "precio": 43.0
+    }
+   ],
+   "suma_usd": 132.98
+  },
+  {
    "pieza": "printify-6b0c8315981a4f08b00f09ee",
    "nombre": "Immortal Warrior Gold Tiger Tank Top",
    "completa": [
@@ -219,23 +253,6 @@
     }
    ],
    "suma_usd": 105.98
-  },
-  {
-   "pieza": "printify-6b0da3f2affc1ce584012c91",
-   "nombre": "Immortal Warrior Power Never Rests Crewneck",
-   "completa": [
-    {
-     "id": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
-     "nombre": "DPF 144 Tank Top",
-     "precio": 22.99
-    },
-    {
-     "id": "interestprint-immortal-warrior-short-1-mens-all-over-print-baggy-shorts-model-l37",
-     "nombre": "Immortal Warrior Shorts · Black",
-     "precio": 28.99
-    }
-   ],
-   "suma_usd": 94.98
   },
   {
    "pieza": "interestprint-immortal-warrior4-mens-all-over-print-tank-top-model-t57",
@@ -255,21 +272,21 @@
    "suma_usd": 94.98
   },
   {
-   "pieza": "printify-6b0da3ab8423b620e0065202",
-   "nombre": "Immortal Warrior Long Sleeve Tee",
+   "pieza": "printify-6b0da3f2affc1ce584012c91",
+   "nombre": "Immortal Warrior Power Never Rests Crewneck",
    "completa": [
+    {
+     "id": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
+     "nombre": "DPF 144 Tank Top",
+     "precio": 22.99
+    },
     {
      "id": "interestprint-immortal-warrior-short-1-mens-all-over-print-baggy-shorts-model-l37",
      "nombre": "Immortal Warrior Shorts · Black",
      "precio": 28.99
-    },
-    {
-     "id": "printify-6b0da3f2affc1ce584012c91",
-     "nombre": "Immortal Warrior Power Never Rests Crewneck",
-     "precio": 43.0
     }
    ],
-   "suma_usd": 112.98
+   "suma_usd": 94.98
   },
   {
    "pieza": "printify-6b0894fcba427acd12096c87",
@@ -304,23 +321,6 @@
     }
    ],
    "suma_usd": 94.98
-  },
-  {
-   "pieza": "interestprint-descarga-83-sleeveless-yoga-crop-active-tank-tops",
-   "nombre": "Yoga Crop Tank Top",
-   "completa": [
-    {
-     "id": "interestprint-descarga-93-womens-wide-waist-yoga-cropped-leggings",
-     "nombre": "Kaleido Yoga Leggings",
-     "precio": 26.99
-    },
-    {
-     "id": "interestprint-design-womens-cropped-crew-neck-sun-protection-shirt",
-     "nombre": "DPF Monogram Cropped Sweatshirt",
-     "precio": 20.99
-    }
-   ],
-   "suma_usd": 71.97
   }
  ]
 }

@@ -2,11 +2,11 @@
  "motor": "reloj_workflows",
  "grupo": "guardia",
  "nombre": "Relojero de los flujos",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-17",
  "ok": true,
  "seg": 0.0,
  "ventas": false,
- "resumen": "12 flujos; 103 ejecuciones programadas al día; 1 choques de hora.",
+ "resumen": "16 flujos; 106 ejecuciones programadas al día; 1 choques de hora.",
  "acciones": [
   "recordatorio-ordenador.yml: programado pero sin cola de concurrencia",
   "Choque a las 37 14: aprendizaje.yml, equipo-diario.yml"
@@ -25,6 +25,13 @@
     "bot-telegram.yml",
     "*/30 * * * *",
     24,
+    "sí",
+    "sí"
+   ],
+   [
+    "c16-seo-diario.yml",
+    "33 10 * * *",
+    1,
     "sí",
     "sí"
    ],
@@ -52,6 +59,27 @@
    [
     "equipo-diario.yml",
     "37 14 * * *",
+    1,
+    "sí",
+    "sí"
+   ],
+   [
+    "fabrica-motores.yml",
+    "37 2 * * *",
+    1,
+    "sí",
+    "sí"
+   ],
+   [
+    "gate-producto.yml",
+    "manual/llamado",
+    0,
+    "sí",
+    "no"
+   ],
+   [
+    "interestprint-subida.yml",
+    "17 7 * * *",
     1,
     "sí",
     "sí"

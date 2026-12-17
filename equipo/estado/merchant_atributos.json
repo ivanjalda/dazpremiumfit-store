@@ -2,23 +2,20 @@
  "motor": "merchant_atributos",
  "grupo": "escaparate",
  "nombre": "Preparador de Google Merchant",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "ok": true,
- "seg": 0.5,
+ "seg": 0.1,
  "ventas": true,
- "resumen": "98 % de los productos listos para listados gratuitos de Google; faltas más frecuentes: material (37), color (3), tallas (3).",
+ "resumen": "100 % de los productos listos para listados gratuitos de Google; faltas más frecuentes: material (22), tallas (3).",
  "acciones": [
-  "Completar material en 37 productos",
-  "Completar color en 3 productos",
+  "Completar material en 22 productos",
   "Completar tallas en 3 productos"
  ],
  "necesita_dueno": [],
  "datos": {
-  "listos_pct": 98.3,
+  "listos_pct": 100.0,
   "faltas": {
-   "color": 3,
-   "material": 37,
-   "descripción": 2,
+   "material": 22,
    "tallas": 3
   }
  },

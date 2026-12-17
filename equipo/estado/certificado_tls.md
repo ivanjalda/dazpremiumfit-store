@@ -1,5 +1,5 @@
 # Vigilante del certificado de seguridad
 
-**Certificado de dazpremiumfit.com: 69 días restantes (emisor Let's Encrypt).**
+**Certificado de dazpremiumfit.com: 68 días restantes (emisor Let's Encrypt).**
 
 — Podium · Guardia, equipo de BETELGEUSE (DAZ Premium Fit)

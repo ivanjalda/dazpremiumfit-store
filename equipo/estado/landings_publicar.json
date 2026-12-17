@@ -2,17 +2,17 @@
  "motor": "landings_publicar",
  "grupo": "escaparate",
  "nombre": "Publicador de páginas de búsqueda",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "ok": true,
  "seg": 0.1,
  "ventas": true,
- "resumen": "0 páginas de búsqueda publicadas en vivo en /find/ (0 nuevas hoy, 3 retiradas); borradores rechazados: {'menos de 4 productos': 2}.",
+ "resumen": "2 páginas de búsqueda publicadas en vivo en /find/ (0 nuevas hoy, 0 retiradas); borradores rechazados: {'menos de 4 productos': 2}.",
  "acciones": [],
  "necesita_dueno": [],
  "datos": {
-  "publicadas": 0,
+  "publicadas": 2,
   "nuevas": 0,
-  "retiradas": 3,
+  "retiradas": 0,
   "rechazos": {
    "menos de 4 productos": 2
   }

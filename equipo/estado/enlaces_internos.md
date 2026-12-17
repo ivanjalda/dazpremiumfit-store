@@ -1,18 +1,18 @@
 # Tejedor de enlaces internos
 
-**0 fichas de 156 sin ningún enlace interno desde otras páginas (solo el mapa del sitio las apunta).**
+**0 fichas de 43 sin ningún enlace interno desde otras páginas (solo el mapa del sitio las apunta).**
 
 | Ficha con menos enlaces | Enlaces entrantes |
 |---|---|
-| Fútbol Immortal Set | 1 |
-| Fútbol Cuello Set · Gold | 1 |
-| Ribbed Yoga Set | 1 |
-| Emblem Golden Ambition Shorts · Gold | 1 |
-| Basketball Immortal Set | 1 |
-| Tough Bitch Set | 1 |
-| Tough Bitch Strong Shorts | 1 |
-| Sweat Slay Repeat Snapback Cap | 1 |
-| Built Different Snapback Cap | 1 |
-| Tough Bitch Lift Hat · Purple | 1 |
+| Short Yoga Set | 1 |
+| Crop Rugby Jersey · White | 3 |
+| Tough Double-Layer Shorts | 3 |
+| Tough Bitch 2 Training Sneakers · White Sole | 3 |
+| Emblem Die Water Bottle · Black | 3 |
+| Emblem Train Insane Bottle · Black | 3 |
+| Emblem Strength Meets Tee · Red | 3 |
+| Cross back pocket sport dress · White | 3 |
+| Tough Bitch Gym Sack | 3 |
+| Unstoppable Zip Jacket | 3 |
 
 — Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)
