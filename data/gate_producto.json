@@ -2060,9 +2060,9 @@
       "motivos": [],
       "avisos": [],
       "foto": "https://images-api.printify.com/mockup/6b215cd75232263a2e00923b/92343/74749/tough-bitch-bunny-pink-womens-training-sneakers.jpg?camera_label=both-angle",
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-17",
       "precio_fuera_de_banda": false,
-      "precio_bloquea": true
+      "precio_bloquea": false
     },
     "printify-6b10be62683ba99dde0d5725": {
       "v": 1,
@@ -3472,6 +3472,19 @@
       ],
       "avisos": [],
       "foto": "https://images-api.printify.com/mockup/6b0df185bf4144e0b407b6cd/209570/148180/tough-bitch-bunny-purple-womens-tee.jpg?camera_label=front",
+      "fecha": "2026-12-17",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": true
+    },
+    "printify-6b215cbd9a84451ada0b9f8d-white-sole": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "repetido: mismo modelo y diseño que «Zapatillas de Entrenamiento Immortal War»",
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b215cbd9a84451ada0b9f8d/80915/64445/immortal-warrior-tiger-gold-mesh-training-sneakers.jpg?camera_label=left-and-right-angle",
       "fecha": "2026-12-17",
       "precio_fuera_de_banda": false,
       "precio_bloquea": true
@@ -6912,13 +6925,13 @@
       "Zapatillas de Entrenamiento Immortal Warrior · Neg",
       "Zapatillas de Entrenamiento Immortal Warrior · Whi"
     ],
-    "rechazados": [],
+    "rechazados": [
+      "Zapatillas de Entrenamiento Immortal Warrior · Whi → repetido: mismo modelo y diseño que «Zapatillas de Entrenamiento Immortal War»; la foto no se pudo verificar (sin juez de IA disponible o si"
+    ],
     "sin_verificar": [
       "Camiseta Tough Bitch Bunny · Rojo → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
     ],
-    "aprobados_a_las_24h": [
-      "Zapatillas de Entrenamiento Bunny Pink · White Sol"
-    ],
+    "aprobados_a_las_24h": [],
     "bloqueados_a_las_24h": []
   }
 }
