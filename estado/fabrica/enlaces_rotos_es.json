@@ -1,10 +1,23 @@
 {
- "estado": "ok",
- "resumen": "Sin enlaces internos rotos en es",
- "n": 0,
+ "estado": "aviso",
+ "resumen": "9 enlaces internos rotos en es",
+ "acciones": [
+  "Corregir o quitar los enlaces que apuntan a páginas que no existen"
+ ],
+ "muestra": [
+  "es/accesorios-gym/index.html -> ../../es/mallas-compresion-hombre/",
+  "es/camisetas-gym-hombre/index.html -> ../../es/mallas-compresion-hombre/",
+  "es/leggings-gym-mujer/index.html -> ../../es/mallas-compresion-hombre/",
+  "es/proteina-y-creatina/index.html -> ../../es/mallas-compresion-hombre/",
+  "es/regalos-gym-menos-50/index.html -> ../../es/mallas-compresion-hombre/",
+  "es/ropa-gym-tigre/index.html -> ../../es/mallas-compresion-hombre/",
+  "es/sudaderas-y-chaquetas-gym/index.html -> ../../es/mallas-compresion-hombre/",
+  "es/tops-y-sujetadores-deportivos-mujer/index.html -> ../../es/mallas-compresion-hombre/"
+ ],
+ "n": 9,
  "segundos": 0.0,
  "rol": "Ingeniería Web",
  "motor": "enlaces_rotos_es",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "firma": "— Equipo de Motores · DAZ Premium Fit, Ingeniería Web"
 }

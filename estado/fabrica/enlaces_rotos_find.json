@@ -1,23 +1,16 @@
 {
  "estado": "aviso",
- "resumen": "15 enlaces internos rotos en find",
+ "resumen": "1 enlaces internos rotos en find",
  "acciones": [
   "Corregir o quitar los enlaces que apuntan a páginas que no existen"
  ],
  "muestra": [
-  "find/home-decor/index.html -> /shop/",
-  "find/home-decor/index.html -> /new/",
-  "find/home-decor/index.html -> /faq/",
-  "find/home-decor/index.html -> /shop/",
-  "find/index.html -> /shop/",
-  "find/index.html -> /new/",
-  "find/index.html -> /faq/",
-  "find/womens-shorts/index.html -> /shop/"
+  "find/mens-t-shirts/index.html -> /p/interestprint-interestprint-dpf-rugby-long-sleeve-tiger-gold/"
  ],
- "n": 15,
+ "n": 1,
  "segundos": 0.0,
  "rol": "Ingeniería Web",
  "motor": "enlaces_rotos_find",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "firma": "— Equipo de Motores · DAZ Premium Fit, Ingeniería Web"
 }
