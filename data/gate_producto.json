@@ -757,8 +757,8 @@
       "estado": "ok",
       "motivos": [],
       "avisos": [],
-      "foto": "https://images-api.printify.com/mockup/6b0da3f2affc1ce584012c91/25459/98502/immortal-warrior-power-never-rests-crewneck.jpg?camera_label=front",
-      "fecha": "2026-12-16",
+      "foto": "https://images-api.printify.com/mockup/6b0da3f2affc1ce584012c91/25459/100648/immortal-warrior-power-never-rests-crewneck.jpg?camera_label=folded",
+      "fecha": "2026-12-17",
       "precio_fuera_de_banda": false,
       "precio_bloquea": false
     },
@@ -2650,12 +2650,12 @@
     },
     "printify-6b0dda46e81b410377044265": {
       "v": 1,
-      "estado": "sin_verificar",
+      "estado": "rechazado",
       "motivos": [
-        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+        "la foto es un dibujo/render plano, no una foto real; logo o diseño diminuto o prenda lisa"
       ],
       "avisos": [],
-      "foto": "https://images-api.printify.com/mockup/6b0dda46e81b410377044265/209570/148180/tough-bitch-bunny-purple-womens-tee.jpg?camera_label=front",
+      "foto": "https://images-api.printify.com/mockup/6b0dda46e81b410377044265/209570/148181/tough-bitch-bunny-purple-womens-tee.jpg?camera_label=back",
       "fecha": "2026-12-17",
       "precio_fuera_de_banda": false,
       "precio_bloquea": true
@@ -2687,24 +2687,24 @@
     },
     "printify-6b0c85743537f93c80067751": {
       "v": 1,
-      "estado": "sin_verificar",
+      "estado": "rechazado",
       "motivos": [
-        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+        "logo o diseño diminuto o prenda lisa"
       ],
       "avisos": [],
-      "foto": "https://images-api.printify.com/mockup/6b0c85743537f93c80067751/43199/703/bunny-gold-skirt-sport-skirt.jpg?camera_label=back",
+      "foto": "https://images-api.printify.com/mockup/6b0c85743537f93c80067751/43199/705/bunny-gold-skirt-sport-skirt.jpg?camera_label=back-side",
       "fecha": "2026-12-17",
       "precio_fuera_de_banda": false,
       "precio_bloquea": false
     },
     "printify-6b0c83096203dbabd50fc592": {
       "v": 1,
-      "estado": "sin_verificar",
+      "estado": "rechazado",
       "motivos": [
-        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+        "la foto es un dibujo/render plano, no una foto real; logo o diseño diminuto o prenda lisa"
       ],
       "avisos": [],
-      "foto": "https://images-api.printify.com/mockup/6b0c83096203dbabd50fc592/251657/126156/beast-mode-red-racerback-tank.jpg?camera_label=front",
+      "foto": "https://images-api.printify.com/mockup/6b0c83096203dbabd50fc592/251657/126157/beast-mode-red-racerback-tank.jpg?camera_label=back",
       "fecha": "2026-12-17",
       "precio_fuera_de_banda": false,
       "precio_bloquea": false
@@ -2763,12 +2763,12 @@
     },
     "printify-6b0c856d6203dbabd50fc8e2": {
       "v": 1,
-      "estado": "sin_verificar",
+      "estado": "rechazado",
       "motivos": [
-        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+        "logo o diseño diminuto o prenda lisa"
       ],
       "avisos": [],
-      "foto": "https://images-api.printify.com/mockup/6b0c856d6203dbabd50fc8e2/86201/55786/bunny-gold-shorts-womens-training-shorts.jpg?camera_label=person-front",
+      "foto": "https://images-api.printify.com/mockup/6b0c856d6203dbabd50fc8e2/86201/55813/bunny-gold-shorts-womens-training-shorts.jpg?camera_label=person-back",
       "fecha": "2026-12-17",
       "precio_fuera_de_banda": false,
       "precio_bloquea": false
@@ -3168,12 +3168,12 @@
     },
     "printify-6b0c862c981a4f08b00f0e15-black": {
       "v": 1,
-      "estado": "sin_verificar",
+      "estado": "rechazado",
       "motivos": [
-        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+        "la foto es un dibujo/render plano, no una foto real; logo o diseño diminuto o prenda lisa"
       ],
       "avisos": [],
-      "foto": "https://images-api.printify.com/mockup/6b0c862c981a4f08b00f0e15/215031/126219/bunny-gold-skirt-sport-skort.jpg?camera_label=front",
+      "foto": "https://images-api.printify.com/mockup/6b0c862c981a4f08b00f0e15/215031/126220/bunny-gold-skirt-sport-skort.jpg?camera_label=back",
       "fecha": "2026-12-17",
       "precio_fuera_de_banda": false,
       "precio_bloquea": false
@@ -3334,6 +3334,114 @@
       "foto": "https://images-api.printify.com/mockup/6b0d512117a46588d4059ebf/77102/27570/bunny-pink-gear-water-bottle.jpg?camera_label=front",
       "fecha": "2026-12-17",
       "precio_fuera_de_banda": true,
+      "precio_bloquea": true
+    },
+    "printify-6b08923b75d150be770301a3": {
+      "v": 1,
+      "estado": "ok",
+      "motivos": [],
+      "avisos": [],
+      "foto": "https://images.printify.com/mockup/6b08923b75d150be770301a3/32920/98424/dpf-gold-emblem-hoodie.jpg?camera_label=front",
+      "fecha": "2026-12-17",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": false
+    },
+    "printify-6b08951c155f8bb8d107fbe2": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "la foto es un dibujo/render plano, no una foto real; logo o diseño diminuto o prenda lisa"
+      ],
+      "avisos": [],
+      "foto": "https://images.printify.com/mockup/6b08951c155f8bb8d107fbe2/251657/126157/tough-bitch-gold-racerback-tank.jpg?camera_label=back",
+      "fecha": "2026-12-17",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": false
+    },
+    "printify-6b089a056a219864bc0f18e4": {
+      "v": 1,
+      "estado": "ok",
+      "motivos": [],
+      "avisos": [
+        "precio 46.99 $ por encima de la banda de EE. UU. para camiseta (18–40 $)"
+      ],
+      "foto": "https://images.printify.com/mockup/6b089a056a219864bc0f18e4/33869/101402/tough-bitch-queen-of-iron-womens-tee.jpg?camera_label=front",
+      "fecha": "2026-12-17",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": false
+    },
+    "printify-6b0895076a219864bc0f1429": {
+      "v": 1,
+      "estado": "ok",
+      "motivos": [],
+      "avisos": [
+        "precio 46.99 $ por encima de la banda de EE. UU. para camiseta (18–40 $)"
+      ],
+      "foto": "https://images.printify.com/mockup/6b0895076a219864bc0f1429/33869/101402/tough-bitch-classic-womens-tee.jpg?camera_label=front",
+      "fecha": "2026-12-17",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": false
+    },
+    "printify-6b0ca9445593bee60b0be560": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "el diseño sale sobre una caja (rectángulo) en vez de solo las letras o el dibujo; logo o diseño diminuto o prenda lisa"
+      ],
+      "avisos": [
+        "precio 41.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $)"
+      ],
+      "foto": "https://images-api.printify.com/mockup/6b0ca9445593bee60b0be560/77102/27719/dpf-essential-water-bottle.jpg?camera_label=back",
+      "fecha": "2026-12-17",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": false
+    },
+    "printify-6b0ca368981a4f08b00f37fb": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "la foto es un dibujo/render plano, no una foto real; logo o diseño diminuto o prenda lisa"
+      ],
+      "avisos": [
+        "precio 70.99 $ por encima de la banda de EE. UU. para joggers (35–52 $)"
+      ],
+      "foto": "https://images-api.printify.com/mockup/6b0ca368981a4f08b00f37fb/195328/148593/bunny-gold-joggers-womens-joggers.jpg?camera_label=front-right-leg",
+      "fecha": "2026-12-17",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": false
+    },
+    "printify-6b090882c87e8df47b09862a": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "la foto es un dibujo/render plano, no una foto real"
+      ],
+      "avisos": [],
+      "foto": "https://images.printify.com/mockup/6b090882c87e8df47b09862a/391147/162393/dpf-essential-performance-cap.jpg?camera_label=front-left",
+      "fecha": "2026-12-17",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": false
+    },
+    "printify-6b0c84aa78a4245a520deb26": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "la foto es un dibujo/render plano, no una foto real"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b0c84aa78a4245a520deb26/391147/162393/dpf-tiger-gold-performance-cap.jpg?camera_label=front-left",
+      "fecha": "2026-12-17",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": false
+    },
+    "printify-6b0e29b5d3674341e90e7b88": {
+      "v": 1,
+      "estado": "ok",
+      "motivos": [],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b0e29b5d3674341e90e7b88/209566/148180/tough-bitch-strong-girls-club-2-womens-tee.jpg?camera_label=front",
+      "fecha": "2026-12-17",
+      "precio_fuera_de_banda": false,
       "precio_bloquea": true
     }
   },
@@ -5339,6 +5447,356 @@
         "logo": "correcto",
         "marca_ajena": false
       }
+    },
+    "https://images.printify.com/mockup/6b08923b75d150be770301a3/32920/98424/dpf-gold-emblem-hoodie.jpg?camera_label=front": {
+      "v": 1,
+      "ok": true,
+      "motivo": "",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://images.printify.com/mockup/6b08951c155f8bb8d107fbe2/251657/126156/tough-bitch-gold-racerback-tank.jpg?camera_label=front": {
+      "v": 1,
+      "ok": false,
+      "motivo": "la foto es un dibujo/render plano, no una foto real",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": false,
+        "plano": true,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://images.printify.com/mockup/6b08951c155f8bb8d107fbe2/251657/126157/tough-bitch-gold-racerback-tank.jpg?camera_label=back": {
+      "v": 1,
+      "ok": false,
+      "motivo": "la foto es un dibujo/render plano, no una foto real; logo o diseño diminuto o prenda lisa",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": false,
+        "plano": true,
+        "caja": false,
+        "logo": "pequeno",
+        "marca_ajena": false
+      }
+    },
+    "https://images.printify.com/mockup/6b089a056a219864bc0f18e4/33869/101402/tough-bitch-queen-of-iron-womens-tee.jpg?camera_label=front": {
+      "v": 1,
+      "ok": true,
+      "motivo": "",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://images.printify.com/mockup/6b0895076a219864bc0f1429/33869/101402/tough-bitch-classic-womens-tee.jpg?camera_label=front": {
+      "v": 1,
+      "ok": true,
+      "motivo": "",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0ca9445593bee60b0be560/77102/27570/dpf-essential-water-bottle.jpg?camera_label=front": {
+      "v": 1,
+      "ok": false,
+      "motivo": "el diseño sale sobre una caja (rectángulo) en vez de solo las letras o el dibujo",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": true,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0ca9445593bee60b0be560/77102/27719/dpf-essential-water-bottle.jpg?camera_label=back": {
+      "v": 1,
+      "ok": false,
+      "motivo": "el diseño sale sobre una caja (rectángulo) en vez de solo las letras o el dibujo; logo o diseño diminuto o prenda lisa",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": true,
+        "logo": "pequeno",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0ca368981a4f08b00f37fb/195328/148591/bunny-gold-joggers-womens-joggers.jpg?camera_label=front-left-leg": {
+      "v": 1,
+      "ok": false,
+      "motivo": "la foto es un dibujo/render plano, no una foto real; logo o diseño diminuto o prenda lisa",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": false,
+        "plano": true,
+        "caja": false,
+        "logo": "pequeno",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0ca368981a4f08b00f37fb/195328/148593/bunny-gold-joggers-womens-joggers.jpg?camera_label=front-right-leg": {
+      "v": 1,
+      "ok": false,
+      "motivo": "la foto es un dibujo/render plano, no una foto real; logo o diseño diminuto o prenda lisa",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": false,
+        "plano": true,
+        "caja": false,
+        "logo": "pequeno",
+        "marca_ajena": false
+      }
+    },
+    "https://images.printify.com/mockup/6b090882c87e8df47b09862a/391147/162391/dpf-essential-performance-cap.jpg?camera_label=front": {
+      "v": 1,
+      "ok": false,
+      "motivo": "la foto es un dibujo/render plano, no una foto real; logo o diseño diminuto o prenda lisa",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": false,
+        "plano": true,
+        "caja": false,
+        "logo": "pequeno",
+        "marca_ajena": false
+      }
+    },
+    "https://images.printify.com/mockup/6b090882c87e8df47b09862a/391147/162393/dpf-essential-performance-cap.jpg?camera_label=front-left": {
+      "v": 1,
+      "ok": false,
+      "motivo": "la foto es un dibujo/render plano, no una foto real",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": false,
+        "plano": true,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0c84aa78a4245a520deb26/391147/162391/dpf-tiger-gold-performance-cap.jpg?camera_label=front": {
+      "v": 1,
+      "ok": false,
+      "motivo": "la foto es un dibujo/render plano, no una foto real; logo o diseño diminuto o prenda lisa",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": false,
+        "plano": true,
+        "caja": false,
+        "logo": "pequeno",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0c84aa78a4245a520deb26/391147/162393/dpf-tiger-gold-performance-cap.jpg?camera_label=front-left": {
+      "v": 1,
+      "ok": false,
+      "motivo": "la foto es un dibujo/render plano, no una foto real",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": false,
+        "plano": true,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0da3f2affc1ce584012c91/25459/100648/immortal-warrior-power-never-rests-crewneck.jpg?camera_label=folded": {
+      "v": 1,
+      "ok": true,
+      "motivo": "",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0c85743537f93c80067751/43199/703/bunny-gold-skirt-sport-skirt.jpg?camera_label=back": {
+      "v": 1,
+      "ok": false,
+      "motivo": "logo o diseño diminuto o prenda lisa",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "pequeno",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0c85743537f93c80067751/43199/705/bunny-gold-skirt-sport-skirt.jpg?camera_label=back-side": {
+      "v": 1,
+      "ok": false,
+      "motivo": "logo o diseño diminuto o prenda lisa",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "pequeno",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0c83096203dbabd50fc592/251657/126156/beast-mode-red-racerback-tank.jpg?camera_label=front": {
+      "v": 1,
+      "ok": false,
+      "motivo": "la foto es un dibujo/render plano, no una foto real",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": false,
+        "plano": true,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0c83096203dbabd50fc592/251657/126157/beast-mode-red-racerback-tank.jpg?camera_label=back": {
+      "v": 1,
+      "ok": false,
+      "motivo": "la foto es un dibujo/render plano, no una foto real; logo o diseño diminuto o prenda lisa",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": false,
+        "plano": true,
+        "caja": false,
+        "logo": "pequeno",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0c862c981a4f08b00f0e15/215031/126219/bunny-gold-skirt-sport-skort.jpg?camera_label=front": {
+      "v": 1,
+      "ok": false,
+      "motivo": "la foto es un dibujo/render plano, no una foto real",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": false,
+        "plano": true,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0c862c981a4f08b00f0e15/215031/126220/bunny-gold-skirt-sport-skort.jpg?camera_label=back": {
+      "v": 1,
+      "ok": false,
+      "motivo": "la foto es un dibujo/render plano, no una foto real; logo o diseño diminuto o prenda lisa",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": false,
+        "plano": true,
+        "caja": false,
+        "logo": "pequeno",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0c856d6203dbabd50fc8e2/86201/55786/bunny-gold-shorts-womens-training-shorts.jpg?camera_label=person-front": {
+      "v": 1,
+      "ok": false,
+      "motivo": "logo o diseño diminuto o prenda lisa",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "pequeno",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0c856d6203dbabd50fc8e2/86201/55813/bunny-gold-shorts-womens-training-shorts.jpg?camera_label=person-back": {
+      "v": 1,
+      "ok": false,
+      "motivo": "logo o diseño diminuto o prenda lisa",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "pequeno",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0dda46e81b410377044265/209570/148180/tough-bitch-bunny-purple-womens-tee.jpg?camera_label=front": {
+      "v": 1,
+      "ok": false,
+      "motivo": "la foto es un dibujo/render plano, no una foto real",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": false,
+        "plano": true,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0dda46e81b410377044265/209570/148181/tough-bitch-bunny-purple-womens-tee.jpg?camera_label=back": {
+      "v": 1,
+      "ok": false,
+      "motivo": "la foto es un dibujo/render plano, no una foto real; logo o diseño diminuto o prenda lisa",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": false,
+        "plano": true,
+        "caja": false,
+        "logo": "pequeno",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0e29b5d3674341e90e7b88/209566/148180/tough-bitch-strong-girls-club-2-womens-tee.jpg?camera_label=front": {
+      "v": 1,
+      "ok": true,
+      "motivo": "",
+      "juez": "gemini",
+      "fecha": "2026-12-17",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
     }
   },
   "fuera_de_banda": {
@@ -6244,6 +6702,34 @@
       "margen": 21.6,
       "motivo": "precio 41.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $)",
       "fecha": "2026-12-17"
+    },
+    "printify-6b089a056a219864bc0f18e4": {
+      "nombre": "Camiseta Queen of Iron",
+      "precio": 46.99,
+      "margen": 20.0,
+      "motivo": "precio 46.99 $ por encima de la banda de EE. UU. para camiseta (18–40 $)",
+      "fecha": "2026-12-17"
+    },
+    "printify-6b0895076a219864bc0f1429": {
+      "nombre": "Camiseta clásica Tough Bitch",
+      "precio": 46.99,
+      "margen": 20.0,
+      "motivo": "precio 46.99 $ por encima de la banda de EE. UU. para camiseta (18–40 $)",
+      "fecha": "2026-12-17"
+    },
+    "printify-6b0ca9445593bee60b0be560": {
+      "nombre": "Botella de Agua Esencial DPF",
+      "precio": 41.99,
+      "margen": 21.6,
+      "motivo": "precio 41.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $)",
+      "fecha": "2026-12-17"
+    },
+    "printify-6b0ca368981a4f08b00f37fb": {
+      "nombre": "Pantalón Jogger Bunny Gold",
+      "precio": 70.99,
+      "margen": 20.3,
+      "motivo": "precio 70.99 $ por encima de la banda de EE. UU. para joggers (35–52 $)",
+      "fecha": "2026-12-17"
     }
   },
   "ultimo_informe": {
@@ -6285,18 +6771,16 @@
   "ultimo_apply": {
     "fecha": "2026-12-17",
     "seco": false,
-    "propuestos": [
-      "Zapatillas de Entrenamiento Immortal Warrior · Bla",
-      "Zapatillas de Entrenamiento Immortal Warrior · Neg",
-      "Zapatillas de Entrenamiento Bunny Pink · White Sol"
-    ],
+    "propuestos": [],
     "rechazados": [
-      "Zapatillas de Entrenamiento Immortal Warrior · Bla → repetido: mismo modelo y diseño que «Zapatillas de Entrenamiento Immortal War»",
-      "Camiseta Tirantes Tough Bitch Bunny → la foto es un dibujo/render plano, no una foto real; logo o diseño diminuto o prenda lisa",
-      "Botella Bunny Pink Gear → precio 41.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $)"
+      "Camiseta Tough Bitch Bunny · Rojo → la foto es un dibujo/render plano, no una foto real; logo o diseño diminuto o prenda lisa"
     ],
     "sin_verificar": [],
-    "aprobados_a_las_24h": [],
+    "aprobados_a_las_24h": [
+      "Zapatillas de Entrenamiento Immortal Warrior · Bla",
+      "Zapatillas Violet · Black Sole",
+      "Camiseta Tough Bitch Strong · Azul Marino"
+    ],
     "bloqueados_a_las_24h": []
   }
 }
