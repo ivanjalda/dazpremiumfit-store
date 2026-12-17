@@ -1,11 +1,11 @@
 {
  "motor": "aprendizaje",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "firma": "— Podium · equipo de BETELGEUSE (DAZ Premium Fit)",
  "ventana_ejecuciones": 30,
  "minimo_para_puntuar": 5,
  "fuente_workflows": "API de GitHub Actions",
- "resumen": "122 unidades vigiladas (106 motores + 16 workflows) · 52 puntuadas · 70 nuevas sin datos suficientes · puntuación media 90 · 10 % peor: contacto_marca, privacidad_coherencia, traduccion_paridad, cuadro_datos, imagenes_vivas, medico-y-mejora.yml",
+ "resumen": "122 unidades vigiladas (106 motores + 16 workflows) · 52 puntuadas · 70 nuevas sin datos suficientes · puntuación media 89 · 10 % peor: contacto_marca, privacidad_coherencia, traduccion_paridad, imagenes_vivas, categorias_conversion, medico-y-mejora.yml",
  "estado": "ok",
  "unidades": 122,
  "evaluadas": 52,
@@ -81,15 +81,15 @@
   "gate-producto.yml",
   "interestprint-subida.yml"
  ],
- "media": 90,
+ "media": 89,
  "bottom10": [
   {
    "id": "contacto_marca",
    "tipo": "motor",
    "n": 8,
-   "score": 73,
+   "score": 69,
    "fiab": 1.0,
-   "prod": 0.25,
+   "prod": 0.12,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -98,9 +98,9 @@
    "id": "privacidad_coherencia",
    "tipo": "motor",
    "n": 8,
-   "score": 73,
+   "score": 69,
    "fiab": 1.0,
-   "prod": 0.25,
+   "prod": 0.12,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -109,20 +109,9 @@
    "id": "traduccion_paridad",
    "tipo": "motor",
    "n": 8,
-   "score": 73,
+   "score": 69,
    "fiab": 1.0,
-   "prod": 0.25,
-   "efic": 1.0,
-   "valor": 0.5,
-   "nivel": "medio"
-  },
-  {
-   "id": "cuadro_datos",
-   "tipo": "motor",
-   "n": 7,
-   "score": 74,
-   "fiab": 1.0,
-   "prod": 0.29,
+   "prod": 0.12,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -131,17 +120,28 @@
    "id": "imagenes_vivas",
    "tipo": "motor",
    "n": 8,
-   "score": 76,
+   "score": 73,
    "fiab": 1.0,
-   "prod": 0.38,
+   "prod": 0.25,
    "efic": 1.0,
    "valor": 0.5,
-   "nivel": "alto"
+   "nivel": "medio"
+  },
+  {
+   "id": "categorias_conversion",
+   "tipo": "motor",
+   "n": 7,
+   "score": 74,
+   "fiab": 1.0,
+   "prod": 0.14,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "medio"
   },
   {
    "id": "medico-y-mejora.yml",
    "tipo": "workflow",
-   "n": 27,
+   "n": 26,
    "score": 50,
    "fiab": 1.0,
    "prod": 0.0,
@@ -149,7 +149,7 @@
    "valor": 0.5,
    "nivel": "medio",
    "nombre": "Médico (mantenimiento cada hora) y mejora diaria",
-   "minutos_medios": 89.2
+   "minutos_medios": 75.7
   }
  ],
  "ranking": [
@@ -499,7 +499,7 @@
   {
    "id": "aprendizaje.yml",
    "tipo": "workflow",
-   "n": 7,
+   "n": 8,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -520,12 +520,12 @@
    "valor": 0.5,
    "nivel": "alto",
    "nombre": "Director (informa a YARVIS)",
-   "minutos_medios": 0.4
+   "minutos_medios": 0.5
   },
   {
    "id": "equipo-diario.yml",
    "tipo": "workflow",
-   "n": 8,
+   "n": 9,
    "score": 92,
    "fiab": 1.0,
    "prod": null,
@@ -538,7 +538,7 @@
   {
    "id": "recordatorio-ordenador.yml",
    "tipo": "workflow",
-   "n": 5,
+   "n": 6,
    "score": 92,
    "fiab": 1.0,
    "prod": null,
@@ -574,98 +574,43 @@
    "id": "motor-diario.yml",
    "tipo": "workflow",
    "n": 30,
-   "score": 85,
+   "score": 84,
    "fiab": 1.0,
    "prod": 1.0,
-   "efic": 0.32,
+   "efic": 0.25,
    "valor": 0.5,
    "nivel": "alto",
    "nombre": "Motor diario DPF",
-   "minutos_medios": 14.5
+   "minutos_medios": 15.8
   },
   {
    "id": "publicar-redes.yml",
    "tipo": "workflow",
    "n": 30,
-   "score": 85,
+   "score": 83,
    "fiab": 1.0,
    "prod": 0.5,
-   "efic": 1.0,
+   "efic": 0.89,
    "valor": 1.0,
    "nivel": "alto",
    "nombre": "Publicar en redes (Facebook, Instagram, Threads y TikTok)",
-   "minutos_medios": 2.6
+   "minutos_medios": 4.8
   },
   {
    "id": "pagina_404",
    "tipo": "motor",
    "n": 8,
-   "score": 81,
+   "score": 78,
    "fiab": 1.0,
-   "prod": 0.38,
+   "prod": 0.25,
    "efic": 1.0,
    "valor": 1.0,
-   "nivel": "alto"
-  },
-  {
-   "id": "categorias_conversion",
-   "tipo": "motor",
-   "n": 7,
-   "score": 79,
-   "fiab": 1.0,
-   "prod": 0.29,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto"
-  },
-  {
-   "id": "embudo_dispositivo_fuente",
-   "tipo": "motor",
-   "n": 7,
-   "score": 79,
-   "fiab": 1.0,
-   "prod": 0.29,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto"
-  },
-  {
-   "id": "home_conversion",
-   "tipo": "motor",
-   "n": 7,
-   "score": 79,
-   "fiab": 1.0,
-   "prod": 0.29,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto"
-  },
-  {
-   "id": "marketplace_limites",
-   "tipo": "motor",
-   "n": 7,
-   "score": 79,
-   "fiab": 1.0,
-   "prod": 0.29,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto"
-  },
-  {
-   "id": "imagenes_vivas",
-   "tipo": "motor",
-   "n": 8,
-   "score": 76,
-   "fiab": 1.0,
-   "prod": 0.38,
-   "efic": 1.0,
-   "valor": 0.5,
    "nivel": "alto"
   },
   {
    "id": "bot-telegram.yml",
    "tipo": "workflow",
-   "n": 28,
+   "n": 26,
    "score": 75,
    "fiab": 1.0,
    "prod": null,
@@ -673,7 +618,18 @@
    "valor": 1.0,
    "nivel": "alto",
    "nombre": "Bot de Telegram (siempre escuchando)",
-   "minutos_medios": 50.7
+   "minutos_medios": 50.6
+  },
+  {
+   "id": "categorias_conversion",
+   "tipo": "motor",
+   "n": 7,
+   "score": 74,
+   "fiab": 1.0,
+   "prod": 0.14,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "medio"
   },
   {
    "id": "cuadro_datos",
@@ -687,12 +643,56 @@
    "nivel": "medio"
   },
   {
-   "id": "contacto_marca",
+   "id": "embudo_dispositivo_fuente",
+   "tipo": "motor",
+   "n": 7,
+   "score": 74,
+   "fiab": 1.0,
+   "prod": 0.14,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "medio"
+  },
+  {
+   "id": "home_conversion",
+   "tipo": "motor",
+   "n": 7,
+   "score": 74,
+   "fiab": 1.0,
+   "prod": 0.14,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "medio"
+  },
+  {
+   "id": "marketplace_limites",
+   "tipo": "motor",
+   "n": 7,
+   "score": 74,
+   "fiab": 1.0,
+   "prod": 0.14,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "medio"
+  },
+  {
+   "id": "imagenes_vivas",
    "tipo": "motor",
    "n": 8,
    "score": 73,
    "fiab": 1.0,
    "prod": 0.25,
+   "efic": 1.0,
+   "valor": 0.5,
+   "nivel": "medio"
+  },
+  {
+   "id": "contacto_marca",
+   "tipo": "motor",
+   "n": 8,
+   "score": 69,
+   "fiab": 1.0,
+   "prod": 0.12,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -701,9 +701,9 @@
    "id": "privacidad_coherencia",
    "tipo": "motor",
    "n": 8,
-   "score": 73,
+   "score": 69,
    "fiab": 1.0,
-   "prod": 0.25,
+   "prod": 0.12,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -712,9 +712,9 @@
    "id": "traduccion_paridad",
    "tipo": "motor",
    "n": 8,
-   "score": 73,
+   "score": 69,
    "fiab": 1.0,
-   "prod": 0.25,
+   "prod": 0.12,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -722,7 +722,7 @@
   {
    "id": "medico-y-mejora.yml",
    "tipo": "workflow",
-   "n": 27,
+   "n": 26,
    "score": 50,
    "fiab": 1.0,
    "prod": 0.0,
@@ -730,12 +730,12 @@
    "valor": 0.5,
    "nivel": "medio",
    "nombre": "Médico (mantenimiento cada hora) y mejora diaria",
-   "minutos_medios": 89.2
+   "minutos_medios": 75.7
   },
   {
    "id": "tienda-cada-hora.yml",
    "tipo": "workflow",
-   "n": 29,
+   "n": 25,
    "score": 50,
    "fiab": 1.0,
    "prod": 0.0,
@@ -743,7 +743,7 @@
    "valor": 0.5,
    "nivel": "medio",
    "nombre": "Tienda cada hora (bot, diseños, productos y pedidos)",
-   "minutos_medios": 30.6
+   "minutos_medios": 73.2
   }
  ]
 }
