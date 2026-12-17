@@ -3463,6 +3463,18 @@
       "fecha": "2026-12-17",
       "precio_fuera_de_banda": false,
       "precio_bloquea": true
+    },
+    "printify-6b0df185bf4144e0b407b6cd": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b0df185bf4144e0b407b6cd/209570/148180/tough-bitch-bunny-purple-womens-tee.jpg?camera_label=front",
+      "fecha": "2026-12-17",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": true
     }
   },
   "fotos": {
@@ -6900,11 +6912,13 @@
       "Zapatillas de Entrenamiento Immortal Warrior · Neg",
       "Zapatillas de Entrenamiento Immortal Warrior · Whi"
     ],
-    "rechazados": [
-      "Zapatillas de Entrenamiento Immortal Warrior · Bla → repetido: mismo modelo y diseño que «Zapatillas de Entrenamiento Immortal War»"
+    "rechazados": [],
+    "sin_verificar": [
+      "Camiseta Tough Bitch Bunny · Rojo → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
     ],
-    "sin_verificar": [],
-    "aprobados_a_las_24h": [],
+    "aprobados_a_las_24h": [
+      "Zapatillas de Entrenamiento Bunny Pink · White Sol"
+    ],
     "bloqueados_a_las_24h": []
   }
 }
