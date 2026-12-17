@@ -3515,6 +3515,85 @@
       "fecha": "2026-12-17",
       "precio_fuera_de_banda": true,
       "precio_bloquea": true
+    },
+    "printify-6b09088dc87e8df47b098636-red": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [
+        "precio 62.99 $ por encima de la banda de EE. UU. para mochila/bolsa (22–60 $)"
+      ],
+      "foto": "https://images.printify.com/mockup/6b09088dc87e8df47b098636/149525/126538/dpf-essential-gym-bag.jpg?camera_label=front",
+      "fecha": "2026-12-17",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": false
+    },
+    "printify-6b09087f1d99e97edf0dc891-blue-jean": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [
+        "precio 52.99 $ por encima de la banda de EE. UU. para shorts (22–42 $)"
+      ],
+      "foto": "https://images.printify.com/mockup/6b09087f1d99e97edf0dc891/110278/108470/dpf-essential-mens-sweat-shorts.jpg?camera_label=front",
+      "fecha": "2026-12-17",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": false
+    },
+    "printify-6b0dc6a9f8e9f21d2b0757ef": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b0dc6a9f8e9f21d2b0757ef/33862/101402/tough-bitch-bunny-pink-womens-tee.jpg?camera_label=front",
+      "fecha": "2026-12-17",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": false
+    },
+    "printify-6b0dc6b9dbdcca7fb107573a": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b0dc6b9dbdcca7fb107573a/86201/55786/tough-bitch-bunny-purple-womens-training-shorts.jpg?camera_label=person-front",
+      "fecha": "2026-12-17",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": false
+    },
+    "printify-6b0da3fc3c05d2886604a466-red": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [
+        "precio 62.99 $ por encima de la banda de EE. UU. para mochila/bolsa (22–60 $)"
+      ],
+      "foto": "https://images-api.printify.com/mockup/6b0da3fc3c05d2886604a466/149525/126539/immortal-warrior-stay-hungry-gym-bag.jpg?camera_label=back",
+      "fecha": "2026-12-17",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": false
+    },
+    "printify-6b10da5e9168ead975109a2e": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 110.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $)",
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b10da5e9168ead975109a2e/74936/20679/dpf-emblem-sweat-slay-repeat-8-training-mat.jpg?camera_label=front",
+      "fecha": "2026-12-17",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
     }
   },
   "fotos": {
@@ -6921,6 +7000,34 @@
       "margen": 20.3,
       "motivo": "precio 97.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $)",
       "fecha": "2026-12-17"
+    },
+    "printify-6b09088dc87e8df47b098636-red": {
+      "nombre": "Bolsa de deporte esencial DPF · Rojo",
+      "precio": 62.99,
+      "margen": 27.4,
+      "motivo": "precio 62.99 $ por encima de la banda de EE. UU. para mochila/bolsa (22–60 $)",
+      "fecha": "2026-12-17"
+    },
+    "printify-6b09087f1d99e97edf0dc891-blue-jean": {
+      "nombre": "Pantalón Corto DPF Essential · Blue Jean",
+      "precio": 52.99,
+      "margen": 22.0,
+      "motivo": "precio 52.99 $ por encima de la banda de EE. UU. para shorts (22–42 $)",
+      "fecha": "2026-12-17"
+    },
+    "printify-6b0da3fc3c05d2886604a466-red": {
+      "nombre": "Bolsa de deporte Immortal Warrior · Rojo",
+      "precio": 62.99,
+      "margen": 27.4,
+      "motivo": "precio 62.99 $ por encima de la banda de EE. UU. para mochila/bolsa (22–60 $)",
+      "fecha": "2026-12-17"
+    },
+    "printify-6b10da5e9168ead975109a2e": {
+      "nombre": "Esterilla de Entrenamiento Emblem",
+      "precio": 110.99,
+      "margen": 42.2,
+      "motivo": "precio 110.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $)",
+      "fecha": "2026-12-17"
     }
   },
   "ultimo_informe": {
@@ -6963,13 +7070,14 @@
     "fecha": "2026-12-17",
     "seco": false,
     "propuestos": [
-      "Zapatillas de Entrenamiento Immortal Warrior · Neg",
       "Zapatillas de Entrenamiento Immortal Warrior · Whi"
     ],
     "rechazados": [
-      "Esterilla de Entrenamiento Tough Bitch → precio 97.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $); la foto no se pudo verificar (sin juez de IA disponible o sin cuo"
+      "Esterilla de Entrenamiento Emblem → precio 110.99 $ por encima de la banda de EE. UU. para esterilla (28–65 $); la foto no se pudo verificar (sin juez de IA disponible o sin cu"
     ],
-    "sin_verificar": [],
+    "sin_verificar": [
+      "Camiseta Tough Bitch Bunny · Rojo → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+    ],
     "aprobados_a_las_24h": [],
     "bloqueados_a_las_24h": []
   }
