@@ -450,7 +450,7 @@ def _pagina(titulo, desc, ruta_url, h1, cuerpo, jsonld=None, noindex=False):
 
 def _tarjetas(ps):
     return '<div class="grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px;margin:24px 0">' + "".join(
-        f'<a class="card" href="/p/{p["id"]}/"><div class="img"><img src="{esc(p["img"])}" alt="{esc(p["name_en"])}" loading="lazy" width="400" height="400"></div><div class="info"><h3>{esc(p["name_en"])}</h3><p>${p["price"]:.2f}</p></div></a>' for p in ps) + "</div>"
+        f'<a class="card" href="/p/{p["id"]}/"><div class="img"><img src="{esc(absoluta(p["img"]))}" alt="{esc(p["name_en"])}" loading="lazy" width="400" height="400"></div><div class="info"><h3>{esc(p["name_en"])}</h3><p>${p["price"]:.2f}</p></div></a>' for p in ps) + "</div>"
 
 
 def _lista_ld(ps, nombre, url):
