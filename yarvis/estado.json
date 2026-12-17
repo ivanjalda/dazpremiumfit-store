@@ -3,7 +3,7 @@
  "repo": "dazpremiumfit-store",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-17T18:03:29+00:00",
+ "actualizado": "2026-12-17T19:42:09+00:00",
  "dominio": "dazpremiumfit.com",
  "web": {
   "responde": true,
@@ -79,32 +79,47 @@
  "ejecuciones": {
   "publicar-redes.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T17:21:40Z",
+   "fecha": "2026-12-17T19:30:13Z",
    "fallos_recientes": 0
   },
-  "medico-y-mejora.yml": {
+  "equipo-diario.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T17:55:03Z",
+   "fecha": "2026-12-17T19:16:51Z",
    "fallos_recientes": 0
   },
-  "tienda-cada-hora.yml": {
-   "resultado": "cancelled",
-   "fecha": "2026-12-17T16:55:05Z",
+  "aprendizaje.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T19:15:16Z",
+   "fallos_recientes": 0
+  },
+  "bot-telegram.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T19:13:35Z",
    "fallos_recientes": 0
   },
   "publicar-web.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T16:53:53Z",
+   "fecha": "2026-12-17T18:21:34Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T18:03:35Z",
+   "fallos_recientes": 0
+  },
+  "tienda-cada-hora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T19:22:01Z",
+   "fallos_recientes": 0
+  },
+  "medico-y-mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T18:55:04Z",
    "fallos_recientes": 0
   },
   "c16-seo-diario.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T16:53:00Z",
-   "fallos_recientes": 0
-  },
-  "bot-telegram.yml": {
-   "resultado": "cancelled",
-   "fecha": "2026-12-17T17:32:20Z",
    "fallos_recientes": 0
   },
   "recordatorio-ordenador.yml": {
@@ -115,11 +130,6 @@
   "interestprint-subida.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T14:23:57Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T12:53:06Z",
    "fallos_recientes": 0
   },
   "motor-diario.yml": {
