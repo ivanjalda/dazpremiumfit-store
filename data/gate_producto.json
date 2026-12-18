@@ -131,8 +131,8 @@
       "avisos": [
         "precio 22.99 $ por debajo de la banda de EE. UU. para falda/vestido/mono (30–60 $)"
       ],
-      "foto": "assets/products/shop/b7e1df5a3e4d81675d76.jpg",
-      "fecha": "2026-12-16",
+      "foto": "assets/products/shop/1e0cdd9ab53befaeb57c.jpg",
+      "fecha": "2026-12-18",
       "precio_fuera_de_banda": true,
       "precio_bloquea": false
     },
@@ -377,7 +377,7 @@
       "estado": "ok",
       "motivos": [],
       "avisos": [],
-      "foto": "assets/products/shop/adc36c335a2cb3c70d66.jpg",
+      "foto": "assets/products/shop/cade41347f1e73bb42df.jpg",
       "fecha": "2026-12-18",
       "precio_fuera_de_banda": false,
       "precio_bloquea": false
@@ -3466,10 +3466,8 @@
     },
     "printify-6b0df185bf4144e0b407b6cd": {
       "v": 1,
-      "estado": "sin_verificar",
-      "motivos": [
-        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
-      ],
+      "estado": "ok",
+      "motivos": [],
       "avisos": [],
       "foto": "https://images-api.printify.com/mockup/6b0df185bf4144e0b407b6cd/209570/148180/tough-bitch-bunny-purple-womens-tee.jpg?camera_label=front",
       "fecha": "2026-12-18",
@@ -3546,10 +3544,8 @@
     },
     "printify-6b0dc6a9f8e9f21d2b0757ef": {
       "v": 1,
-      "estado": "sin_verificar",
-      "motivos": [
-        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
-      ],
+      "estado": "ok",
+      "motivos": [],
       "avisos": [],
       "foto": "https://images-api.printify.com/mockup/6b0dc6a9f8e9f21d2b0757ef/33862/101402/tough-bitch-bunny-pink-womens-tee.jpg?camera_label=front",
       "fecha": "2026-12-18",
@@ -3662,6 +3658,28 @@
       "fecha": "2026-12-18",
       "precio_fuera_de_banda": false,
       "precio_bloquea": true
+    },
+    "interestprint-descarga-43-all-over-print-high-waist-leggings-with-pockets-modell56": {
+      "v": 1,
+      "estado": "ok",
+      "motivos": [],
+      "avisos": [],
+      "foto": "assets/products/shop/ddd85b940a80169730db.jpg",
+      "fecha": "2026-12-18",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": false
+    },
+    "interestprint-descarga-83-womens-wide-waist-yoga-cropped-leggings": {
+      "v": 1,
+      "estado": "ok",
+      "motivos": [],
+      "avisos": [
+        "precio 26.99 $ por debajo de la banda de EE. UU. para leggings/mallas (28–55 $)"
+      ],
+      "foto": "assets/products/shop/a8885d0a3859460b9af4.jpg",
+      "fecha": "2026-12-18",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": false
     }
   },
   "fotos": {
@@ -6114,6 +6132,90 @@
         "logo": "correcto",
         "marca_ajena": false
       }
+    },
+    "https://dazpremiumfit.com/assets/products/shop/ddd85b940a80169730db.jpg": {
+      "v": 1,
+      "ok": true,
+      "motivo": "",
+      "juez": "gemini",
+      "fecha": "2026-12-18",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://dazpremiumfit.com/assets/products/shop/a8885d0a3859460b9af4.jpg": {
+      "v": 1,
+      "ok": true,
+      "motivo": "",
+      "juez": "gemini",
+      "fecha": "2026-12-18",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://dazpremiumfit.com/assets/products/shop/1e0cdd9ab53befaeb57c.jpg": {
+      "v": 1,
+      "ok": true,
+      "motivo": "",
+      "juez": "gemini",
+      "fecha": "2026-12-18",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://dazpremiumfit.com/assets/products/shop/cade41347f1e73bb42df.jpg": {
+      "v": 1,
+      "ok": true,
+      "motivo": "",
+      "juez": "gemini",
+      "fecha": "2026-12-18",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0dc6a9f8e9f21d2b0757ef/33862/101402/tough-bitch-bunny-pink-womens-tee.jpg?camera_label=front": {
+      "v": 1,
+      "ok": true,
+      "motivo": "",
+      "juez": "gemini",
+      "fecha": "2026-12-18",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b0df185bf4144e0b407b6cd/209570/148180/tough-bitch-bunny-purple-womens-tee.jpg?camera_label=front": {
+      "v": 1,
+      "ok": true,
+      "motivo": "",
+      "juez": "gemini",
+      "fecha": "2026-12-18",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
     }
   },
   "fuera_de_banda": {
@@ -6164,7 +6266,7 @@
       "precio": 22.99,
       "margen": 28.7,
       "motivo": "precio 22.99 $ por debajo de la banda de EE. UU. para falda/vestido/mono (30–60 $)",
-      "fecha": "2026-12-16"
+      "fecha": "2026-12-18"
     },
     "interestprint-design-womens-cropped-crew-neck-sun-protection-shirt": {
       "nombre": "Sudadera Cropped Monogram DPF",
@@ -7124,6 +7226,13 @@
       "margen": 20.5,
       "motivo": "precio 79.99 $ por encima de la banda de EE. UU. para compresion (28–58 $)",
       "fecha": "2026-12-18"
+    },
+    "interestprint-descarga-83-womens-wide-waist-yoga-cropped-leggings": {
+      "nombre": "Leggings de Yoga Amethyst",
+      "precio": 26.99,
+      "margen": 25.8,
+      "motivo": "precio 26.99 $ por debajo de la banda de EE. UU. para leggings/mallas (28–55 $)",
+      "fecha": "2026-12-18"
     }
   },
   "ultimo_informe": {
@@ -7167,10 +7276,10 @@
     "seco": false,
     "propuestos": [],
     "rechazados": [],
-    "sin_verificar": [
-      "Camiseta Tough Bitch Bunny · Rojo → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+    "sin_verificar": [],
+    "aprobados_a_las_24h": [
+      "Camiseta Tough Bitch Bunny · Rojo"
     ],
-    "aprobados_a_las_24h": [],
     "bloqueados_a_las_24h": []
   }
 }

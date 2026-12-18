@@ -420,14 +420,15 @@
     },
     "2026-12-18": {
       "apartados": {
-        "foto no pasa la revisión": 599,
-        "foto principal cambiada": 1,
-        "repetido": 37,
-        "en espera": 28,
+        "foto no pasa la revisión": 632,
+        "foto principal cambiada": 7,
+        "repetido": 35,
+        "en espera": 19,
         "esperando tu sí": 0
       },
-      "a_la_vista": 107,
+      "a_la_vista": 86,
       "ejemplos": [
+        "Bolsa de deporte Immortal Warrior · Rojo → foto no pasa la revisión: el diseño del logo es demasiado pequeño en proporción al tamaño de la bolsa",
         "Botella Immortal Warrior → foto no pasa la revisión: El producto es un accesorio (botella) y no una prenda textil, y el diseño ocupa una zona central delimitada en lugar de ",
         "Botella Immortal Warrior Lift Heavy → foto no pasa la revisión: Es un mockup básico de botella y la imagen está cortada en los laterales del diseño.",
         "Botella Immortal Warrior Lift Heavy → foto no pasa la revisión: Es un mockup digital genérico, no una prenda textil estampada entera.",
@@ -438,8 +439,7 @@
         "Botella Immortal Warrior Lift Heavy → foto no pasa la revisión: Es un render genérico de una botella con una etiqueta rectangular pegada en lugar de una prenda textil estampada entera.",
         "Botella Immortal Warrior → foto no pasa la revisión: Es un mockup básico y el diseño ocupa una pequeña zona central en lugar de cubrir toda la botella.",
         "Botella Immortal Warrior → foto no pasa la revisión: el producto no es una prenda textil y el diseño está limitado a una etiqueta central",
-        "Botella Immortal Warrior → foto no pasa la revisión: El producto es una botella y no una prenda, y el diseño ocupa una zona limitada en lugar de cubrir toda la superficie.",
-        "Botella de Agua Immortal Warrior → foto no pasa la revisión: es un mockup básico y la botella no está completamente cubierta de diseño"
+        "Botella Immortal Warrior → foto no pasa la revisión: El producto es una botella y no una prenda, y el diseño ocupa una zona limitada en lugar de cubrir toda la superficie."
       ]
     }
   },
@@ -448,13 +448,13 @@
     "version": 3,
     "fecha": "2026-12-18",
     "nota_minima": 4.5,
-    "revisados": 722,
+    "revisados": 723,
     "de": 723,
-    "pendientes": 1,
-    "vueltas_que_faltan": 1,
-    "nota_media": 5.96,
+    "pendientes": 0,
+    "vueltas_que_faltan": 0,
+    "nota_media": 5.97,
     "ocultos_por_atractivo": 0,
     "frenados": 0,
-    "sin_poder_mirar": 40
+    "sin_poder_mirar": 1
   }
 }

@@ -22299,7 +22299,7 @@
         "assets/products/shop/d9afa4e8f38a36906688.jpg",
         "assets/products/shop/bc3903922f461569061e.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 26.99,
         "2026-11-26": 26.99,
@@ -22326,7 +22326,7 @@
         "2026-12-17": 26.99,
         "2026-12-18": 26.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 13.88,
       "rank": 4,
       "fam": "kaleido-leggings-yoga",
@@ -22426,7 +22426,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/f73a710e98daccdbf2bf.jpg"
-      }
+      },
+      "hidden_reason": "calidad: en espera: ya hay 3 del mismo modelo"
     },
     {
       "id": "interestprint-design-yoga-leggings-yj033",
@@ -25738,7 +25739,7 @@
         "assets/products/shop/6e61f7ad0756b22902e6.jpg",
         "assets/products/shop/e54fe4bff65ad8ac8add.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 45.99,
         "2026-11-26": 45.99,
@@ -25765,7 +25766,7 @@
         "2026-12-17": 45.99,
         "2026-12-18": 45.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 13.29,
       "rank": 6,
       "img_checked": "2026-11-25",
@@ -25858,7 +25859,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/4c931946a0448116a8d9.jpg"
-      }
+      },
+      "hidden_reason": "calidad: en espera: ya hay 3 del mismo modelo"
     },
     {
       "id": "printify-6b16001cce1e5950f70fcf33",
@@ -28379,7 +28381,7 @@
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/b2ffa8f7ab587cf7328a.jpg"
       },
-      "hidden_reason": "calidad: en espera: ya hay 3 del mismo modelo"
+      "hidden_reason": "calidad: foto no pasa la revisión: El logo es demasiado pequeño y la prenda superior no está totalmente estampada"
     },
     {
       "id": "printify-6b177174819036575d015ccb-true-red",
@@ -28801,8 +28803,8 @@
       "images_model": [],
       "visual_verified": true,
       "display_images": [
-        "assets/products/shop/b7e1df5a3e4d81675d76.jpg",
         "assets/products/shop/1e0cdd9ab53befaeb57c.jpg",
+        "assets/products/shop/b7e1df5a3e4d81675d76.jpg",
         "assets/products/shop/8fe57244288cefb5d29c.jpg"
       ],
       "available": true,
@@ -28899,19 +28901,19 @@
       "gender": "women",
       "badge": null,
       "atractivo": {
-        "nota": 7.2,
+        "nota": 7.5,
         "criterios": {
-          "composicion": 7.0,
+          "composicion": 8.0,
           "nitidez": 8.0,
           "sin_distorsion": 7.0,
           "encuadre": 8.0,
-          "armonia_color": 8.0,
+          "armonia_color": 7.0,
           "modelo": 7.0,
-          "llamativo": 6.0
+          "llamativo": 7.0
         },
         "v": 3,
         "fecha": "2026-12-18",
-        "foto": "assets/products/shop/b7e1df5a3e4d81675d76.jpg"
+        "foto": "assets/products/shop/1e0cdd9ab53befaeb57c.jpg"
       }
     },
     {
@@ -29034,7 +29036,7 @@
         "assets/products/shop/68bd990dcb74ba30af6a.jpg",
         "assets/products/shop/d4f126f0edd125ae4d3e.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 22.99,
         "2026-11-26": 22.99,
@@ -29061,7 +29063,7 @@
         "2026-12-17": 22.99,
         "2026-12-18": 22.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 13.07,
       "rank": 30,
       "fam": "premium-fit-immortal",
@@ -29148,7 +29150,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/a27a7ad2113e90e83b04.jpg"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: el logo es demasiado pequeño y está desplazado hacia el lateral"
     },
     {
       "id": "interestprint-design-womens-crop-rugby-jersey",
@@ -29312,7 +29315,7 @@
         "assets/products/shop/774f1eb819bf7847f5c2.jpg",
         "assets/products/shop/1e3d431c07e76a17ba70.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 20.99,
         "2026-11-26": 20.99,
@@ -29339,7 +29342,7 @@
         "2026-12-17": 20.99,
         "2026-12-18": 20.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 13.06,
       "rank": 40,
       "img_checked": "2026-11-25",
@@ -29432,7 +29435,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/bba6c167e5e3e40ca920.jpg"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: el logo es demasiado pequeño y está desplazado hacia el lateral"
     },
     {
       "id": "printify-6b176392ed66b6d1b80f7948-black",
@@ -29704,7 +29708,7 @@
         "assets/products/shop/57d8f8352a34121dd0bf.jpg",
         "assets/products/shop/6a9e10f9df8273d317e5.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 22.99,
         "2026-11-26": 22.99,
@@ -29731,7 +29735,7 @@
         "2026-12-17": 22.99,
         "2026-12-18": 22.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 12.97,
       "rank": 16,
       "badge": null,
@@ -29817,7 +29821,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/f2a19a4795e47ca1246c.jpg"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: El logo es demasiado pequeño y no está centrado en el pecho."
     },
     {
       "id": "interestprint-design-womens-cropped-crew-neck-sun-protection-shirt",
@@ -29975,7 +29980,7 @@
         "assets/products/shop/8ea12c315dc2d7e56f84.jpg",
         "assets/products/shop/e768945f525cf1be42e2.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 20.99,
         "2026-11-26": 20.99,
@@ -30002,7 +30007,7 @@
         "2026-12-17": 20.99,
         "2026-12-18": 20.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 12.94,
       "rank": 7,
       "ai_fail": 1,
@@ -30097,7 +30102,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/331894d852addcb56d81.jpg"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: el estampado es demasiado pequeño y el corte de la imagen oculta parte de la prenda"
     },
     {
       "id": "interestprint-a-picture-from-kefir-https-kefirapp-com-w-2201121-racerback-active-tank-tops",
@@ -30359,7 +30365,7 @@
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/1e84132b365ef1c30e0c.jpg"
       },
-      "hidden_reason": "calidad: en espera: ya hay 3 del mismo modelo"
+      "hidden_reason": "calidad: foto no pasa la revisión: El logo es diminuto y se pierde en el estampado, aspecto de mockup poco profesional"
     },
     {
       "id": "printify-6b175470c195ccefc1026c4f-true-royal",
@@ -31085,7 +31091,7 @@
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/43a7a72d13ff5bc6aa00.jpg"
       },
-      "hidden_reason": "calidad: en espera: ya hay 3 del mismo modelo"
+      "hidden_reason": "calidad: foto no pasa la revisión: el logo es demasiado pequeño y está mal colocado en el pecho"
     },
     {
       "id": "printful-484199287-black",
@@ -33109,8 +33115,8 @@
       "images_model": [],
       "visual_verified": true,
       "display_images": [
-        "assets/products/shop/00580f69581729d91c2b.jpg",
         "assets/products/shop/fb81b926e81d1518b2ea.jpg",
+        "assets/products/shop/00580f69581729d91c2b.jpg",
         "assets/products/shop/b6ccc326d7b153458b84.jpg",
         "assets/products/shop/9ce35d5fe7a2ca1a5e13.jpg",
         "assets/products/shop/055138194d79fea5bd93.jpg"
@@ -33215,19 +33221,19 @@
       "audited": "2026-11-26",
       "badge": null,
       "atractivo": {
-        "nota": 7.4,
+        "nota": 8.0,
         "criterios": {
           "composicion": 8.0,
-          "nitidez": 8.0,
-          "sin_distorsion": 7.0,
-          "encuadre": 8.0,
+          "nitidez": 9.0,
+          "sin_distorsion": 8.0,
+          "encuadre": 7.0,
           "armonia_color": 8.0,
-          "modelo": 7.0,
-          "llamativo": 6.0
+          "modelo": 8.0,
+          "llamativo": 8.0
         },
         "v": 3,
         "fecha": "2026-12-18",
-        "foto": "assets/products/shop/00580f69581729d91c2b.jpg"
+        "foto": "assets/products/shop/fb81b926e81d1518b2ea.jpg"
       },
       "hidden_reason": "calidad: en espera: ya hay 3 del mismo modelo"
     },
@@ -33514,7 +33520,7 @@
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/c904add6ed519abe3625.jpg"
       },
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: El logo principal es diminuto y se pierde entre el estampado caotico de estrellas"
     },
     {
       "id": "printify-6b16001fce1e5950f70fcf37-white",
@@ -34824,7 +34830,7 @@
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/0164ed26a5daee87511f.jpg"
       },
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: foto no pasa la revisión: El logo es demasiado pequeño y está mal colocado en el pecho derecho, dando aspecto de diseño amateur."
     },
     {
       "id": "printify-6b160358cde078f56810798c-white",
@@ -35111,7 +35117,7 @@
         "assets/products/shop/950a78a83cbadc872bad.jpg",
         "assets/products/shop/5b3866ff8e9c59fb798d.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 22.99,
         "2026-11-26": 22.99,
@@ -35138,7 +35144,7 @@
         "2026-12-17": 22.99,
         "2026-12-18": 22.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 12.33,
       "rank": 12,
       "ai_fail": 2,
@@ -35226,7 +35232,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/79a3e63c28411cd33d82.jpg"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: El diseño es demasiado pequeño y está mal ubicado (muy arriba en el pecho), además el fondo del gimnasio está demasiado "
     },
     {
       "id": "interestprint-action-painting-i-mila-blau-elastic-waist-double-layered-active-shorts",
@@ -35353,7 +35360,7 @@
         "assets/products/shop/5d309d1d7bf160b5116e.jpg",
         "assets/products/shop/8acc08fafb6d88c471d9.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 29.99,
         "2026-11-26": 29.99,
@@ -35380,7 +35387,7 @@
         "2026-12-17": 29.99,
         "2026-12-18": 29.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 12.32,
       "rank": 19,
       "fam": "shorts-deportivos-mujer",
@@ -35469,7 +35476,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/6871ff7c4f4de4b8e6d1.jpg"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: El encuadre corta la cabeza de la modelo y el logo está descentrado."
     },
     {
       "id": "printful-484206291-grey",
@@ -36022,8 +36030,8 @@
       "images_model": [],
       "visual_verified": true,
       "display_images": [
-        "assets/products/shop/57a6d2a53c2ae67b4bda.jpg",
         "assets/products/shop/ddd85b940a80169730db.jpg",
+        "assets/products/shop/57a6d2a53c2ae67b4bda.jpg",
         "assets/products/shop/8a3c41754e6f133cc136.jpg",
         "assets/products/shop/d076f25762dd7f49e43f.jpg",
         "assets/products/shop/e7dcfce42b2dc1d8b7a0.jpg",
@@ -36031,7 +36039,7 @@
         "assets/products/shop/7c1e2678d150bc2873c3.jpg",
         "assets/products/shop/2f62558868dc74f82555.jpg"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-25": 45.99,
         "2026-11-26": 45.99,
@@ -36058,7 +36066,7 @@
         "2026-12-17": 45.99,
         "2026-12-18": 45.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 12.29,
       "rank": 28,
       "img_checked": "2026-11-25",
@@ -36149,21 +36157,20 @@
       "audited": "2026-11-27",
       "badge": null,
       "atractivo": {
-        "nota": 7.2,
+        "nota": 8.4,
         "criterios": {
           "composicion": 8.0,
-          "nitidez": 8.0,
-          "sin_distorsion": 7.0,
-          "encuadre": 7.0,
-          "armonia_color": 7.0,
-          "modelo": 8.0,
-          "llamativo": 6.0
+          "nitidez": 9.0,
+          "sin_distorsion": 9.0,
+          "encuadre": 8.0,
+          "armonia_color": 8.0,
+          "modelo": 9.0,
+          "llamativo": 8.0
         },
         "v": 3,
         "fecha": "2026-12-18",
-        "foto": "assets/products/shop/57a6d2a53c2ae67b4bda.jpg"
-      },
-      "hidden_reason": "calidad: en espera: ya hay 3 del mismo modelo"
+        "foto": "assets/products/shop/ddd85b940a80169730db.jpg"
+      }
     },
     {
       "id": "interestprint-descarga-83-womens-wide-waist-yoga-cropped-leggings",
@@ -36270,12 +36277,12 @@
       "images_model": [],
       "visual_verified": true,
       "display_images": [
-        "assets/products/shop/8380808a8ef4851280ad.jpg",
         "assets/products/shop/a8885d0a3859460b9af4.jpg",
+        "assets/products/shop/8380808a8ef4851280ad.jpg",
         "assets/products/shop/ebc812823aac0c6684e4.jpg",
         "assets/products/shop/5c98bdca585f6ce9c175.jpg"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-25": 26.99,
         "2026-11-26": 26.99,
@@ -36302,7 +36309,7 @@
         "2026-12-17": 26.99,
         "2026-12-18": 26.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 12.28,
       "rank": 69,
       "fam": "amethyst-leggings-yoga",
@@ -36384,21 +36391,20 @@
       "gender": "women",
       "badge": null,
       "atractivo": {
-        "nota": 6.7,
+        "nota": 8.6,
         "criterios": {
-          "composicion": 7.0,
-          "nitidez": 8.0,
-          "sin_distorsion": 7.0,
-          "encuadre": 6.0,
-          "armonia_color": 7.0,
-          "modelo": 7.0,
-          "llamativo": 5.0
+          "composicion": 8.0,
+          "nitidez": 9.0,
+          "sin_distorsion": 9.0,
+          "encuadre": 8.0,
+          "armonia_color": 9.0,
+          "modelo": 9.0,
+          "llamativo": 8.0
         },
         "v": 3,
         "fecha": "2026-12-18",
-        "foto": "assets/products/shop/8380808a8ef4851280ad.jpg"
-      },
-      "hidden_reason": "calidad: en espera: ya hay 3 del mismo modelo"
+        "foto": "assets/products/shop/a8885d0a3859460b9af4.jpg"
+      }
     },
     {
       "id": "printify-6b16001fce1e5950f70fcf37-black",
@@ -36678,7 +36684,7 @@
         "assets/products/shop/2e76aea4bbb6e6bf5860.jpg",
         "assets/products/shop/322bedcf4dbe69113b81.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 26.99,
         "2026-11-26": 26.99,
@@ -36705,7 +36711,7 @@
         "2026-12-17": 26.99,
         "2026-12-18": 26.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 12.24,
       "rank": 44,
       "ai_priority": true,
@@ -36792,7 +36798,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/48bf5428ceb50f1ca674.jpg"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: El brazo izquierdo presenta una postura y anatomía extraña típica de generación por IA, y el logo es demasiado pequeño."
     },
     {
       "id": "printify-6b160369bfe5dfd3990b62a1",
@@ -37177,7 +37184,7 @@
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/5d1ee1c0b055907b832c.jpg"
       },
-      "hidden_reason": "calidad: en espera: ya hay 3 del mismo modelo"
+      "hidden_reason": "calidad: foto no pasa la revisión: el logo es demasiado pequeño, está mal ubicado en el pecho y no destaca para e-commerce"
     },
     {
       "id": "printful-480569608-black",
@@ -37430,7 +37437,7 @@
         "https://images-api.printify.com/mockup/6b160358cde078f56810798c/157207/118874/immortal-warrior-never-outworked-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b160358cde078f56810798c/157207/118875/immortal-warrior-never-outworked-compression-top.jpg?camera_label=back-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-07": 92.99,
         "2026-12-08": 92.99,
@@ -37445,7 +37452,7 @@
         "2026-12-17": 92.99,
         "2026-12-18": 92.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 12.14,
       "rank": 49,
       "ai_priority": true,
@@ -37521,7 +37528,8 @@
         "fecha": "2026-12-18",
         "foto": "https://images-api.printify.com/mockup/6b160358cde078f56810798c/157207/118874/immortal-warrior-never-outworked-compression-top.jpg?camera_label=front-side"
       },
-      "badge": "new"
+      "badge": "new",
+      "hidden_reason": "calidad: foto no pasa la revisión: el estampado está limitado a un recuadro central y partes en las mangas, no cubre toda la prenda"
     },
     {
       "id": "printify-6b13672ce4aa8b799703fe9f",
@@ -37932,7 +37940,7 @@
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/894ee6ec92593dab22ac.jpg"
       },
-      "hidden_reason": "calidad: en espera: ya hay 3 del mismo modelo"
+      "hidden_reason": "calidad: foto no pasa la revisión: Falta de un logotipo visible y encuadre cortado por la cabeza"
     },
     {
       "id": "interestprint-design-all-over-print-tank-top-bkrev1",
@@ -38179,7 +38187,7 @@
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/d35e3667683afe7405a7.jpg"
       },
-      "hidden_reason": "calidad: en espera: ya hay 3 del mismo modelo"
+      "hidden_reason": "calidad: foto no pasa la revisión: El logo es demasiado pequeño y está desalineado hacia el pecho derecho, restando impacto visual."
     },
     {
       "id": "printful-484192500",
@@ -38679,7 +38687,7 @@
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/377cdd57c7257ac13050.jpg"
       },
-      "hidden_reason": "calidad: en espera: ya hay 3 del mismo modelo"
+      "hidden_reason": "calidad: foto no pasa la revisión: el estampado es un patrón repetitivo genérico de baja calidad y el logo principal es demasiado pequeño"
     },
     {
       "id": "printify-6b176392ed66b6d1b80f7948-dark-smoke-grey",
@@ -39127,7 +39135,7 @@
         "assets/products/shop/960678b22c66a66bbcda.jpg",
         "assets/products/shop/9b2b033286be0aa7aff1.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 28.99,
         "2026-11-26": 28.99,
@@ -39154,7 +39162,7 @@
         "2026-12-17": 28.99,
         "2026-12-18": 28.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 11.91,
       "rank": 21,
       "img_checked": "2026-11-25",
@@ -39243,7 +39251,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/a0caa336b47bb350e095.jpg"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: el logo en el pantalon es demasiado pequeño y no destaca"
     },
     {
       "id": "printful-480569608-heather-grey",
@@ -39747,7 +39756,7 @@
         "assets/products/shop/8ccf5c5e88ef41a07af8.jpg",
         "assets/products/shop/1a04773628ba43083822.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 36.99,
         "2026-11-26": 36.99,
@@ -39774,7 +39783,7 @@
         "2026-12-17": 36.99,
         "2026-12-18": 36.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 11.87,
       "rank": 13,
       "fam": "mono-corto-deportivo",
@@ -39853,7 +39862,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/7cb13b3cf9bc2d085400.jpg"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: el logo es demasiado pequeño y no destaca lo suficiente"
     },
     {
       "id": "printful-484195395-white",
@@ -40682,7 +40692,7 @@
         "assets/products/shop/a9e23e1c8f387fb2573a.jpg",
         "assets/products/shop/ad17292bd50cbd7fe82d.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 22.99,
         "2026-11-26": 22.99,
@@ -40709,7 +40719,7 @@
         "2026-12-17": 22.99,
         "2026-12-18": 22.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 11.71,
       "rank": 45,
       "img_checked": "2026-11-25",
@@ -40807,7 +40817,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/19182cc91617b9d7d9a2.jpg"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: render 3D plano sin modelo ni atractivo visual para marca de lujo"
     },
     {
       "id": "interestprint-immortal-warrior-short-2-mens-all-over-print-baggy-shorts-model-l37",
@@ -40918,8 +40929,8 @@
       "images_model": [],
       "visual_verified": true,
       "display_images": [
-        "assets/products/shop/717a4e6959a6ecee9cc5.jpg",
-        "assets/products/shop/bd3a1e6d31a9846e3f6e.jpg"
+        "assets/products/shop/bd3a1e6d31a9846e3f6e.jpg",
+        "assets/products/shop/717a4e6959a6ecee9cc5.jpg"
       ],
       "available": true,
       "price_history": {
@@ -41019,19 +41030,19 @@
       "audited": "2026-11-26",
       "badge": null,
       "atractivo": {
-        "nota": 6.5,
+        "nota": 7.0,
         "criterios": {
-          "composicion": 6.0,
-          "nitidez": 7.0,
+          "composicion": 7.0,
+          "nitidez": 8.0,
           "sin_distorsion": 8.0,
           "encuadre": 6.0,
           "armonia_color": 7.0,
           "modelo": 7.0,
-          "llamativo": 4.0
+          "llamativo": 6.0
         },
         "v": 3,
         "fecha": "2026-12-18",
-        "foto": "assets/products/shop/717a4e6959a6ecee9cc5.jpg"
+        "foto": "assets/products/shop/bd3a1e6d31a9846e3f6e.jpg"
       }
     },
     {
@@ -41644,7 +41655,7 @@
         "assets/products/shop/57e737e48094ddaf6074.jpg",
         "assets/products/shop/e0c26105955c5327b56a.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 36.99,
         "2026-11-26": 36.99,
@@ -41671,7 +41682,7 @@
         "2026-12-17": 36.99,
         "2026-12-18": 36.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 11.57,
       "rank": 11,
       "fam": "mono-corto-deportivo",
@@ -41761,7 +41772,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/825ae39be232d79dd8ec.jpg"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: Los dedos de los pies y las manos muestran deformaciones típicas de IA."
     },
     {
       "id": "printify-6b135f6f1fc560002406be14",
@@ -43622,7 +43634,7 @@
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/d585e5dc0c6f41946b25.jpg"
       },
-      "hidden_reason": "calidad: en espera: ya hay 3 del mismo modelo"
+      "hidden_reason": "calidad: foto no pasa la revisión: el logo es diminuto y está mal ubicado en un lateral del muslo"
     },
     {
       "id": "interestprint-descarga-83-sleeveless-yoga-crop-active-tank-tops",
@@ -43756,9 +43768,9 @@
       "images_model": [],
       "visual_verified": true,
       "display_images": [
+        "assets/products/shop/cade41347f1e73bb42df.jpg",
         "assets/products/shop/2eb70586a09949255e21.jpg",
         "assets/products/shop/adc36c335a2cb3c70d66.jpg",
-        "assets/products/shop/cade41347f1e73bb42df.jpg",
         "assets/products/shop/8fa040ede78c7436a465.jpg",
         "assets/products/shop/26a33dcd56f5aa0e0f93.jpg"
       ],
@@ -43869,19 +43881,19 @@
       "audited": "2026-11-26",
       "badge": null,
       "atractivo": {
-        "nota": 5.5,
+        "nota": 7.0,
         "criterios": {
-          "composicion": 5.0,
-          "nitidez": 6.0,
+          "composicion": 7.0,
+          "nitidez": 8.0,
           "sin_distorsion": 7.0,
-          "encuadre": 5.0,
-          "armonia_color": 6.0,
-          "modelo": 5.0,
-          "llamativo": 4.0
+          "encuadre": 6.0,
+          "armonia_color": 8.0,
+          "modelo": 7.0,
+          "llamativo": 6.0
         },
         "v": 3,
         "fecha": "2026-12-18",
-        "foto": "assets/products/shop/2eb70586a09949255e21.jpg"
+        "foto": "assets/products/shop/cade41347f1e73bb42df.jpg"
       }
     },
     {
@@ -47284,7 +47296,7 @@
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/1e52a4d8b453a71807bc.jpg"
       },
-      "hidden_reason": "calidad: en espera: ya hay 3 del mismo modelo"
+      "hidden_reason": "calidad: foto no pasa la revisión: el logo es diminuto y parece generado por IA con baja calidad de acabado"
     },
     {
       "id": "printify-6b14afee956796e797046de4-black",
@@ -47828,7 +47840,7 @@
         "https://images.printify.com/mockup/6b0b79dd725699232002ce02/24639/101889/immortal-warrior-built-not-born-tank-top.jpg?camera_label=front",
         "https://images.printify.com/mockup/6b0b79dd725699232002ce02/24639/101892/immortal-warrior-built-not-born-tank-top.jpg?camera_label=back"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-29": 33.99,
         "2026-11-30": 33.99,
@@ -47851,7 +47863,7 @@
         "2026-12-17": 33.99,
         "2026-12-18": 33.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 10.77,
       "rank": 293,
       "art_score": 5,
@@ -48774,7 +48786,7 @@
         "https://images.printify.com/mockup/6b09088dc87e8df47b098636/149525/126538/dpf-essential-gym-bag.jpg?camera_label=front",
         "https://images.printify.com/mockup/6b09088dc87e8df47b098636/149525/126539/dpf-essential-gym-bag.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-27": 62.99,
         "2026-11-28": 62.99,
@@ -48799,7 +48811,7 @@
         "2026-12-17": 62.99,
         "2026-12-18": 62.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 10.64,
       "rank": 31,
       "badge": null,
@@ -48863,7 +48875,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "https://images.printify.com/mockup/6b09088dc87e8df47b098636/149525/126538/dpf-essential-gym-bag.jpg?camera_label=front"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: Falta un logotipo visible o marca que destaque en el producto."
     },
     {
       "id": "interestprint-design-yoga-top-a6k",
@@ -55574,7 +55587,7 @@
         "https://images-api.printify.com/mockup/6b0df185bf4144e0b407b6cd/209570/148180/tough-bitch-bunny-purple-womens-tee.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b0df185bf4144e0b407b6cd/209570/148181/tough-bitch-bunny-purple-womens-tee.jpg?camera_label=back"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-30": 35.99,
         "2026-12-01": 35.99,
@@ -55596,7 +55609,7 @@
         "2026-12-17": 35.99,
         "2026-12-18": 35.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 10.06,
       "rank": 336,
       "badge": null,
@@ -55651,8 +55664,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/aFa6oI9befX62QefT01hf1D"
-      },
-      "hidden_reason": "calidad: gate: sin verificar (la foto no se pudo verificar (sin juez de IA disponible o sin cuota))"
+      }
     },
     {
       "id": "printify-6b0e0a3b52de3f08940dd466",
@@ -58157,7 +58169,7 @@
         "assets/products/shop/ec94c7cf337b9bf64c88.jpg",
         "assets/products/shop/7cd5b7d407e558052613.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 35.99,
         "2026-11-26": 35.99,
@@ -58184,7 +58196,7 @@
         "2026-12-17": 35.99,
         "2026-12-18": 35.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 9.99,
       "rank": 46,
       "fam": "descarga-cross-back",
@@ -58272,7 +58284,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/bd22b703cc431b9f0cfc.jpg"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: apariencia sintética generada por IA con estetica de mercadillo y sin cubrir toda la prenda"
     },
     {
       "id": "printify-6b0e29b85271e393210e4262",
@@ -64656,7 +64669,7 @@
         "https://images-api.printify.com/mockup/6b0f7d43d44f481a6a0d338d/25046/137438/immortal-warrior-forged-in-discipline-2-long-sleeve-tee.jpg?camera_label=left-sleeve",
         "https://images-api.printify.com/mockup/6b0f7d43d44f481a6a0d338d/25046/137439/immortal-warrior-forged-in-discipline-2-long-sleeve-tee.jpg?camera_label=right-sleeve"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-02": 60.99,
         "2026-12-03": 60.99,
@@ -64676,7 +64689,7 @@
         "2026-12-17": 60.99,
         "2026-12-18": 60.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 9.8,
       "rank": 27,
       "ai_priority": true,
@@ -64762,7 +64775,8 @@
       "details_en": "· Made to order\n· Worldwide shipping",
       "ai_copy": true,
       "ai_done": true,
-      "gender": "unisex"
+      "gender": "unisex",
+      "hidden_reason": "calidad: foto no pasa la revisión: El diseño principal es demasiado pequeño y el texto inferior no se lee bien en miniatura."
     },
     {
       "id": "interestprint-conjunto-tough-bitch-womens-short-yoga-setmodelsets-03",
@@ -64910,7 +64924,7 @@
         "assets/products/shop/e8a3985a767da7a42c12.jpg",
         "assets/products/shop/24a91f856ea3c1ad72b3.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 25.99,
         "2026-11-26": 25.99,
@@ -64937,7 +64951,7 @@
         "2026-12-17": 25.99,
         "2026-12-18": 25.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 9.79,
       "rank": 55,
       "fam": "conjunto-tough-bitch",
@@ -65022,7 +65036,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "assets/products/shop/c9454bc34f016200ff7f.jpg"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: Mockup pobre con logos diminutos mal colocados y corte de extremidades."
     },
     {
       "id": "printify-6b0cc730f353bdbec60e9254",
@@ -91478,7 +91493,7 @@
         "https://images.printify.com/mockup/6b09087f1d99e97edf0dc891/110278/108474/dpf-essential-mens-sweat-shorts.jpg?camera_label=back",
         "https://images.printify.com/mockup/6b09087f1d99e97edf0dc891/110278/126266/dpf-essential-mens-sweat-shorts.jpg?camera_label=context"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-27": 52.99,
         "2026-11-28": 52.99,
@@ -91503,7 +91518,7 @@
         "2026-12-17": 52.99,
         "2026-12-18": 52.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 8.8,
       "rank": 1,
       "art_score": 8,
@@ -91584,7 +91599,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "https://images.printify.com/mockup/6b09087f1d99e97edf0dc891/110278/108470/dpf-essential-mens-sweat-shorts.jpg?camera_label=front"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: el logotipo es demasiado pequeño y está mal colocado en la esquina inferior"
     },
     {
       "id": "printify-6b0c831f78a4245a520de9c3-pepper",
@@ -107189,7 +107205,7 @@
         "https://images-api.printify.com/mockup/6b0f6b9e41c1cef1da044782/157168/118869/immortal-warrior-forged-in-discipline-2-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b0f6b9e41c1cef1da044782/157168/118870/immortal-warrior-forged-in-discipline-2-compression-top.jpg?camera_label=back-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-02": 79.99,
         "2026-12-03": 79.99,
@@ -107209,7 +107225,7 @@
         "2026-12-17": 79.99,
         "2026-12-18": 79.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 8.35,
       "rank": 47,
       "badge": null,
@@ -107281,7 +107297,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "https://images-api.printify.com/mockup/6b0f6b9e41c1cef1da044782/157168/118869/immortal-warrior-forged-in-discipline-2-compression-top.jpg?camera_label=front-side"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: El diseño parece un parche rectangular pegado artificialmente sobre la camiseta en lugar de una prenda estampada profesi"
     },
     {
       "id": "printify-6b0f7d3fd44f481a6a0d3383",
@@ -114108,7 +114125,7 @@
         "https://images-api.printify.com/mockup/6b0f6b85e6e7301b2d03d3bc/72432/8384/immortal-warrior-born-to-fight-2-compression-tights.jpg?camera_label=left-side",
         "https://images-api.printify.com/mockup/6b0f6b85e6e7301b2d03d3bc/72432/8385/immortal-warrior-born-to-fight-2-compression-tights.jpg?camera_label=right-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-02": 67.99,
         "2026-12-03": 67.99,
@@ -114128,7 +114145,7 @@
         "2026-12-17": 67.99,
         "2026-12-18": 67.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 8.11,
       "rank": 52,
       "ai_priority": true,
@@ -114214,7 +114231,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "https://images-api.printify.com/mockup/6b0f6b85e6e7301b2d03d3bc/72432/8382/immortal-warrior-born-to-fight-2-compression-tights.jpg?camera_label=front"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: el texto principal se corta bruscamente en los laterales de las perneras"
     },
     {
       "id": "printify-6b0db8c725fae169a1093002",
@@ -138262,7 +138280,7 @@
         "https://images-api.printify.com/mockup/6b0f7d478354af0b0f0f85ae/157168/118869/immortal-warrior-forged-in-discipline-2-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b0f7d478354af0b0f0f85ae/157168/118870/immortal-warrior-forged-in-discipline-2-compression-top.jpg?camera_label=back-side"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-02": 79.99,
         "2026-12-03": 79.99,
@@ -138282,7 +138300,7 @@
         "2026-12-17": 79.99,
         "2026-12-18": 79.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 7.35,
       "rank": 787,
       "ai_priority": true,
@@ -145622,7 +145640,7 @@
         "https://images-api.printify.com/mockup/6b0f7d57ab3469c587020a21/72432/8384/immortal-warrior-stay-hungry-2-compression-tights.jpg?camera_label=left-side",
         "https://images-api.printify.com/mockup/6b0f7d57ab3469c587020a21/72432/8385/immortal-warrior-stay-hungry-2-compression-tights.jpg?camera_label=right-side"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-02": 67.99,
         "2026-12-03": 67.99,
@@ -145642,7 +145660,7 @@
         "2026-12-17": 67.99,
         "2026-12-18": 67.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 7.01,
       "rank": 832,
       "badge": null,
@@ -146726,7 +146744,7 @@
         "https://images-api.printify.com/mockup/6b10f6a04c73e0ae93050eda/157968/146413/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b10f6a04c73e0ae93050eda/157968/146414/immortal-warrior-no-excuses-4-compression-top.jpg?camera_label=back-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-03": 70.99,
         "2026-12-04": 70.99,
@@ -146745,7 +146763,7 @@
         "2026-12-17": 70.99,
         "2026-12-18": 70.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 6.97,
       "rank": 57,
       "ai_priority": true,
@@ -146833,7 +146851,8 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/6oU14o9be6mwaiGeOW1hi46"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: Mockup básico con un cuadrado impreso poco profesional y aspecto de baja calidad"
     },
     {
       "id": "printify-6b0da3aeefc40294550ce54e-white",
@@ -149143,7 +149162,7 @@
         "https://images-api.printify.com/mockup/6b0dc6b9dbdcca7fb107573a/86201/55196/tough-bitch-bunny-purple-womens-training-shorts.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b0dc6b9dbdcca7fb107573a/86201/55197/tough-bitch-bunny-purple-womens-training-shorts.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-30": 41.99,
         "2026-12-01": 41.99,
@@ -149165,7 +149184,7 @@
         "2026-12-17": 41.99,
         "2026-12-18": 41.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 6.89,
       "rank": 43,
       "badge": null,
@@ -149207,7 +149226,8 @@
         "v": 3,
         "fecha": "2026-12-18",
         "foto": "https://images-api.printify.com/mockup/6b0dc6b9dbdcca7fb107573a/86201/55786/tough-bitch-bunny-purple-womens-training-shorts.jpg?camera_label=person-front"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: El diseño lateral está mal posicionado, cortado y el encuadre decapita a la modelo."
     },
     {
       "id": "printify-6b0e1b7952de3f08940dee72",
@@ -203305,7 +203325,7 @@
         "https://images-api.printify.com/mockup/6b0da3fc3c05d2886604a466/149525/126539/immortal-warrior-stay-hungry-gym-bag.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b0da3fc3c05d2886604a466/149525/126538/immortal-warrior-stay-hungry-gym-bag.jpg?camera_label=front"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-30": 62.99,
         "2026-12-01": 62.99,
@@ -203327,7 +203347,7 @@
         "2026-12-17": 62.99,
         "2026-12-18": 62.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 2.74,
       "rank": 56,
       "badge": null,
@@ -203376,7 +203396,22 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
       "gender": "unisex",
-      "blueprint_id": 2765
+      "blueprint_id": 2765,
+      "atractivo": {
+        "nota": 7.9,
+        "criterios": {
+          "composicion": 8.0,
+          "nitidez": 8.0,
+          "sin_distorsion": 9.0,
+          "encuadre": 9.0,
+          "armonia_color": 8.0,
+          "llamativo": 5.0
+        },
+        "v": 3,
+        "fecha": "2026-12-18",
+        "foto": "https://images-api.printify.com/mockup/6b0da3fc3c05d2886604a466/149525/126539/immortal-warrior-stay-hungry-gym-bag.jpg?camera_label=back"
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: el diseño del logo es demasiado pequeño en proporción al tamaño de la bolsa"
     },
     {
       "id": "printify-6b0da3fc3c05d2886604a466-royal",
