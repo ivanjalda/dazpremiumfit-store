@@ -1,6 +1,6 @@
 {
  "motor": "evolucion",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Podium · equipo de BETELGEUSE (DAZ Premium Fit)",
  "estado": "ok",
  "resumen": "6 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
@@ -8,7 +8,7 @@
   {
    "unidad": "contacto_marca",
    "tipo": "motor",
-   "score": 69,
+   "score": 68,
    "area": "Datos y producto",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -18,7 +18,7 @@
   {
    "unidad": "privacidad_coherencia",
    "tipo": "motor",
-   "score": 69,
+   "score": 68,
    "area": "Calidad y cumplimiento",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -28,7 +28,7 @@
   {
    "unidad": "traduccion_paridad",
    "tipo": "motor",
-   "score": 69,
+   "score": 68,
    "area": "Mercados e idiomas",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -38,7 +38,7 @@
   {
    "unidad": "imagenes_vivas",
    "tipo": "motor",
-   "score": 73,
+   "score": 72,
    "area": "Datos y producto",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -46,7 +46,7 @@
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   },
   {
-   "unidad": "categorias_conversion",
+   "unidad": "embudo_dispositivo_fuente",
    "tipo": "motor",
    "score": 74,
    "area": "Ventas y conversión",
@@ -54,16 +54,8 @@
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
    "sustitutos": [
     {
-     "id": "prueba_titulares",
-     "idea": "Probar dos titulares por página clave y quedarse con el que más clics lleva al botón principal"
-    },
-    {
-     "id": "objeciones_faq",
-     "idea": "Convertir las dudas más repetidas del asistente en preguntas frecuentes visibles junto al botón de compra"
-    },
-    {
-     "id": "fichas_sin_venta",
-     "idea": "Detectar fichas con visitas y sin ventas para proponer mejoras de foto y descripción"
+     "id": "ofertas_de_entrada",
+     "idea": "Diseñar una oferta de entrada gratuita que lleve al plan de pago (solo propuesta, sin tocar precios)"
     }
    ],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
@@ -81,10 +73,10 @@
  ],
  "huecos": [],
  "cobertura_por_area": {
-  "SEO y páginas nuevas": 64,
+  "SEO y páginas nuevas": 76,
   "Ventas y conversión": 117,
   "Captación por email": 23,
-  "Redes sociales": 47,
+  "Redes sociales": 51,
   "Marketplaces y afiliados": 8,
   "Comunidad y soporte": 26,
   "Datos y producto": 35,

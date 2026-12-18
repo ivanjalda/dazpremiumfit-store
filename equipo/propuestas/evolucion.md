@@ -1,18 +1,16 @@
-# Evolución del equipo de motores · 2026-12-17
+# Evolución del equipo de motores · 2026-12-18
 
 > PROPUESTA (no se aplica sola, no se borra ningún motor). — Podium · equipo de BETELGEUSE (DAZ Premium Fit)
 
 Basado en `estado/aprendizaje.json` (puntuación de utilidad en las últimas 30 ejecuciones).
 
 ## Sustituciones y reformas (10 % peor de cada grupo)
-- **contacto_marca** (motor, 69/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **privacidad_coherencia** (motor, 69/100, área: Calidad y cumplimiento). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **traduccion_paridad** (motor, 69/100, área: Mercados e idiomas). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **imagenes_vivas** (motor, 73/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **categorias_conversion** (motor, 74/100, área: Ventas y conversión). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-  - Sustituto posible `prueba_titulares`: Probar dos titulares por página clave y quedarse con el que más clics lleva al botón principal
-  - Sustituto posible `objeciones_faq`: Convertir las dudas más repetidas del asistente en preguntas frecuentes visibles junto al botón de compra
-  - Sustituto posible `fichas_sin_venta`: Detectar fichas con visitas y sin ventas para proponer mejoras de foto y descripción
+- **contacto_marca** (motor, 68/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **privacidad_coherencia** (motor, 68/100, área: Calidad y cumplimiento). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **traduccion_paridad** (motor, 68/100, área: Mercados e idiomas). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **imagenes_vivas** (motor, 72/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **embudo_dispositivo_fuente** (motor, 74/100, área: Ventas y conversión). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+  - Sustituto posible `ofertas_de_entrada`: Diseñar una oferta de entrada gratuita que lleve al plan de pago (solo propuesta, sin tocar precios)
 - **medico-y-mejora.yml** (workflow, 50/100, área: Fiabilidad y coste). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 
 ## Motores nuevos propuestos hoy para los huecos
@@ -31,5 +29,8 @@ Basado en `estado/aprendizaje.json` (puntuación de utilidad en las últimas 30 
 - `auditoria_enlaces_afiliados` (2026-12-14): Comprobar que cada enlace de afiliación lleve su aviso visible
 - `paridad_idiomas` (2026-12-14): Revisar que cada página tenga su par ES/EN con el mismo contenido útil
 - `localizacion_ejemplos` (2026-12-14): Adaptar ejemplos, monedas y fechas a cada mercado
+- `prueba_titulares` (2026-12-17): Probar dos titulares por página clave y quedarse con el que más clics lleva al botón principal
+- `objeciones_faq` (2026-12-17): Convertir las dudas más repetidas del asistente en preguntas frecuentes visibles junto al botón de compra
+- `fichas_sin_venta` (2026-12-17): Detectar fichas con visitas y sin ventas para proponer mejoras de foto y descripción
 
 — Podium · equipo de BETELGEUSE (DAZ Premium Fit)
