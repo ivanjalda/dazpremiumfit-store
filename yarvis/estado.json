@@ -3,7 +3,7 @@
  "repo": "dazpremiumfit-store",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-18T06:04:03+00:00",
+ "actualizado": "2026-12-18T09:27:28+00:00",
  "dominio": "dazpremiumfit.com",
  "web": {
   "responde": true,
@@ -79,32 +79,37 @@
  "ejecuciones": {
   "publicar-redes.yml": {
    "resultado": "success",
-   "fecha": "2026-12-18T05:44:35Z",
+   "fecha": "2026-12-18T09:03:59Z",
    "fallos_recientes": 0
   },
-  "tienda-cada-hora.yml": {
+  "fabrica-motores.yml": {
    "resultado": "success",
-   "fecha": "2026-12-18T05:45:07Z",
-   "fallos_recientes": 0
-  },
-  "medico-y-mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T05:55:03Z",
-   "fallos_recientes": 0
-  },
-  "bot-telegram.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T05:22:39Z",
+   "fecha": "2026-12-18T08:43:24Z",
    "fallos_recientes": 0
   },
   "publicar-web.yml": {
    "resultado": "success",
-   "fecha": "2026-12-18T01:18:27Z",
+   "fecha": "2026-12-18T08:19:51Z",
+   "fallos_recientes": 0
+  },
+  "tienda-cada-hora.yml": {
+   "resultado": "cancelled",
+   "fecha": "2026-12-18T08:55:03Z",
+   "fallos_recientes": 0
+  },
+  "bot-telegram.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T08:45:18Z",
+   "fallos_recientes": 0
+  },
+  "medico-y-mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T08:55:03Z",
    "fallos_recientes": 0
   },
   "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-18T00:29:17Z",
+   "fecha": "2026-12-18T06:04:18Z",
    "fallos_recientes": 0
   },
   "equipo-diario.yml": {
@@ -115,21 +120,6 @@
   "aprendizaje.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T19:15:16Z",
-   "fallos_recientes": 0
-  },
-  "c16-seo-diario.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T16:53:00Z",
-   "fallos_recientes": 0
-  },
-  "recordatorio-ordenador.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T14:51:54Z",
-   "fallos_recientes": 0
-  },
-  "interestprint-subida.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T14:23:57Z",
    "fallos_recientes": 0
   }
  },
