@@ -2,20 +2,18 @@
  "motor": "alt_imagenes",
  "grupo": "escaparate",
  "nombre": "Guardián de textos alternativos",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "ok": true,
- "seg": 0.4,
+ "seg": 0.7,
  "ventas": false,
- "resumen": "150 fotos revisadas: 0 sin alt, 3 con alt en español en página inglesa; 13 fichas con alt reescrito aplicado.",
- "acciones": [
-  "Corregir alt en 1 fichas (el generador lo arregla en la próxima vuelta)"
- ],
+ "resumen": "126 fotos revisadas: 0 sin alt, 0 con alt en español en página inglesa; 8 fichas con alt reescrito aplicado.",
+ "acciones": [],
  "necesita_dueno": [],
  "datos": {
-  "fotos": 150,
+  "fotos": 126,
   "sin_alt": 0,
-  "alt_espanol": 3,
-  "reescritos": 13
+  "alt_espanol": 0,
+  "reescritos": 8
  },
  "firma": "— Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)"
 }

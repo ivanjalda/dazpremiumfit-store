@@ -1,4 +1,4 @@
-# INFORME AL DIRECTOR — DAZ Premium Fit (2026-12-17)
+# INFORME AL DIRECTOR — DAZ Premium Fit (2026-12-18)
 
 Para: **BETELGEUSE** (dirección de la web) → **RIGEL** (Dirección de Ecommerce, Marca y Monetización). De: equipo «Podium».
 
@@ -14,13 +14,13 @@ Para: **BETELGEUSE** (dirección de la web) → **RIGEL** (Dirección de Ecommer
 - **Editor del calendario de 30 días**: Calendario de 30 días listo (26 publicaciones con pieza real); fechas fuertes cercanas: Navidad, Año Nuevo.
 - **Vigilante de la captación de correos**: Formularios configurados: 0; responden: 0; en portada: sí; en fichas: sí.
 - **Auditor de las páginas de categoría**: 9 páginas de categoría: 0 con algún fallo; más repetido: ninguno.
-- **Contrastador de fuentes de precio**: Precios coherentes entre catálogo, fichas y XML (265 artículos contrastados).
+- **Contrastador de fuentes de precio**: Precios coherentes entre catálogo, fichas y XML (228 artículos contrastados).
 - **Buscador de micro-creadores**: 12 búsquedas y hoja de seguimiento de 20 creadores con enlace UTM propio listos.
 - **Auditor de la confianza de la web**: Confianza: 8/8 señales; falta: nada.
 - **Comprobador de entrega del correo**: Entrega de correo de dazpremiumfit.com: 3/6; falta: SPF incluye Brevo, DKIM de Brevo, código de Brevo.
 - **Buscador de alianzas**: 4 mensajes de colaboración por segmento + 5 enlaces de directorios de la Dirección.
-- **Auditor de conversión**: Nota media de conversión 10.0/10 en 43 fichas; lo que más falta: nada.
-- **Simulador del cupón de bienvenida**: Cupón CIRCULO10 (10 %): 43 de 43 productos quedan bajo las reglas de margen de la propia web y 22 perderían dinero.
+- **Auditor de conversión**: Nota media de conversión 10.0/10 en 39 fichas; lo que más falta: nada.
+- **Simulador del cupón de bienvenida**: Cupón CIRCULO10 (10 %): 39 de 39 productos quedan bajo las reglas de margen de la propia web y 13 perderían dinero.
 - **Redactor de asuntos de correo**: 13 asuntos válidos (7 descartados por largo o spam).
 - **Analista de fugas del embudo**: Esta web aún no guarda medición propia de sesiones.
 - **Selector de la semana**: 12 productos para empujar esta semana en 8 categorías.
@@ -28,8 +28,8 @@ Para: **BETELGEUSE** (dirección de la web) → **RIGEL** (Dirección de Ecommer
 - **Tejedor de enlaces hacia lo mejor**: 15 fichas muy vistas con 3 enlaces propuestos hacia lo mejor de su categoría.
 - **Tejedor de enlaces internos**: 0 fichas de 43 sin ningún enlace interno desde otras páginas (solo el mapa del sitio las apunta).
 - **Vigilante de la temporada**: 18 de 138 piezas fuera de temporada en el mes 12; 4 de las 15 que se empujan hoy están fuera de temporada.
-- **Calendario de ventas**: Próxima fecha fuerte: Navidad en 8 días; 3 fechas en los próximos 60 días.
-- **Inspector de catálogos para buscadores**: 530 artículos en 2 catálogos; 0 problemas; catálogo propio: 43 productos.
+- **Calendario de ventas**: Próxima fecha fuerte: Navidad en 7 días; 3 fechas en los próximos 60 días.
+- **Inspector de catálogos para buscadores**: 456 artículos en 2 catálogos; 0 problemas; catálogo propio: 39 productos.
 - **Diseñador del mensaje de salida**: Mensaje de salida listo para pegar: falta el formulario de Brevo en la configuración.
 - **Revisor de fotos con modelo**: 10 de 108 fichas con fotos etiquetadas tienen modelo o estilo de vida (9 %); 30 fichas no traen etiquetas para saberlo.
 - **Guionista de TikTok y Reels**: 12 guiones nuevos de 15 s (los productos con guion de la Dirección no se repiten).
@@ -40,20 +40,20 @@ Para: **BETELGEUSE** (dirección de la web) → **RIGEL** (Dirección de Ecommer
 - **Cazador de búsquedas en español**: 3 búsquedas en español con ≥4 productos y sin página propia; la mayor: «decoración del hogar» (10).
 - **Redactor del kit de prensa**: Kit de prensa listo: texto real de marca, 6 fotos aprobadas y 3 correos de presentación.
 - **Redactor de páginas de búsqueda**: 5 borradores de páginas de búsqueda listos con productos reales.
-- **Publicador de páginas de búsqueda**: 2 páginas de búsqueda publicadas en vivo en /find/ (0 nuevas hoy, 0 retiradas); borradores rechazados: {'menos de 4 productos': 2}.
+- **Publicador de páginas de búsqueda**: 7 páginas de búsqueda publicadas en vivo en /find/ (0 nuevas hoy, 0 retiradas); borradores rechazados: {'menos de 4 productos': 3}.
 - **Revisor de escaparates gratuitos**: Catálogos accesibles; verificaciones de dominio que faltan: Meta (dominio).
-- **Generador de la guía completa para IA**: llms-full.txt actualizado: 42 piezas y 12 categorías.
-- **Guía para buscadores de IA**: llms.txt actualizado con 12 categorías y 15 productos; robots.txt permite rastrear.
+- **Generador de la guía completa para IA**: llms-full.txt actualizado: 39 piezas y 10 categorías.
+- **Guía para buscadores de IA**: llms.txt actualizado con 10 categorías y 15 productos; robots.txt permite rastrear.
 - **Revisor de fichas de marketplaces**: Este negocio aún no genera CSV de marketplaces: nada que revisar.
-- **Preparador de Google Merchant**: 100 % de los productos listos para listados gratuitos de Google; faltas más frecuentes: material (22), tallas (3).
+- **Preparador de Google Merchant**: 100 % de los productos listos para listados gratuitos de Google; faltas más frecuentes: material (27), tallas (3).
 - **Redactor de respuestas a objeciones**: Respuestas a 3 objeciones listas para 12 categorías con las políticas reales.
 - **Diseñador de recursos de entrada**: 2 recursos gratuitos de captación diseñados con piezas reales.
 - **Rescatador de visitas perdidas**: 404.html actualizada con 8 productos destacados.
 - **Cazador de búsquedas por precio y ocasión**: 13 búsquedas por precio y ocasión con productos suficientes y sin página propia.
-- **Armador de packs**: 2 packs propuestos (0 con margen para descuento); la Dirección había propuesto 6.
-- **Planificador de Pinterest**: 15 pines listos para la semana en 3 tableros; 14 candidatos descartados por calidad o repetición.
+- **Armador de packs**: 6 packs propuestos (2 con margen para descuento); la Dirección había propuesto 6.
+- **Planificador de Pinterest**: 12 pines listos para la semana en 3 tableros; 27 candidatos descartados por calidad o repetición.
 - **Arquitecto de tableros de Pinterest**: 6 tableros redactados con palabras clave; 3 con menos de 6 piezas reales; dominio reclamado en Pinterest.
-- **Revisor de precios**: 2 precios atípicos frente a su categoría; 0 productos que pierden dinero tras la comisión de Stripe.
+- **Revisor de precios**: 1 precios atípicos frente a su categoría; 0 productos que pierden dinero tras la comisión de Stripe.
 - **Controlador de presencia en plataformas**: 7 de 15 puntos de presencia verificables listos; faltan: tiktok, youtube, Marketplace amazon, Marketplace etsy, Marketplace ebay.
 - **Organizador de pruebas de titulares**: 10 pruebas A/B de titular preparadas con enlaces medibles.
 - **Reciclador de publicaciones**: Aún no hay publicaciones con más de 14 días para reciclar.
@@ -64,11 +64,11 @@ Para: **BETELGEUSE** (dirección de la web) → **RIGEL** (Dirección de Ecommer
 - **Redactor de reenganche**: 3 correos de reenganche listos con 4 novedades reales.
 - **Redactor de secuencias de correo**: 6 correos de la secuencia actualizados con 4 productos de hoy; cupón detectado.
 - **Segmentador de intereses**: 3 segmentos propuestos con piezas reales; el mayor: womens (67 productos).
-- **Aplicador de títulos SEO**: 25 fichas con título/descripción/alt reescritos y verificados en vivo; 154 rechazadas por calidad.
+- **Aplicador de títulos SEO**: 11 fichas con título/descripción/alt reescritos y verificados en vivo; 168 rechazadas por calidad.
 - **Analista de escalones de precio**: 0 escalones de precio vacíos entre tramos con ventas; 83 % del catálogo cuesta menos de $50.
 - **Revisor de textos de venta**: 38 de 58 descripciones puntúan ≤2 de 5 en ayuda para decidir; 0 borradores nuevos para revisar.
 - **Revisor de títulos para escaparates**: 131 de 138 títulos no llevan la fórmula completa de escaparate ({'género': 120, 'color': 63, 'largo': 75}).
-- **Compositor de «completa el look»**: 20 looks «completa el look» con 3 complementos reales cada uno.
+- **Compositor de «completa el look»**: 16 looks «completa el look» con 3 complementos reales cada uno.
 - **Etiquetador de enlaces**: 120 enlaces con etiquetas para 6 canales y 20 productos.
 
 ## 2. Las 5 acciones de hoy para el director
@@ -92,7 +92,7 @@ Para: **BETELGEUSE** (dirección de la web) → **RIGEL** (Dirección de Ecommer
 
 ## 4. Salud del equipo
 
-- 106 motores OK, 0 con error, 106 ejecutados hoy en 12 s (el resto descansa por rotación semanal).
+- 106 motores OK, 0 con error, 106 ejecutados hoy en 15 s (el resto descansa por rotación semanal).
 
 ## 5. Aplicado en la web hoy / propuestas
 

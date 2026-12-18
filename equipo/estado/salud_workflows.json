@@ -2,11 +2,11 @@
  "motor": "salud_workflows",
  "grupo": "guardia",
  "nombre": "Médico de las ejecuciones",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "ok": true,
- "seg": 0.7,
+ "seg": 0.9,
  "ventas": false,
- "resumen": "19 ejecuciones recientes: 0 fallidas en 0 flujos.",
+ "resumen": "20 ejecuciones recientes: 0 fallidas en 0 flujos.",
  "acciones": [],
  "necesita_dueno": [],
  "datos": {
@@ -17,7 +17,7 @@
     ""
    ],
    "Publicar en redes (Facebook, Instagram, Threads y TikTok)": [
-    3,
+    5,
     0,
     ""
    ],
@@ -26,13 +26,8 @@
     0,
     ""
    ],
-   "Publicar la web": [
-    2,
-    0,
-    ""
-   ],
-   "Director (informa a YARVIS)": [
-    1,
+   "Tienda cada hora (bot, diseños, productos y pedidos)": [
+    3,
     0,
     ""
    ],
@@ -41,8 +36,13 @@
     0,
     ""
    ],
-   "Tienda cada hora (bot, diseños, productos y pedidos)": [
-    3,
+   "Director (informa a YARVIS)": [
+    1,
+    0,
+    ""
+   ],
+   "Publicar la web": [
+    1,
     0,
     ""
    ],

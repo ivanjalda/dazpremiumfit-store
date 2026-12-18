@@ -1,5 +1,5 @@
 # Guía para buscadores de IA
 
-**llms.txt actualizado con 12 categorías y 15 productos; robots.txt permite rastrear.**
+**llms.txt actualizado con 10 categorías y 15 productos; robots.txt permite rastrear.**
 
 — Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)

@@ -1,19 +1,19 @@
 # Planificador de Pinterest
 
-**15 pines listos para la semana en 3 tableros; 14 candidatos descartados por calidad o repetición.**
+**12 pines listos para la semana en 3 tableros; 27 candidatos descartados por calidad o repetición.**
 
 ## Acciones
 - Pasar los 3 primeros pines por la revisión de redes y programarlos
 
 | Tablero | Pin |
 |---|---|
-| Men's Bodybuilding Shirts | DPF 144 Tank Top / Men's T-shirts / DAZ Premium Fit |
-| Women's Gym Leggings | DPF Monogram Cropped Sweatshirt / Women's Jackets And Sweaters / DAZ Premium Fit |
-| Women's Gym Leggings | No Permission Sport Short Unitard · Red / Women's Dresses And Jumpsuits / DAZ Premium Fit |
-| Men's Bodybuilding Shirts | Immortal Mindset T-Shirt / Men's T-shirts / DAZ Premium Fit |
-| Women's Gym Leggings | No Permission Sport Short Unitard · Black / Women's Dresses And Jumpsuits / DAZ Premium Fit |
-| Women's Gym Leggings | Emblem Die Water Bottle · Black / Home Decor / DAZ Premium Fit |
-| Women's Gym Leggings | Emblem Train Insane Bottle · Black / Home Decor / DAZ Premium Fit |
-| Women's Gym Leggings | Kaleido Yoga Leggings / Women's Leggings / DAZ Premium Fit |
+| Women's Gym Leggings | Tough Gold Performance Leggings / Women's Leggings / DAZ Premium Fit |
+| Women's Gym Leggings | Amethyst Yoga Leggings / Women's Leggings / DAZ Premium Fit |
+| Women's Gym Leggings | Plume High-Waisted Performance Skirt / Women's Skirts / DAZ Premium Fit |
+| Workout Tops & Sports Bras | Deep V Racerback Crop Top / Women's Tops And Blouses / DAZ Premium Fit |
+| Women's Gym Leggings | DPF Emblem Water Bottle · Black / Home Decor / DAZ Premium Fit |
+| Women's Gym Leggings | DPF Train Insane Bottle · Black / Home Decor / DAZ Premium Fit |
+| Men's Bodybuilding Shirts | Immortal Warrior Gold Tiger Tank Top / Men's T-shirts / DAZ Premium Fit |
+| Men's Bodybuilding Shirts | Immortal Warrior Power Never Rests Crewneck / Men's Hoodies And Sweatshirts / DAZ Premium Fit |
 
 — Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)

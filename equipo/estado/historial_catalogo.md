@@ -1,6 +1,6 @@
 # Contador del catálogo
 
-**43 productos a la venta (3 nuevos y 20 retirados desde la última vuelta); 14 categorías.**
+**39 productos a la venta (13 nuevos y 17 retirados desde la última vuelta); 11 categorías.**
 
 | Día | Productos |
 |---|---|
@@ -13,5 +13,6 @@
 | 2026-12-15 | 130 |
 | 2026-12-16 | 60 |
 | 2026-12-17 | 43 |
+| 2026-12-18 | 39 |
 
 — Podium · Observatorio, equipo de BETELGEUSE (DAZ Premium Fit)

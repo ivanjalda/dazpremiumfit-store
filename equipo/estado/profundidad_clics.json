@@ -2,37 +2,26 @@
  "motor": "profundidad_clics",
  "grupo": "escaparate",
  "nombre": "Medidor de profundidad de clics",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-18",
  "ok": true,
- "seg": 1.9,
+ "seg": 2.0,
  "ventas": false,
- "resumen": "151 de 206 páginas se alcanzan por enlaces HTML; 0 a más de 3 clics y 55 solo por el mapa del sitio o JavaScript.",
- "acciones": [
-  "Enlazar desde categorías las 55 páginas no alcanzables"
- ],
+ "resumen": "82 de 83 páginas se alcanzan por enlaces HTML; 0 a más de 3 clics y 1 solo por el mapa del sitio o JavaScript.",
+ "acciones": [],
  "necesita_dueno": [],
  "datos": {
-  "alcanzables": 151,
-  "total": 206,
+  "alcanzables": 82,
+  "total": 83,
   "mas_de_3": 0,
-  "sin_ruta": 55,
+  "sin_ruta": 1,
   "distribucion": {
    "0": 1,
-   "1": 14,
-   "2": 94,
-   "3": 42
+   "1": 15,
+   "2": 54,
+   "3": 12
   },
   "ejemplos": [
-   "/find/home-decor/",
-   "/find/",
-   "/find/mens-jackets-and-sweaters/",
-   "/find/mens-t-shirts/",
-   "/find/womens-matching-sets/",
-   "/find/womens-tops-and-blouses/",
-   "/p/",
-   "/p/interestprint-action-painting-i-mila-blau-elastic-waist-double-layered-active-shorts/",
-   "/p/interestprint-conjunto-blanco-tough-bitch-womens-short-yoga-setmodelsets-03/",
-   "/p/interestprint-conjunto-tough-bitch-womens-short-yoga-setmodelsets-03/"
+   "/p/"
   ]
  },
  "firma": "— Podium · Escaparate (SEO y catálogo), equipo de BETELGEUSE (DAZ Premium Fit)"

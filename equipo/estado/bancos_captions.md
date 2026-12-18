@@ -5,10 +5,10 @@
 ## Acciones
 - Programar los 3 primeros con el aviso de Telegram
 
-- DPF Monogram Cropped Sweatshirt. A cropped silhouette defined by a distinctive all-over print. Made 
-- Which one would you wear first? Immortal Mindset T-Shirt is ready when you are. #DAZPremiumFit #GymW
-- Details that make the difference: Redefine your workout with a piece designed to stand out. Meet the
-- Save this for later: Purple Star Pocket Leggings from DAZ Premium Fit. #DAZPremiumFit #GymWear #Trai
-- New in: No Permission Sport Short Unitard · Red. This short unitard combines a streamlined silhouett
+- Tough Gold Performance Leggings. Engineered for uncompromising performance. Made to order, free trac
+- Which one would you wear first? Amethyst Yoga Leggings is ready when you are. #DAZPremiumFit #GymWea
+- Details that make the difference: Movement with a light touch. Meet the Plume High-Waisted Performan
+- Save this for later: Deep V Racerback Crop Top from DAZ Premium Fit. #DAZPremiumFit #GymWear #TrainH
+- New in: DPF Emblem Water Bottle · Black. Stay hydrated with precision and style. #DAZPremiumFit #Gym
 
 — Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)

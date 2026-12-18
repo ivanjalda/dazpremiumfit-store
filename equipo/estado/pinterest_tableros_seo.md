@@ -7,9 +7,9 @@
 
 | Tablero | Piezas reales | Secciones |
 |---|---|---|
-| Women's Gym Leggings | 82 | Home Decor, Leggings, Shorts |
-| Workout Tops & Sports Bras | 25 | Workout Tops, Tops And Blouses |
-| Men's Bodybuilding Shirts | 54 | T-Shirts, Jackets And Sweaters, Hoodies And Sweatshirts |
+| Women's Gym Leggings | 17 | Home Decor, Sneakers, Leggings |
+| Workout Tops & Sports Bras | 6 | Workout Tops, Tops And Blouses |
+| Men's Bodybuilding Shirts | 16 | T-Shirts, Hoodies And Sweatshirts, Sneakers |
 | Yoga Sets | 0 |  |
 | Gym Motivation | 0 |  |
 | Gym Gifts | 0 |  |

@@ -2,21 +2,22 @@
  "motor": "medico_fiabilidad",
  "grupo": "guardia",
  "nombre": "Autopsia del flujo del médico",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "ok": true,
  "seg": 0.6,
  "ventas": false,
- "resumen": "15 ejecuciones: {'en curso': 1, 'success': 14}; mediana 72.4 min, máx. 118.0 min; paso que más falla: ninguno.",
+ "resumen": "15 ejecuciones: {'en curso': 1, 'success': 13, 'cancelled': 1}; mediana 70.8 min, máx. 87.4 min; paso que más falla: ninguno.",
  "acciones": [
-  "El flujo tarda 72 min de mediana: partirlo en pasos más cortos o bajar timeout-minutes"
+  "El flujo tarda 71 min de mediana: partirlo en pasos más cortos o bajar timeout-minutes"
  ],
  "necesita_dueno": [],
  "datos": {
   "conclusiones": {
    "en curso": 1,
-   "success": 14
+   "success": 13,
+   "cancelled": 1
   },
-  "mediana_min": 72.4,
+  "mediana_min": 70.8,
   "pasos_fallidos": {}
  },
  "firma": "— Podium · Guardia, equipo de BETELGEUSE (DAZ Premium Fit)"
