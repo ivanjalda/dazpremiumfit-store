@@ -1,4 +1,16 @@
 {
+ "ai_cats": [
+  "mujer/camisetas-blusas-tops"
+ ],
+ "ai_color": "red",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "women",
+ "ai_material": "not specified",
+ "ai_type": "T-shirt",
+ "ai_ver": 2,
+ "art_note": "The images are flat digital mockups typical of print-on-demand services, lacking the depth, texture, and professional lighting required for a premium sportswear",
+ "art_score": 2,
  "atractivo": {
   "criterios": {
    "armonia_color": 7.0,
@@ -19,12 +31,14 @@
  "categories": [
   "mujer/camisetas-deportivas"
  ],
- "cats_curador": "2026-12-02",
+ "cats_curador": "2026-12-18",
  "cg": "printify-6b0f6b6bd44f481a6a0d18d4",
  "color": "Red",
  "created": "2026-12-02",
- "desc_en": "Freedom of movement and attitude. A DAZ Premium Fit piece for bodybuilding, fitness and CrossFit.",
- "desc_es": "Libertad de movimiento y actitud. Una prenda DAZ Premium Fit para culturismo, fitness y CrossFit.",
+ "desc_en": "Elegance meets discipline. This essential piece redefines athletic style with a minimalist design and an imposing presence. Created for those who value precision in every movement, it offers a perfect balance between aesthetics and functionality. Its flawless cut follows your silhouette, projecting confidence during every workout or moment of rest. A garment designed to endure, crafted made-to-order to ensure exclusivity. Available with worldwide shipping.",
+ "desc_es": "La elegancia se encuentra con la disciplina. Esta pieza esencial redefine el estilo deportivo con un diseño minimalista y una presencia imponente. Creada para quienes valoran la precisión en cada movimiento, ofrece un equilibrio perfecto entre estética y funcionalidad. Su corte impecable acompaña tu silueta, proyectando confianza en cada entrenamiento o momento de descanso. Una prenda diseñada para perdurar, confeccionada bajo demanda para garantizar exclusividad. Disponible con envío a todo el mundo.",
+ "details_en": "· Made-to-order",
+ "details_es": "· Confeccionada bajo demanda",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0f6b6bd44f481a6a0d18d4/209570/148180/dpf-emblem-strength-meets-beauty-2-womens-tee.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0f6b6bd44f481a6a0d18d4/209570/148181/dpf-emblem-strength-meets-beauty-2-womens-tee.jpg?camera_label=back"
@@ -44,9 +58,10 @@
   "printify-6b1c9925b0f79b8c1a09fe68"
  ],
  "material": "",
- "name_en": "Emblem Strength Meets Tee · Red",
- "name_es": "Camiseta Emblem Strength Meets · Rojo",
+ "name_en": "Emblem Strength Meets Beauty Tee",
+ "name_es": "Camiseta Emblem Strength Meets Beauty",
  "needs_review": false,
+ "needs_studio": true,
  "offer": {
   "campaign": "gala-invierno",
   "ends": "2026-12-31",
@@ -57,7 +72,7 @@
  },
  "page": true,
  "price_usd": 35.99,
- "rank": 37,
+ "rank": 242,
  "shipping_usd": 4.95,
  "shipping_worst_usd": 4.95,
  "shop_category": "",

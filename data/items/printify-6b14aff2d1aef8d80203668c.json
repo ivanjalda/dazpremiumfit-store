@@ -1,4 +1,16 @@
 {
+ "ai_cats": [
+  "decor"
+ ],
+ "ai_color": "white",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
+ "ai_material": "not specified",
+ "ai_type": "water bottle",
+ "ai_ver": 2,
+ "art_note": "Clean, functional studio renders. Lacks lifestyle context or high-end lighting depth.",
+ "art_score": 5,
  "atractivo": {
   "criterios": {
    "armonia_color": 7.0,
@@ -22,8 +34,10 @@
  "cg": "printify-6b14aff2d1aef8d80203668c",
  "color": "White",
  "created": "2026-12-06",
- "desc_en": "DPF design for the gym and the street. Each piece is produced only when you order it.",
- "desc_es": "Hecha para entrenar duro. Producida bajo demanda, cómoda y resistente para cada sesión.",
+ "desc_en": "Discipline outweighs motivation. This essential piece from our training collection is designed for those who maintain focus under pressure. With a minimalist design and technical aesthetic, this bottle is the perfect companion for your high-performance sessions. Built to withstand your daily rhythm, it ensures constant hydration with a sober and professional style. Available made to order with worldwide shipping. Elevate your gear with the mark of DAZ Premium Fit.",
+ "desc_es": "La disciplina supera a la motivación. Esta pieza esencial de nuestra colección de entrenamiento está diseñada para quienes mantienen el enfoque bajo presión. Con un diseño minimalista y una estética técnica, esta botella es el compañero perfecto para sus sesiones de alto rendimiento. Construida para resistir el ritmo diario, garantiza hidratación constante con un estilo sobrio y profesional. Disponible bajo pedido con envíos a todo el mundo. Eleve su equipamiento con el sello de DAZ Premium Fit.",
+ "details_en": "· Made to order product.\n· Worldwide shipping available.",
+ "details_es": "· Producto hecho bajo pedido.\n· Envío a todo el mundo.",
  "display_images": [
   "https://images-api.printify.com/mockup/6b14aff2d1aef8d80203668c/76801/24233/immortal-warrior-discipline-over-motivation-10-water-bottle.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b14aff2d1aef8d80203668c/76802/24250/immortal-warrior-discipline-over-motivation-10-water-bottle.jpg?camera_label=front",
@@ -45,12 +59,13 @@
   "productifi-wish4-2808"
  ],
  "material": "",
- "name_en": "Immortal Warrior Discipline Bottle · White",
- "name_es": "Termo Immortal Warrior Discipline · Blanco",
+ "name_en": "Immortal Warrior Water Bottle",
+ "name_es": "Botella Immortal Warrior",
  "needs_review": false,
+ "needs_studio": true,
  "page": true,
  "price_usd": 50.99,
- "rank": 31,
+ "rank": 103,
  "shipping_usd": 7.29,
  "shipping_worst_usd": 8.99,
  "shop_category": "",

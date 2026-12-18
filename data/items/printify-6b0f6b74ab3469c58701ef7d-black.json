@@ -1,4 +1,16 @@
 {
+ "ai_cats": [
+  "decor"
+ ],
+ "ai_color": "Black",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
+ "ai_material": "Metal",
+ "ai_type": "Water Bottle",
+ "ai_ver": 2,
+ "art_note": "Clean studio product shots, though clearly digitally rendered rather than photographed, which limits the premium feel.",
+ "art_score": 6,
  "atractivo": {
   "criterios": {
    "armonia_color": 8.0,
@@ -22,8 +34,10 @@
  "cg": "printify-6b0f6b74ab3469c58701ef7d",
  "color": "Black",
  "created": "2026-12-02",
- "desc_en": "DPF design for the gym and the street. Each piece is produced only when you order it.",
- "desc_es": "Diseño DPF para el gimnasio y para la calle. Cada unidad se fabrica solo cuando la pides.",
+ "desc_en": "Stay hydrated with the precision your training demands. This high-performance bottle combines a minimalist aesthetic with the functionality required for your most intense sessions. Designed to keep pace with your lifestyle, it offers a flawless finish and exceptional durability. Each piece is made to order to ensure the highest quality in every detail. Available with worldwide shipping, it is the essential accessory for those who make no compromises in their athletic gear.",
+ "desc_es": "Manténgase hidratado con la precisión que exige su entrenamiento. Esta botella de alto rendimiento combina una estética minimalista con la funcionalidad necesaria para sus sesiones más intensas. Diseñada para acompañar su ritmo de vida, ofrece un acabado impecable y una durabilidad excepcional. Cada pieza es elaborada bajo pedido para garantizar la máxima calidad en cada detalle. Disponible con envío a todo el mundo, es el complemento esencial para quienes no aceptan concesiones en su equipo deportivo.",
+ "details_en": "· Made to order.\n· Worldwide shipping.",
+ "details_es": "· Fabricada bajo pedido.\n· Envío a todo el mundo.",
  "display_images": [
   "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248813/128126/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=back",
@@ -39,9 +53,10 @@
   "productifi-wish4-2808"
  ],
  "material": "",
- "name_en": "Emblem Train Insane Bottle · Black",
- "name_es": "Termo Emblem Train Insane · Negro",
+ "name_en": "DPF Train Insane Bottle · Black",
+ "name_es": "Botella DPF Train Insane · Negro",
  "needs_review": false,
+ "needs_studio": true,
  "offer": {
   "campaign": "gala-invierno",
   "ends": "2026-12-31",
@@ -52,7 +67,7 @@
  },
  "page": true,
  "price_usd": 47.99,
- "rank": 34,
+ "rank": 94,
  "shipping_usd": 10.99,
  "shipping_worst_usd": 10.99,
  "shop_category": "",

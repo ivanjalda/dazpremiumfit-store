@@ -1,4 +1,16 @@
 {
+ "ai_cats": [
+  "decor"
+ ],
+ "ai_color": "Black",
+ "ai_copy": true,
+ "ai_done": true,
+ "ai_gender": "unisex",
+ "ai_material": "Stainless Steel",
+ "ai_type": "Water Bottle",
+ "ai_ver": 2,
+ "art_note": "Clean, professional studio product photography, though standard in composition.",
+ "art_score": 6,
  "atractivo": {
   "criterios": {
    "armonia_color": 8.0,
@@ -22,8 +34,10 @@
  "cg": "printify-6b10be3f12c8b0f54f1070e8",
  "color": "Black",
  "created": "2026-12-03",
- "desc_en": "DPF design for the gym and the street. Each piece is produced only when you order it.",
- "desc_es": "Diseño DPF para el gimnasio y para la calle. Cada unidad se fabrica solo cuando la pides.",
+ "desc_en": "Stay hydrated with precision and style. This high-performance water bottle embodies the relentless mindset that defines DAZ Premium Fit. Designed for those who demand excellence in every detail of their training, it balances a minimalist aesthetic with impeccable functionality. Its robust construction ensures durability, while the sleek finish integrates seamlessly into your active lifestyle. An essential accessory to maintain focus and intensity, whether in the gym or throughout your daily routine. Available made-to-order with worldwide shipping.",
+ "desc_es": "Manténgase hidratado con precisión y estilo. Esta botella de alto rendimiento encarna la mentalidad de superación constante que define a DAZ Premium Fit. Diseñada para quienes exigen excelencia en cada detalle de su entrenamiento, combina una estética minimalista con una funcionalidad impecable. Su construcción robusta asegura durabilidad, mientras que su acabado elegante se integra perfectamente en su estilo de vida activo. Un accesorio esencial para mantener el enfoque y la intensidad, tanto en el gimnasio como en su rutina diaria. Disponible bajo pedido con envíos a todo el mundo.",
+ "details_en": "· Stainless steel construction\n· Made-to-order product",
+ "details_es": "· Fabricada en acero inoxidable\n· Producto bajo pedido",
  "display_images": [
   "https://images-api.printify.com/mockup/6b10be3f12c8b0f54f1070e8/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
   "https://images-api.printify.com/mockup/6b10be3f12c8b0f54f1070e8/248813/128126/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=back",
@@ -39,9 +53,10 @@
   "productifi-wish4-2808"
  ],
  "material": "",
- "name_en": "Emblem Die Water Bottle · Black",
- "name_es": "Termo Emblem Die Water · Negro",
+ "name_en": "DPF Emblem Water Bottle · Black",
+ "name_es": "Botella DPF Emblem · Negro",
  "needs_review": false,
+ "needs_studio": true,
  "offer": {
   "campaign": "gala-invierno",
   "ends": "2026-12-31",
@@ -52,7 +67,7 @@
  },
  "page": true,
  "price_usd": 47.99,
- "rank": 33,
+ "rank": 89,
  "shipping_usd": 10.99,
  "shipping_worst_usd": 10.99,
  "shop_category": "",
