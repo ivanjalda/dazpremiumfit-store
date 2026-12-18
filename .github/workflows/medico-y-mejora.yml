@@ -63,6 +63,14 @@ jobs:
           python scripts/enlaces_rotos.py || true
           python scripts/velocidad_web.py || true
 
+      - name: 2f. Fichas y catálogos al día con lo que dejó el médico (vuelta 19, 18/12)
+        # el médico cambia qué productos se ven; sin esto la web se publicaba con piezas a la venta sin ficha
+        # (ni en Google, Pinterest ni Meta) y fichas de piezas que el médico ya había retirado
+        run: |
+          python scripts/vigilante.py || true
+          python scripts/feeds_and_pages.py
+          python scripts/portada_es.py || true
+
       - name: 3. Guardar cambios
         id: guardar
         run: |

@@ -489,6 +489,12 @@ def main():
         print(f"aviso guardia suplementos: {e}")
     cat_names = names(load_json("catalog.json", {"menus": []}))
     show = visible(products)
+    # vuelta 19 (18/12): lo que el guardia final de la tienda (catalogo_guardia, en write_web_files) deja fuera
+    # de index.json tampoco tiene ficha ni sale en Google/Pinterest/Meta: tienda y catálogos dicen lo mismo
+    en_tienda = {x.get("id") for x in load_json("index.json", {"products": []}).get("products", [])
+                 if x.get("available", True)}
+    if en_tienda:
+        show = [p for p in show if p["id"] in en_tienda]
     ids = {p["id"] for p in show}
     for p in products:
         p["page"] = p["id"] in ids
