@@ -30338,6 +30338,50 @@
         "llamativo": 2.0
       },
       "fecha": "2026-12-18"
+    },
+    "v3|https://images-api.printify.com/mockup/6b0f7d57ab3469c587020a21/72432/8383/immortal-warrior-stay-hungry-2-compression-tights.jpg?camera_label=back|1|0|0": {
+      "ok": false,
+      "motivo": "El diseño de texto y números está mal alineado, cortado en los bordes y las costuras no coinciden, dando aspecto aficion",
+      "nota": 4.2,
+      "criterios": {
+        "composicion": 3.0,
+        "nitidez": 6.0,
+        "sin_distorsion": 4.0,
+        "encuadre": 4.0,
+        "armonia_color": 5.0,
+        "modelo": 3.0,
+        "llamativo": 4.0
+      },
+      "fecha": "2026-12-18"
+    },
+    "v3|https://images-api.printify.com/mockup/6b0f7d57ab3469c587020a21/72432/8384/immortal-warrior-stay-hungry-2-compression-tights.jpg?camera_label=left-side|1|0|0": {
+      "ok": false,
+      "motivo": "El diseño se corta bruscamente en la costura y el encuadre corta la parte superior e inferior del cuerpo.",
+      "nota": 4.5,
+      "criterios": {
+        "composicion": 4.0,
+        "nitidez": 6.0,
+        "sin_distorsion": 5.0,
+        "encuadre": 3.0,
+        "armonia_color": 5.0,
+        "modelo": 4.0,
+        "llamativo": 4.0
+      },
+      "fecha": "2026-12-18"
+    },
+    "v3|https://images-api.printify.com/mockup/6b0dc6a9f8e9f21d2b0757ef/33862/118009/tough-bitch-bunny-pink-womens-tee.jpg?camera_label=size-chart|0|0|0": {
+      "ok": false,
+      "motivo": "es una tabla de medidas y guía de tallas, no una foto de producto comercial de lujo",
+      "nota": 5.9,
+      "criterios": {
+        "composicion": 4.0,
+        "nitidez": 8.0,
+        "sin_distorsion": 10.0,
+        "encuadre": 5.0,
+        "armonia_color": 5.0,
+        "llamativo": 2.0
+      },
+      "fecha": "2026-12-18"
     }
   }
 }
