@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-17 23:33 UTC",
+  "updated": "2026-12-18 02:59 UTC",
   "totals": {
-    "catalogo": 1444,
-    "a_la_vista": 1304,
-    "disenos_a_la_vista": 1039,
+    "catalogo": 1445,
+    "a_la_vista": 1305,
+    "disenos_a_la_vista": 1040,
     "ocultos": 140,
     "ia_revisados": 1250,
-    "ia_pendientes": 180,
-    "con_boton_de_pago": 1304,
+    "ia_pendientes": 181,
+    "con_boton_de_pago": 1305,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 53,
     "ventas_30_dias": 0,
@@ -25,7 +25,7 @@
       "ocultos": 89
     },
     "Productifi": {
-      "visibles": 206,
+      "visibles": 207,
       "ocultos": 0
     },
     "InterestPrint": {
@@ -38,11 +38,6 @@
     }
   },
   "guard": [
-    {
-      "date": "2026-12-11",
-      "n": 0,
-      "fixes": []
-    },
     {
       "date": "2026-12-12",
       "n": 0,
@@ -70,6 +65,11 @@
     },
     {
       "date": "2026-12-17",
+      "n": 0,
+      "fixes": []
+    },
+    {
+      "date": "2026-12-18",
       "n": 0,
       "fixes": []
     }
@@ -504,132 +504,6 @@
   ],
   "hidden": [
     {
-      "id": "printify-6b10be3f12c8b0f54f1070e8",
-      "n": "Termo Emblem Die Water · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10be3f12c8b0f54f1070e8/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0f6b74ab3469c58701ef7d",
-      "n": "Termo Emblem Train Insane · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0f7d1b57d40efe1c0f357c",
-      "n": "Termo Emblem Train Insane · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0f7d1b57d40efe1c0f357c/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b10f687e8cc31330f009b0c",
-      "n": "Termo Emblem Die Water · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10f687e8cc31330f009b0c/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0e371f52de3f08940e1879",
-      "n": "Termo Immortal Warrior Discipline · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e371f52de3f08940e1879/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b10e87db39962257a101496",
-      "n": "Termo Emblem Die Water · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b110430ee38dcdf870482b3",
-      "n": "Termo Emblem Die Water · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b110430ee38dcdf870482b3/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b18a4409d8513157710fee1-black",
-      "n": "Mochila Immortal Warrior Stay Hungry · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b18a4409d8513157710fee1/242256/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b18a4409d8513157710fee1-dark-grey-black",
-      "n": "Mochila Immortal Warrior Stay Hungry · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b18a4409d8513157710fee1/242257/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b18b295f1d10165df060329-black",
-      "n": "Mochila Immortal Warrior Stay Hungry · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b18b295f1d10165df060329/242256/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b18b295f1d10165df060329-dark-grey-black",
-      "n": "Mochila Immortal Warrior Stay Hungry · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b18b295f1d10165df060329/242257/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0e1b1fdbdcca7fb107d1ea",
-      "n": "Termo Immortal Warrior Discipline · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e1b1fdbdcca7fb107d1ea/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b10cc44b0080b8f790d0e05",
-      "n": "Termo Emblem Die Water · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10cc44b0080b8f790d0e05/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b10da559168ead975109a21",
-      "n": "Termo Emblem Die Water · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b10da559168ead975109a21/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
-      "c": "decor",
-      "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
       "id": "printify-6b0db8c465d44e4fdb0b4e7c",
       "n": "Bolsa de Gimnasio Immortal Tiger Gear · Azul Marino",
       "s": "Printify",
@@ -648,6 +522,15 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b10be3f12c8b0f54f1070e8",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10be3f12c8b0f54f1070e8/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
       "id": "printify-6b0da3ab8423b620e0065202",
       "n": "Camiseta de Manga Larga Immortal Warrior",
       "s": "Printify",
@@ -663,6 +546,15 @@
       "img": "https://images-api.printify.com/mockup/6b0e3732b3dbee13170923ba/24996/103304/immortal-warrior-no-excuses-2-long-sleeve-tee.jpg?camera_label=front",
       "c": "hombre/camiseta",
       "pr": 40.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0f6b74ab3469c58701ef7d",
+      "n": "Termo Emblem Train Insane · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
       "why": "Ya no está en el proveedor"
     },
     {
@@ -702,10 +594,19 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b0e44d1a0fe8901c6061bf5",
-      "n": "Termo Immortal Warrior Discipline · Negro",
+      "id": "printify-6b0f7d1b57d40efe1c0f357c",
+      "n": "Termo Emblem Train Insane · Negro",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e44d1a0fe8901c6061bf5/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "img": "https://images-api.printify.com/mockup/6b0f7d1b57d40efe1c0f357c/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10f687e8cc31330f009b0c",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10f687e8cc31330f009b0c/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
       "c": "decor",
       "pr": 47.99,
       "why": "Ya no está en el proveedor"
@@ -783,10 +684,28 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b0e296b3e54c7dbe705b62b",
+      "id": "printify-6b0e371f52de3f08940e1879",
       "n": "Termo Immortal Warrior Discipline · Negro",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e296b3e54c7dbe705b62b/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "img": "https://images-api.printify.com/mockup/6b0e371f52de3f08940e1879/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10e87db39962257a101496",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10e87db39962257a101496/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b110430ee38dcdf870482b3",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b110430ee38dcdf870482b3/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
       "c": "decor",
       "pr": 47.99,
       "why": "Ya no está en el proveedor"
@@ -810,55 +729,37 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b1754790b3945659f0eb4b2-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Negro",
+      "id": "printify-6b18a4409d8513157710fee1-black",
+      "n": "Mochila Immortal Warrior Stay Hungry · Negro",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b1754790b3945659f0eb4b2/242256/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "img": "https://images-api.printify.com/mockup/6b18a4409d8513157710fee1/242256/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
       "pr": 93.99,
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b1754790b3945659f0eb4b2-dark-grey-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
+      "id": "printify-6b18a4409d8513157710fee1-dark-grey-black",
+      "n": "Mochila Immortal Warrior Stay Hungry · Dark Grey/ Black",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b1754790b3945659f0eb4b2/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "img": "https://images-api.printify.com/mockup/6b18a4409d8513157710fee1/242257/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
       "pr": 93.99,
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b17639970ceb635a100df9d-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Negro",
+      "id": "printify-6b18b295f1d10165df060329-black",
+      "n": "Mochila Immortal Warrior Stay Hungry · Negro",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b17639970ceb635a100df9d/242256/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "img": "https://images-api.printify.com/mockup/6b18b295f1d10165df060329/242256/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
       "pr": 93.99,
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b17639970ceb635a100df9d-dark-grey-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
+      "id": "printify-6b18b295f1d10165df060329-dark-grey-black",
+      "n": "Mochila Immortal Warrior Stay Hungry · Dark Grey/ Black",
       "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b17639970ceb635a100df9d/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b17717b3de8e0524c0c0b9a-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b17717b3de8e0524c0c0b9a/242256/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b17717b3de8e0524c0c0b9a-dark-grey-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b17717b3de8e0524c0c0b9a/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "img": "https://images-api.printify.com/mockup/6b18b295f1d10165df060329/242257/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
       "c": "hombre/bolsos-carteras",
       "pr": 93.99,
       "why": "Ya no está en el proveedor"
@@ -870,6 +771,33 @@
       "img": "https://images-api.printify.com/mockup/6b0e2980509affb3c9003cd5/24996/103304/immortal-warrior-no-excuses-2-long-sleeve-tee.jpg?camera_label=front",
       "c": "hombre/camiseta",
       "pr": 40.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e1b1fdbdcca7fb107d1ea",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e1b1fdbdcca7fb107d1ea/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10cc44b0080b8f790d0e05",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10cc44b0080b8f790d0e05/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10da559168ead975109a21",
+      "n": "Termo Emblem Die Water · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10da559168ead975109a21/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
       "why": "Ya no está en el proveedor"
     },
     {
@@ -969,6 +897,78 @@
       "img": "https://images-api.printify.com/mockup/6b0c83d7ad1e50676208a567/72716/16566/beast-mode-red-cropped-hoodie.jpg?camera_label=front",
       "c": "mujer/chaqueta-sudadera-sueter",
       "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e44d1a0fe8901c6061bf5",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e44d1a0fe8901c6061bf5/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e296b3e54c7dbe705b62b",
+      "n": "Termo Immortal Warrior Discipline · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e296b3e54c7dbe705b62b/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "c": "decor",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b1754790b3945659f0eb4b2-black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1754790b3945659f0eb4b2/242256/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b1754790b3945659f0eb4b2-dark-grey-black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1754790b3945659f0eb4b2/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b17639970ceb635a100df9d-black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b17639970ceb635a100df9d/242256/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b17639970ceb635a100df9d-dark-grey-black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b17639970ceb635a100df9d/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b17717b3de8e0524c0c0b9a-black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Negro",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b17717b3de8e0524c0c0b9a/242256/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b17717b3de8e0524c0c0b9a-dark-grey-black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b17717b3de8e0524c0c0b9a/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
       "why": "Ya no está en el proveedor"
     },
     {
@@ -1772,20 +1772,36 @@
     "CSV leído: wish4.csv",
     "Printify: 1002 piezas leídas",
     "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 65 s",
-    "Productos en catálogo: 1444 · a la vista: 1304 · archivados: 140",
+    "⏱ lectura de proveedores: 66 s",
+    "Productos en catálogo: 1445 · a la vista: 1305 · archivados: 140",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
-    "Campaña activa: gala-invierno · 195 ofertas · 24 regalos",
+    "Campaña activa: gala-invierno · 207 ofertas · 24 regalos",
     "IA: límite gratuito agotado en todos los modelos; sigo en la próxima hora. (gemini-2.5-flash-lite: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Pl)",
-    "IA: 1 productos revisados (fotos, guía de tallas y textos) · quedan 180",
-    "⏱ revisión con IA: 1317 s",
-    "⏱ vigilante: 16 s",
-    "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "IA: 0 productos revisados (fotos, guía de tallas y textos) · quedan 181",
+    "⏱ revisión con IA: 1306 s",
+    "⏱ vigilante: 18 s",
+    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
+    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
+    "⏱ estudio de fotos: 1 s",
+    "Stripe: enlace normal listo para productifi-wish4-2808",
+    "Stripe: enlace de oferta listo para printify-6b135f730248b45b7c0503b2-dark-smoke-grey",
+    "Stripe: enlace de oferta listo para printify-6b13672f7d5c933dc90b3e97-true-royal",
+    "Stripe: enlace de oferta listo para printify-6b13672f7d5c933dc90b3e97-black",
+    "Stripe: enlace de oferta listo para printify-6b135f730248b45b7c0503b2-white",
+    "Stripe: enlace de oferta listo para printify-6b135f730248b45b7c0503b2-black",
+    "Stripe: enlace de oferta listo para printify-6b13672f7d5c933dc90b3e97-white",
+    "Stripe: enlace de oferta listo para printify-6b135f91f302b049260dc85d",
+    "Stripe: enlace de oferta listo para printify-6b136743810e52639207afae",
+    "Stripe: enlace de oferta listo para printify-6b135f730248b45b7c0503b2-true-red",
+    "Stripe: enlace de oferta listo para printify-6b135f730248b45b7c0503b2-true-royal",
+    "Stripe: enlace de oferta listo para printify-6b13672f7d5c933dc90b3e97-dark-smoke-grey",
+    "Stripe: enlace de oferta listo para printify-6b13672f7d5c933dc90b3e97-true-red",
+    "Stripe: 13 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 6 s",
     "Cambio actualizado: 1 USD = 0.9336 EUR",
-    "Campaña activa: gala-invierno · 92 ofertas · 24 regalos",
+    "Campaña activa: gala-invierno · 103 ofertas · 24 regalos",
     "Listo."
   ]
 }
