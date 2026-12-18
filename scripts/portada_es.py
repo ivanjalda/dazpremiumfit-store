@@ -53,10 +53,72 @@ def construir(html, es):
     return h
 
 
+# Nombres cortos para el pie (el título completo de cada página es demasiado largo para una columna).
+CORTO_ES = {
+    "leggings-gym-mujer": "Leggings de gym mujer",
+    "camisetas-gym-hombre": "Camisetas de gym hombre",
+    "sudaderas-y-chaquetas-gym": "Sudaderas de gym",
+    "proteina-y-creatina": "Creatina y proteína whey",
+    "regalos-gym-menos-50": "Regalos de gym por menos de 50 $",
+}
+
+
+def _h1(ruta_html):
+    try:
+        m = re.search(r"<h1[^>]*>([^<]+)", open(ruta_html, encoding="utf-8").read())
+        return m.group(1).strip() if m else ""
+    except OSError:
+        return ""
+
+
+def pie_es(h):
+    """La columna «Shop by search · Buscar» del pie de /es/ llevaba al cliente español a páginas en inglés.
+    Ahora: cada categoría /shop/… se cambia por su versión /es/… (la que la declara con hreflang), se añaden las
+    búsquedas en español /find/…/es/ que existan de verdad y el último enlace lleva a la tienda en inglés.
+    Solo enlaza a páginas que existen en el disco, así nunca deja enlaces rotos."""
+    m = re.search(r'(<div>\s*<h4>)Shop by search · Buscar(</h4>)(.*?)(\s*</div>)', h, re.S)
+    if not m:
+        return h
+    en_a_es = {}
+    base_es = os.path.join(ROOT, "es")
+    for slug in sorted(os.listdir(base_es)) if os.path.isdir(base_es) else []:
+        f = os.path.join(base_es, slug, "index.html")
+        if not os.path.isfile(f):
+            continue
+        alt = re.search(r'hreflang="en" href="https://dazpremiumfit\.com(/shop/[^"]+/)"', open(f, encoding="utf-8").read())
+        if alt:
+            en_a_es[alt.group(1)] = slug
+    enlaces, vistos = [], set()
+
+    def poner(href, texto):
+        if href not in vistos:
+            vistos.add(href)
+            enlaces.append(f'<a href="{href}">{texto}</a>')
+
+    for href, texto in re.findall(r'<a href="([^"]+)">([^<]*)</a>', m.group(3)):
+        dest = href[2:] if href.startswith("..") else href  # «../shop/x/» → «/shop/x/»
+        if dest in en_a_es:
+            slug = en_a_es[dest]
+            poner(f"../es/{slug}/", CORTO_ES.get(slug) or re.split(r"[:—]", _h1(os.path.join(base_es, slug, "index.html")))[0].strip() or texto)
+        elif dest.startswith("/es/") and dest != "/es/":
+            poner(href, texto)
+    base_find = os.path.join(ROOT, "find")
+    for slug in sorted(os.listdir(base_find)) if os.path.isdir(base_find) else []:
+        f = os.path.join(base_find, slug, "es", "index.html")
+        t = _h1(f) if os.path.isfile(f) else ""
+        if t:
+            poner(f"../find/{slug}/es/", t)
+    if os.path.isfile(os.path.join(base_find, "index.html")):
+        poner("../find/", "Todas las búsquedas")
+    poner("../?lang=en", "Shop in English")
+    col = m.group(1) + "Comprar por categoría" + m.group(2) + "\n      " + "\n      ".join(enlaces) + m.group(4)
+    return h[:m.start()] + col + h[m.end():]
+
+
 def main():
     src = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
     os.makedirs(os.path.join(ROOT, "es"), exist_ok=True)
-    out = construir(src, diccionario_es())
+    out = pie_es(construir(src, diccionario_es()))
     open(os.path.join(ROOT, "es", "index.html"), "w", encoding="utf-8").write(out)
     print(f"[portada-es] es/index.html ({len(out) // 1024} KB) rehecha desde la portada en inglés")
 
