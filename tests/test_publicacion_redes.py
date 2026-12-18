@@ -51,6 +51,8 @@ class Base(unittest.TestCase):
                         (revision_redes, "LOGO", os.path.abspath(__file__)),  # cualquier archivo que exista
                         (aprobacion, "vetada_en_github", lambda slot: False),
                         (bot_loop, "git_save", lambda msg: None),
+                        # el juez de fotos (Gemini) no está en las pruebas: aprueba todas
+                        (meta_publisher, "juez_foto", lambda u: True),
                         (meta_publisher, "campaign_cards", lambda items, site: [(p, b"jpg") for p in items]),
                         (meta_publisher, "discover", lambda conf, tok: {**conf, "ig_user_id": "ig1"}),
                         (meta_publisher, "page_token", lambda page, tok: tok),

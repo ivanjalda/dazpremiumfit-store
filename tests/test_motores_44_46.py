@@ -194,11 +194,25 @@ class PickTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp()
         self.old, dz_common.DATA = dz_common.DATA, self.tmp
+        self.old_juez, meta_publisher.juez_foto = meta_publisher.juez_foto, (lambda u: True)  # sin Gemini en pruebas
         self.productos = [prod(f"h{i}", "hombre/camiseta", fam=f"fh{i}") for i in range(8)] + \
                          [prod(f"m{i}", "mujer/leggings", fam=f"fm{i}") for i in range(8)]
 
     def tearDown(self):
         dz_common.DATA = self.old
+        meta_publisher.juez_foto = self.old_juez
+
+    def test_filtro_calidad_descarta_fotos_malas(self):
+        meta_publisher.juez_foto = lambda u: u.endswith("m.jpg")  # solo aprueba las de mujer
+        for p in self.productos:
+            p["display_images"] = [f"https://images-api.printify.com/mockup/{p['id']}/{'m' if p['id'][0] == 'm' else 'h'}.jpg"]
+        out = self.ids()
+        self.assertEqual(len(out), 4)
+        self.assertTrue(all(i.startswith("m") for i in out))
+
+    def test_sin_juez_no_sale_nada(self):
+        meta_publisher.juez_foto = lambda u: None  # no se pudo comprobar: no se publica
+        self.assertEqual(self.ids(), [])
 
     def ids(self, n=4, seed="a"):
         return [p["id"] for p in meta_publisher.pick(self.productos, {"used": [], "log": []}, n, random.Random(seed))]
