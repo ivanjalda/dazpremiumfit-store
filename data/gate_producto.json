@@ -2127,13 +2127,13 @@
     },
     "printify-6b215cdcf39a2e616f0bff8d-white-sole": {
       "v": 1,
-      "estado": "sin_verificar",
+      "estado": "rechazado",
       "motivos": [
-        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+        "logo o diseño diminuto o prenda lisa"
       ],
       "avisos": [],
-      "foto": "https://images-api.printify.com/mockup/6b215cdcf39a2e616f0bff8d/92343/74749/tough-bitch-bunny-violet-womens-training-sneakers.jpg?camera_label=both-angle",
-      "fecha": "2026-12-15",
+      "foto": "https://images-api.printify.com/mockup/6b215cdcf39a2e616f0bff8d/92343/74751/tough-bitch-bunny-violet-womens-training-sneakers.jpg?camera_label=both-back",
+      "fecha": "2026-12-18",
       "precio_fuera_de_banda": false,
       "precio_bloquea": true
     },
@@ -6216,6 +6216,34 @@
         "logo": "correcto",
         "marca_ajena": false
       }
+    },
+    "https://images-api.printify.com/mockup/6b215cdcf39a2e616f0bff8d/92343/74749/tough-bitch-bunny-violet-womens-training-sneakers.jpg?camera_label=both-angle": {
+      "v": 1,
+      "ok": false,
+      "motivo": "logo o diseño diminuto o prenda lisa",
+      "juez": "gemini",
+      "fecha": "2026-12-18",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "pequeno",
+        "marca_ajena": false
+      }
+    },
+    "https://images-api.printify.com/mockup/6b215cdcf39a2e616f0bff8d/92343/74751/tough-bitch-bunny-violet-womens-training-sneakers.jpg?camera_label=both-back": {
+      "v": 1,
+      "ok": false,
+      "motivo": "logo o diseño diminuto o prenda lisa",
+      "juez": "gemini",
+      "fecha": "2026-12-18",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "pequeno",
+        "marca_ajena": false
+      }
     }
   },
   "fuera_de_banda": {
@@ -7275,7 +7303,9 @@
     "fecha": "2026-12-18",
     "seco": false,
     "propuestos": [],
-    "rechazados": [],
+    "rechazados": [
+      "Zapatillas Violet · White Sole → logo o diseño diminuto o prenda lisa"
+    ],
     "sin_verificar": [],
     "aprobados_a_las_24h": [],
     "bloqueados_a_las_24h": []

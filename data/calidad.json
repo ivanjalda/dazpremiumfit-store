@@ -420,17 +420,16 @@
     },
     "2026-12-18": {
       "apartados": {
-        "foto no pasa la revisión": 675,
-        "foto principal cambiada": 2,
-        "repetido": 37,
-        "en espera": 21,
-        "filtro de producto": 7,
+        "foto no pasa la revisión": 676,
+        "foto principal cambiada": 1,
+        "repetido": 34,
+        "en espera": 20,
+        "filtro de producto": 1,
         "esperando tu sí": 0
       },
-      "a_la_vista": 33,
+      "a_la_vista": 84,
       "ejemplos": [
-        "Botella DPF Pr Or Die · Blanco → foto no pasa la revisión: El diseño es un mockup básico sobre un termo y no una prenda textil estampada.",
-        "Top de Compresión Immortal Warrior · Negro → foto no pasa la revisión: el diseño está confinado en un recuadro artificial sobre la camiseta negra, aspecto poco profesional",
+        "Top de Compresión Immortal Warrior · True Royal → foto no pasa la revisión: El diseño está incrustado como un recuadro artificial mal integrado sobre la camiseta, parece un montaje amateur.",
         "Botella Immortal Warrior → foto no pasa la revisión: El producto es un accesorio (botella) y no una prenda textil, y el diseño ocupa una zona central delimitada en lugar de ",
         "Botella Immortal Warrior Lift Heavy → foto no pasa la revisión: Es un mockup básico de botella y la imagen está cortada en los laterales del diseño.",
         "Botella Immortal Warrior Lift Heavy → foto no pasa la revisión: Es un mockup digital genérico, no una prenda textil estampada entera.",
@@ -440,7 +439,8 @@
         "Botella Immortal Warrior Lift Heavy → foto no pasa la revisión: Es un mockup genérico de botella y el diseño no cubre la prenda entera.",
         "Botella Immortal Warrior Lift Heavy → foto no pasa la revisión: Es un render genérico de una botella con una etiqueta rectangular pegada en lugar de una prenda textil estampada entera.",
         "Botella Immortal Warrior → foto no pasa la revisión: Es un mockup básico y el diseño ocupa una pequeña zona central en lugar de cubrir toda la botella.",
-        "Botella Immortal Warrior → foto no pasa la revisión: el producto no es una prenda textil y el diseño está limitado a una etiqueta central"
+        "Botella Immortal Warrior → foto no pasa la revisión: el producto no es una prenda textil y el diseño está limitado a una etiqueta central",
+        "Botella Immortal Warrior → foto no pasa la revisión: El producto es una botella y no una prenda, y el diseño ocupa una zona limitada en lugar de cubrir toda la superficie."
       ]
     }
   },
@@ -449,11 +449,11 @@
     "version": 3,
     "fecha": "2026-12-18",
     "nota_minima": 4.5,
-    "revisados": 769,
-    "de": 769,
+    "revisados": 767,
+    "de": 767,
     "pendientes": 0,
     "vueltas_que_faltan": 0,
-    "nota_media": 5.96,
+    "nota_media": 5.95,
     "ocultos_por_atractivo": 0,
     "frenados": 0,
     "sin_poder_mirar": 0
