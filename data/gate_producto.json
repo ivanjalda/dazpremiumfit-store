@@ -3680,6 +3680,33 @@
       "fecha": "2026-12-18",
       "precio_fuera_de_banda": true,
       "precio_bloquea": false
+    },
+    "printify-6b121d2407f3ab9944053c4e-true-royal": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [
+        "precio 70.99 $ por encima de la banda de EE. UU. para compresion (28–58 $)"
+      ],
+      "foto": "https://images-api.printify.com/mockup/6b121d2407f3ab9944053c4e/157970/146413/immortal-warrior-power-never-rests-3-compression-top.jpg?camera_label=front-side",
+      "fecha": "2026-12-18",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": false
+    },
+    "printify-6b160360bfe5dfd3990b6298-black": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 43.99 $ por encima de la banda de EE. UU. para shorts (22–42 $)",
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b160360bfe5dfd3990b6298/77620/40605/tough-bitch-defined-by-strength-womens-training-shorts.jpg?camera_label=front",
+      "fecha": "2026-12-18",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
     }
   },
   "fotos": {
@@ -7261,6 +7288,20 @@
       "margen": 25.8,
       "motivo": "precio 26.99 $ por debajo de la banda de EE. UU. para leggings/mallas (28–55 $)",
       "fecha": "2026-12-18"
+    },
+    "printify-6b121d2407f3ab9944053c4e-true-royal": {
+      "nombre": "Top de Compresión Immortal Warrior · True Royal",
+      "precio": 70.99,
+      "margen": 20.7,
+      "motivo": "precio 70.99 $ por encima de la banda de EE. UU. para compresion (28–58 $)",
+      "fecha": "2026-12-18"
+    },
+    "printify-6b160360bfe5dfd3990b6298-black": {
+      "nombre": "Shorts de Entrenamiento Immortal Warrior · Negro",
+      "precio": 43.99,
+      "margen": 20.6,
+      "motivo": "precio 43.99 $ por encima de la banda de EE. UU. para shorts (22–42 $)",
+      "fecha": "2026-12-18"
     }
   },
   "ultimo_informe": {
@@ -7303,7 +7344,10 @@
     "fecha": "2026-12-18",
     "seco": false,
     "propuestos": [],
-    "rechazados": [],
+    "rechazados": [
+      "Zapatillas Violet · White Sole → logo o diseño diminuto o prenda lisa",
+      "Shorts de Entrenamiento Immortal Warrior · Negro → precio 43.99 $ por encima de la banda de EE. UU. para shorts (22–42 $); la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+    ],
     "sin_verificar": [],
     "aprobados_a_las_24h": [],
     "bloqueados_a_las_24h": []
