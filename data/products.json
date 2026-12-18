@@ -31866,7 +31866,7 @@
       },
       "hidden": false,
       "score": 12.7,
-      "rank": 32,
+      "rank": 31,
       "img_checked": "2026-12-14",
       "fam": "immortal-warrior-discipline",
       "cg": "printify-6b14aff2d1aef8d80203668c",
@@ -148649,7 +148649,7 @@
         "https://images-api.printify.com/mockup/6b0f7d2b15fe14053105976b/72432/8384/immortal-warrior-born-to-fight-2-compression-tights.jpg?camera_label=left-side",
         "https://images-api.printify.com/mockup/6b0f7d2b15fe14053105976b/72432/8385/immortal-warrior-born-to-fight-2-compression-tights.jpg?camera_label=right-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-02": 67.99,
         "2026-12-03": 67.99,
@@ -148669,9 +148669,9 @@
         "2026-12-17": 67.99,
         "2026-12-18": 67.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 6.91,
-      "rank": 850,
+      "rank": 32,
       "ai_priority": true,
       "img_checked": "2026-12-10",
       "fam": "immortal-warrior-born",
@@ -148754,9 +148754,10 @@
           "llamativo": 3.0
         },
         "v": 3,
-        "fecha": "2026-12-09",
+        "fecha": "2026-12-18",
         "foto": "https://images-api.printify.com/mockup/6b0f7d2b15fe14053105976b/72432/8382/immortal-warrior-born-to-fight-2-compression-tights.jpg?camera_label=front"
-      }
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: El texto está cortado y mal integrado en la costura central de las mallas, aspecto de baja calidad."
     },
     {
       "id": "printify-6b0e44fd9376fbc4db0a1ef2",
@@ -165030,7 +165031,7 @@
       },
       "hidden": false,
       "score": 5.61,
-      "rank": 39,
+      "rank": 38,
       "art_score": 6,
       "art_note": "Clean product render on dark background, but lacks high-end campaign lighting and depth.",
       "needs_studio": true,
@@ -166998,7 +166999,7 @@
       },
       "hidden": false,
       "score": 5.55,
-      "rank": 42,
+      "rank": 41,
       "art_score": 3,
       "art_note": "The image appears as a basic digital render with a generic composited product design against a flat black background.",
       "needs_studio": true,
@@ -185725,7 +185726,7 @@
       },
       "hidden": false,
       "score": 5.14,
-      "rank": 40,
+      "rank": 39,
       "art_score": 6,
       "art_note": "Clean studio product shot on a dark background, simple vector-style rendering.",
       "needs_studio": true,
@@ -199369,7 +199370,7 @@
       },
       "hidden": false,
       "score": 3.0,
-      "rank": 41,
+      "rank": 40,
       "fam": "advanced-whey-protein",
       "cg": "t-advanced-whey-protein-chocolate",
       "look": [
@@ -213379,7 +213380,7 @@
         "https://images-api.printify.com/mockup/6b121d2407f3ab9944053c4e/157969/146413/immortal-warrior-power-never-rests-3-compression-top.jpg?camera_label=front-side",
         "https://images-api.printify.com/mockup/6b121d2407f3ab9944053c4e/157969/146414/immortal-warrior-power-never-rests-3-compression-top.jpg?camera_label=back-side"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-04": 70.99,
         "2026-12-05": 70.99,
@@ -213397,9 +213398,9 @@
         "2026-12-17": 70.99,
         "2026-12-18": 70.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 2.07,
-      "rank": 1277,
+      "rank": 42,
       "badge": "new",
       "ai_priority": true,
       "img_checked": "2026-12-12",
@@ -213472,7 +213473,22 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/9B64gA4UY12c3Ui4ai1hj2L"
-      }
+      },
+      "atractivo": {
+        "nota": 6.0,
+        "criterios": {
+          "composicion": 6.0,
+          "nitidez": 7.0,
+          "sin_distorsion": 7.0,
+          "encuadre": 7.0,
+          "armonia_color": 4.0,
+          "llamativo": 4.0
+        },
+        "v": 3,
+        "fecha": "2026-12-18",
+        "foto": "https://images-api.printify.com/mockup/6b121d2407f3ab9944053c4e/157969/146413/immortal-warrior-power-never-rests-3-compression-top.jpg?camera_label=front-side"
+      },
+      "hidden_reason": "calidad: foto no pasa la revisión: Estampado en recuadro negro no integrado que parece de baja calidad."
     },
     {
       "id": "printify-6b0e2942ec79e9c1cb0dd2ee",
