@@ -90,6 +90,12 @@ jobs:
       - name: 4. Enviar los pedidos nuevos a los talleres
         run: python scripts/order_router.py
 
+      - name: 4b. Vigilante de pedidos y proveedores (avisa si algo impide servir pedidos solo)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/vigilante_pedidos.py
+
       - name: 5. Guardar cambios
         run: |
           git config user.name "dpf-bot"

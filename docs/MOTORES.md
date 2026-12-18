@@ -30,6 +30,7 @@ Actualizado el 08/12/2026. Hay **46 motores activos** y 2 programados apagados h
 | 3 | Fábrica de diseños | crea prendas nuevas con las plantillas de la marca | design_factory.py | cada hora | data/disenos.json |
 | 4 | Estudio de diseño | diseños propios por línea (tigre y conejita) | design_studio.py | cada hora | data/design_studio.json |
 | 5 | Enrutador de pedidos | pago → taller sin duplicados → correo al cliente | order_router.py | cada hora | data/pedidos_procesados.json |
+| 5b | Vigilante de pedidos | avisa si faltan llaves, la tienda de Printify/Printful falla, hay pagos sin enviar o el motor horario no corre | vigilante_pedidos.py | cada hora | data/vigilante_pedidos.json |
 | 6 | Escaparates | páginas de producto y catálogos de Google, Bing, Pinterest y Meta | feeds_and_pages.py | cada hora | feeds/catalogo-*.xml |
 | 7 | Fichas de plataformas | Amazon, Walmart, Target, eBay y TikTok Shop | fichas_plataformas.py | diario | data/fichas_plataformas.json |
 | 8 | Ajustes de tienda | reglas de tienda deportiva | dpf_settings.py | en cada vuelta | data/config.json → store_rules |
