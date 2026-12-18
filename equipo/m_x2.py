@@ -490,7 +490,12 @@ KW_NO_FIND = {"home decor"}
 
 # Versión en español de /find/ (turno 17/12 19:13): solo se publica si la búsqueda tiene su nombre en español aquí
 # (nada de traducción automática). La página vive en /find/<slug>/es/ y se retira junto con la inglesa.
-KW_ES = {"men's t-shirts": "Camisetas de hombre", "women's tops and blouses": "Tops y blusas de mujer"}
+KW_ES = {"men's t-shirts": "Camisetas de hombre", "women's tops and blouses": "Tops y blusas de mujer", "gifts for her under $50": "Regalos para ella de menos de $50", "gifts for him under $50": "Regalos para él de menos de $50"}
+# Páginas de regalo por precio (turno 18/12 09:13, motor paginas_long_tail: «gifts for her/him under $50» sin página).
+# Solo piezas reales a la venta del género indicado y con precio <= tope; sin promesas de llegada para Navidad.
+REGALOS = {"gifts for her under $50": ("women", 50), "gifts for him under $50": ("men", 50)}
+AVISO_REGALO = {"en": "Made to order: allow 2–7 business days to make it plus 5–15 business days of tracked delivery, so order early for birthdays or Valentine's Day.",
+                "es": "Hecho bajo pedido: cuenta 2–7 días laborables de fabricación y 5–15 de entrega con seguimiento; pide con tiempo para cumpleaños o San Valentín."}
 # Respuestas con el mismo texto que ya usan las páginas /es/ y las políticas de la tienda.
 FAQ_ES = {"How long does delivery take?": ("¿Cuánto tarda en llegar?", "Cada pieza se hace bajo pedido en 2–7 días laborables y se envía con seguimiento. La entrega suele tardar 5–15 días laborables."),
           "Can I return it?": ("¿Puedo devolverla?", "Si llega dañada, defectuosa o equivocada, escribe a info@dazpremiumfit.com en los 30 días siguientes a la entrega: te enviamos otra gratis o te devolvemos el dinero. Al ser piezas hechas bajo pedido, no se aceptan devoluciones por cambio de opinión o de talla."),
@@ -508,7 +513,10 @@ def _pagina_es(slug, e, ps, estado):
     t = f"{h1} | {m['nombre_corto']}"[:65]
     d = f"Compra {h1.lower()} en {m['nombre']}. Envío gratis con seguimiento. {len(ps)} piezas desde ${min(precios):.2f}."[:160]
     faq = [FAQ_ES[q] for q, _ in e["faq"] if q in FAQ_ES]
-    intro = (f"{len(ps)} piezas de {h1.lower()}, de ${min(precios):.2f} a ${max(precios):.2f}. Cada pieza se hace bajo pedido para {m['nombre']} y se envía con seguimiento.")
+    if e["kw"].lower() in REGALOS:
+        intro = f"{len(ps)} ideas de regalo reales, de ${min(precios):.2f} a ${max(precios):.2f}. {AVISO_REGALO['es']}"
+    else:
+        intro = (f"{len(ps)} piezas de {h1.lower()}, de ${min(precios):.2f} a ${max(precios):.2f}. Cada pieza se hace bajo pedido para {m['nombre']} y se envía con seguimiento.")
     rel = [f'<a href="/find/{k}/es/">{esc(KW_ES[v["kw"].lower()])}</a>' for k, v in list(estado.items())[:6] if k != slug and v["kw"].lower() in KW_ES]
     cuerpo = (f"<p>{esc(intro)}</p>{_tarjetas(ps, 'es')}" + (("<h2>Preguntas frecuentes</h2>" + "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq)) if faq else "")
               + (f"<p>Relacionado: {' · '.join(rel)}</p>" if rel else "") + '<p><a class="btn btn-solid" href="/es/">Ver toda la tienda en español</a></p>')
@@ -528,6 +536,13 @@ def _kw_de(p):
 def _rellenar(kw, ids, byid):
     """Si una página se queda con menos de 4 piezas visibles, la completa con piezas reales de la misma
     búsqueda que están hoy a la venta (en vez de retirarla), hasta 8."""
+    if kw.lower() in REGALOS:
+        gen, tope = REGALOS[kw.lower()]
+        ok = lambda p: genero(p["cat"]) == gen and 0 < p["price"] <= tope
+        ps = [byid[i] for i in ids if i in byid and ok(byid[i])]
+        vistos = {p["id"] for p in ps}
+        extra = sorted([p for p in byid.values() if p["id"] not in vistos and ok(p)], key=puntos, reverse=True)
+        return (ps + extra)[:12]
     ps = [byid[i] for i in ids if i in byid]
     if len(ps) >= 4:
         return ps
@@ -555,6 +570,8 @@ def _tiendas_shop():
 def landings_publicar():
     m = marca()
     borr = (leer("equipo/propuestas/landings_borradores.json", {}) or {}).get("paginas", [])
+    faq_base = next((b["faq"] for b in borr if b.get("faq")), [])
+    borr = borr + [{"kw": k, "faq": faq_base, "productos": []} for k in REGALOS if k not in {b["kw"].lower() for b in borr}]
     estado = leer("equipo/memoria/landings_publicadas.json", {}) or {}
     byid = {p["id"]: p for p in _vendibles()}
     titulos_existentes = {meta_de(h)["title"].lower() for k, h in todas().items() if not k.startswith("find/")}
@@ -593,7 +610,7 @@ def landings_publicar():
         ORD = ["XXS", "XS", "S", "M", "L", "XL", "2XL", "3XL", "4XL", "5XL"]
         tallas = sorted({x for p in ps for x in (p["sizes"] or []) if x in ORD}, key=ORD.index)
         intro = (f"Browse {len(ps)} {e['kw']}: prices from ${min(precios):.2f} to ${max(precios):.2f}" + (f", in {', '.join(colores[:4])}" if colores else "") + (f", sizes {tallas[0]} to {tallas[-1]}" if len(tallas) > 1 else "") +
-                 f". Every piece is made to order for {m['nombre']} and ships with tracking.")
+                 (f". {AVISO_REGALO['en']}" if e["kw"].lower() in REGALOS else f". Every piece is made to order for {m['nombre']} and ships with tracking."))
         cuerpo = f"<p>{esc(intro)}</p>{_tarjetas(ps)}<h2>Frequently asked questions</h2>{faq_html}<p>Related: " + " · ".join(f'<a href="/find/{k}/">{esc(v["h1"])}</a>' for k, v in list(estado.items())[:6] if k != slug) + "</p><p><a class=\"btn btn-solid\" href=\"/?lang=en&amp;cur=USD\">See the full shop · Ver toda la tienda</a></p>"
         ld = [_lista_ld(ps, e["h1"], url), _migas(e["h1"], url), {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in e["faq"]]}]
         url_es = _pagina_es(slug, e, ps, estado)
