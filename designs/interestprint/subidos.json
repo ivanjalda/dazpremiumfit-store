@@ -2,21 +2,25 @@
  "api": {
   "estado": "error",
   "probadas": {
+   "goods/create": {
+    "cuando": "2026-12-18 13:52:04",
+    "respuesta": "HTTP 200, no es JSON (falta en su servidor: goodsApiModel.php)"
+   },
    "product/add": {
-    "cuando": "2026-12-17 14:19:59",
+    "cuando": "2026-12-18 13:50:02",
     "respuesta": "HTTP 200, no es JSON (falta en su servidor: productApiModel.php)"
    },
    "product/create": {
-    "cuando": "2026-12-17 14:19:59",
+    "cuando": "2026-12-18 13:50:02",
     "respuesta": "HTTP 200, no es JSON (falta en su servidor: productApiModel.php)"
    },
    "products/create": {
-    "cuando": "2026-12-17 14:22:38",
+    "cuando": "2026-12-18 13:51:03",
     "respuesta": "HTTP 200, no es JSON (falta en su servidor: productsApiModel.php)"
    }
   },
-  "ruta_probada": "goods/create",
-  "ultima_prueba": "2026-12-17 14:23:38",
+  "ruta_probada": "design/create",
+  "ultima_prueba": "2026-12-18 13:53:05",
   "ultimo_error": "HTTP 0: error de conexión: URLError"
  },
  "creados": {},
