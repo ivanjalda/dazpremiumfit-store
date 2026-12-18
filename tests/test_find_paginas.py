@@ -78,3 +78,14 @@ def test_regalos_tienen_nombre_en_espanol_y_aviso_de_plazo():
     for kw in m_x2.REGALOS:
         assert kw in m_x2.KW_ES
     assert "Christmas" not in m_x2.AVISO_REGALO["en"] and "Navidad" not in m_x2.AVISO_REGALO["es"]
+
+
+def test_san_valentin_aviso_honesto_y_temporada():
+    import importlib, sys, os
+    from datetime import date
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "equipo"))
+    m = importlib.import_module("m_x2")
+    assert "January 12" in m._aviso_valentin("en", date(2026, 12, 18))
+    assert "12 de enero" in m._aviso_valentin("es", date(2026, 12, 18))
+    assert "after February 14" in m._aviso_valentin("en", date(2027, 1, 30))
+    assert m._valentin_activo(date(2026, 12, 18)) and not m._valentin_activo(date(2027, 2, 20))
