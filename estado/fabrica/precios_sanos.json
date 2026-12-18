@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "1443 productos con precio dudoso (solo aviso: no se cambia ningún precio ni Stripe)",
+ "resumen": "1445 productos con precio dudoso (solo aviso: no se cambia ningún precio ni Stripe)",
  "acciones": [
   "Revisar esos precios en el origen del catálogo"
  ],
@@ -12,12 +12,12 @@
   "printify-6b215cd185d1fdff2c02d1af-black-sole (sin precio numérico)",
   "printify-6b215cd185d1fdff2c02d1af-white-sole (sin precio numérico)",
   "printify-6b215cdcf39a2e616f0bff8d-black-sole (sin precio numérico)",
-  "printify-6b215cdcf39a2e616f0bff8d-white-sole (sin precio numérico)"
+  "productifi-wish4-2808 (sin precio numérico)"
  ],
- "n": 1443,
+ "n": 1445,
  "segundos": 0.07,
  "rol": "Analista de Datos",
  "motor": "precios_sanos",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo de Motores · DAZ Premium Fit, Analista de Datos"
 }

@@ -1,23 +1,10 @@
 {
- "estado": "aviso",
- "resumen": "9 enlaces internos rotos en shop",
- "acciones": [
-  "Corregir o quitar los enlaces que apuntan a páginas que no existen"
- ],
- "muestra": [
-  "shop/creatine-whey-protein/index.html -> ../../shop/mens-compression-tights/",
-  "shop/gym-accessories/index.html -> ../../shop/mens-compression-tights/",
-  "shop/gym-gifts-under-50/index.html -> ../../shop/mens-compression-tights/",
-  "shop/gym-hoodies-and-jackets/index.html -> ../../shop/mens-compression-tights/",
-  "shop/mens-bodybuilding-gym-shirts/index.html -> ../../shop/mens-compression-tights/",
-  "shop/tiger-gym-apparel/index.html -> ../../shop/mens-compression-tights/",
-  "shop/training-sneakers/index.html -> ../../shop/mens-compression-tights/",
-  "shop/womens-gym-leggings/index.html -> ../../shop/mens-compression-tights/"
- ],
- "n": 9,
+ "estado": "ok",
+ "resumen": "Sin enlaces internos rotos en shop",
+ "n": 0,
  "segundos": 0.0,
  "rol": "Ingeniería Web",
  "motor": "enlaces_rotos_shop",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo de Motores · DAZ Premium Fit, Ingeniería Web"
 }
