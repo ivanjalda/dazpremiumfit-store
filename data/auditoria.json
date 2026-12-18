@@ -1,8 +1,25 @@
 {
-  "fecha": "2026-12-18T03:03+00:00",
-  "articulos": 560,
-  "excluir": [],
-  "motivos": {},
+  "fecha": "2026-12-18T04:03+00:00",
+  "articulos": 572,
+  "excluir": [
+    "interestprint-immortal-warrior-3-mens-all-over-print-tank-top-model-t57",
+    "productifi-wish4-2808"
+  ],
+  "motivos": {
+    "printify-6b21e1a2b4badc5d670b6f9d-black": [
+      "pieza oculta en la tienda"
+    ],
+    "productifi-wish4-2808": [
+      "la foto principal no carga",
+      "pieza oculta en la tienda"
+    ],
+    "printify-6b215cd75232263a2e00923b-white-sole": [
+      "pieza oculta en la tienda"
+    ],
+    "interestprint-immortal-warrior-3-mens-all-over-print-tank-top-model-t57": [
+      "nombra otra marca (supreme)"
+    ]
+  },
   "redes_piezas_retiradas": [
     {
       "fecha": "2026-12-01",
@@ -235,7 +252,7 @@
   ],
   "fuera": {
     "robots_google": true,
-    "catalogo_publicado": 280
+    "catalogo_publicado": 286
   },
   "fotos_ok": {
     "https://images-api.printify.com/mockup/6b135f6f1fc560002406be14/261737/160248/immortal-warrior-discipline-over-motivation-6-long-sleeve-tee.jpg?camera_label=front": "2026-12-07",
