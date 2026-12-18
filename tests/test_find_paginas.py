@@ -62,3 +62,19 @@ def test_version_es_con_hreflang_y_sin_traduccion_inventada():
 
 def test_faq_es_coincide_con_la_politica():
     assert "no se aceptan devoluciones por cambio de opinión o de talla" in m_x2.FAQ_ES["Can I return it?"][1]
+
+
+def test_regalos_solo_genero_y_precio_tope(monkeypatch):
+    monkeypatch.setattr(m_x2, "genero", lambda c: c)
+    byid = {"a": {"id": "a", "cat": "women", "price": 49.99, "art": 0, "rank": 1, "created": "2026-01-01"},
+            "b": {"id": "b", "cat": "women", "price": 50.01, "art": 0, "rank": 1, "created": "2026-01-01"},
+            "c": {"id": "c", "cat": "men", "price": 20.0, "art": 0, "rank": 1, "created": "2026-01-01"},
+            "d": {"id": "d", "cat": "women", "price": 30.0, "art": 5, "rank": 1, "created": "2026-01-01"}}
+    ids = [p["id"] for p in m_x2._rellenar("gifts for her under $50", ["b", "a"], byid)]
+    assert ids == ["a", "d"]
+
+
+def test_regalos_tienen_nombre_en_espanol_y_aviso_de_plazo():
+    for kw in m_x2.REGALOS:
+        assert kw in m_x2.KW_ES
+    assert "Christmas" not in m_x2.AVISO_REGALO["en"] and "Navidad" not in m_x2.AVISO_REGALO["es"]
