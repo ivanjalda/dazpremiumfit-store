@@ -490,10 +490,40 @@ KW_NO_FIND = {"home decor"}
 
 # Versión en español de /find/ (turno 17/12 19:13): solo se publica si la búsqueda tiene su nombre en español aquí
 # (nada de traducción automática). La página vive en /find/<slug>/es/ y se retira junto con la inglesa.
-KW_ES = {"men's t-shirts": "Camisetas de hombre", "women's tops and blouses": "Tops y blusas de mujer", "gifts for her under $50": "Regalos para ella de menos de $50", "gifts for him under $50": "Regalos para él de menos de $50"}
+KW_ES = {"men's t-shirts": "Camisetas de hombre", "women's tops and blouses": "Tops y blusas de mujer", "gifts for her under $50": "Regalos para ella de menos de $50", "gifts for him under $50": "Regalos para él de menos de $50",
+         "gifts for her under $30": "Regalos para ella de menos de $30", "gifts for him under $30": "Regalos para él de menos de $30",
+         "valentine's day gifts for her": "Regalos de San Valentín para ella", "valentine's day gifts for him": "Regalos de San Valentín para él"}
 # Páginas de regalo por precio (turno 18/12 09:13, motor paginas_long_tail: «gifts for her/him under $50» sin página).
 # Solo piezas reales a la venta del género indicado y con precio <= tope; sin promesas de llegada para Navidad.
-REGALOS = {"gifts for her under $50": ("women", 50), "gifts for him under $50": ("men", 50)}
+REGALOS = {"gifts for her under $50": ("women", 50), "gifts for him under $50": ("men", 50),
+           # vuelta 18 (18/12): menos de 30 $ y San Valentín (este solo del 15/12 al 14/02; después se retira solo)
+           "gifts for her under $30": ("women", 30), "gifts for him under $30": ("men", 30),
+           "valentine's day gifts for her": ("women", 999), "valentine's day gifts for him": ("men", 999)}
+VALENTIN = {"valentine's day gifts for her", "valentine's day gifts for him"}
+
+
+def _valentin_activo(hoy=None):
+    d = (hoy or datetime.strptime(HOY, "%Y-%m-%d")).date() if not hasattr(hoy, "year") or isinstance(hoy, datetime) else hoy
+    return (d.month == 12 and d.day >= 15) or d.month == 1 or (d.month == 2 and d.day <= 14)
+
+
+def _aviso_valentin(lang, hoy=None):
+    """Aviso honesto con el último día para pedir y recibirlo antes del 14/02 (22 laborables, festivos de EE. UU.)."""
+    import sys as _s
+    _s.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+    from calendario_campanas import ultimo_dia_para_pedir
+    from datetime import date as _d
+    d = hoy or datetime.strptime(HOY, "%Y-%m-%d").date()
+    anio = d.year + (1 if d.month == 12 else 0)
+    limite = ultimo_dia_para_pedir(_d(anio, 2, 14))
+    meses = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+    if d <= limite:
+        return (f"Made to order (2–7 business days) plus 5–15 business days of tracked delivery: order by {limite.strftime('%B')} {limite.day} to have it before Valentine's Day."
+                if lang == "en" else
+                f"Hecho bajo pedido (2–7 días laborables) y 5–15 laborables de entrega con seguimiento: pide antes del {limite.day} de {meses[limite.month - 1]} para tenerlo antes de San Valentín.")
+    return ("Ordered today it may arrive after February 14 (made to order + 5–15 business days of delivery): a gift for the rest of the season."
+            if lang == "en" else
+            "Si lo pides hoy puede llegar después del 14 de febrero (hecho bajo pedido + 5–15 laborables de entrega): un regalo para el resto de la temporada.")
 AVISO_REGALO = {"en": "Made to order: allow 2–7 business days to make it plus 5–15 business days of tracked delivery, so order early for birthdays or Valentine's Day.",
                 "es": "Hecho bajo pedido: cuenta 2–7 días laborables de fabricación y 5–15 de entrega con seguimiento; pide con tiempo para cumpleaños o San Valentín."}
 # Respuestas con el mismo texto que ya usan las páginas /es/ y las políticas de la tienda.
@@ -514,7 +544,8 @@ def _pagina_es(slug, e, ps, estado):
     d = f"Compra {h1.lower()} en {m['nombre']}. Envío gratis con seguimiento. {len(ps)} piezas desde ${min(precios):.2f}."[:160]
     faq = [FAQ_ES[q] for q, _ in e["faq"] if q in FAQ_ES]
     if e["kw"].lower() in REGALOS:
-        intro = f"{len(ps)} ideas de regalo reales, de ${min(precios):.2f} a ${max(precios):.2f}. {AVISO_REGALO['es']}"
+        aviso = _aviso_valentin("es") if e["kw"].lower() in VALENTIN else AVISO_REGALO["es"]
+        intro = f"{len(ps)} ideas de regalo reales, de ${min(precios):.2f} a ${max(precios):.2f}. {aviso}"
     else:
         intro = (f"{len(ps)} piezas de {h1.lower()}, de ${min(precios):.2f} a ${max(precios):.2f}. Cada pieza se hace bajo pedido para {m['nombre']} y se envía con seguimiento.")
     rel = [f'<a href="/find/{k}/es/">{esc(KW_ES[v["kw"].lower()])}</a>' for k, v in list(estado.items())[:6] if k != slug and v["kw"].lower() in KW_ES]
@@ -571,7 +602,8 @@ def landings_publicar():
     m = marca()
     borr = (leer("equipo/propuestas/landings_borradores.json", {}) or {}).get("paginas", [])
     faq_base = next((b["faq"] for b in borr if b.get("faq")), [])
-    borr = borr + [{"kw": k, "faq": faq_base, "productos": []} for k in REGALOS if k not in {b["kw"].lower() for b in borr}]
+    borr = borr + [{"kw": k, "faq": faq_base, "productos": []} for k in REGALOS
+                   if k not in {b["kw"].lower() for b in borr} and (k not in VALENTIN or _valentin_activo())]
     estado = leer("equipo/memoria/landings_publicadas.json", {}) or {}
     byid = {p["id"]: p for p in _vendibles()}
     titulos_existentes = {meta_de(h)["title"].lower() for k, h in todas().items() if not k.startswith("find/")}
@@ -598,7 +630,7 @@ def landings_publicar():
     for slug, e in list(estado.items()):
         ps = _rellenar(e["kw"], e["ids"], byid)
         e["ids"] = [p["id"] for p in ps]
-        if len(ps) < 4 or e["kw"].lower() in KW_NO_FIND:  # sin piezas suficientes: la página se retira sola
+        if len(ps) < 4 or e["kw"].lower() in KW_NO_FIND or (e["kw"].lower() in VALENTIN and not _valentin_activo()):  # sin piezas o fuera de temporada: se retira sola
             shutil.rmtree(ruta("find", slug), ignore_errors=True)
             del estado[slug]
             retiradas += 1
@@ -610,7 +642,7 @@ def landings_publicar():
         ORD = ["XXS", "XS", "S", "M", "L", "XL", "2XL", "3XL", "4XL", "5XL"]
         tallas = sorted({x for p in ps for x in (p["sizes"] or []) if x in ORD}, key=ORD.index)
         intro = (f"Browse {len(ps)} {e['kw']}: prices from ${min(precios):.2f} to ${max(precios):.2f}" + (f", in {', '.join(colores[:4])}" if colores else "") + (f", sizes {tallas[0]} to {tallas[-1]}" if len(tallas) > 1 else "") +
-                 (f". {AVISO_REGALO['en']}" if e["kw"].lower() in REGALOS else f". Every piece is made to order for {m['nombre']} and ships with tracking."))
+                 (f". {_aviso_valentin('en') if e['kw'].lower() in VALENTIN else AVISO_REGALO['en']}" if e["kw"].lower() in REGALOS else f". Every piece is made to order for {m['nombre']} and ships with tracking."))
         cuerpo = f"<p>{esc(intro)}</p>{_tarjetas(ps)}<h2>Frequently asked questions</h2>{faq_html}<p>Related: " + " · ".join(f'<a href="/find/{k}/">{esc(v["h1"])}</a>' for k, v in list(estado.items())[:6] if k != slug) + "</p><p><a class=\"btn btn-solid\" href=\"/?lang=en&amp;cur=USD\">See the full shop · Ver toda la tienda</a></p>"
         ld = [_lista_ld(ps, e["h1"], url), _migas(e["h1"], url), {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in e["faq"]]}]
         url_es = _pagina_es(slug, e, ps, estado)
