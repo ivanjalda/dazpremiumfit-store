@@ -1,9 +1,9 @@
 {
  "motor": "evolucion",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "firma": "— Podium · equipo de BETELGEUSE (DAZ Premium Fit)",
  "estado": "ok",
- "resumen": "6 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
+ "resumen": "7 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
  "sustituciones": [
   {
    "unidad": "contacto_marca",
@@ -38,7 +38,7 @@
   {
    "unidad": "imagenes_vivas",
    "tipo": "motor",
-   "score": 72,
+   "score": 71,
    "area": "Datos y producto",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -48,16 +48,11 @@
   {
    "unidad": "embudo_dispositivo_fuente",
    "tipo": "motor",
-   "score": 74,
+   "score": 73,
    "area": "Ventas y conversión",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
-   "sustitutos": [
-    {
-     "id": "ofertas_de_entrada",
-     "idea": "Diseñar una oferta de entrada gratuita que lleve al plan de pago (solo propuesta, sin tocar precios)"
-    }
-   ],
+   "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   },
   {
@@ -69,14 +64,24 @@
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
    "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "tienda-cada-hora.yml",
+   "tipo": "workflow",
+   "score": 50,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   }
  ],
  "huecos": [],
  "cobertura_por_area": {
-  "SEO y páginas nuevas": 76,
-  "Ventas y conversión": 117,
+  "SEO y páginas nuevas": 84,
+  "Ventas y conversión": 118,
   "Captación por email": 23,
-  "Redes sociales": 51,
+  "Redes sociales": 58,
   "Marketplaces y afiliados": 8,
   "Comunidad y soporte": 26,
   "Datos y producto": 35,

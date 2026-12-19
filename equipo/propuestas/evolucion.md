@@ -1,4 +1,4 @@
-# Evolución del equipo de motores · 2026-12-18
+# Evolución del equipo de motores · 2026-12-19
 
 > PROPUESTA (no se aplica sola, no se borra ningún motor). — Podium · equipo de BETELGEUSE (DAZ Premium Fit)
 
@@ -8,10 +8,10 @@ Basado en `estado/aprendizaje.json` (puntuación de utilidad en las últimas 30 
 - **contacto_marca** (motor, 68/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 - **privacidad_coherencia** (motor, 68/100, área: Calidad y cumplimiento). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 - **traduccion_paridad** (motor, 68/100, área: Mercados e idiomas). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **imagenes_vivas** (motor, 72/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **embudo_dispositivo_fuente** (motor, 74/100, área: Ventas y conversión). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-  - Sustituto posible `ofertas_de_entrada`: Diseñar una oferta de entrada gratuita que lleve al plan de pago (solo propuesta, sin tocar precios)
+- **imagenes_vivas** (motor, 71/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **embudo_dispositivo_fuente** (motor, 73/100, área: Ventas y conversión). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 - **medico-y-mejora.yml** (workflow, 50/100, área: Fiabilidad y coste). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **tienda-cada-hora.yml** (workflow, 50/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 
 ## Motores nuevos propuestos hoy para los huecos
 - Todas las áreas tienen al menos 3 motores.
@@ -32,5 +32,6 @@ Basado en `estado/aprendizaje.json` (puntuación de utilidad en las últimas 30 
 - `prueba_titulares` (2026-12-17): Probar dos titulares por página clave y quedarse con el que más clics lleva al botón principal
 - `objeciones_faq` (2026-12-17): Convertir las dudas más repetidas del asistente en preguntas frecuentes visibles junto al botón de compra
 - `fichas_sin_venta` (2026-12-17): Detectar fichas con visitas y sin ventas para proponer mejoras de foto y descripción
+- `ofertas_de_entrada` (2026-12-18): Diseñar una oferta de entrada gratuita que lleve al plan de pago (solo propuesta, sin tocar precios)
 
 — Podium · equipo de BETELGEUSE (DAZ Premium Fit)
