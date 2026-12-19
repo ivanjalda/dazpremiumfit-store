@@ -3,7 +3,7 @@
  "repo": "dazpremiumfit-store",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-18T21:53:03+00:00",
+ "actualizado": "2026-12-19T03:48:19+00:00",
  "dominio": "dazpremiumfit.com",
  "web": {
   "responde": true,
@@ -79,22 +79,27 @@
  "ejecuciones": {
   "publicar-redes.yml": {
    "resultado": "success",
-   "fecha": "2026-12-18T21:23:31Z",
-   "fallos_recientes": 0
-  },
-  "bot-telegram.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T21:25:58Z",
+   "fecha": "2026-12-19T03:37:30Z",
    "fallos_recientes": 0
   },
   "medico-y-mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T21:51:15Z",
+   "resultado": "cancelled",
+   "fecha": "2026-12-19T03:36:43Z",
    "fallos_recientes": 0
   },
   "tienda-cada-hora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-18T21:24:03Z",
+   "fecha": "2026-12-19T03:38:01Z",
+   "fallos_recientes": 0
+  },
+  "bot-telegram.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T03:21:07Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T21:53:08Z",
    "fallos_recientes": 0
   },
   "equipo-diario.yml": {
@@ -105,11 +110,6 @@
   "aprendizaje.yml": {
    "resultado": "success",
    "fecha": "2026-12-18T19:13:35Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T17:40:27Z",
    "fallos_recientes": 0
   },
   "publicar-web.yml": {
@@ -125,16 +125,6 @@
   "interestprint-subida.yml": {
    "resultado": "success",
    "fecha": "2026-12-18T13:53:21Z",
-   "fallos_recientes": 0
-  },
-  "motor-diario.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T11:54:08Z",
-   "fallos_recientes": 0
-  },
-  "fabrica-motores.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T08:43:24Z",
    "fallos_recientes": 0
   }
  },
