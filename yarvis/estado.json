@@ -3,7 +3,7 @@
  "repo": "dazpremiumfit-store",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-19T04:59:15+00:00",
+ "actualizado": "2026-12-19T10:50:20+00:00",
  "dominio": "dazpremiumfit.com",
  "web": {
   "responde": true,
@@ -79,52 +79,47 @@
  "ejecuciones": {
   "publicar-redes.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T04:12:59Z",
+   "fecha": "2026-12-19T10:19:23Z",
    "fallos_recientes": 0
   },
-  "director-yarvis.yml": {
+  "publicar-web.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T03:48:24Z",
+   "fecha": "2026-12-19T10:02:38Z",
    "fallos_recientes": 0
   },
   "tienda-cada-hora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T04:13:27Z",
+   "fecha": "2026-12-19T10:19:41Z",
    "fallos_recientes": 0
   },
   "medico-y-mejora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T04:43:56Z",
+   "fecha": "2026-12-19T10:49:01Z",
    "fallos_recientes": 0
   },
   "bot-telegram.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T04:12:04Z",
+   "fecha": "2026-12-19T10:06:24Z",
+   "fallos_recientes": 0
+  },
+  "motor-diario.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T09:24:46Z",
+   "fallos_recientes": 0
+  },
+  "fabrica-motores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T08:30:18Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T04:59:21Z",
    "fallos_recientes": 0
   },
   "equipo-diario.yml": {
    "resultado": "success",
    "fecha": "2026-12-18T19:14:44Z",
-   "fallos_recientes": 0
-  },
-  "aprendizaje.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T19:13:35Z",
-   "fallos_recientes": 0
-  },
-  "publicar-web.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T16:28:54Z",
-   "fallos_recientes": 0
-  },
-  "c16-seo-diario.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T16:28:04Z",
-   "fallos_recientes": 0
-  },
-  "interestprint-subida.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T13:53:21Z",
    "fallos_recientes": 0
   }
  },
