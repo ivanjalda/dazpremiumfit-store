@@ -5,9 +5,9 @@
 ## Acciones
 - Publicar 2 pines por prueba (A y B) con el aviso de Telegram
 
-- A: DPF Monogram Cropped Sweatshirt | DAZ Premium Fit | B: Women's Jackets And Sweaters: DPF Monogram Cropped Sweatshirt — gym
-- A: Immortal Mindset T-Shirt | DAZ Premium Fit | B: Men's T-shirts: Immortal Mindset T-Shirt — workout
-- A: Rebel Hearts Pocket Leggings | DAZ Premium Fit | B: Women's Leggings: Rebel Hearts Pocket Leggings — bodybuilding
-- A: Purple Star Pocket Leggings | DAZ Premium Fit | B: Women's Leggings: Purple Star Pocket Leggings — training
+- A: Tough Gold Performance Leggings | DAZ Premium Fit | B: Women's Leggings: Tough Gold Performance Leggings — gym
+- A: DPF 144 Tank Top | DAZ Premium Fit | B: Men's T-shirts: DPF 144 Tank Top — workout
+- A: Amethyst Yoga Leggings | DAZ Premium Fit | B: Women's Leggings: Amethyst Yoga Leggings — bodybuilding
+- A: Plume High-Waisted Performance Skirt | DAZ Premium Fit | B: Women's Skirts: Plume High-Waisted Performance Skirt — training
 
 — Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)

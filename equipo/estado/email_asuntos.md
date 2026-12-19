@@ -3,15 +3,15 @@
 **13 asuntos válidos (7 descartados por largo o spam).**
 
 ## Acciones
-- Probar A/B: «New: DPF Monogram Cropped Sweatshirt» frente a «The Immortal Mindset T-Shirt is back»
+- Probar A/B: «New: Tough Gold Performance Leggings» frente a «The DPF 144 Tank Top is back»
 
-- New: DPF Monogram Cropped Sweatshirt
-- The Immortal Mindset T-Shirt is back
+- New: Tough Gold Performance Leggings
+- The DPF 144 Tank Top is back
 - Leggings worth your time
-- A quiet favorite: Purple Star Pocket Leggings
-- Strength Brushstrokes Leggings — just landed
-- How to wear the Emblem Die Water Bottle · Black
-- New: Tiger Training Sneakers · Black Sole
-- The Emblem Train Insane Bottle · Black is back
+- DPF Emblem Water Bottle · Black — just landed
+- New: Immortal Warrior Power Never Rests Crewneck
+- The Yoga Crop Tank Top is back
+- T-Shirts worth your time
+- A quiet favorite: Immortal Warrior Shorts · White
 
 — Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)

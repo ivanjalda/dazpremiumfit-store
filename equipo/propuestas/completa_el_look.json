@@ -1,7 +1,24 @@
 {
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "nota": "Solo enlaces entre piezas del mismo negocio; sin descuentos.",
  "looks": [
+  {
+   "pieza": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
+   "nombre": "DPF 144 Tank Top",
+   "completa": [
+    {
+     "id": "interestprint-immortal-warrior-short-2-mens-all-over-print-baggy-shorts-model-l37",
+     "nombre": "Immortal Warrior Shorts · White",
+     "precio": 28.99
+    },
+    {
+     "id": "printify-6b0da3f2affc1ce584012c91",
+     "nombre": "Immortal Warrior Power Never Rests Crewneck",
+     "precio": 43.0
+    }
+   ],
+   "suma_usd": 94.98
+  },
   {
    "pieza": "interestprint-descarga-81-deep-v-neck-racerback-cutout-active-crop-tops",
    "nombre": "Deep V Racerback Crop Top",
@@ -60,9 +77,9 @@
    "nombre": "Immortal Warrior Power Never Rests Crewneck",
    "completa": [
     {
-     "id": "printify-6b0c8315981a4f08b00f09ee",
-     "nombre": "Immortal Warrior Gold Tiger Tank Top",
-     "precio": 33.99
+     "id": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
+     "nombre": "DPF 144 Tank Top",
+     "precio": 22.99
     },
     {
      "id": "interestprint-immortal-warrior-short-2-mens-all-over-print-baggy-shorts-model-l37",
@@ -70,7 +87,7 @@
      "precio": 28.99
     }
    ],
-   "suma_usd": 105.98
+   "suma_usd": 94.98
   },
   {
    "pieza": "interestprint-descarga-83-sleeveless-yoga-crop-active-tank-tops",
@@ -106,9 +123,9 @@
    "nombre": "Immortal Warrior Shorts · White",
    "completa": [
     {
-     "id": "printify-6b0c8315981a4f08b00f09ee",
-     "nombre": "Immortal Warrior Gold Tiger Tank Top",
-     "precio": 33.99
+     "id": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
+     "nombre": "DPF 144 Tank Top",
+     "precio": 22.99
     },
     {
      "id": "printify-6b0da3f2affc1ce584012c91",
@@ -116,7 +133,7 @@
      "precio": 43.0
     }
    ],
-   "suma_usd": 105.98
+   "suma_usd": 94.98
   },
   {
    "pieza": "productifi-wish4-2562",
@@ -176,9 +193,9 @@
    "nombre": "Unstoppable Zip Jacket",
    "completa": [
     {
-     "id": "printify-6b0c8315981a4f08b00f09ee",
-     "nombre": "Immortal Warrior Gold Tiger Tank Top",
-     "precio": 33.99
+     "id": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
+     "nombre": "DPF 144 Tank Top",
+     "precio": 22.99
     },
     {
      "id": "interestprint-immortal-warrior-short-2-mens-all-over-print-baggy-shorts-model-l37",
@@ -186,7 +203,7 @@
      "precio": 28.99
     }
    ],
-   "suma_usd": 136.97
+   "suma_usd": 125.97
   },
   {
    "pieza": "printify-6b0894ffedc552ae350870fd",
@@ -216,18 +233,6 @@
     }
    ],
    "suma_usd": 90.0
-  },
-  {
-   "pieza": "productifi-wish4-2564",
-   "nombre": "Hydration Electrolyte · 30 servings (174 g)",
-   "completa": [
-    {
-     "id": "printify-6b10be3f12c8b0f54f1070e8-black",
-     "nombre": "DPF Emblem Water Bottle · Black",
-     "precio": 45.0
-    }
-   ],
-   "suma_usd": 68.99
   }
  ]
 }

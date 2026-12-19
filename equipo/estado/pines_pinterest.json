@@ -2,11 +2,11 @@
  "motor": "pines_pinterest",
  "grupo": "ventas",
  "nombre": "Planificador de Pinterest",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "ok": true,
- "seg": 0.7,
+ "seg": 0.2,
  "ventas": true,
- "resumen": "12 pines listos para la semana en 3 tableros; 27 candidatos descartados por calidad o repetición.",
+ "resumen": "12 pines listos para la semana en 3 tableros; 25 candidatos descartados por calidad o repetición.",
  "acciones": [
   "Pasar los 3 primeros pines por la revisión de redes y programarlos"
  ],
@@ -14,8 +14,8 @@
  "datos": {
   "pines": 12,
   "descartes": {
-   "foto descartada": 19,
-   "categoría ya cubierta": 8
+   "foto descartada": 16,
+   "categoría ya cubierta": 9
   }
  },
  "firma": "— Podium · Salón de Ventas, equipo de BETELGEUSE (DAZ Premium Fit)"
