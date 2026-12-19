@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-18",
+  "fecha": "2026-12-19",
   "fuentes_respondieron": [
     "gymshark",
     "youngla",
@@ -100,11 +100,10 @@
       "palabras": {
         "training": 2,
         "premium": 1,
-        "winter": 1,
-        "new": 1,
-        "arrivals": 1,
         "best": 1,
-        "sellers": 1
+        "sellers": 1,
+        "fit": 1,
+        "off": 1
       },
       "productos": {
         "productos_leidos": 250,
@@ -147,10 +146,10 @@
   "tabla_comparativa": {
     "camisetas": {
       "dpf": {
-        "n": 16,
-        "min": 22.99,
-        "max": 92.99,
-        "mediana": 31.49
+        "n": 11,
+        "min": 28.99,
+        "max": 45.99,
+        "mediana": 35.99
       },
       "competidores": {
         "gymshark": {
@@ -167,14 +166,14 @@
         }
       },
       "mediana_competidores": 41.0,
-      "dpf_vs_competencia_pct": -23.2
+      "dpf_vs_competencia_pct": -12.2
     },
     "leggings": {
       "dpf": {
-        "n": 4,
+        "n": 3,
         "min": 26.99,
-        "max": 67.99,
-        "mediana": 41.99
+        "max": 45.99,
+        "mediana": 37.99
       },
       "competidores": {
         "gymshark": {
@@ -191,14 +190,14 @@
         }
       },
       "mediana_competidores": 61.0,
-      "dpf_vs_competencia_pct": -31.2
+      "dpf_vs_competencia_pct": -37.7
     },
     "sudaderas": {
       "dpf": {
-        "n": 5,
-        "min": 20.99,
+        "n": 4,
+        "min": 45.99,
         "max": 46.99,
-        "mediana": 45.99
+        "mediana": 46.49
       },
       "competidores": {
         "gymshark": {
@@ -215,14 +214,14 @@
         }
       },
       "mediana_competidores": 66.0,
-      "dpf_vs_competencia_pct": -30.3
+      "dpf_vs_competencia_pct": -29.6
     },
     "shorts": {
       "dpf": {
-        "n": 7,
+        "n": 1,
         "min": 28.99,
-        "max": 52.99,
-        "mediana": 36.99
+        "max": 28.99,
+        "mediana": 28.99
       },
       "competidores": {
         "gymshark": {
@@ -237,9 +236,7 @@
           "max": 68.0,
           "mediana": 48.0
         }
-      },
-      "mediana_competidores": 50.5,
-      "dpf_vs_competencia_pct": -26.8
+      }
     },
     "sujetadores": {
       "dpf": null,
@@ -405,11 +402,26 @@
       "reversible": "se restaura el valor anterior de topbar en data/web_tuning.json",
       "antes": null,
       "fecha": "2026-12-18"
+    },
+    {
+      "tipo": "barra_superior_envio_gratis",
+      "texto_es": "Envío gratis sin mínimo, sin letra pequeña · otras marcas lo piden desde $120",
+      "prueba": {
+        "competidor": "Alphalete",
+        "umbral_envio_gratis_usd": 120,
+        "dpf_envio_gratis_minimo_usd": 0,
+        "fuente": "portada pública de Alphalete"
+      },
+      "reversible": "se restaura el valor anterior de topbar en data/web_tuning.json",
+      "antes": {
+        "text_es": "Envío gratuito en pedidos superiores a 100€ | Colección invierno DAZ Premium Fit",
+        "text_en": "Free shipping on orders over 100€ | DAZ Premium Fit Winter Collection"
+      },
+      "fecha": "2026-12-19"
     }
   ],
   "para_el_dueno": [
-    "Leggings/mallas: DPF mediana $41.99 frente a $61.00 de la competencia (-31 %). Solo observación: no se ha cambiado ningún precio.",
-    "Sudaderas: DPF mediana $45.99 frente a $66.00 de la competencia (-30 %). Solo observación: no se ha cambiado ningún precio."
+    "Leggings/mallas: DPF mediana $37.99 frente a $61.00 de la competencia (-38 %). Solo observación: no se ha cambiado ningún precio."
   ],
   "historico": [
     {
@@ -845,6 +857,46 @@
         "shorts": {
           "dpf": 36.99,
           "competencia": 50.5
+        },
+        "sujetadores": {
+          "dpf": null,
+          "competencia": null
+        }
+      }
+    },
+    {
+      "fecha": "2026-12-19",
+      "fuentes_ok": [
+        "gymshark",
+        "youngla",
+        "alphalete"
+      ],
+      "envio_gratis_usd": {
+        "gymshark": null,
+        "youngla": null,
+        "alphalete": 120
+      },
+      "nuevos": {
+        "gymshark": 41,
+        "youngla": null,
+        "alphalete": 3
+      },
+      "mediana_por_tipo": {
+        "camisetas": {
+          "dpf": 35.99,
+          "competencia": 41.0
+        },
+        "leggings": {
+          "dpf": 37.99,
+          "competencia": 61.0
+        },
+        "sudaderas": {
+          "dpf": 46.49,
+          "competencia": 66.0
+        },
+        "shorts": {
+          "dpf": 28.99,
+          "competencia": null
         },
         "sujetadores": {
           "dpf": null,
