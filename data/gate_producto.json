@@ -3707,6 +3707,45 @@
       "fecha": "2026-12-18",
       "precio_fuera_de_banda": true,
       "precio_bloquea": true
+    },
+    "printify-6b0e371f52de3f08940e1879-black": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 47.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $)",
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b0e371f52de3f08940e1879/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "fecha": "2026-12-19",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
+    },
+    "printify-6b10f687e8cc31330f009b0c-white": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 47.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $)",
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b10f687e8cc31330f009b0c/248812/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
+      "fecha": "2026-12-19",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
+    },
+    "printify-6b0e44d1a0fe8901c6061bf5-white": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 47.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $)",
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://images-api.printify.com/mockup/6b0e44d1a0fe8901c6061bf5/248812/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
+      "fecha": "2026-12-19",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
     }
   },
   "fotos": {
@@ -7302,6 +7341,27 @@
       "margen": 20.6,
       "motivo": "precio 43.99 $ por encima de la banda de EE. UU. para shorts (22–42 $)",
       "fecha": "2026-12-18"
+    },
+    "printify-6b0e371f52de3f08940e1879-black": {
+      "nombre": "Botella Immortal Warrior · Negro",
+      "precio": 47.99,
+      "margen": 21.1,
+      "motivo": "precio 47.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $)",
+      "fecha": "2026-12-19"
+    },
+    "printify-6b10f687e8cc31330f009b0c-white": {
+      "nombre": "Botella de Agua Emblem DPF · Blanco",
+      "precio": 47.99,
+      "margen": 21.1,
+      "motivo": "precio 47.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $)",
+      "fecha": "2026-12-19"
+    },
+    "printify-6b0e44d1a0fe8901c6061bf5-white": {
+      "nombre": "Termo Immortal Warrior Discipline · Blanco",
+      "precio": 47.99,
+      "margen": 21.1,
+      "motivo": "precio 47.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $)",
+      "fecha": "2026-12-19"
     }
   },
   "ultimo_informe": {
@@ -7344,7 +7404,12 @@
     "fecha": "2026-12-19",
     "seco": false,
     "propuestos": [],
-    "rechazados": [],
+    "rechazados": [
+      "Zapatillas Violet · White Sole → logo o diseño diminuto o prenda lisa",
+      "Botella Immortal Warrior · Negro → precio 47.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $); la foto no se pudo verificar (sin juez de IA disponible o sin",
+      "Botella de Agua Emblem DPF · Blanco → precio 47.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $); la foto no se pudo verificar (sin juez de IA disponible o sin",
+      "Termo Immortal Warrior Discipline · Blanco → precio 47.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $); la foto no se pudo verificar (sin juez de IA disponible o sin"
+    ],
     "sin_verificar": [],
     "aprobados_a_las_24h": [],
     "bloqueados_a_las_24h": []
