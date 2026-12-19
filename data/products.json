@@ -643,14 +643,14 @@
         "https://images-api.printify.com/mockup/6b21e1a2b4badc5d670b6f9d/149563/120834/immortal-warrior-born-to-fight-14-training-sneakers.jpg?camera_label=left-shoe-inside",
         "https://images-api.printify.com/mockup/6b21e1a2b4badc5d670b6f9d/149563/120827/immortal-warrior-born-to-fight-14-training-sneakers.jpg?camera_label=right-shoe-inside"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-16": 51.99,
         "2026-12-17": 51.99,
         "2026-12-18": 51.99,
         "2026-12-19": 51.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 25.88,
       "rank": 28,
       "ai_priority": true,
@@ -685,7 +685,7 @@
       "fixed_cats": [
         "calzado-hombre/zapatillas-hombre"
       ],
-      "page": false,
+      "page": true,
       "atractivo": {
         "nota": 7.3,
         "criterios": {
@@ -741,8 +741,7 @@
       "ai_copy": true,
       "ai_done": true,
       "gender": "unisex",
-      "badge": "new",
-      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
+      "badge": "new"
     },
     {
       "id": "printify-6b215cd185d1fdff2c02d1af-black-sole",
@@ -1526,7 +1525,7 @@
       "ai_done": true,
       "audited": "2026-12-17",
       "gender": "women",
-      "hidden_reason": "calidad: gate: logo o diseño diminuto o prenda lisa"
+      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
       "id": "printify-6b215ccbdb36b107b6079426-white-sole",
@@ -3061,7 +3060,7 @@
       },
       "hidden": false,
       "score": 24.58,
-      "rank": 124,
+      "rank": 22,
       "img_checked": "2026-12-15",
       "fam": "tough-bitch-bunny",
       "cg": "printify-6b215cd75232263a2e00923b",
@@ -20772,7 +20771,7 @@
       },
       "hidden": false,
       "score": 13.51,
-      "rank": 26,
+      "rank": 27,
       "fam": "smoke-leggings-estampados",
       "cg": "t-dpf-smoke-leggings-estampados",
       "look": [
@@ -27434,7 +27433,7 @@
       },
       "hidden": false,
       "score": 12.68,
-      "rank": 23,
+      "rank": 24,
       "fam": "descarga-sleeveless-yoga",
       "cg": "t-descarga-sleeveless-yoga-crop-active-tank-tops",
       "look": [
@@ -32463,7 +32462,7 @@
       },
       "hidden": false,
       "score": 12.21,
-      "rank": 25,
+      "rank": 26,
       "img_checked": "2026-11-25",
       "fam": "premium-fit-immortal",
       "cg": "t-daz-premium-fit-immortal-warrior-pantalon-corto-de-hombre",
@@ -38128,7 +38127,7 @@
       },
       "hidden": false,
       "score": 11.59,
-      "rank": 27,
+      "rank": 28,
       "ai_priority": true,
       "img_checked": "2026-12-14",
       "fam": "immortal-warrior-standard",
@@ -43384,7 +43383,7 @@
       },
       "hidden": false,
       "score": 10.77,
-      "rank": 28,
+      "rank": 29,
       "art_score": 5,
       "art_note": "Clean digital product flatlays with sharp graphics, but lacks model imagery and dynamic studio lighting.",
       "needs_studio": true,
@@ -46240,7 +46239,7 @@
       },
       "hidden": false,
       "score": 10.39,
-      "rank": 30,
+      "rank": 31,
       "art_score": 4,
       "art_note": "Flat supplier mockup images lack lifestyle depth and professional lighting.",
       "needs_studio": true,
@@ -47479,7 +47478,7 @@
       },
       "hidden": false,
       "score": 10.28,
-      "rank": 6,
+      "rank": 5,
       "art_score": 8,
       "art_note": "Clean, high-end studio lighting and crisp angles showcase the silhouette and details effectively.",
       "needs_studio": false,
@@ -47669,7 +47668,7 @@
       },
       "hidden": false,
       "score": 10.28,
-      "rank": 42,
+      "rank": 6,
       "art_score": 8,
       "art_note": "Clean studio product photography with professional lighting and sharp focus on structural details.",
       "needs_studio": false,
@@ -50610,7 +50609,7 @@
       },
       "hidden": false,
       "score": 10.16,
-      "rank": 32,
+      "rank": 33,
       "badge": null,
       "img_checked": "2026-12-17",
       "fam": "tough-bitch-strong",
@@ -52289,7 +52288,7 @@
         "https://images-api.printify.com/mockup/6b0df185bf4144e0b407b6cd/209570/148180/tough-bitch-bunny-purple-womens-tee.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b0df185bf4144e0b407b6cd/209570/148181/tough-bitch-bunny-purple-womens-tee.jpg?camera_label=back"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-30": 35.99,
         "2026-12-01": 35.99,
@@ -52312,7 +52311,7 @@
         "2026-12-18": 35.99,
         "2026-12-19": 35.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 10.06,
       "rank": 243,
       "badge": null,
@@ -52338,7 +52337,7 @@
       "stripe_link_id": "plink_1UheW6LJVU4oTPuXrCqP4Md0",
       "stripe_price_cents": 3599,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false,
+      "page": true,
       "cats_curador": "2026-12-18",
       "fixed_cats": [
         "mujer/camisetas-deportivas"
@@ -52398,8 +52397,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/aFa6oI9befX62QefT01hf1D"
-      },
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      }
     },
     {
       "id": "printify-6b0e0a3b52de3f08940dd466",
@@ -53022,7 +53020,7 @@
       },
       "hidden": false,
       "score": 10.06,
-      "rank": 33,
+      "rank": 34,
       "img_checked": "2026-12-18",
       "fam": "emblem-strength-meets",
       "cg": "printify-6b0f6b6bd44f481a6a0d18d4",
@@ -64742,7 +64740,7 @@
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/9B65kEaficKU4Ym6iq1hg3f"
       },
-      "hidden_reason": "calidad: gate: precio 47.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $); la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
     },
     {
       "id": "printify-6b10e87db39962257a101496-black",
@@ -65949,7 +65947,7 @@
       },
       "hidden": false,
       "score": 9.67,
-      "rank": 22,
+      "rank": 23,
       "art_score": 6,
       "art_note": "Clean studio product shots with accurate color representation, but lacks lifestyle model imagery.",
       "needs_studio": true,
@@ -72470,7 +72468,7 @@
       },
       "hidden": false,
       "score": 9.49,
-      "rank": 29,
+      "rank": 30,
       "art_score": 5,
       "art_note": "Clean studio product photography, but the lifestyle shot feels composited and marketplace-oriented.",
       "needs_studio": true,
@@ -72633,7 +72631,7 @@
       },
       "hidden": false,
       "score": 9.49,
-      "rank": 31,
+      "rank": 32,
       "art_score": 3,
       "art_note": "Mockup style photography reduces brand prestige.",
       "needs_studio": true,
@@ -81871,7 +81869,7 @@
       },
       "hidden": false,
       "score": 9.24,
-      "rank": 24,
+      "rank": 25,
       "art_score": 6,
       "art_note": "Clean studio product photography and styled flat-lay, maintaining a balanced presentation.",
       "needs_studio": true,
@@ -95464,7 +95462,7 @@
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/aFa5kE0EI9yI62qeOW1hi3w"
       },
-      "hidden_reason": "calidad: gate: precio 47.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $); la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      "hidden_reason": "calidad: foto no pasa la revisión: No es una prenda de ropa, es un mockup básico de una botella con diseño recortado y poco atractivo."
     },
     {
       "id": "printify-6b089504d4c50971c2032992",
@@ -117655,7 +117653,7 @@
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/8x24gA9becKU1MafT01hg3o"
       },
-      "hidden_reason": "calidad: gate: precio 47.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $); la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      "hidden_reason": "calidad: foto no pasa la revisión: El producto es una botella y no una prenda, además el diseño no cubre toda la superficie."
     },
     {
       "id": "printify-6b0c8c76ad1e50676208b2c5-true-navy",
@@ -211037,8 +211035,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/dRm4gA9be6mwbmK9uC1hi0Z"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b0c83cc5593bee60b0baf7b",
