@@ -1,7 +1,7 @@
 {
  "marca": "DAZ Premium Fit",
- "generado": "2026-12-18T08:43:05.153757+00:00",
- "total": 48,
+ "generado": "2026-12-19T08:29:56.312509+00:00",
+ "total": 60,
  "tope": 200,
  "motores": [
   {
@@ -158,6 +158,51 @@
    "creado": "2026-12-16"
   },
   {
+   "id": "h1_unico_about",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección about",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_about",
+   "creado": "2026-12-19"
+  },
+  {
+   "id": "h1_unico_contact",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección contact",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_contact",
+   "creado": "2026-12-19"
+  },
+  {
+   "id": "h1_unico_equipo",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección equipo",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_equipo",
+   "creado": "2026-12-19"
+  },
+  {
+   "id": "h1_unico_es",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_es",
+   "creado": "2026-12-19"
+  },
+  {
+   "id": "h1_unico_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_raiz",
+   "creado": "2026-12-19"
+  },
+  {
    "id": "img_alt_about",
    "rol": "Ingeniería Web",
    "desc": "Imágenes con texto alternativo en la sección about",
@@ -302,6 +347,51 @@
    "creado": "2026-12-18"
   },
   {
+   "id": "seo_meta_equipo",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección equipo",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_equipo",
+   "creado": "2026-12-19"
+  },
+  {
+   "id": "seo_meta_es",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_es",
+   "creado": "2026-12-19"
+  },
+  {
+   "id": "seo_meta_find",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección find",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_find",
+   "creado": "2026-12-19"
+  },
+  {
+   "id": "seo_meta_p",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección p",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_p",
+   "creado": "2026-12-19"
+  },
+  {
+   "id": "seo_meta_policies",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección policies",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_policies",
+   "creado": "2026-12-19"
+  },
+  {
    "id": "seo_meta_raiz",
    "rol": "Jefa de SEO",
    "desc": "Meta descripción en la sección (raíz)",
@@ -309,6 +399,24 @@
    "freq": "semanal",
    "modulo": "m_seo_meta_raiz",
    "creado": "2026-12-18"
+  },
+  {
+   "id": "seo_meta_shop",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección shop",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_shop",
+   "creado": "2026-12-19"
+  },
+  {
+   "id": "seo_meta_tiktok",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección tiktok",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_tiktok",
+   "creado": "2026-12-19"
   },
   {
    "id": "seo_titulos_about",
@@ -437,5 +545,5 @@
    "creado": "2026-12-16"
   }
  ],
- "ultima_pasada": "2026-12-18"
+ "ultima_pasada": "2026-12-19"
 }

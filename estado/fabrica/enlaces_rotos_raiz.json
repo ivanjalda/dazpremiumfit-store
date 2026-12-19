@@ -1,10 +1,16 @@
 {
- "estado": "ok",
- "resumen": "Sin enlaces internos rotos en (raíz)",
- "n": 0,
+ "estado": "aviso",
+ "resumen": "1 enlaces internos rotos en (raíz)",
+ "acciones": [
+  "Corregir o quitar los enlaces que apuntan a páginas que no existen"
+ ],
+ "muestra": [
+  "404.html -> /p/printify-6b0daf26cc2dd86855068802-black-sole/"
+ ],
+ "n": 1,
  "segundos": 0.0,
  "rol": "Ingeniería Web",
  "motor": "enlaces_rotos_raiz",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "firma": "— Equipo de Motores · DAZ Premium Fit, Ingeniería Web"
 }
