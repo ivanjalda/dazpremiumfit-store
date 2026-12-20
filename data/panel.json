@@ -1,7 +1,7 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-20 07:18 UTC",
+  "updated": "2026-12-20 09:56 UTC",
   "totals": {
     "catalogo": 1445,
     "a_la_vista": 1305,
@@ -70,8 +70,10 @@
     },
     {
       "date": "2026-12-20",
-      "n": 0,
-      "fixes": []
+      "n": 1,
+      "fixes": [
+        "Mochila Saco Built Different: inspección IA: era bag (unisex) → hombre/bolsos-carteras, mujer/bolsos-carteras"
+      ]
     }
   ],
   "top_sales": [],
@@ -1772,14 +1774,15 @@
     "CSV leído: wish4.csv",
     "Printify: 1002 piezas leídas",
     "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 72 s",
+    "⏱ lectura de proveedores: 69 s",
     "Productos en catálogo: 1445 · a la vista: 1305 · archivados: 140",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
-    "⏱ ventas, visitas y cupones: 0 s",
+    "⏱ ventas, visitas y cupones: 1 s",
     "Campaña activa: gala-invierno · 210 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 1310 s",
+    "Vigilante: 1 correcciones en esta hora",
+    "⏱ vigilante: 71 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9342 EUR",
