@@ -1,8 +1,12 @@
 {
-  "fecha": "2026-12-20T13:42+00:00",
-  "articulos": 436,
+  "fecha": "2026-12-20T13:55+00:00",
+  "articulos": 346,
   "excluir": [],
-  "motivos": {},
+  "motivos": {
+    "printify-6b21e1a2b4badc5d670b6f9d-black": [
+      "pieza oculta en la tienda"
+    ]
+  },
   "redes_piezas_retiradas": [
     {
       "fecha": "2026-12-02",
@@ -102,6 +106,12 @@
     },
     {
       "fecha": "2026-12-05",
+      "pieza": "printify-6b0daefac5d5ba90940632a2",
+      "instagram": "18151063363571552",
+      "facebook": "1491111907418427_122103667161566119"
+    },
+    {
+      "fecha": "2026-12-05",
       "pieza": "interestprint-purple-stars-womens-high-waist-pockets-yoga-leggings",
       "instagram": "18151063363571552",
       "facebook": "1491111907418427_122103667161566119"
@@ -174,12 +184,6 @@
     },
     {
       "fecha": "2026-12-08",
-      "pieza": "interestprint-descarga-135-mens-all-over-print-tank-top-model-t46",
-      "instagram": "17918459301516298",
-      "facebook": "1491111907418427_122106465093566119"
-    },
-    {
-      "fecha": "2026-12-08",
       "pieza": "printify-6b0da3c0cc2dd86855067702",
       "instagram": "17918459301516298",
       "facebook": "1491111907418427_122106465093566119"
@@ -247,7 +251,7 @@
   ],
   "fuera": {
     "robots_google": true,
-    "catalogo_publicado": 218
+    "catalogo_publicado": 173
   },
   "fotos_ok": {
     "https://images-api.printify.com/mockup/6b135f6f1fc560002406be14/261737/160248/immortal-warrior-discipline-over-motivation-6-long-sleeve-tee.jpg?camera_label=front": "2026-12-07",
