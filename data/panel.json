@@ -1,7 +1,7 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-20 19:18 UTC",
+  "updated": "2026-12-20 21:55 UTC",
   "totals": {
     "catalogo": 1445,
     "a_la_vista": 1305,
@@ -70,13 +70,15 @@
     },
     {
       "date": "2026-12-20",
-      "n": 5,
+      "n": 7,
       "fixes": [
         "Mochila Saco Built Different: inspección IA: era bag (unisex) → hombre/bolsos-carteras, mujer/bolsos-carteras",
         "Saco de Deporte Tough Bitch: inspección IA: era bag (unisex) → hombre/bolsos-carteras, mujer/bolsos-carteras",
         "Saco de Deporte Tough Bitch: sección corregida a mujer/bolsos-carteras",
         "Falda Short Bunny Gold · Negro: inspección IA: era shorts (women) → mujer/pantalones-cortos",
-        "Falda pantalón Bunny Gold · Negro: inspección IA: era shorts (women) → mujer/pantalones-cortos"
+        "Falda pantalón Bunny Gold · Negro: inspección IA: era shorts (women) → mujer/pantalones-cortos",
+        "Camiseta de Compresión Immortal Warrior · Dark Smoke Grey: inspección IA: era t-shirt (men) → hombre/camiseta",
+        "Compresión Immortal Warrior No Excuses · Dark Smoke Grey: inspección IA: era t-shirt (unisex) → hombre/camiseta, mujer/camisetas-blusas-tops"
       ]
     }
   ],
@@ -1778,14 +1780,15 @@
     "CSV leído: wish4.csv",
     "Printify: 1002 piezas leídas",
     "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 73 s",
+    "⏱ lectura de proveedores: 52 s",
     "Productos en catálogo: 1445 · a la vista: 1305 · archivados: 140",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
     "Campaña activa: gala-invierno · 210 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
-    "⏱ vigilante: 71 s",
+    "Vigilante: 2 correcciones en esta hora",
+    "⏱ vigilante: 73 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.9342 EUR",
