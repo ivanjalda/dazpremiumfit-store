@@ -1,7 +1,7 @@
 {
  "marca": "DAZ Premium Fit",
- "generado": "2026-12-19T08:29:56.312509+00:00",
- "total": 60,
+ "generado": "2026-12-20T08:42:31.514777+00:00",
+ "total": 72,
  "tope": 200,
  "motores": [
   {
@@ -194,6 +194,33 @@
    "creado": "2026-12-19"
   },
   {
+   "id": "h1_unico_find",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección find",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_find",
+   "creado": "2026-12-20"
+  },
+  {
+   "id": "h1_unico_p",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección p",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_p",
+   "creado": "2026-12-20"
+  },
+  {
+   "id": "h1_unico_policies",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección policies",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_policies",
+   "creado": "2026-12-20"
+  },
+  {
    "id": "h1_unico_raiz",
    "rol": "Jefa de SEO",
    "desc": "Un H1 único por página en la sección (raíz)",
@@ -201,6 +228,24 @@
    "freq": "semanal",
    "modulo": "m_h1_unico_raiz",
    "creado": "2026-12-19"
+  },
+  {
+   "id": "h1_unico_shop",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección shop",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_shop",
+   "creado": "2026-12-20"
+  },
+  {
+   "id": "h1_unico_tiktok",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección tiktok",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_tiktok",
+   "creado": "2026-12-20"
   },
   {
    "id": "img_alt_about",
@@ -291,6 +336,69 @@
    "freq": "semanal",
    "modulo": "m_img_alt_tiktok",
    "creado": "2026-12-17"
+  },
+  {
+   "id": "jsonld_about",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección about",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_about",
+   "creado": "2026-12-20"
+  },
+  {
+   "id": "jsonld_contact",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección contact",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_contact",
+   "creado": "2026-12-20"
+  },
+  {
+   "id": "jsonld_equipo",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección equipo",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_equipo",
+   "creado": "2026-12-20"
+  },
+  {
+   "id": "jsonld_es",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_es",
+   "creado": "2026-12-20"
+  },
+  {
+   "id": "jsonld_find",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección find",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_find",
+   "creado": "2026-12-20"
+  },
+  {
+   "id": "jsonld_p",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección p",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_p",
+   "creado": "2026-12-20"
+  },
+  {
+   "id": "jsonld_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_raiz",
+   "creado": "2026-12-20"
   },
   {
    "id": "lang_html",
@@ -545,5 +653,5 @@
    "creado": "2026-12-16"
   }
  ],
- "ultima_pasada": "2026-12-19"
+ "ultima_pasada": "2026-12-20"
 }
