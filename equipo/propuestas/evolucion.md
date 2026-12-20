@@ -1,4 +1,4 @@
-# Evolución del equipo de motores · 2026-12-19
+# Evolución del equipo de motores · 2026-12-20
 
 > PROPUESTA (no se aplica sola, no se borra ningún motor). — Podium · equipo de BETELGEUSE (DAZ Premium Fit)
 
@@ -8,10 +8,10 @@ Basado en `estado/aprendizaje.json` (puntuación de utilidad en las últimas 30 
 - **contacto_marca** (motor, 68/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 - **privacidad_coherencia** (motor, 68/100, área: Calidad y cumplimiento). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 - **traduccion_paridad** (motor, 68/100, área: Mercados e idiomas). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **imagenes_vivas** (motor, 71/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **imagenes_vivas** (motor, 70/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 - **embudo_dispositivo_fuente** (motor, 73/100, área: Ventas y conversión). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 - **medico-y-mejora.yml** (workflow, 50/100, área: Fiabilidad y coste). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **tienda-cada-hora.yml** (workflow, 50/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **tienda-cada-hora.yml** (workflow, 52/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 
 ## Motores nuevos propuestos hoy para los huecos
 - Todas las áreas tienen al menos 3 motores.
