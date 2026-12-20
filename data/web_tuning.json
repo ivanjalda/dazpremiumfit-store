@@ -1,52 +1,25 @@
 {
-  "date": "2026-12-19",
-  "topbar": {
-    "text_es": "Envío gratis sin mínimo, sin letra pequeña · otras marcas lo piden desde $120",
-    "text_en": "Free shipping, no minimum · other brands ask for $120+"
-  },
-  "hero": {
-    "eyebrow_es": "Rendimiento y Estilo",
-    "eyebrow_en": "Performance & Style",
-    "text_es": "Equipamiento técnico avanzado para llevar tu entrenamiento al máximo nivel.",
-    "text_en": "Advanced technical apparel designed to elevate your training to the next level.",
-    "cta_es": "Explorar Hombre",
-    "cta_en": "Explore Men",
-    "cat": "hombre"
-  },
-  "feature": {
-    "cat": "mujer",
-    "eyebrow_es": "Colección Femenina",
-    "eyebrow_en": "Women's Collection",
-    "title_es": "Prendas Diseñadas para tu Movimiento",
-    "title_en": "Apparel Engineered for Your Movement",
-    "text_es": "Descubre nuestra selección exclusiva orientada a ofrecer la máxima libertad y ajuste impecable.",
-    "text_en": "Discover our exclusive selection designed to offer maximum freedom and an impeccable fit.",
-    "cta_es": "Ver Colección Mujer",
-    "cta_en": "Shop Women's"
-  },
+  "date": "2026-12-20",
+  "complete_look": true,
+  "why": "rotación automática (la IA no respondió)",
   "spotlight": [
     {
-      "cat": "hombre/chandal-sudaderas",
-      "eyebrow_es": "Confort Superior",
-      "eyebrow_en": "Superior Comfort",
-      "title_es": "Sudaderas y Chándales",
-      "title_en": "Hoodies & Tracksuits"
-    },
-    {
       "cat": "hombre/camiseta",
-      "eyebrow_es": "Diseño Técnico",
-      "eyebrow_en": "Technical Design",
-      "title_es": "Camisetas de Entrenamiento",
-      "title_en": "Training T-Shirts"
+      "eyebrow_es": "Selección del día",
+      "eyebrow_en": "Today's edit",
+      "title_es": "Camisetas y tirantes",
+      "title_en": "T-Shirts & Tanks"
     },
     {
       "cat": "calzado-mujer/zapatillas",
-      "eyebrow_es": "Soporte Dinámico",
-      "eyebrow_en": "Dynamic Support",
-      "title_es": "Calzado Deportivo",
-      "title_en": "Athletic Footwear"
+      "eyebrow_es": "Selección del día",
+      "eyebrow_en": "Today's edit",
+      "title_es": "Zapatillas de entreno",
+      "title_en": "Training Sneakers"
     }
   ],
-  "complete_look": true,
-  "why": "rotación automática destacando la categoría principal de hombre y reforzando las colecciones de invierno y suplementación"
+  "topbar": {
+    "text_es": "Envío gratis sin mínimo, sin letra pequeña · otras marcas lo piden desde $120",
+    "text_en": "Free shipping, no minimum · other brands ask for $120+"
+  }
 }

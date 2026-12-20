@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-19",
+  "fecha": "2026-12-20",
   "fuentes_respondieron": [
     "gymshark",
     "youngla",
@@ -107,11 +107,17 @@
       },
       "productos": {
         "productos_leidos": 250,
-        "nuevos": 3,
+        "nuevos": 5,
         "precios": {
+          "camisetas": {
+            "n": 40,
+            "min": 34.0,
+            "max": 48.0,
+            "mediana": 46.0
+          },
           "leggings": {
-            "n": 42,
-            "min": 64.0,
+            "n": 43,
+            "min": 58.0,
             "max": 70.0,
             "mediana": 68.0
           },
@@ -121,14 +127,8 @@
             "max": 68.0,
             "mediana": 48.0
           },
-          "camisetas": {
-            "n": 39,
-            "min": 34.0,
-            "max": 46.0,
-            "mediana": 46.0
-          },
           "sujetadores": {
-            "n": 30,
+            "n": 28,
             "min": 44.0,
             "max": 46.0,
             "mediana": 44.0
@@ -159,9 +159,9 @@
           "mediana": 36.0
         },
         "alphalete": {
-          "n": 39,
+          "n": 40,
           "min": 34.0,
-          "max": 46.0,
+          "max": 48.0,
           "mediana": 46.0
         }
       },
@@ -183,8 +183,8 @@
           "mediana": 54.0
         },
         "alphalete": {
-          "n": 42,
-          "min": 64.0,
+          "n": 43,
+          "min": 58.0,
           "max": 70.0,
           "mediana": 68.0
         }
@@ -248,7 +248,7 @@
           "mediana": 41.0
         },
         "alphalete": {
-          "n": 30,
+          "n": 28,
           "min": 44.0,
           "max": 46.0,
           "mediana": 44.0
@@ -418,6 +418,19 @@
         "text_en": "Free shipping on orders over 100€ | DAZ Premium Fit Winter Collection"
       },
       "fecha": "2026-12-19"
+    },
+    {
+      "tipo": "barra_superior_envio_gratis",
+      "texto_es": "Envío gratis sin mínimo, sin letra pequeña · otras marcas lo piden desde $120",
+      "prueba": {
+        "competidor": "Alphalete",
+        "umbral_envio_gratis_usd": 120,
+        "dpf_envio_gratis_minimo_usd": 0,
+        "fuente": "portada pública de Alphalete"
+      },
+      "reversible": "se restaura el valor anterior de topbar en data/web_tuning.json",
+      "antes": null,
+      "fecha": "2026-12-20"
     }
   ],
   "para_el_dueno": [
@@ -880,6 +893,46 @@
         "gymshark": 41,
         "youngla": null,
         "alphalete": 3
+      },
+      "mediana_por_tipo": {
+        "camisetas": {
+          "dpf": 35.99,
+          "competencia": 41.0
+        },
+        "leggings": {
+          "dpf": 37.99,
+          "competencia": 61.0
+        },
+        "sudaderas": {
+          "dpf": 46.49,
+          "competencia": 66.0
+        },
+        "shorts": {
+          "dpf": 28.99,
+          "competencia": null
+        },
+        "sujetadores": {
+          "dpf": null,
+          "competencia": null
+        }
+      }
+    },
+    {
+      "fecha": "2026-12-20",
+      "fuentes_ok": [
+        "gymshark",
+        "youngla",
+        "alphalete"
+      ],
+      "envio_gratis_usd": {
+        "gymshark": null,
+        "youngla": null,
+        "alphalete": 120
+      },
+      "nuevos": {
+        "gymshark": 41,
+        "youngla": null,
+        "alphalete": 5
       },
       "mediana_por_tipo": {
         "camisetas": {
