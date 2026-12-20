@@ -1,6 +1,6 @@
 # Redactor de hitos del cliente
 
-**3 hitos postcompra redactados con cuidado y recompra para 6 familias de prenda.**
+**3 hitos postcompra redactados con cuidado y recompra para 5 familias de prenda.**
 
 ## Acciones
 - Activar el hito del día 30 en Brevo como borrador (reseña + recompra)

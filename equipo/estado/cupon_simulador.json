@@ -2,14 +2,14 @@
  "motor": "cupon_simulador",
  "grupo": "ventas",
  "nombre": "Simulador del cupón de bienvenida",
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "ok": true,
  "seg": 0.0,
  "ventas": true,
- "resumen": "Cupón CIRCULO10 (10 %): 37 de 37 productos quedan bajo las reglas de margen de la propia web y 13 perderían dinero.",
+ "resumen": "Cupón CIRCULO10 (10 %): 35 de 35 productos quedan bajo las reglas de margen de la propia web y 13 perderían dinero.",
  "acciones": [
-  "Excluir del cupón home decor (10 de 10 piezas bajo el mínimo)",
-  "Excluir del cupón t-shirts (9 de 9 piezas bajo el mínimo)"
+  "Excluir del cupón t-shirts (8 de 8 piezas bajo el mínimo)",
+  "Excluir del cupón home decor (7 de 7 piezas bajo el mínimo)"
  ],
  "necesita_dueno": [],
  "datos": {
@@ -18,28 +18,28 @@
     "codigo": "CIRCULO10",
     "pct": 10.0,
     "pierden_dinero": 13,
-    "productos_fuera_de_regla": 37,
-    "con_coste": 37,
+    "productos_fuera_de_regla": 35,
+    "con_coste": 35,
     "peores": [
      [
-      "home decor",
-      10,
-      10
+      "t-shirts",
+      8,
+      8
      ],
      [
-      "t-shirts",
-      9,
-      9
+      "home decor",
+      7,
+      7
+     ],
+     [
+      "sneakers",
+      5,
+      5
      ],
      [
       "hoodies and sweatshirts",
       4,
       4
-     ],
-     [
-      "sneakers",
-      3,
-      3
      ],
      [
       "leggings",

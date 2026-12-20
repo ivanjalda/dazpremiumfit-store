@@ -1,304 +1,221 @@
 {
- "fecha": "2026-12-13",
+ "fecha": "2026-12-20",
  "fuente_vistas": "data/store_analytics.json",
  "propuestas": [
   {
-   "origen": "interestprint-interestprint-dpf-yoga-top-yj037-bunny-violet",
+   "origen": "printify-6b215cdcf39a2e616f0bff8d-black-sole",
    "vistas": 0,
    "destinos": [
     {
-     "id": "printify-6b0e37675271e393210e57a3",
-     "ancla": "Tough Bitch Strong Tee · Navy",
-     "margen_usd": 8.36
+     "id": "printify-6b0da404bf4144e0b40742a9-white-sole",
+     "ancla": "Tough Bitch 2 Training Sneakers · White Sole",
+     "margen_usd": 12.43
     },
     {
-     "id": "printify-6b0de3a0ec79e9c1cb0d7036",
-     "ancla": "Tough Bitch Bunny Tee · Red",
-     "margen_usd": 6.42
+     "id": "printify-6b0daf26cc2dd86855068802-black-sole",
+     "ancla": "Unstoppable 2 Training Sneakers · Black Sole",
+     "margen_usd": 12.43
     },
     {
-     "id": "printify-6b0f6b6bd44f481a6a0d18d4",
-     "ancla": "Emblem Strength Meets Tee · Red",
-     "margen_usd": 8.36
+     "id": "printify-6b215cd75232263a2e00923b-white-sole",
+     "ancla": "Bunny Pink Training Sneakers · White Sole",
+     "margen_usd": 12.43
     }
    ]
   },
   {
-   "origen": "printify-6b19f7b9d70639fa7f0370ba",
+   "origen": "printify-6b215cd75232263a2e00923b-white-sole",
    "vistas": 0,
    "destinos": [
     {
-     "id": "printify-6b18b2a4b845db90f10a6ad9",
-     "ancla": "Tough Bitch Strong Hat",
-     "margen_usd": 3.21
+     "id": "printify-6b0da404bf4144e0b40742a9-white-sole",
+     "ancla": "Tough Bitch 2 Training Sneakers · White Sole",
+     "margen_usd": 12.43
     },
     {
-     "id": "printify-6b135f99f7cf813ee504c449",
-     "ancla": "Tough Bitch Lift Hat · Purple",
-     "margen_usd": 3.05
+     "id": "printify-6b0daf26cc2dd86855068802-black-sole",
+     "ancla": "Unstoppable 2 Training Sneakers · Black Sole",
+     "margen_usd": 12.43
     },
     {
-     "id": "printify-6b0daf53ec79e9c1cb0d2516",
-     "ancla": "Bunny Violet Trucker Cap",
-     "margen_usd": 3.13
+     "id": "printify-6b215cdcf39a2e616f0bff8d-black-sole",
+     "ancla": "Violet Sneakers · Black Sole",
+     "margen_usd": 12.43
     }
    ]
   },
   {
-   "origen": "interestprint-interestprint-dpf-soccer-suit-warrior-black",
-   "vistas": 0,
-   "destinos": [
-    {
-     "id": "interestprint-interestprint-dpf-basketball-suit-tiger-red",
-     "ancla": "Basketball Immortal Set",
-     "margen_usd": 2.27
-    },
-    {
-     "id": "interestprint-interestprint-dpf-vneck-soccer-suit-tiger-gold",
-     "ancla": "Fútbol Cuello Set · Gold",
-     "margen_usd": 1.76
-    }
-   ]
-  },
-  {
-   "origen": "interestprint-interestprint-dpf-vneck-soccer-suit-tiger-gold",
-   "vistas": 0,
-   "destinos": [
-    {
-     "id": "interestprint-interestprint-dpf-basketball-suit-tiger-red",
-     "ancla": "Basketball Immortal Set",
-     "margen_usd": 2.27
-    },
-    {
-     "id": "interestprint-interestprint-dpf-soccer-suit-warrior-black",
-     "ancla": "Fútbol Immortal Set",
-     "margen_usd": 2.27
-    }
-   ]
-  },
-  {
-   "origen": "printify-6b18b2a4b845db90f10a6ad9",
-   "vistas": 0,
-   "destinos": [
-    {
-     "id": "printify-6b19f7b9d70639fa7f0370ba",
-     "ancla": "Strong Is Sexy Snapback Hat",
-     "margen_usd": 3.21
-    },
-    {
-     "id": "printify-6b135f99f7cf813ee504c449",
-     "ancla": "Tough Bitch Lift Hat · Purple",
-     "margen_usd": 3.05
-    },
-    {
-     "id": "printify-6b0daf53ec79e9c1cb0d2516",
-     "ancla": "Bunny Violet Trucker Cap",
-     "margen_usd": 3.13
-    }
-   ]
-  },
-  {
-   "origen": "printify-6b19f79dad8c3056d00b420a",
-   "vistas": 0,
-   "destinos": [
-    {
-     "id": "interestprint-design-washed-drop-shoulder-t-shirt",
-     "ancla": "Immortal Mindset T-Shirt",
-     "margen_usd": 2.29
-    },
-    {
-     "id": "printify-6b0db8df2140564520012915",
-     "ancla": "Immortal Warrior Tiger Tee",
-     "margen_usd": 6.39
-    },
-    {
-     "id": "interestprint-interestprint-dpf-rugby-long-sleeve-tiger-gold",
-     "ancla": "Long-Sleeve Immortal Tee · Gold",
-     "margen_usd": 1.7
-    }
-   ]
-  },
-  {
-   "origen": "interestprint-interestprint-dpf-yoga-top-yj053-bunny-gold",
-   "vistas": 0,
-   "destinos": [
-    {
-     "id": "printify-6b0e37675271e393210e57a3",
-     "ancla": "Tough Bitch Strong Tee · Navy",
-     "margen_usd": 8.36
-    },
-    {
-     "id": "printify-6b0de3a0ec79e9c1cb0d7036",
-     "ancla": "Tough Bitch Bunny Tee · Red",
-     "margen_usd": 6.42
-    },
-    {
-     "id": "printify-6b0f6b6bd44f481a6a0d18d4",
-     "ancla": "Emblem Strength Meets Tee · Red",
-     "margen_usd": 8.36
-    }
-   ]
-  },
-  {
-   "origen": "printify-6b18a446c6ba69308601ecfe",
+   "origen": "printify-6b1ca7127771576db50983d7",
    "vistas": 0,
    "destinos": [
     {
      "id": "printify-6b10be3f12c8b0f54f1070e8-black",
-     "ancla": "Emblem Die Water Bottle · Black",
-     "margen_usd": 10.89
-    },
-    {
-     "id": "printify-6b0daf047d7e816e1102a9e6",
-     "ancla": "Tough Bitch Training Mat",
-     "margen_usd": 16.66
+     "ancla": "DPF Emblem Water Bottle · Black",
+     "margen_usd": 7.98
     },
     {
      "id": "printify-6b0f6b74ab3469c58701ef7d-black",
-     "ancla": "Emblem Train Insane Bottle · Black",
-     "margen_usd": 10.89
+     "ancla": "DPF Train Insane Bottle · Black",
+     "margen_usd": 7.98
+    },
+    {
+     "id": "productifi-wish4-2563",
+     "ancla": "Advanced Whey Protein · Vanilla (805 g)",
+     "margen_usd": 5.87
     }
    ]
   },
   {
-   "origen": "interestprint-interestprint-dpf-rugby-long-sleeve-tiger-gold",
+   "origen": "interestprint-descarga-83-womens-wide-waist-yoga-cropped-leggings",
    "vistas": 0,
    "destinos": [
     {
-     "id": "interestprint-design-washed-drop-shoulder-t-shirt",
-     "ancla": "Immortal Mindset T-Shirt",
-     "margen_usd": 2.29
-    },
-    {
-     "id": "printify-6b19f79dad8c3056d00b420a",
-     "ancla": "Emblem Outwork Long Sleeve Tee",
-     "margen_usd": 7.47
-    },
-    {
-     "id": "printify-6b0db8df2140564520012915",
-     "ancla": "Immortal Warrior Tiger Tee",
-     "margen_usd": 6.39
-    }
-   ]
-  },
-  {
-   "origen": "interestprint-interestprint-dpf-yoga-vest-set-bunny-pink",
-   "vistas": 0,
-   "destinos": [
-    {
-     "id": "interestprint-conjunto-violeta-tough-bitch-womens-short-yoga-setmodelsets-03",
-     "ancla": "DPF Tough Violet Athletic Set",
-     "margen_usd": 2.34
-    },
-    {
-     "id": "interestprint-interestprint-dpf-yoga-set-yj052-bunny-violet",
-     "ancla": "Tough Bitch Set",
-     "margen_usd": 2.19
-    },
-    {
-     "id": "interestprint-conjunto-blanco-tough-bitch-womens-short-yoga-setmodelsets-03",
-     "ancla": "DPF Tough Bitch Yoga Set",
-     "margen_usd": 2.34
-    }
-   ]
-  },
-  {
-   "origen": "interestprint-interestprint-dpf-basketball-suit-tiger-red",
-   "vistas": 0,
-   "destinos": [
-    {
-     "id": "interestprint-interestprint-dpf-vneck-soccer-suit-tiger-gold",
-     "ancla": "Fútbol Cuello Set · Gold",
-     "margen_usd": 1.76
-    },
-    {
-     "id": "interestprint-interestprint-dpf-soccer-suit-warrior-black",
-     "ancla": "Fútbol Immortal Set",
-     "margen_usd": 2.27
-    }
-   ]
-  },
-  {
-   "origen": "printify-6b18b28cd208584b4f0a7329",
-   "vistas": 0,
-   "destinos": [
-    {
-     "id": "interestprint-design-washed-drop-shoulder-t-shirt",
-     "ancla": "Immortal Mindset T-Shirt",
-     "margen_usd": 2.29
-    },
-    {
-     "id": "printify-6b19f79dad8c3056d00b420a",
-     "ancla": "Emblem Outwork Long Sleeve Tee",
-     "margen_usd": 7.47
-    },
-    {
-     "id": "printify-6b0db8df2140564520012915",
-     "ancla": "Immortal Warrior Tiger Tee",
-     "margen_usd": 6.39
-    }
-   ]
-  },
-  {
-   "origen": "interestprint-interestprint-dpf-yoga-set-yj052-bunny-violet",
-   "vistas": 0,
-   "destinos": [
-    {
-     "id": "interestprint-conjunto-violeta-tough-bitch-womens-short-yoga-setmodelsets-03",
-     "ancla": "DPF Tough Violet Athletic Set",
-     "margen_usd": 2.34
-    },
-    {
-     "id": "interestprint-interestprint-dpf-yoga-vest-set-bunny-pink",
-     "ancla": "Ribbed Yoga Set",
-     "margen_usd": 2.29
-    },
-    {
-     "id": "interestprint-conjunto-blanco-tough-bitch-womens-short-yoga-setmodelsets-03",
-     "ancla": "DPF Tough Bitch Yoga Set",
-     "margen_usd": 2.34
-    }
-   ]
-  },
-  {
-   "origen": "printify-6b16003243ee0bea97018090",
-   "vistas": 0,
-   "destinos": [
-    {
-     "id": "interestprint-descarga-52-womens-high-waist-leggingsmodell44plus-size",
-     "ancla": "Tough Plaid Performance Leggings",
+     "id": "interestprint-descarga-43-all-over-print-high-waist-leggings-with-pockets-modell56",
+     "ancla": "Tough Gold Performance Leggings",
      "margen_usd": 5.57
     },
     {
-     "id": "interestprint-descarga-93-womens-wide-waist-yoga-cropped-leggings",
-     "ancla": "Kaleido Yoga Leggings",
-     "margen_usd": 2.59
-    },
-    {
-     "id": "printify-6b0e2950ec79e9c1cb0dd305",
-     "ancla": "Emblem Lift Like Leggings · Black",
-     "margen_usd": 7.32
+     "id": "interestprint-descarga-all-over-leggings-model-l01",
+     "ancla": "DPF Smoke Leggings",
+     "margen_usd": 3.84
     }
    ]
   },
   {
-   "origen": "printify-6b16003b43ee0bea970180a0",
+   "origen": "interestprint-descarga-all-over-leggings-model-l01",
    "vistas": 0,
    "destinos": [
     {
-     "id": "printify-6b18b2a4b845db90f10a6ad9",
-     "ancla": "Tough Bitch Strong Hat",
-     "margen_usd": 3.21
+     "id": "interestprint-descarga-43-all-over-print-high-waist-leggings-with-pockets-modell56",
+     "ancla": "Tough Gold Performance Leggings",
+     "margen_usd": 5.57
     },
     {
-     "id": "printify-6b19f7b9d70639fa7f0370ba",
-     "ancla": "Strong Is Sexy Snapback Hat",
-     "margen_usd": 3.21
+     "id": "interestprint-descarga-83-womens-wide-waist-yoga-cropped-leggings",
+     "ancla": "Amethyst Yoga Leggings",
+     "margen_usd": 2.59
+    }
+   ]
+  },
+  {
+   "origen": "interestprint-descarga-43-all-over-print-high-waist-leggings-with-pockets-modell56",
+   "vistas": 0,
+   "destinos": [
+    {
+     "id": "interestprint-descarga-83-womens-wide-waist-yoga-cropped-leggings",
+     "ancla": "Amethyst Yoga Leggings",
+     "margen_usd": 2.59
     },
     {
-     "id": "printify-6b135f99f7cf813ee504c449",
-     "ancla": "Tough Bitch Lift Hat · Purple",
-     "margen_usd": 3.05
+     "id": "interestprint-descarga-all-over-leggings-model-l01",
+     "ancla": "DPF Smoke Leggings",
+     "margen_usd": 3.84
+    }
+   ]
+  },
+  {
+   "origen": "interestprint-descarga-83-sleeveless-yoga-crop-active-tank-tops",
+   "vistas": 0,
+   "destinos": [
+    {
+     "id": "interestprint-descarga-81-deep-v-neck-racerback-cutout-active-crop-tops",
+     "ancla": "Deep V Racerback Crop Top",
+     "margen_usd": 1.81
+    }
+   ]
+  },
+  {
+   "origen": "interestprint-descarga-81-deep-v-neck-racerback-cutout-active-crop-tops",
+   "vistas": 0,
+   "destinos": [
+    {
+     "id": "interestprint-descarga-83-sleeveless-yoga-crop-active-tank-tops",
+     "ancla": "Yoga Crop Tank Top",
+     "margen_usd": 2.0
+    }
+   ]
+  },
+  {
+   "origen": "printify-6b0c8315981a4f08b00f09ee",
+   "vistas": 0,
+   "destinos": [
+    {
+     "id": "printify-6b0c832778a4245a520de9d7",
+     "ancla": "Immortal Warrior Tiger Tee",
+     "margen_usd": 6.39
+    },
+    {
+     "id": "printify-6b08923855d595d88e09f999",
+     "ancla": "Dpf Gold Emblem Black Tee",
+     "margen_usd": 6.39
+    },
+    {
+     "id": "printify-6b0894fcba427acd12096c87",
+     "ancla": "Immortal Warrior White Edition Tee",
+     "margen_usd": 6.39
+    }
+   ]
+  },
+  {
+   "origen": "printify-6b0b79dd725699232002ce02",
+   "vistas": 0,
+   "destinos": [
+    {
+     "id": "printify-6b0c832778a4245a520de9d7",
+     "ancla": "Immortal Warrior Tiger Tee",
+     "margen_usd": 6.39
+    },
+    {
+     "id": "printify-6b08923855d595d88e09f999",
+     "ancla": "Dpf Gold Emblem Black Tee",
+     "margen_usd": 6.39
+    },
+    {
+     "id": "printify-6b0894fcba427acd12096c87",
+     "ancla": "Immortal Warrior White Edition Tee",
+     "margen_usd": 6.39
+    }
+   ]
+  },
+  {
+   "origen": "printify-6b13672ce4aa8b799703fe9f",
+   "vistas": 0,
+   "destinos": [
+    {
+     "id": "printify-6b0c832778a4245a520de9d7",
+     "ancla": "Immortal Warrior Tiger Tee",
+     "margen_usd": 6.39
+    },
+    {
+     "id": "printify-6b08923855d595d88e09f999",
+     "ancla": "Dpf Gold Emblem Black Tee",
+     "margen_usd": 6.39
+    },
+    {
+     "id": "printify-6b0894fcba427acd12096c87",
+     "ancla": "Immortal Warrior White Edition Tee",
+     "margen_usd": 6.39
+    }
+   ]
+  },
+  {
+   "origen": "printify-6b0c832778a4245a520de9d7",
+   "vistas": 0,
+   "destinos": [
+    {
+     "id": "printify-6b08923855d595d88e09f999",
+     "ancla": "Dpf Gold Emblem Black Tee",
+     "margen_usd": 6.39
+    },
+    {
+     "id": "printify-6b0894fcba427acd12096c87",
+     "ancla": "Immortal Warrior White Edition Tee",
+     "margen_usd": 6.39
+    },
+    {
+     "id": "printify-6b13672ce4aa8b799703fe9f",
+     "ancla": "Discipline Long Sleeve Tee",
+     "margen_usd": 3.65
     }
    ]
   }

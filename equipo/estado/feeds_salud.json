@@ -2,20 +2,20 @@
  "motor": "feeds_salud",
  "grupo": "escaparate",
  "nombre": "Inspector de catálogos para buscadores",
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "ok": true,
- "seg": 0.9,
+ "seg": 1.3,
  "ventas": true,
- "resumen": "392 artículos en 2 catálogos; 0 problemas; catálogo propio: 37 productos.",
+ "resumen": "412 artículos en 2 catálogos; 0 problemas; catálogo propio: 35 productos.",
  "acciones": [],
  "necesita_dueno": [],
  "datos": {
   "feeds/catalogo-en.xml": {
-   "articulos": 196,
+   "articulos": 206,
    "problemas": {}
   },
   "feeds/catalogo-es.xml": {
-   "articulos": 196,
+   "articulos": 206,
    "problemas": {}
   }
  },
