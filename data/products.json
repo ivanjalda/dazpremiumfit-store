@@ -284,7 +284,7 @@
       },
       "hidden": false,
       "score": 24.38,
-      "rank": 5,
+      "rank": 3,
       "ai_priority": true,
       "img_checked": "2026-12-15",
       "fam": "immortal-warrior-tiger",
@@ -746,7 +746,7 @@
       "ai_done": true,
       "gender": "unisex",
       "badge": "new",
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
     },
     {
       "id": "printify-6b215cd185d1fdff2c02d1af-black-sole",
@@ -1197,7 +1197,7 @@
       },
       "hidden": false,
       "score": 23.98,
-      "rank": 11,
+      "rank": 9,
       "img_checked": "2026-12-15",
       "fam": "tough-bitch-bunny",
       "cg": "printify-6b215cdcf39a2e616f0bff8d",
@@ -1535,7 +1535,7 @@
       "ai_done": true,
       "audited": "2026-12-17",
       "gender": "women",
-      "hidden_reason": "duplicado"
+      "hidden_reason": "calidad: gate: logo o diseño diminuto o prenda lisa"
     },
     {
       "id": "printify-6b215ccbdb36b107b6079426-white-sole",
@@ -1630,7 +1630,7 @@
       },
       "hidden": false,
       "score": 23.68,
-      "rank": 9,
+      "rank": 7,
       "ai_priority": true,
       "img_checked": "2026-12-15",
       "fam": "immortal-warrior-tiger",
@@ -3069,7 +3069,7 @@
         "https://images-api.printify.com/mockup/6b215cd75232263a2e00923b/92343/74753/tough-bitch-bunny-pink-womens-training-sneakers.jpg?camera_label=both-top",
         "https://images-api.printify.com/mockup/6b215cd75232263a2e00923b/92343/74757/tough-bitch-bunny-pink-womens-training-sneakers.jpg?camera_label=left-inside"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-12-15": 75.99,
         "2026-12-16": 75.99,
@@ -3078,7 +3078,7 @@
         "2026-12-19": 75.99,
         "2026-12-20": 75.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 23.08,
       "rank": 129,
       "img_checked": "2026-12-15",
@@ -3106,7 +3106,7 @@
       "stripe_link_id": "plink_1UmxkULJVU4oTPuXlHbFpwzW",
       "stripe_price_cents": 7599,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false,
+      "page": true,
       "atractivo": {
         "nota": 7.5,
         "criterios": {
@@ -3162,8 +3162,7 @@
       "ai_done": true,
       "audited": "2026-12-17",
       "gender": "women",
-      "badge": "new",
-      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
+      "badge": "new"
     },
     {
       "id": "printify-6b215cd75232263a2e00923b-black-sole",
@@ -6291,15 +6290,15 @@
       "visual_verified": false,
       "display_images": [
         "https://images-api.printify.com/mockup/6b1ca7127771576db50983d7/77044/100772/dpf-emblem-iron-never-lies-12-water-bottle.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b1ca7127771576db50983d7/77045/100773/dpf-emblem-iron-never-lies-12-water-bottle.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b1ca7127771576db50983d7/77046/100774/dpf-emblem-iron-never-lies-12-water-bottle.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b1ca7127771576db50983d7/77044/100787/dpf-emblem-iron-never-lies-12-water-bottle.jpg?camera_label=back",
+        "https://images-api.printify.com/mockup/6b1ca7127771576db50983d7/77045/100788/dpf-emblem-iron-never-lies-12-water-bottle.jpg?camera_label=back",
+        "https://images-api.printify.com/mockup/6b1ca7127771576db50983d7/77046/100789/dpf-emblem-iron-never-lies-12-water-bottle.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b1ca7127771576db50983d7/77044/100790/dpf-emblem-iron-never-lies-12-water-bottle.jpg?camera_label=left",
         "https://images-api.printify.com/mockup/6b1ca7127771576db50983d7/77044/100793/dpf-emblem-iron-never-lies-12-water-bottle.jpg?camera_label=right",
-        "https://images-api.printify.com/mockup/6b1ca7127771576db50983d7/77045/100773/dpf-emblem-iron-never-lies-12-water-bottle.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b1ca7127771576db50983d7/77045/100788/dpf-emblem-iron-never-lies-12-water-bottle.jpg?camera_label=back",
         "https://images-api.printify.com/mockup/6b1ca7127771576db50983d7/77045/100791/dpf-emblem-iron-never-lies-12-water-bottle.jpg?camera_label=left",
-        "https://images-api.printify.com/mockup/6b1ca7127771576db50983d7/77045/100794/dpf-emblem-iron-never-lies-12-water-bottle.jpg?camera_label=right",
-        "https://images-api.printify.com/mockup/6b1ca7127771576db50983d7/77046/100774/dpf-emblem-iron-never-lies-12-water-bottle.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b1ca7127771576db50983d7/77046/100789/dpf-emblem-iron-never-lies-12-water-bottle.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b1ca7127771576db50983d7/77045/100794/dpf-emblem-iron-never-lies-12-water-bottle.jpg?camera_label=right"
       ],
       "available": true,
       "price_history": {
@@ -6315,7 +6314,7 @@
       },
       "hidden": false,
       "score": 18.31,
-      "rank": 41,
+      "rank": 12,
       "img_checked": "2026-12-20",
       "fam": "emblem-iron-never",
       "cg": "printify-6b1ca7127771576db50983d7",
@@ -13513,7 +13512,7 @@
       },
       "hidden": false,
       "score": 14.18,
-      "rank": 6,
+      "rank": 4,
       "fam": "amethyst-leggings-yoga",
       "cg": "t-dpf-amethyst-leggings-de-yoga-de-cintura-alta",
       "look": [
@@ -17925,7 +17924,7 @@
       },
       "hidden": false,
       "score": 13.51,
-      "rank": 43,
+      "rank": 26,
       "fam": "smoke-leggings-estampados",
       "cg": "t-dpf-smoke-leggings-estampados",
       "look": [
@@ -18164,7 +18163,7 @@
       },
       "hidden": false,
       "score": 13.49,
-      "rank": 3,
+      "rank": 1,
       "img_checked": "2026-11-25",
       "fam": "premium-fit-tough",
       "cg": "t-daz-premium-fit-tough-leggings-de-cintura-alta-con-bolsillos",
@@ -19539,7 +19538,7 @@
         "assets/products/shop/9bf3a05528d956ea04cf.jpg",
         "assets/products/shop/c1c541a2ce4a0d972925.jpg"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-25": 22.99,
         "2026-11-26": 22.99,
@@ -19568,9 +19567,9 @@
         "2026-12-19": 22.99,
         "2026-12-20": 22.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 13.4,
-      "rank": 7,
+      "rank": 5,
       "ai_fail": 1,
       "fam": "premium-fit-camiseta",
       "cg": "t-daz-premium-fit-dpf-camiseta-de-tirantes",
@@ -19580,7 +19579,7 @@
         "printify-6b21ea5fa342349d88067d24",
         "interestprint-interestprint-dpf-soccer-suit-warrior-black"
       ],
-      "page": true,
+      "page": false,
       "art_score": 9,
       "art_note": "High-end fitness campaign imagery with professional lighting and gym context.",
       "needs_studio": false,
@@ -19650,7 +19649,8 @@
         "v": 3,
         "fecha": "2026-12-20",
         "foto": "assets/products/shop/b35e72910206eebb65d9.jpg"
-      }
+      },
+      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
     },
     {
       "id": "interestprint-design-womens-high-waist-layered-sport-skirt",
@@ -19802,7 +19802,7 @@
       },
       "hidden": false,
       "score": 13.37,
-      "rank": 12,
+      "rank": 10,
       "img_checked": "2026-11-25",
       "fam": "premium-fit-plume",
       "cg": "t-daz-premium-fit-plume-falda-deportiva-de-cintura-alta",
@@ -24241,7 +24241,7 @@
       },
       "hidden": false,
       "score": 12.68,
-      "rank": 30,
+      "rank": 23,
       "fam": "descarga-sleeveless-yoga",
       "cg": "t-descarga-sleeveless-yoga-crop-active-tank-tops",
       "look": [
@@ -24674,7 +24674,7 @@
       },
       "hidden": false,
       "score": 12.58,
-      "rank": 13,
+      "rank": 11,
       "fam": "descarga-deep-v",
       "cg": "t-descarga-deep-v-neck-racerback-cutout-active-crop-tops",
       "look": [
@@ -26098,7 +26098,7 @@
         "2026-12-19": 86.99,
         "2026-12-20": 86.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 12.51,
       "rank": 35,
       "badge": null,
@@ -26187,8 +26187,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/6oU14o1IMfX6eyWcGO1hc3j"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b19f795d70639fa7f037095",
@@ -28754,7 +28753,7 @@
       },
       "hidden": false,
       "score": 12.21,
-      "rank": 40,
+      "rank": 25,
       "img_checked": "2026-11-25",
       "fam": "premium-fit-immortal",
       "cg": "t-daz-premium-fit-immortal-warrior-pantalon-corto-de-hombre",
@@ -30690,7 +30689,7 @@
         "2026-12-19": 47.99,
         "2026-12-20": 47.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 11.9,
       "rank": 45,
       "badge": null,
@@ -30780,8 +30779,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/cNiaEY87aeT21MaeOW1hc3d"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printful-484188638-forest-camo",
@@ -30873,7 +30871,7 @@
         "2026-12-19": 54.99,
         "2026-12-20": 54.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 11.9,
       "rank": 54,
       "badge": null,
@@ -30972,8 +30970,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/8x200kgDGdOY1Ma36e1hc3l"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "interestprint-sport-1-half-zip-backless-sport-jumpsuit",
@@ -31495,7 +31492,7 @@
         "2026-12-19": 57.99,
         "2026-12-20": 57.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 11.82,
       "rank": 46,
       "img_checked": "2026-12-19",
@@ -31588,8 +31585,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/eVq9AU5Z2bGQ2QegX41hc39"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "interestprint-design-womens-v-neck-long-sleeve-sun-protection-top",
@@ -33353,7 +33349,7 @@
       },
       "hidden": false,
       "score": 11.37,
-      "rank": 21,
+      "rank": 18,
       "art_score": 6,
       "art_note": "Clean studio product shots on a neutral background, but lacks dynamic model imagery.",
       "needs_studio": true,
@@ -36591,7 +36587,7 @@
         "2026-12-19": 90.99,
         "2026-12-20": 90.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 10.92,
       "rank": 212,
       "badge": null,
@@ -36680,8 +36676,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/28EdRabjm26gfD07mu1hc3g"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b175481305f30fc330fe2bd",
@@ -37800,7 +37795,7 @@
       },
       "hidden": false,
       "score": 10.77,
-      "rank": 218,
+      "rank": 28,
       "art_score": 5,
       "art_note": "Clean digital product flatlays with sharp graphics, but lacks model imagery and dynamic studio lighting.",
       "needs_studio": true,
@@ -39307,7 +39302,7 @@
       },
       "hidden": false,
       "score": 10.59,
-      "rank": 22,
+      "rank": 19,
       "ai_priority": true,
       "img_checked": "2026-12-13",
       "fam": "immortal-warrior-discipline",
@@ -40299,7 +40294,7 @@
       },
       "hidden": false,
       "score": 10.44,
-      "rank": 16,
+      "rank": 13,
       "badge": null,
       "art_score": 6,
       "art_note": "Clean studio presentation with standard product angles, though lacking true model imagery.",
@@ -40876,7 +40871,7 @@
       },
       "hidden": false,
       "score": 10.39,
-      "rank": 51,
+      "rank": 29,
       "art_score": 4,
       "art_note": "Flat supplier mockup images lack lifestyle depth and professional lighting.",
       "needs_studio": true,
@@ -42745,7 +42740,7 @@
       },
       "hidden": false,
       "score": 10.28,
-      "rank": 8,
+      "rank": 6,
       "art_score": 8,
       "art_note": "Clean, high-end studio lighting and crisp angles showcase the silhouette and details effectively.",
       "needs_studio": false,
@@ -42911,7 +42906,7 @@
         "https://images-api.printify.com/mockup/6b0daf26cc2dd86855068802/92334/74752/tough-bitch-unstoppable-2-womens-training-sneakers.jpg?camera_label=both-top",
         "https://images-api.printify.com/mockup/6b0daf26cc2dd86855068802/92334/74756/tough-bitch-unstoppable-2-womens-training-sneakers.jpg?camera_label=left-inside"
       ],
-      "available": false,
+      "available": true,
       "price_history": {
         "2026-11-30": 75.99,
         "2026-12-01": 75.99,
@@ -42935,7 +42930,7 @@
         "2026-12-19": 75.99,
         "2026-12-20": 75.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 10.28,
       "rank": 45,
       "art_score": 8,
@@ -43002,7 +42997,7 @@
       "stripe_link_id": "plink_1UhYNZLJVU4oTPuX4m45ygkM",
       "stripe_price_cents": 7599,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": false,
+      "page": true,
       "gender": "women",
       "blueprint_id": 1219,
       "atractivo": {
@@ -43020,8 +43015,7 @@
         "foto": "https://images-api.printify.com/mockup/6b0daf26cc2dd86855068802/92334/74748/tough-bitch-unstoppable-2-womens-training-sneakers.jpg?camera_label=both-angle"
       },
       "badge": null,
-      "audited": "2026-12-19",
-      "hidden_reason": "calidad: en espera: ya hay 2 de la misma prenda y color"
+      "audited": "2026-12-19"
     },
     {
       "id": "printify-6b0daf26cc2dd86855068802-white-sole",
@@ -44616,7 +44610,7 @@
       },
       "hidden": false,
       "score": 10.24,
-      "rank": 18,
+      "rank": 14,
       "art_score": 6,
       "art_note": "Clean studio product photography against a plain background, standard e-commerce presentation.",
       "needs_studio": true,
@@ -45290,7 +45284,7 @@
       },
       "hidden": false,
       "score": 10.21,
-      "rank": 19,
+      "rank": 15,
       "img_checked": "2026-12-19",
       "fam": "emblem-pr-or",
       "cg": "printify-6b10be3f12c8b0f54f1070e8",
@@ -46446,7 +46440,7 @@
       },
       "hidden": false,
       "score": 10.16,
-      "rank": 264,
+      "rank": 30,
       "badge": null,
       "img_checked": "2026-12-17",
       "fam": "tough-bitch-strong",
@@ -47981,7 +47975,7 @@
       },
       "hidden": false,
       "score": 10.11,
-      "rank": 20,
+      "rank": 16,
       "img_checked": "2026-12-18",
       "fam": "emblem-train-insane",
       "cg": "printify-6b0f6b74ab3469c58701ef7d",
@@ -48299,7 +48293,7 @@
       },
       "hidden": false,
       "score": 10.09,
-      "rank": 275,
+      "rank": 27,
       "ai_priority": true,
       "img_checked": "2026-12-14",
       "fam": "immortal-warrior-standard",
@@ -48648,7 +48642,7 @@
       },
       "hidden": false,
       "score": 10.06,
-      "rank": 243,
+      "rank": 31,
       "badge": null,
       "img_checked": "2026-12-16",
       "fam": "tough-bitch-bunny",
@@ -49359,7 +49353,7 @@
       },
       "hidden": false,
       "score": 10.06,
-      "rank": 55,
+      "rank": 32,
       "img_checked": "2026-12-18",
       "fam": "emblem-strength-meets",
       "cg": "printify-6b0f6b6bd44f481a6a0d18d4",
@@ -49776,7 +49770,7 @@
       },
       "hidden": false,
       "score": 10.04,
-      "rank": 102,
+      "rank": 17,
       "badge": null,
       "art_score": 6,
       "art_note": "Clean digital product renders on a flat background, professional composition but lacking human context.",
@@ -52863,7 +52857,7 @@
       },
       "hidden": false,
       "score": 9.94,
-      "rank": 25,
+      "rank": 21,
       "badge": null,
       "art_score": 6,
       "art_note": "Clean studio flat-lays with consistent lighting, though standard e-commerce presentation lacks dynamic campaign storytelling.",
@@ -55288,7 +55282,7 @@
       },
       "hidden": false,
       "score": 9.87,
-      "rank": 10,
+      "rank": 8,
       "ai_priority": true,
       "img_checked": "2026-12-16",
       "fam": "immortal-warrior-crewneck",
@@ -55966,7 +55960,7 @@
         "fecha": "2026-12-20",
         "foto": "https://images-api.printify.com/mockup/6b0e295bb3dbee1317090f12/150756/120836/immortal-warrior-2-training-sneakers.jpg?camera_label=left-and-right-top"
       },
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "gate: calzado de mujer (modelo de proveedor de mujer) en la sección de hombre; la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
     },
     {
       "id": "printify-6b0e44b45271e393210e6cda-white",
@@ -57583,7 +57577,7 @@
         "2026-12-19": 62.99,
         "2026-12-20": 62.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 9.84,
       "rank": 317,
       "badge": null,
@@ -57647,8 +57641,7 @@
         "fecha": "2026-12-10",
         "foto": "https://images-api.printify.com/mockup/6b0daf5f2140564520011b41/149525/126539/bunny-violet-gear-gym-bag.jpg?camera_label=back"
       },
-      "audited": "2026-12-20",
-      "hidden_reason": "duplicado"
+      "audited": "2026-12-20"
     },
     {
       "id": "printify-6b0c83deef831803ba051ff6",
@@ -60887,7 +60880,7 @@
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/9B65kEaficKU4Ym6iq1hg3f"
       },
-      "hidden_reason": "duplicado"
+      "hidden_reason": "calidad: gate: precio 47.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $); la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
     },
     {
       "id": "printify-6b10e87db39962257a101496-black",
@@ -61325,7 +61318,7 @@
       },
       "hidden": false,
       "score": 9.7,
-      "rank": 23,
+      "rank": 20,
       "img_checked": "2026-12-14",
       "fam": "immortal-warrior-discipline",
       "cg": "printify-6b14aff2d1aef8d80203668c",
@@ -62310,7 +62303,7 @@
       },
       "hidden": false,
       "score": 9.67,
-      "rank": 27,
+      "rank": 22,
       "art_score": 6,
       "art_note": "Clean studio product shots with accurate color representation, but lacks lifestyle model imagery.",
       "needs_studio": true,
@@ -66940,7 +66933,7 @@
         "2026-12-19": 62.99,
         "2026-12-20": 62.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 9.54,
       "rank": 363,
       "badge": null,
@@ -67004,8 +66997,7 @@
         "fecha": "2026-12-10",
         "foto": "https://images-api.printify.com/mockup/6b0daf5f2140564520011b41/149526/126539/bunny-violet-gear-gym-bag.jpg?camera_label=back"
       },
-      "audited": "2026-12-20",
-      "hidden_reason": "duplicado"
+      "audited": "2026-12-20"
     },
     {
       "id": "printify-6b16003243ee0bea97018090",
@@ -68756,7 +68748,7 @@
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/6oU9AUdru9yI3Ui36e1hf1N"
       },
-      "hidden_reason": "calidad: repetido: mismo diseño en la misma prenda"
+      "hidden_reason": "gate: logo o diseño diminuto o prenda lisa"
     },
     {
       "id": "printify-6b0db8a8bf4144e0b40760e5-black",
@@ -74915,7 +74907,7 @@
       },
       "hidden": false,
       "score": 9.4,
-      "rank": 4,
+      "rank": 2,
       "art_score": 4,
       "art_note": "Mockups and flat product shots lack the high-end campaign feel required for DAZ Premium Fit.",
       "needs_studio": true,
@@ -76473,7 +76465,7 @@
         "2026-12-19": 62.99,
         "2026-12-20": 62.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 9.34,
       "rank": 406,
       "badge": null,
@@ -76537,8 +76529,7 @@
         "fecha": "2026-12-11",
         "foto": "https://images-api.printify.com/mockup/6b0daf5f2140564520011b41/149522/126539/bunny-violet-gear-gym-bag.jpg?camera_label=back"
       },
-      "audited": "2026-12-20",
-      "hidden_reason": "duplicado"
+      "audited": "2026-12-20"
     },
     {
       "id": "printify-6b0db8dc2140564520012914",
@@ -78133,7 +78124,7 @@
       },
       "hidden": false,
       "score": 9.24,
-      "rank": 34,
+      "rank": 24,
       "art_score": 6,
       "art_note": "Clean studio product photography and styled flat-lay, maintaining a balanced presentation.",
       "needs_studio": true,
@@ -88151,7 +88142,7 @@
         "2026-12-19": 47.99,
         "2026-12-20": 47.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 8.81,
       "rank": 467,
       "badge": null,
@@ -88236,8 +88227,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/fZucN69be12ceyWeOW1hi0U"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b10e87db39962257a101496-white",
@@ -91465,7 +91455,7 @@
         "2026-12-19": 70.99,
         "2026-12-20": 70.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 8.77,
       "rank": 56,
       "ai_priority": true,
@@ -91554,8 +91544,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/eVq28s1IM7qAaiG9uC1hi3v"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b0e3710a0fe8901c606052a-black",
@@ -92698,7 +92687,7 @@
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/aFa5kE0EI9yI62qeOW1hi3w"
       },
-      "hidden_reason": "duplicado"
+      "hidden_reason": "calidad: gate: precio 47.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $); la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
     },
     {
       "id": "printify-6b16001fce1e5950f70fcf37-true-red",
@@ -95242,7 +95231,7 @@
         "2026-12-19": 70.99,
         "2026-12-20": 70.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 8.67,
       "rank": 506,
       "badge": null,
@@ -95327,8 +95316,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/aFa3cwevycKU8ay36e1hi3x"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b0d512117a46588d4059ebf",
@@ -110979,7 +110967,7 @@
         "2026-12-19": 53.99,
         "2026-12-20": 53.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 8.2,
       "rank": 593,
       "badge": null,
@@ -111057,8 +111045,7 @@
       "cats_curador": "2026-12-20",
       "fixed_cats": [
         "mujer/falda"
-      ],
-      "hidden_reason": "duplicado"
+      ]
     },
     {
       "id": "printify-6b0ca3707b9582003b0564c0-black",
@@ -111157,7 +111144,7 @@
         "2026-12-19": 53.99,
         "2026-12-20": 53.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 8.2,
       "rank": 594,
       "badge": null,
@@ -111235,8 +111222,7 @@
       "cats_curador": "2026-12-20",
       "fixed_cats": [
         "mujer/falda"
-      ],
-      "hidden_reason": "duplicado"
+      ]
     },
     {
       "id": "printify-6b0ca94fd27742f229010fb4",
@@ -125974,7 +125960,7 @@
         "2026-12-19": 53.99,
         "2026-12-20": 53.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 7.8,
       "rank": 681,
       "badge": null,
@@ -126046,8 +126032,7 @@
         "v": 3,
         "fecha": "2026-12-11",
         "foto": "https://images-api.printify.com/mockup/6b0c86eda1a9e69c94096b70/215032/126219/bunny-gold-skirt-sport-skort.jpg?camera_label=front"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b0e36efbdb11ce0cd008efd",
@@ -128737,7 +128722,7 @@
         "2026-12-19": 89.99,
         "2026-12-20": 89.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 7.75,
       "rank": 696,
       "ai_priority": true,
@@ -128813,8 +128798,7 @@
         "fecha": "2026-12-17",
         "foto": "https://images-api.printify.com/mockup/6b0f6b9e41c1cef1da044782/157167/118869/immortal-warrior-forged-in-discipline-2-compression-top.jpg?camera_label=front-side"
       },
-      "badge": null,
-      "hidden_reason": "duplicado"
+      "badge": null
     },
     {
       "id": "printify-6b16034b9bb796f5b0086407",
@@ -129593,7 +129577,7 @@
         "2026-12-19": 86.99,
         "2026-12-20": 86.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 7.72,
       "rank": 701,
       "badge": null,
@@ -129668,8 +129652,7 @@
         "v": 3,
         "fecha": "2026-12-15",
         "foto": "https://images-api.printify.com/mockup/6b0f7d478354af0b0f0f85ae/157169/118869/immortal-warrior-forged-in-discipline-2-compression-top.jpg?camera_label=front-side"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b0e3742509affb3c90051c4-seam-thread-color-automatically-matched-to-design",
@@ -131768,7 +131751,7 @@
         "2026-12-19": 70.99,
         "2026-12-20": 70.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 7.67,
       "rank": 713,
       "badge": null,
@@ -131854,8 +131837,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/14AdRacnq9yI9eCbCK1hi3M"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b10be679a01d340b505e870-white",
@@ -133192,7 +133174,7 @@
         "2026-12-19": 70.99,
         "2026-12-20": 70.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 7.67,
       "rank": 721,
       "ai_priority": true,
@@ -133278,8 +133260,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/4gMdRabjm9yI76ugX41hj2B"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b13672f7d5c933dc90b3e97-black",
@@ -133364,7 +133345,7 @@
         "2026-12-19": 70.99,
         "2026-12-20": 70.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 7.67,
       "rank": 722,
       "ai_priority": true,
@@ -133450,8 +133431,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/6oU14o0EI8uE0I622a1hj3L"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b160360bfe5dfd3990b6298-black",
@@ -135138,7 +135118,7 @@
         "https://images-api.printify.com/mockup/6b0ca148f353bdbec60e5d47/215031/126219/bunny-gold-skirt-sport-skort.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b0ca148f353bdbec60e5d47/215031/126220/bunny-gold-skirt-sport-skort.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-29": 53.99,
         "2026-11-30": 53.99,
@@ -135165,7 +135145,7 @@
       },
       "hidden": true,
       "score": 7.6,
-      "rank": 732,
+      "rank": 33,
       "badge": null,
       "art_score": 2,
       "art_note": "Flat vector-style mockups lacking depth, texture, and professional studio lighting.",
@@ -135237,7 +135217,7 @@
         "fecha": "2026-12-20",
         "foto": "https://images-api.printify.com/mockup/6b0ca148f353bdbec60e5d47/215031/126219/bunny-gold-skirt-sport-skort.jpg?camera_label=front"
       },
-      "hidden_reason": "duplicado"
+      "hidden_reason": "calidad: foto no pasa la revisión: El logotipo es demasiado pequeño y está mal colocado en el lateral en lugar de centrado."
     },
     {
       "id": "printify-6b0dc6a9f8e9f21d2b0757ef",
@@ -140204,7 +140184,7 @@
         "2026-12-19": 53.99,
         "2026-12-20": 53.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 7.4,
       "rank": 761,
       "badge": null,
@@ -140276,8 +140256,7 @@
         "v": 3,
         "fecha": "2026-12-11",
         "foto": "https://images-api.printify.com/mockup/6b0ca148f353bdbec60e5d47/215032/126219/bunny-gold-skirt-sport-skort.jpg?camera_label=front"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b0ca3707b9582003b0564c0-iron-grey",
@@ -140541,7 +140520,7 @@
         "2026-12-19": 92.99,
         "2026-12-20": 92.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 7.4,
       "rank": 763,
       "badge": null,
@@ -140627,8 +140606,7 @@
         "v": 3,
         "fecha": "2026-12-09",
         "foto": "https://images-api.printify.com/mockup/6b121d0f9c0517ef5809c919/402534/147202/immortal-warrior-lift-heavy-4-compression-tights.jpg?camera_label=front-left-leg"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b0da3a3ec79e9c1cb0d13ed",
@@ -142662,7 +142640,7 @@
         "2026-12-19": 47.99,
         "2026-12-20": 47.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 7.31,
       "rank": 775,
       "badge": null,
@@ -142746,8 +142724,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/8x25kE5Z23akcqOcGO1hi43"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b0daf0ebe2abdd51303f43e",
@@ -144409,7 +144386,7 @@
         "2026-12-19": 89.99,
         "2026-12-20": 89.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 7.25,
       "rank": 785,
       "badge": null,
@@ -144476,8 +144453,7 @@
         "v": 3,
         "fecha": "2026-12-11",
         "foto": "https://images-api.printify.com/mockup/6b0e37365271e393210e5755/157166/118869/immortal-warrior-no-excuses-2-compression-top.jpg?camera_label=front-side"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b0e44b89376fbc4db0a1e89",
@@ -146534,7 +146510,7 @@
         "https://images-api.printify.com/mockup/6b0c86eda1a9e69c94096b70/215031/126219/bunny-gold-skirt-sport-skort.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b0c86eda1a9e69c94096b70/215031/126220/bunny-gold-skirt-sport-skort.jpg?camera_label=back"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-11-29": 53.99,
         "2026-11-30": 53.99,
@@ -146561,7 +146537,7 @@
       },
       "hidden": true,
       "score": 7.2,
-      "rank": 797,
+      "rank": 34,
       "badge": null,
       "art_score": 2,
       "art_note": "Flat vector-style mockups lacking realistic texture, lighting, and depth.",
@@ -146633,7 +146609,7 @@
         "fecha": "2026-12-20",
         "foto": "https://images-api.printify.com/mockup/6b0c86eda1a9e69c94096b70/215031/126219/bunny-gold-skirt-sport-skort.jpg?camera_label=front"
       },
-      "hidden_reason": "duplicado"
+      "hidden_reason": "calidad: foto no pasa la revisión: El logo es demasiado pequeño, está mal ubicado en una esquina y parece un diseño amateur en lugar de una prenda de lujo."
     },
     {
       "id": "printify-6b0c8c76ad1e50676208b2c5-black",
@@ -148459,7 +148435,7 @@
         "2026-12-19": 70.99,
         "2026-12-20": 70.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 7.17,
       "rank": 808,
       "badge": null,
@@ -148545,8 +148521,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/6oU4gA2MQaCM0I69uC1hj3N"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b0e44afb3dbee13170939c6",
@@ -148947,7 +148922,7 @@
         "2026-12-19": 79.99,
         "2026-12-20": 79.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 7.15,
       "rank": 811,
       "badge": null,
@@ -149014,8 +148989,7 @@
         "v": 3,
         "fecha": "2026-12-11",
         "foto": "https://images-api.printify.com/mockup/6b0e37365271e393210e5755/157168/118869/immortal-warrior-no-excuses-2-compression-top.jpg?camera_label=front-side"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b10be7316e64a4db804362c",
@@ -173681,7 +173655,7 @@
       },
       "hidden": false,
       "score": 5.61,
-      "rank": 76,
+      "rank": 35,
       "art_score": 6,
       "art_note": "Clean product render on dark background, but lacks high-end campaign lighting and depth.",
       "needs_studio": true,
@@ -175677,7 +175651,7 @@
       },
       "hidden": false,
       "score": 5.55,
-      "rank": 81,
+      "rank": 38,
       "art_score": 3,
       "art_note": "The image appears as a basic digital render with a generic composited product design against a flat black background.",
       "needs_studio": true,
@@ -194677,7 +194651,7 @@
       },
       "hidden": false,
       "score": 5.14,
-      "rank": 77,
+      "rank": 36,
       "art_score": 6,
       "art_note": "Clean studio product shot on a dark background, simple vector-style rendering.",
       "needs_studio": true,
@@ -206538,7 +206512,7 @@
       },
       "hidden": false,
       "score": 3.0,
-      "rank": 80,
+      "rank": 37,
       "fam": "advanced-whey-protein",
       "cg": "t-advanced-whey-protein-chocolate",
       "look": [
@@ -209302,7 +209276,7 @@
         "2026-12-19": 62.99,
         "2026-12-20": 62.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.74,
       "rank": 1182,
       "badge": null,
@@ -209352,8 +209326,7 @@
       "page": false,
       "gender": "unisex",
       "audited": "2026-11-30",
-      "blueprint_id": 2765,
-      "hidden_reason": "duplicado"
+      "blueprint_id": 2765
     },
     {
       "id": "printify-6b0cc74d00d0f805430645bb-red",
@@ -209430,7 +209403,7 @@
         "2026-12-19": 62.99,
         "2026-12-20": 62.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.74,
       "rank": 1183,
       "badge": null,
@@ -209480,8 +209453,7 @@
       "page": false,
       "gender": "unisex",
       "audited": "2026-11-30",
-      "blueprint_id": 2765,
-      "hidden_reason": "duplicado"
+      "blueprint_id": 2765
     },
     {
       "id": "printify-6b0cc74d00d0f805430645bb-royal",
@@ -209558,7 +209530,7 @@
         "2026-12-19": 62.99,
         "2026-12-20": 62.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.74,
       "rank": 1184,
       "badge": null,
@@ -209608,8 +209580,7 @@
       "page": false,
       "gender": "unisex",
       "audited": "2026-11-30",
-      "blueprint_id": 2765,
-      "hidden_reason": "duplicado"
+      "blueprint_id": 2765
     },
     {
       "id": "printify-6b0d513e171e03d42d08c4e2-gold",
@@ -210327,7 +210298,7 @@
         "2026-12-19": 62.99,
         "2026-12-20": 62.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.74,
       "rank": 1190,
       "badge": null,
@@ -210377,8 +210348,7 @@
       "page": false,
       "gender": "unisex",
       "audited": "2026-11-30",
-      "blueprint_id": 2765,
-      "hidden_reason": "duplicado"
+      "blueprint_id": 2765
     },
     {
       "id": "printify-6b0da3fc3c05d2886604a466-hunter",
@@ -210455,7 +210425,7 @@
         "2026-12-19": 62.99,
         "2026-12-20": 62.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.74,
       "rank": 1191,
       "badge": null,
@@ -210505,8 +210475,7 @@
       "page": false,
       "gender": "unisex",
       "audited": "2026-11-30",
-      "blueprint_id": 2765,
-      "hidden_reason": "duplicado"
+      "blueprint_id": 2765
     },
     {
       "id": "printify-6b0da3fc3c05d2886604a466-royal",
@@ -210583,7 +210552,7 @@
         "2026-12-19": 62.99,
         "2026-12-20": 62.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.74,
       "rank": 1192,
       "badge": null,
@@ -210632,8 +210601,7 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
       "gender": "unisex",
-      "blueprint_id": 2765,
-      "hidden_reason": "duplicado"
+      "blueprint_id": 2765
     },
     {
       "id": "printify-6b10be3112c8b0f54f1070cd",
@@ -213825,7 +213793,7 @@
         "2026-12-19": 52.99,
         "2026-12-20": 52.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.2,
       "rank": 1215,
       "badge": null,
@@ -213892,8 +213860,7 @@
       "ai_done": true,
       "audited": "2026-11-27",
       "gender": "unisex",
-      "blueprint_id": 1574,
-      "hidden_reason": "duplicado"
+      "blueprint_id": 1574
     },
     {
       "id": "printify-6b09087f1d99e97edf0dc891-peachy",
@@ -213989,7 +213956,7 @@
         "2026-12-19": 52.99,
         "2026-12-20": 52.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.2,
       "rank": 1216,
       "badge": null,
@@ -214055,8 +214022,7 @@
       "ai_done": true,
       "audited": "2026-11-27",
       "gender": "unisex",
-      "blueprint_id": 1574,
-      "hidden_reason": "duplicado"
+      "blueprint_id": 1574
     },
     {
       "id": "printify-6b09087f1d99e97edf0dc891-pepper",
@@ -214155,7 +214121,7 @@
         "2026-12-19": 52.99,
         "2026-12-20": 52.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.2,
       "rank": 1217,
       "badge": null,
@@ -214222,8 +214188,7 @@
       "ai_done": true,
       "audited": "2026-11-27",
       "gender": "men",
-      "blueprint_id": 1574,
-      "hidden_reason": "duplicado"
+      "blueprint_id": 1574
     },
     {
       "id": "printify-6b0c831f78a4245a520de9c3-hydrangea",
@@ -214321,7 +214286,7 @@
         "2026-12-19": 52.99,
         "2026-12-20": 52.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.2,
       "rank": 1218,
       "badge": null,
@@ -214387,8 +214352,7 @@
       "page": false,
       "gender": "men",
       "img_checked": "2026-12-18",
-      "blueprint_id": 1574,
-      "hidden_reason": "duplicado"
+      "blueprint_id": 1574
     },
     {
       "id": "printify-6b0c831f78a4245a520de9c3-neon-violet",
@@ -214486,7 +214450,7 @@
         "2026-12-19": 52.99,
         "2026-12-20": 52.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.2,
       "rank": 1219,
       "badge": null,
@@ -214552,8 +214516,7 @@
       "page": false,
       "gender": "men",
       "img_checked": "2026-12-18",
-      "blueprint_id": 1574,
-      "hidden_reason": "duplicado"
+      "blueprint_id": 1574
     },
     {
       "id": "printify-6b0c831f78a4245a520de9c3-peachy",
@@ -214648,7 +214611,7 @@
         "2026-12-19": 52.99,
         "2026-12-20": 52.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.2,
       "rank": 1220,
       "badge": null,
@@ -214713,8 +214676,7 @@
       "page": false,
       "gender": "men",
       "img_checked": "2026-12-18",
-      "blueprint_id": 1574,
-      "hidden_reason": "duplicado"
+      "blueprint_id": 1574
     },
     {
       "id": "printify-6b0da3dead82a9bca00381c1-blue-jean",
@@ -216066,11 +216028,11 @@
       "visual_verified": false,
       "display_images": [
         "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248812/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248812/128125/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=left",
         "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248812/128126/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=back",
+        "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248812/128125/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=left",
         "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248812/128127/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=right"
       ],
-      "available": true,
+      "available": false,
       "price_history": {
         "2026-12-02": 47.99,
         "2026-12-03": 47.99,
@@ -216092,7 +216054,7 @@
         "2026-12-19": 47.99,
         "2026-12-20": 47.99
       },
-      "hidden": false,
+      "hidden": true,
       "score": 2.11,
       "rank": 1229,
       "img_checked": "2026-12-18",
@@ -216109,7 +216071,7 @@
       "stripe_link_id": "plink_1Ui31ZLJVU4oTPuXSG9hajls",
       "stripe_price_cents": 4799,
       "stripe_site": "https://dazpremiumfit.com",
-      "page": true,
+      "page": false,
       "stripe_offer_link": "https://buy.stripe.com/dRm4gA9be6mwbmK9uC1hi0Z",
       "stripe_offer_link_id": "plink_1UmojgLJVU4oTPuX1DPswWJP",
       "stripe_offer_cents": 4500,
@@ -216162,7 +216124,8 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/dRm4gA9be6mwbmK9uC1hi0Z"
-      }
+      },
+      "hidden_reason": "duplicado"
     },
     {
       "id": "printify-6b0c83cc5593bee60b0baf7b",
@@ -216738,7 +216701,7 @@
         "2026-12-19": 53.99,
         "2026-12-20": 53.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.1,
       "rank": 1233,
       "badge": null,
@@ -216797,8 +216760,7 @@
       "page": false,
       "gender": "women",
       "img_checked": "2026-12-18",
-      "blueprint_id": 3949,
-      "hidden_reason": "duplicado"
+      "blueprint_id": 3949
     },
     {
       "id": "printify-6b0c857178a4245a520deca8-white",
@@ -221171,7 +221133,7 @@
         "2026-12-19": 70.99,
         "2026-12-20": 70.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.07,
       "rank": 1259,
       "badge": null,
@@ -221246,8 +221208,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/28E5kE4UY4eofD0gX41hj2J"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b120e6348746bfff90598a3-true-royal",
@@ -221330,7 +221291,7 @@
         "2026-12-19": 70.99,
         "2026-12-20": 70.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.07,
       "rank": 1260,
       "badge": null,
@@ -221401,8 +221362,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/9B6aEY3QUaCM0I6bCK1hj2K"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b135f730248b45b7c0503b2-true-red",
@@ -221496,7 +221456,7 @@
         "2026-12-19": 70.99,
         "2026-12-20": 70.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.07,
       "rank": 1261,
       "badge": null,
@@ -221571,8 +221531,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/bJe7sM5Z2bGQ62q7mu1hj3R"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b135f730248b45b7c0503b2-true-royal",
@@ -221654,7 +221613,7 @@
         "2026-12-19": 70.99,
         "2026-12-20": 70.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.07,
       "rank": 1262,
       "badge": null,
@@ -221724,8 +221683,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/fZucN6gDGeT2duS0Y61hj3S"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b13672f7d5c933dc90b3e97-dark-smoke-grey",
@@ -221819,7 +221777,7 @@
         "2026-12-19": 70.99,
         "2026-12-20": 70.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.07,
       "rank": 1263,
       "badge": null,
@@ -221894,8 +221852,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/bJebJ2bjm3akbmKeOW1hj3T"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b13672f7d5c933dc90b3e97-true-red",
@@ -221989,7 +221946,7 @@
         "2026-12-19": 70.99,
         "2026-12-20": 70.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.07,
       "rank": 1264,
       "badge": null,
@@ -222064,8 +222021,7 @@
         "campaign": "gala-invierno",
         "ends": "2026-12-31",
         "payment_link": "https://buy.stripe.com/7sY3cw87acKUgH4dKS1hj3U"
-      },
-      "hidden_reason": "duplicado"
+      }
     },
     {
       "id": "printify-6b0e2942ec79e9c1cb0dd2ee",
@@ -222293,7 +222249,7 @@
         "2026-12-19": 95.99,
         "2026-12-20": 95.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.06,
       "rank": 1266,
       "badge": "new",
@@ -222355,8 +222311,7 @@
       "details_en": "· Made to order\n· Worldwide shipping",
       "ai_copy": true,
       "ai_done": true,
-      "gender": "unisex",
-      "hidden_reason": "duplicado"
+      "gender": "unisex"
     },
     {
       "id": "printify-6b0da3aeefc40294550ce54e-true-red",
@@ -222434,7 +222389,7 @@
         "2026-12-19": 79.99,
         "2026-12-20": 79.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.05,
       "rank": 1267,
       "badge": null,
@@ -222487,8 +222442,7 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
       "gender": "unisex",
-      "blueprint_id": 2928,
-      "hidden_reason": "duplicado"
+      "blueprint_id": 2928
     },
     {
       "id": "printify-6b0e1b3f3e54c7dbe7059f44-true-red",
@@ -222565,7 +222519,7 @@
         "2026-12-19": 79.99,
         "2026-12-20": 79.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.05,
       "rank": 1268,
       "badge": null,
@@ -222622,8 +222576,7 @@
       "details_en": "· Made to order\n· Worldwide shipping",
       "ai_copy": true,
       "ai_done": true,
-      "gender": "unisex",
-      "hidden_reason": "duplicado"
+      "gender": "unisex"
     },
     {
       "id": "printify-6b0e2983dcfb7a0e5808c942-true-red",
@@ -222701,7 +222654,7 @@
         "2026-12-19": 79.99,
         "2026-12-20": 79.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.05,
       "rank": 1269,
       "badge": null,
@@ -222754,8 +222707,7 @@
       "details_en": "· Made to order\n· Worldwide shipping",
       "ai_copy": true,
       "ai_done": true,
-      "gender": "unisex",
-      "hidden_reason": "duplicado"
+      "gender": "unisex"
     },
     {
       "id": "printify-6b0e44e6a0fe8901c6061c33-white",
@@ -223350,7 +223302,7 @@
         "2026-12-19": 92.99,
         "2026-12-20": 92.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.04,
       "rank": 1273,
       "badge": "new",
@@ -223413,8 +223365,7 @@
       "details_en": "· Made to order\n· Worldwide shipping",
       "ai_copy": true,
       "ai_done": true,
-      "gender": "unisex",
-      "hidden_reason": "duplicado"
+      "gender": "unisex"
     },
     {
       "id": "printify-6b0c86e5ad1e50676208a968",
@@ -224337,7 +224288,7 @@
         "2026-12-19": 107.99,
         "2026-12-20": 107.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.02,
       "rank": 1279,
       "badge": null,
@@ -224396,8 +224347,7 @@
       "page": false,
       "gender": "women",
       "img_checked": "2026-12-18",
-      "blueprint_id": 3949,
-      "hidden_reason": "duplicado"
+      "blueprint_id": 3949
     },
     {
       "id": "printify-6b0ca95c45fbfa32520917cb-white",
@@ -224643,7 +224593,7 @@
         "2026-12-19": 86.99,
         "2026-12-20": 86.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.02,
       "rank": 1281,
       "badge": null,
@@ -224700,8 +224650,7 @@
       "page": false,
       "gender": "unisex",
       "img_checked": "2026-12-18",
-      "blueprint_id": 2928,
-      "hidden_reason": "duplicado"
+      "blueprint_id": 2928
     },
     {
       "id": "printify-6b0daf3a2140564520011b06-true-navy",
@@ -224799,7 +224748,7 @@
         "2026-12-19": 107.99,
         "2026-12-20": 107.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.02,
       "rank": 1282,
       "badge": null,
@@ -224855,8 +224804,7 @@
       "stripe_site": "https://dazpremiumfit.com",
       "page": false,
       "gender": "women",
-      "blueprint_id": 3949,
-      "hidden_reason": "duplicado"
+      "blueprint_id": 3949
     },
     {
       "id": "printify-6b0db895d3674341e90dd256-true-navy",
@@ -224954,7 +224902,7 @@
         "2026-12-19": 107.99,
         "2026-12-20": 107.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.02,
       "rank": 1283,
       "badge": null,
@@ -225014,8 +224962,7 @@
       "details_en": "· Made to order.\n· Worldwide shipping.",
       "ai_copy": true,
       "ai_done": true,
-      "gender": "women",
-      "hidden_reason": "duplicado"
+      "gender": "women"
     },
     {
       "id": "printify-6b0e1b3f3e54c7dbe7059f44-true-royal",
@@ -225101,7 +225048,7 @@
         "2026-12-19": 86.99,
         "2026-12-20": 86.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.02,
       "rank": 1284,
       "badge": null,
@@ -225162,8 +225109,7 @@
       "details_en": "· Made to order\n· Worldwide shipping",
       "ai_copy": true,
       "ai_done": true,
-      "gender": "unisex",
-      "hidden_reason": "duplicado"
+      "gender": "unisex"
     },
     {
       "id": "printify-6b0e2983dcfb7a0e5808c942-true-royal",
@@ -225250,7 +225196,7 @@
         "2026-12-19": 86.99,
         "2026-12-20": 86.99
       },
-      "hidden": true,
+      "hidden": false,
       "score": 2.02,
       "rank": 1285,
       "badge": null,
@@ -225307,8 +225253,7 @@
       "details_en": "· Made to order\n· Worldwide shipping",
       "ai_copy": true,
       "ai_done": true,
-      "gender": "unisex",
-      "hidden_reason": "duplicado"
+      "gender": "unisex"
     },
     {
       "id": "printify-6b120e5328a6626e000863eb-deep-red",
