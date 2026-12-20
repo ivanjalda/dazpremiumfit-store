@@ -1,4 +1,4 @@
-/* DAZ Premium Fit — Tienda (JavaScript sin dependencias) */
+/* DAZ Premium Fit — Tienda (JavaScript sin dependencias - Optimizado) */
 (function () {
   'use strict';
 
@@ -152,7 +152,7 @@
     }
   };
 
-  /* ---------- Estado ---------- */
+  /* ---------- Estado y Módulos Externos ---------- */
   const S = {
     lang: store.get('dz_lang', null),
     cur: store.get('dz_cur', null),
@@ -160,12 +160,31 @@
     favs: store.get('dz_favs', []), cart: store.get('dz_cart', []),
     user: null, db: null
   };
+  
+  /* Carga modular externa de funciones auxiliares y estilos avanzados */
+  function loadExternalModules() {
+    try {
+      if (!window.DZ_MODULAR_LOADED) {
+        window.DZ_MODULAR_LOADED = true;
+        const modScript = document.createElement('script');
+        modScript.src = BASE + 'assets/funciones.js';
+        modScript.defer = true;
+        document.head.appendChild(modScript);
+        
+        const modStyle = document.createElement('link');
+        modStyle.rel = 'stylesheet';
+        modStyle.href = BASE + 'assets/estilos.css';
+        document.head.appendChild(modStyle);
+      }
+    } catch (e) {}
+  }
+
   const $ = (s, el) => (el || document).querySelector(s);
   const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
   const t = k => (T[S.lang] && T[S.lang][k]) || T.es[k] || k;
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const L = o => (o && (o[S.lang] || o.es)) || '';
-  /* Nombre del color en el idioma del visitante (el proveedor los da mezclados en inglés y español) */
+  
   const COLOR_NAMES = {
     'black': ['Black', 'Negro'], 'white': ['White', 'Blanco'], 'red': ['Red', 'Rojo'], 'true red': ['Red', 'Rojo'],
     'navy': ['Navy', 'Azul marino'], 'true navy': ['Navy', 'Azul marino'], 'royal': ['Royal blue', 'Azul real'], 'true royal': ['Royal blue', 'Azul real'],
@@ -192,12 +211,11 @@
   const BASE = window.DZ_BASE || '';
   const abs = u => (!u || /^(https?:|data:)/.test(u)) ? u : BASE + u;
 
-  /* ---------- Precios y divisa ---------- */
   function rate() { return S.cur === 'EUR' ? (S.cfg.fx && S.cfg.fx.EUR) || 0.92 : 1; }
   function money(usd) {
     const v = usd * rate();
     return new Intl.NumberFormat(S.cur === 'USD' ? 'en-US' : (S.lang === 'es' ? 'es-ES' : 'en-IE'),
-      { style: 'currency', currency: S.cur, minimumFractionDigits: 0, maximumFractionDigits: 2 }).format(Math.round(v * 100) / 100);  // el mismo precio exacto que cobra Stripe y que ve Google
+      { style: 'currency', currency: S.cur, minimumFractionDigits: 0, maximumFractionDigits: 2 }).format(Math.round(v * 100) / 100);
   }
 
   const imgs = p => (p.display_images || p.images || (p.img ? [p.img] : [])).map(abs);
@@ -212,12 +230,10 @@
     try { return new Date(iso + 'T12:00:00').toLocaleDateString(S.lang === 'es' ? 'es-ES' : 'en-US', { day: 'numeric', month: 'long' }); } catch (e) { return iso; }
   }
 
-  /* ---------- Carga de datos ---------- */
   async function getJSON(url, d) {
     try { const r = await fetch(url, { cache: 'no-cache' }); return r.ok ? await r.json() : d; } catch (e) { return d; }
   }
 
-  /* ---------- Suplementos (solo wish4) y Accesorios de entreno: secciones propias ---------- */
   const SUPP_OK = new Set(['productifi-advanced-whey-protein-chocolate', 'productifi-wish4-2562', 'productifi-wish4-2563', 'productifi-wish4-2564']);
   const DECOR_SUBS = [
     ['suplementos', 'proteina', 'Proteína', 'Protein', /whey|protein|prote[ií]na/i],
@@ -240,7 +256,7 @@
     return g + '/' + hit[1];
   }
   function dpfSupplements() {
-    S.products = S.products.filter(p => !isSupp(p) || SUPP_OK.has(p.id));  // fuera todo lo de Supliful
+    S.products = S.products.filter(p => !isSupp(p) || SUPP_OK.has(p.id));
     const count = {};
     S.products.forEach(p => { const c = decorCat(p); if (c) { p.categories = [c]; count[c] = (count[c] || 0) + 1; } });
     const groups = [['suplementos', 'Suplementos', 'Supplements'], ['accesorios', 'Accesorios de entreno', 'Training gear']]
@@ -255,13 +271,14 @@
   }
 
   async function init() {
+    loadExternalModules();
     const [cfg, catalog, prod, camp] = await Promise.all([
       getJSON(BASE + 'data/config.json', {}), getJSON(BASE + 'data/catalog.json', { menus: [] }), getJSON(BASE + 'data/index.json', null).then(x => x || getJSON(BASE + 'data/products.json', { products: [] })),
       getJSON(BASE + 'data/campaign.json', { active: false })
     ]);
     S.cfg = cfg; S.catalog = catalog; S.camp = camp || { active: false };
     S.products = (prod.products || []).slice().sort((a, b) => (a.rank || 999) - (b.rank || 999));
-    {  // fuera los repetidos: dos productos con la misma primera foto son el mismo producto
+    {
       const seenImg = new Set();
       S.products = S.products.filter(p => {
         const im = (p.display_images || p.images || (p.img ? [p.img] : []))[0];
@@ -274,18 +291,17 @@
     dpfSupplements();
     S.byCg = {};
     S.products.forEach(p => { S.byId[p.id] = p; const k = p.cg || p.id; (S.byCg[k] = S.byCg[k] || []).push(p); });
-    try {  // enlaces de Google Shopping: ?lang=en&cur=USD (solo para esa visita, no se guarda)
+    try {
       const q = new URLSearchParams(location.search);
       if (['es', 'en'].includes(q.get('lang'))) S.lang = q.get('lang');
       if (['USD', 'EUR'].includes(q.get('cur'))) S.cur = q.get('cur');
     } catch (e) {}
-    if (!S.lang && window.DZ_LANG) S.lang = window.DZ_LANG;  // portada /es/: en español aunque el navegador esté en inglés
+    if (!S.lang && window.DZ_LANG) S.lang = window.DZ_LANG;
     if (!S.lang) S.lang = (navigator.language || 'en').toLowerCase().startsWith('es') ? 'es' : (cfg.default_lang || 'en');
     if (!S.cur) S.cur = S.lang === 'es' && /^es|^fr|^de|^it|^pt|^nl/.test((navigator.language || '').toLowerCase()) ? 'EUR' : (cfg.default_currency || 'USD');
     bindUI(); applyStatic(); renderNav(); route(); updateCounts(); initFirebase(); initAnalytics();
   }
 
-  /* ---------- Textos fijos y botones ---------- */
   function applyStatic() {
     document.documentElement.lang = S.lang;
     $$('[data-i18n]').forEach(el => { const v = t(el.dataset.i18n); if (v !== el.dataset.i18n) el.textContent = v; });
@@ -333,7 +349,6 @@
   function closeLayers() { ['searchOverlay', 'cartDrawer', 'backdrop'].forEach(id => { $('#' + id).hidden = true; }); document.body.style.overflow = ''; }
   function toast(msg) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = msg; document.body.appendChild(d); setTimeout(() => d.remove(), 2200); }
 
-  /* ---------- Menú principal ---------- */
   function renderNav() {
     $('#mainNav').innerHTML = S.catalog.menus.map(m => {
       if (m.page) return `<a href="#/${m.page}">${esc(L(m))}</a>`;
@@ -353,7 +368,6 @@
   }
   function closeMega() { $('#megaMenu').hidden = true; }
 
-  /* ---------- Rutas ---------- */
   function route() {
     const raw = location.hash.replace(/^#\/?/, '');
     const [path, anchor] = raw.split('#');
@@ -378,7 +392,6 @@
     app.focus({ preventScroll: true });
   }
 
-  /* ---------- Tarjeta de producto ---------- */
   function card(p) {
     const fav = S.favs.includes(p.id);
     const im = imgs(p)[0];
@@ -391,14 +404,12 @@
       <div class="price">${priceHTML(p)}</div>
       ${siblings(p).length > 1 ? `<div class="ncolors">${siblings(p).length} ${t('colors')}</div>` : ''}</div></a>`;
   }
-  /* Un mismo diseño en varios colores sale UNA sola vez en las listas; los colores se eligen en la ficha */
   const siblings = p => (S.byCg && S.byCg[p.cg || p.id]) || [p];
   function collapse(list) {
     const seen = new Set();
     return list.filter(p => { const k = p.cg || p.id; if (seen.has(k)) return false; seen.add(k); return true; });
   }
   const grid = list => list.length ? list.map(card).join('') : `<p class="empty">${t('empty')}</p>`;
-  /* Fuera repetidos: misma foto principal o mismo nombre = mismo producto a la vista */
   function dedupe(list) {
     const seen = new Set();
     return list.filter(p => {
@@ -407,7 +418,6 @@
       seen.add(a); seen.add(b); return true;
     });
   }
-  /* Escaparate variado: nunca dos seguidos del mismo diseño ni (si se puede) del mismo tipo de prenda */
   function spread(list) {
     const rest = list.slice(), out = [];
     const des = p => p.fam || p.cg || p.id, typ = p => (p.categories || [''])[0];
@@ -422,7 +432,6 @@
   }
   const picks = ids => (ids || []).map(id => S.byId[id]).filter(Boolean);
   const grp = p => ((p.categories || [''])[0].split('/')[0] || '').replace(/^calzado-.*/, 'calzado');
-  /* Selección variada: como mucho 1 pieza por diseño y 2 por sección, alternando Mujer, Hombre, Calzado y Decor */
   function varied(list, n) {
     const fams = new Set(), subs = {}, buckets = {};
     list.forEach(p => { (buckets[grp(p)] = buckets[grp(p)] || []).push(p); });
@@ -447,9 +456,7 @@
   }
   const only = (p, g) => (p.categories || []).every(c => c.startsWith(g + '/') || c.startsWith('calzado-' + g));
 
-  /* ---------- Portada ---------- */
-  /* Fecha de entrega estimada: hoy + días laborables reales (confección 2–7 + envío 5–15 = 7–22 laborables) */
-  function usHolidays(y) {  /* festivos federales de EE. UU. (sin reparto), regla de «observado»; igual que scripts/calendario_campanas.py */
+  function usHolidays(y) {
     var k = function (d) { return d.getFullYear() + '-' + d.getMonth() + '-' + d.getDate(); };
     var obs = function (m, day) { var d = new Date(y, m, day), w = d.getDay(); if (w === 6) d.setDate(day - 1); if (w === 0) d.setDate(day + 1); return d; };
     var nth = function (m, wd, n) { var d; if (n > 0) { d = new Date(y, m, 1); while (d.getDay() !== wd) d.setDate(d.getDate() + 1); d.setDate(d.getDate() + 7 * (n - 1)); } else { d = new Date(y, m + 1, 0); while (d.getDay() !== wd) d.setDate(d.getDate() - 1); } return d; };
@@ -461,7 +468,6 @@
     const now = new Date();
     return t('eta').replace('{a}', f(addBizDays(now, 7))).replace('{b}', f(addBizDays(now, 22)));
   }
-  /* Bloque de confianza junto al botón de compra: entrega, envío gratis, garantía y formas de pago */
   function assureHTML(withSteps) {
     const pays = ($('.payments') || {}).innerHTML || '';
     return `<div class="assure"><p class="assure-eta"><b>${esc(etaText())}</b></p>
@@ -474,25 +480,21 @@
   function homeView() {
     document.title = 'DAZ Premium Fit — Sportswear & Supplements';
     const c = S.camp.active && S.camp[S.lang];
-    /* en la portada mandan las piezas con mejor imagen (lo decide el director de arte de la IA)
-       y el escaparate rota cada día para que quien vuelve vea piezas nuevas */
     const day = Math.floor(Date.now() / 864e5);
     const top = S.products.filter(p => p.available !== false)
       .map((p, i) => [p, i, ((i * 7919 + day * 104729) % 997)])
       .sort((a, b) => ((b[0].art_score || 5) - (a[0].art_score || 5)) || a[2] - b[2]).map(x => x[0]);
-    /* precio real más bajo de la ropa a la venta (sin suplementos) para decir "desde" en la portada */
     const ropa = top.map(priceNow).filter((v, i) => v > 0 && !/^productifi-/.test(top[i].id));
     const fromP = ropa.length ? money(Math.ceil(Math.min(...ropa) * rate()) / rate()) : '';
     let hero = S.cfg.hero_image ? `<img src="${esc(abs(S.cfg.hero_image))}" alt="">` : '';
-    if (!hero) {  /* escaparate: las 5 mejores piezas (sin repetir diseño) detrás del nombre de la casa */
+    if (!hero) {
       const seen = new Set(), win = [];
       for (const p of top) { const k = p.cg || p.fam || p.id; if (seen.has(k) || !imgs(p)[0]) continue; seen.add(k); win.push(p); if (win.length === 5) break; }
       hero = `<div class="hero-mosaic">${win.map(p => `<img src="${esc(imgs(p)[0])}" alt="" loading="eager">`).join('')}</div>`;
     }
-    /* si la guardia del catálogo ocultó regalos elegidos (antes quedaba 1 de 24), se completa con las ofertas visibles */
     const gpool = picks(S.camp.gifts);
     const sel = varied(gpool.length >= 4 ? gpool : gpool.concat(picks(S.camp.offers).filter(p => !gpool.includes(p))), 4);
-    const used = new Set(sel.map(p => p.cg || p.id));  /* nada se repite en la portada */
+    const used = new Set(sel.map(p => p.cg || p.id));
     const free = p => !used.has(p.cg || p.id) && imgs(p)[0];
     const men = top.find(p => only(p, 'hombre') && free(p));
     if (men) used.add(men.cg || men.id);
@@ -552,7 +554,6 @@
     </section>`;
   }
 
-  /* ---------- Campaña ---------- */
   function campaignView() {
     const c = S.camp.active && S.camp[S.lang];
     if (!c) { app.innerHTML = `<section class="section"><p class="empty">${t('camp_off')}</p></section>`; return; }
@@ -562,7 +563,6 @@
       <section class="section" style="padding-top:2px"><div class="runway">${grid(collapse(picks(S.camp.selection)))}</div></section>`;
   }
 
-  /* ---------- Listados con filtros ---------- */
   function inGroup(p, group, sub) {
     return (p.categories || []).some(c => {
       if (sub) return c === group + '/' + sub;
@@ -614,8 +614,7 @@
       if (v.sort === 'new') list.sort((a, b) => (b.created || '').localeCompare(a.created || ''));
       list = dedupe(collapse(list));
       if (!v.sort || v.sort === 'featured') list = spread(list);
-      let shown = 48;  // se muestran de 48 en 48 para que el móvil vaya rápido
-      /* Calzado («Todo»): dos apartados claros, Hombre y Mujer (cada zapatilla solo en el suyo; unisex en los dos) */
+      let shown = 48;
       const split = group === 'calzado' && !sub && info.menu && (info.menu.groups || []).length > 1;
       const paint = () => {
         const lg = $('#listGrid');
@@ -641,7 +640,6 @@
     draw();
   }
 
-  /* ---------- Ficha completa (se descarga al abrirla, así la web carga rápido) ---------- */
   async function full(id) {
     const p = S.byId[id];
     if (!p || p._full) return p;
@@ -651,9 +649,7 @@
     return p;
   }
 
-  /* ---------- Guía de tallas + recomendador de talla (ficha de prenda) ---------- */
   const SG_ORDER = ['2XS', 'XS', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL', '5XL'];
-  /* normaliza una talla: «XXL» → «2XL», «2XL / XXL» → «2XL», «xs» → «XS» */
   const sgCanon = s => {
     let x = String(s == null ? '' : s).split('/')[0].trim().toUpperCase().replace(/\s+/g, '');
     x = x.replace(/^(X{2,})S$/, (m, a) => a.length + 'XS').replace(/^(X{2,})L$/, (m, a) => a.length + 'XL');
@@ -663,7 +659,6 @@
   const sgFmt = n => String(Math.round(n * 10) / 10);
   const sgRange = a => a.map(x => x.split('-').map(Number));
 
-  /* Tablas genéricas de tallaje de EE. UU. (medidas del CUERPO en pulgadas, [mín, máx]); orientativas */
   const SG_GEN = {
     m_top: { sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL', '5XL'], cols: {
       bust: sgRange(['32-34', '35-37', '38-40', '41-43', '44-46', '47-49', '50-52', '53-55', '56-58']),
@@ -679,11 +674,9 @@
       bust: sgRange(['30-32', '33-35', '36-38', '39-41', '42-44', '45-47']),
       under: sgRange(['24-26', '27-29', '30-32', '33-35', '36-38', '39-41']) } }
   };
-  /* Calzado: EU → US hombre (el US mujer = hombre + 1,5); largo del pie ≈ EU / 1,5 − 1,5 cm */
   const SG_SHOE = { 35: 3.5, 36: 4, 37: 5, 38: 5.5, 39: 6.5, 40: 7, 41: 8, 42: 8.5, 43: 9.5, 44: 10, 45: 11, 46: 12, 47: 12.5, 48: 13.5 };
   const sgFoot = eu => Math.round((eu / 1.5 - 1.5) * 10) / 10;
 
-  /* tipo de prenda según ai_type, categorías y nombre; null = no es ropa/calzado con talla */
   function sgKind(p) {
     const x = [p.ai_type, p.name_en, ...(p.categories || [])].join(' ').toLowerCase();
     if (/\bsocks?\b|calcetin/.test(x)) return 'sock';
@@ -696,7 +689,6 @@
     if (/\btees?\b|t-?shirt|\btank|shirt|hoodie|sweat|crewneck|jacket|jersey|\btops?\b|camiseta|chaqueta|chandal|crop|pullover|sudadera|abrigo|sueter|blusa/.test(x)) return 'top';
     return null;
   }
-  /* línea de la prenda: 'm' hombre, 'w' mujer, 'u' unisex (usa tallaje de hombre; el cliente elige su perfil) */
   function sgGender(p) {
     const cats = (p.categories || []).join(' ');
     const hasM = /(^|\s)hombre|calzado-hombre/.test(cats), hasW = /mujer/.test(cats), ai = String(p.ai_gender || '').toLowerCase();
@@ -707,7 +699,6 @@
     if (hasM && hasW) return 'u';
     return /tough bitch|women|lift like a girl|bunny/i.test(p.name_en || '') ? 'w' : 'u';
   }
-  /* tabla propia del proveedor → { sizes, cols:[{key,en,vals:{talla:{v,u}}}] } (soporta las 3 formas que hay en los datos) */
   function sgNormChart(sc) {
     const hdr = sc.headers || [], rows = sc.rows || [];
     const dflt = /^\s*cm/i.test(sc.unit || '') ? 'cm' : 'in';
@@ -723,11 +714,11 @@
     };
     const rest = hdr.slice(1);
     const isSz = h => SG_ORDER.includes(sgCanon(h));
-    if (rest.length && rest.every(isSz)) {                      // B: columnas = tallas, filas = medidas
+    if (rest.length && rest.every(isSz)) {
       rows.forEach(r => { const u = unitOf(String(r[0]), dflt); rest.forEach((h, j) => add(sgCanon(h), r[0], String(r[j + 1] == null ? '' : r[j + 1]).split('/')[0], u)); });
-    } else if (rest.length && rest.every(h => /\s/.test(String(h).trim()) && isSz(String(h).trim().split(/\s+/)[0]))) {   // C: «XS Width»
+    } else if (rest.length && rest.every(h => /\s/.test(String(h).trim()) && isSz(String(h).trim().split(/\s+/)[0]))) {
       rows.forEach(r => { const u = unitOf(String(r[0]), dflt); rest.forEach((h, j) => { const t0 = String(h).trim().split(/\s+/); add(sgCanon(t0[0]), t0.slice(1).join(' '), r[j + 1], u); }); });
-    } else {                                                    // A: filas = tallas, columnas = medidas
+    } else {
       rows.forEach(r => { const size = sgCanon(r[0]); rest.forEach((h, j) => add(size, h, r[j + 1], unitOf(String(h), dflt))); });
     }
     sizes.sort((a, b) => SG_ORDER.indexOf(a) - SG_ORDER.indexOf(b));
@@ -741,21 +732,18 @@
     const gg = sgGender(p), es = () => S.lang === 'es';
     const avail = (p.sizes || []).map(s => ({ raw: String(s), c: sgCanon(s) }));
     const st = Object.assign({ u: es() ? 'cm' : 'in', g: gg === 'w' ? 'w' : 'm', h: null, w: null, fit: 'regular', foot: null }, store.get('dpf_size_prefs', {}));
-    if (gg === 'm' || gg === 'w') st.g = gg;   // el perfil guardado solo cuenta en prendas unisex
+    if (gg === 'm' || gg === 'w') st.g = gg;
     else if (st.g !== 'm' && st.g !== 'w') st.g = 'm';
     if (st.u !== 'cm' && st.u !== 'in') st.u = 'in';
     const sc = p.size_chart;
     const own = sc && sc.rows && sc.rows.length ? sgNormChart(sc) : null;
     const ownOk = own && own.sizes.length && own.cols.length;
-    /* tabla genérica según tipo y línea */
     const gkey = kind === 'bra' ? 'bra' : kind === 'top' ? (gg === 'w' ? 'w_top' : 'm_top') : kind === 'bottom' ? (gg === 'w' ? 'w_top' : 'm_bottom') : 'w_top';
     const useCols = { top: ['bust', 'waist'], bottom: ['waist', 'hip'], skirt: ['waist', 'hip'], dress: ['bust', 'waist', 'hip'], bra: ['bust'] }[kind] || [];
-    /* nombre de cada medida (hombre: pecho; mujer/sujetador/vestido: busto) */
     const colName = k => ({ bust: gg === 'w' || kind === 'bra' || kind === 'dress' ? 'sg_bust' : 'sg_chest', waist: 'sg_waist', hip: 'sg_hip', under: 'sg_under' }[k]);
     const showCols = kind === 'bra' ? ['bust', 'under'] : useCols;
     const gtab = SG_GEN[gkey];
 
-    /* una tabla = { head:[texto], rows:[{key, cells:[texto]}] } en la unidad elegida */
     function tableFor(u) {
       const unit = u === 'cm' ? 'cm' : 'in';
       if (kind === 'shoe') {
@@ -765,7 +753,6 @@
         const list = avail.map(a => ({ raw: a.raw, eu: eu(a.raw) })).filter(a => a.eu && SG_SHOE[a.eu] != null);
         const base = list.length ? list : Object.keys(SG_SHOE).map(e => ({ raw: 'EU ' + e, eu: +e }));
         const ft = a => unit === 'cm' ? sgFmt(sgFoot(a.eu)) : sgFmt(sgFoot(a.eu) / 2.54);
-        /* si la ficha ya usa tallas US, no repetimos columnas US: solo EU aproximado y largo del pie */
         if (avail.some(a => /^US/i.test(a.raw))) return { head: [t('size'), 'EU (≈)', t('sg_foot') + ' (' + unit + ')'], rows: base.map(a => ({ key: a.raw, cells: [a.raw, a.eu, ft(a)] })) };
         return { head: [t('size'), 'US ' + t('sg_m'), 'US ' + t('sg_w'), 'EU', t('sg_foot') + ' (' + unit + ')'],
           rows: base.map(a => ({ key: a.raw, cells: [a.raw, sgFmt(SG_SHOE[a.eu]), sgFmt(SG_SHOE[a.eu] + 1.5), a.eu, ft(a)] })) };
@@ -790,7 +777,6 @@
         rows: sizes.map(s => { const i = gtab.sizes.indexOf(s); return { key: s, cells: [s].concat(showCols.map(k => rng(k, i))) }; }) };
     }
 
-    /* estimación del cuerpo en pulgadas a partir de altura (cm) y peso (kg) */
     function body(g, h, w, fit) {
       const bmi = Math.min(45, Math.max(15, w / Math.pow(h / 100, 2)));
       const c = g === 'm' ? { bust: 92 + 2.0 * (bmi - 22.5) + 0.15 * (h - 175), waist: 80 + 2.3 * (bmi - 22.5) + 0.1 * (h - 175), hip: 94 + 1.7 * (bmi - 22.5) }
@@ -799,7 +785,6 @@
       const shift = fit === 'fitted' ? (low ? -1 : -1.5) : fit === 'relaxed' ? (low ? 1.5 : 2) : 0;
       const o = {}; Object.keys(c).forEach(k => { o[k] = c[k] / 2.54 + shift; }); o.under = o.bust - 6; return o;
     }
-    /* devuelve { size (texto del botón), est:[…], exact, over } o null */
     function recommend() {
       if (kind === 'shoe') {
         if (!st.foot) return null;
@@ -828,7 +813,6 @@
       return `<table><thead><tr>${tb.head.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${tb.rows.map(r => `<tr class="${hl && r.key === hl ? 'sg-hit' : ''}">${r.cells.map((c, i) => i ? `<td>${esc(c)}</td>` : `<th scope="row">${esc(c)}</th>`).join('')}</tr>`).join('')}</tbody></table>`;
     };
     const imp = () => st.u === 'in';
-    /* los campos se muestran en la unidad elegida, pero se guardan siempre en cm y kg */
     const inp = (id, label, val, extra) => `<label class="sg-f"><span>${esc(label)}</span><input id="${id}" type="number" inputmode="decimal" step="any" min="0" value="${esc(val)}" ${extra || ''}></label>`;
     const fitBtns = ['fitted', 'regular', 'relaxed'].map(f => `<button type="button" data-fit="${f}" class="${st.fit === f ? 'sel' : ''}">${t('sg_fit_' + f)}</button>`).join('');
     const recHTML = () => { if (!canRec) return ''; const I = imp();
@@ -862,7 +846,6 @@
           $$('#sgG button', root).forEach(b => { b.onclick = () => { st.g = b.dataset.g; st.hit = null; save(); repaint(); }; });
           $$('#sgFit button', root).forEach(b => { b.onclick = () => { st.fit = b.dataset.fit; save(); $$('#sgFit button', root).forEach(x => x.classList.toggle('sel', x === b)); }; });
           const f = $('#sgForm', root); if (!f) return;
-          /* lee los campos y los guarda siempre en cm y kg */
           const read = () => {
             if (kind === 'shoe') { const v = val('sgFoot'); st.foot = v ? (imp0() ? v * 2.54 : v) : null; }
             else {
@@ -879,11 +862,9 @@
             if (!r) { out.innerHTML = `<p class="note">${t(kind === 'shoe' ? 'sg_need_foot' : 'sg_need')}</p>`; return; }
             st.hit = null;
             out.innerHTML = `<p class="sg-res">${t('sg_rec')} <b>${esc(r.size)}</b></p><p class="note">${esc(r.est.join(' · '))}</p>${r.over ? `<p class="note">${t('sg_edge')}</p>` : ''}<p class="note">${t('sg_disc')}</p><button type="button" class="btn btn-solid btn-block" id="sgUse">${t('sg_use')}</button>`;
-            /* resalta la fila en la tabla sin repintar (para no perder lo escrito) */
             const tb = $('#sgTable', root);
             if (tb) { const k2 = kind === 'shoe' ? r.size : sgCanon(r.size); $$('tbody tr', tb).forEach(tr => { const c0 = tr.firstElementChild.textContent; tr.classList.toggle('sg-hit', kind === 'shoe' ? c0 === r.size : sgCanon(c0) === k2); }); }
             $('#sgUse', root).onclick = () => {
-              /* mismo comportamiento que el clic en el botón de talla */
               const btn = $$('#sizes button').find(x => x.dataset.size === r.size);
               if (btn) { btn.click(); const n = $('#sizePayNote'); if (n && !n.hidden) n.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } else toast(t('choose_size'));
             };
@@ -894,13 +875,12 @@
     };
   }
 
-  /* ---------- Ficha de producto ---------- */
   async function productView(id) {
     if (!S.byId[id]) { homeView(); return; }
     if (!S.byId[id]._full) {
       app.innerHTML = '<section class="section"><p class="empty">…</p></section>';
       await full(id);
-      if (!location.hash.includes(id) && window.DZ_PRODUCT !== id) return;  // el cliente ya se fue a otra página
+      if (!location.hash.includes(id) && window.DZ_PRODUCT !== id) return;
     }
     const p = S.byId[id];
     const name = p['name_' + S.lang] || p.name_en;
@@ -915,13 +895,12 @@
     const aiDet = p['details_' + S.lang];
     const details = aiDet ? aiDet : [p.material ? `${t('d_material')}: ${p.material}` : '', p.color ? `${t('d_color')}: ${colorTxt(p.color)}` : '', t('d_made')].filter(Boolean).join('\n');
     const sc = p.size_chart;
-    const guideTable = sc && sc.rows && sc.rows.length ? `<div class="size-table"><table><thead><tr>${((S.lang === 'es' && sc.headers_es) || sc.headers || []).map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead>
+    const guideTable = sc && sc.rows && sc.rows.length ? `<div class="size-table"><thead><tr>${((S.lang === 'es' && sc.headers_es) || sc.headers || []).map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead>
       <tbody>${sc.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>
       ${sc.unit ? `<p class="note">${esc(sc.unit)}</p>` : ''}${(S.lang === 'es' ? sc.notes_es : sc.notes_en) ? `<p class="note">${esc(S.lang === 'es' ? sc.notes_es : sc.notes_en)}</p>` : ''}</div>` : '';
-    /* la tabla propia, con el estilo de la casa; la imagen del proveedor solo si no se pudo leer */
     const guideImgs = (sc && sc.rows && sc.rows.length ? [] : (p.size_guide || [])).map(u => `<img src="${esc(abs(u))}" alt="${t('d_guide')}" loading="lazy" class="guide-img">`).join('');
     const guide = guideTable || guideImgs ? `<details><summary>${t('d_guide')}</summary><div class="body" style="white-space:normal">${guideTable}${guideImgs}</div></details>` : '';
-    const sg = sizeGuide(p);   // guía de tallas visible + recomendador (null si no es ropa)
+    const sg = sizeGuide(p);
     app.innerHTML = `<section>
       <div class="pdp">
         <div><div class="gallery" id="gallery">${shots}</div>
@@ -967,9 +946,7 @@
     $$('#sizes button').forEach(b => { b.onclick = () => { size = b.dataset.size; $$('#sizes button').forEach(x => x.classList.toggle('sel', x === b));
       const n = $('#sizePayNote'); if (n) { n.textContent = t('size_pay').split('{s}').join(size); n.hidden = false; } }; });
     const needSize = () => p.sizes && p.sizes.length && !size;
-    /* Una sola talla (p. ej. «One Size»): ya viene elegida, no hay nada que marcar */
     if (p.sizes && p.sizes.length === 1 && !size) { const b1 = $('#sizes button'); if (b1) b1.click(); }
-    /* Pulsó comprar sin talla: se cuenta como intento (solo con permiso de analítica), se lleva a las tallas y se marcan */
     const askSize = () => {
       anEvento('nosize', 'p', p.id); toast(t('choose_size'));
       const el = $('#sizes');
@@ -985,7 +962,6 @@
       location.href = url.toString();
     };
     if ($('#buyBtn')) $('#buyBtn').onclick = doBuy;
-    /* Móvil: barra fija abajo con el precio y «Comprar» cuando el botón grande no se ve en pantalla */
     if (canBuy && $('#buyBtn')) {
       try { if (S.sbarObs) S.sbarObs.disconnect(); const old = document.getElementById('sbar'); if (old) old.remove(); } catch (e) {}
       const bar = document.createElement('div');
@@ -1003,7 +979,6 @@
     }
   }
 
-  /* Zoom de alta definición: lupa al pasar el ratón y visor a pantalla completa al tocar */
   function bindZoom() {
     const g = $('#gallery');
     if (!g) return;
@@ -1030,7 +1005,7 @@
 
   async function pay(p) {
     track('clicks', p.id);
-    anEvento('pay', 'p', p.id);  // salida al pago (analítica propia, solo con permiso)
+    anEvento('pay', 'p', p.id);
     await full(p.id);
     const link = (p.offer && p.offer.payment_link) || p.stripe_payment_link;
     if (!link) { toast(t('soon')); return; }
@@ -1040,7 +1015,6 @@
     location.href = url.toString();
   }
 
-  /* ---------- Carrito ---------- */
   function addToCart(id, size) {
     track('clicks', id);
     anEvento('cart', 'p', id);
@@ -1048,8 +1022,6 @@
     if (line) line.qty += 1; else S.cart.push({ id, size, qty: 1 });
     store.set('dz_cart', S.cart); updateCounts(); toast(t('added'));
   }
-  /* «Completa el conjunto» en el carrito (como Gymshark): 2 piezas de la MISMA línea y de otro tipo de prenda
-     que no están en el carrito (camiseta → mallas o shorts; leggings → top o sudadera). Sin descuentos. */
   function cartSet(lines) {
     const inCart = lines.map(l => S.byId[l.id]);
     const g = grp(inCart[0]);
@@ -1091,7 +1063,6 @@
     $('#favCount').textContent = S.favs.length || '';
   }
 
-  /* ---------- Favoritos ---------- */
   function toggleFav(id) {
     S.favs = S.favs.includes(id) ? S.favs.filter(x => x !== id) : S.favs.concat(id);
     store.set('dz_favs', S.favs); updateCounts(); syncFavs();
@@ -1099,7 +1070,6 @@
     if (location.hash.startsWith('#/cuenta')) accountView();
   }
 
-  /* ---------- Buscador ---------- */
   function renderSearch(q) {
     q = q.trim().toLowerCase();
     if (q.length < 2) { $('#searchResults').innerHTML = ''; return; }
@@ -1112,7 +1082,6 @@
     $$('#searchResults a').forEach(a => a.addEventListener('click', closeLayers));
   }
 
-  /* ---------- Panel del dueño (#/panel): todo lo que pasa dentro de la tienda ---------- */
   async function sha256(txt) {
     const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(txt));
     return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
@@ -1122,14 +1091,13 @@
     if (!S.user || !S.user.email || !P || !P.owner) return false;
     return (await sha256(S.user.email.trim().toLowerCase())) === P.owner;
   }
-  /* Entrada por #/panel: con tu cuenta de dueño (si ya entraste) o con tu clave */
   async function panelView() {
     document.title = 'Panel del dueño — DAZ Premium Fit';
     app.innerHTML = '<section class="section"><p class="empty">…</p></section>';
     const P = await panelData();
     if (!P) { app.innerHTML = '<section class="section opanel"><h1>Panel del dueño</h1><p class="muted">El panel aparecerá cuando la tienda termine su próxima hora de trabajo.</p></section>'; return; }
     let ok = await isOwner(P);
-    try { ok = ok || (P.key && sessionStorage.getItem('dz_panel') === P.key); } catch (e) { /* nada */ }
+    try { ok = ok || (P.key && sessionStorage.getItem('dz_panel') === P.key); } catch (e) {}
     if (ok) { app.innerHTML = `<section class="section">${panelHTML(P)}</section>`; bindPanel(P); return; }
     if (!P.key) { app.innerHTML = '<section class="section opanel"><h1>Panel del dueño</h1><p class="muted">Entra en Mi cuenta con tu correo de dueño, o crea una clave escribiendo a tu bot de Telegram <b>PANEL</b> y tu clave.</p></section>'; return; }
     app.innerHTML = `<section class="section opanel"><h1>Panel del dueño</h1><form id="pf" class="panel-login">
@@ -1137,7 +1105,7 @@
     $('#pf').onsubmit = async e => {
       e.preventDefault();
       const h = await sha256(e.target.k.value.trim());
-      if (h === P.key) { try { sessionStorage.setItem('dz_panel', h); } catch (er) { /* sin almacenamiento */ } panelView(); }
+      if (h === P.key) { try { sessionStorage.setItem('dz_panel', h); } catch (er) {} panelView(); }
       else $('#pmsg').textContent = 'Clave incorrecta.';
     };
   }
@@ -1172,10 +1140,9 @@
   function bindPanel(P) {
     const paintH = () => { const f = $('#hf').value; $('#hrows').innerHTML = (P.hidden || []).filter(x => !f || x.why.startsWith(f)).slice(0, 400).map(x => `<tr><td>${x.img ? `<img src="${esc(abs(x.img))}" alt="" loading="lazy">` : ''}</td><td>${esc(x.n)}<br><small>${esc(x.id)}</small></td><td>${esc(x.s)}</td><td>${esc(x.why)}</td></tr>`).join(''); };
     $('#hf').onchange = paintH; paintH();
-    $('#pout').onclick = () => { try { sessionStorage.removeItem('dz_panel'); } catch (e) { /* nada */ } if (window.firebase && S.user) firebase.auth().signOut(); location.hash = '#/'; };
+    $('#pout').onclick = () => { try { sessionStorage.removeItem('dz_panel'); } catch (e) {} if (window.firebase && S.user) firebase.auth().signOut(); location.hash = '#/'; };
   }
 
-  /* ---------- Identidad y campañas ---------- */
   function identityView() {
     document.title = (S.lang === 'es' ? 'La Identidad' : 'Our Identity') + ' — DAZ Premium Fit';
     const es = S.lang === 'es';
@@ -1202,7 +1169,6 @@
     </div><div class="lookbook">${lb}</div></section>`;
   }
 
-  /* ---------- Mi cuenta ---------- */
   function accountView() {
     document.title = t('account') + ' — DAZ Premium Fit';
     const favs = S.favs.map(id => S.byId[id]).filter(Boolean);
@@ -1240,14 +1206,14 @@
         if (window.firebase) firebase.auth().sendPasswordResetEmail(em).then(() => toast(t('reset_ok'))).catch(authError);
       };
     }
-    if ($('#logoutBtn')) $('#logoutBtn').onclick = () => window.firebase && firebase.auth().signOut();    if (S.user) panelData().then(async P => {
+    if ($('#logoutBtn')) $('#logoutBtn').onclick = () => window.firebase && firebase.auth().signOut();
+    if (S.user) panelData().then(async P => {
       if (!(await isOwner(P)) || !location.hash.startsWith('#/cuenta')) return;
       const box = document.createElement('div'); box.className = 'owner-box'; box.innerHTML = panelHTML(P);
       app.querySelector('section').appendChild(box); bindPanel(P);
     });
   }
 
-  /* ---------- Gracias ---------- */
   function thanksView() {
     S.cart = []; store.set('dz_cart', S.cart); updateCounts();
     app.innerHTML = `<section class="section" style="text-align:center;min-height:50vh">
@@ -1255,7 +1221,6 @@
       <a class="btn btn-solid" href="#/">${t('back')}</a></section>`;
   }
 
-  /* ---------- Páginas legales ---------- */
   function legalView(key) {
     const c = S.cfg, es = S.lang === 'es';
     const id = `${esc(c.company || 'Community16 LLC')}, ${esc(c.company_address || '')}`;
@@ -1278,8 +1243,6 @@
     app.innerHTML = `<section class="section"><div class="editorial legal"><h1 style="font-size:clamp(32px,7vw,56px);font-weight:300;margin-bottom:26px;text-align:center">${t('l_' + key)}</h1>${P[key]}</div></section>`;
   }
 
-  /* ---------- Suscripción (Brevo) ---------- */
-  /* Alta en la lista de correo de Brevo (solo con permiso del cliente) */
   function brevoSubscribe(email) {
     const url = (S.cfg.newsletter || {})['brevo_form_url_' + S.lang];
     if (!url || !email) return false;
@@ -1293,7 +1256,7 @@
   function subscribe(e) {
     e.preventDefault();
     const form = e.target, url = (S.cfg.newsletter || {})['brevo_form_url_' + S.lang];
-    if (!url) {  // sin lista de correo todavía: el cliente recibe al momento el código real del club (Stripe lo acepta al pagar)
+    if (!url) {
       const cc = (S.cfg.coupons || []).find(x => x.for === 'subscribers' && x.created);
       const tg = 'https://t.me/DAZPremiumFitBot?start=club';
       $('#subMsg').innerHTML = cc
@@ -1308,7 +1271,6 @@
     $('#subMsg').textContent = t('sub_ok');
   }
 
-  /* ---------- Firebase (opcional, plan gratuito) ---------- */
   function loadScript(src) { return new Promise((ok, ko) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = ko; document.head.appendChild(s); }); }
   async function initFirebase() {
     const c = S.cfg.firebase;
@@ -1342,26 +1304,23 @@
     if (S.user && S.db) S.db.collection('users').doc(S.user.uid).set({ favs: S.favs, updated: Date.now() }, { merge: true }).catch(() => {});
   }
 
-  /* ---------- Visitas por pieza (Firebase, sin datos personales) ---------- */
   const trackQueue = [];
   function track(kind, id) {
     if (!S.db) { trackQueue.push([kind, id]); return; }
     try {
       const day = new Date().toISOString().slice(0, 10).replace(/-/g, '');
       S.db.collection('stats').doc(day).set({ [kind]: { [id]: firebase.firestore.FieldValue.increment(1) } }, { merge: true }).catch(() => {});
-    } catch (e) { /* sin conexión */ }
+    } catch (e) {}
   }
 
-  /* ---------- Analítica de la web ---------- */
   function initAnalytics() {
     const a = S.cfg.analytics || {};
-    if (a.cloudflare_token) {  // sin cookies: no necesita aviso
+    if (a.cloudflare_token) {
       const s = document.createElement('script');
       s.defer = true; s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
       s.setAttribute('data-cf-beacon', JSON.stringify({ token: a.cloudflare_token, spa: true }));
       document.head.appendChild(s);
     }
-    // Con permiso (aviso de cookies): Google Analytics (si hay id) y/o analítica propia (si está encendida)
     const propia = anActiva();
     if (a.ga4_id || propia) {
       const choice = store.get('dz_consent', null);
@@ -1381,7 +1340,6 @@
     const d = document.createElement('div');
     d.className = 'consent';
     d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', t('cookie_t'));
-    // «Aceptar» y «Rechazar» con el mismo peso visual (misma clase, mismo tamaño y orden fijo)
     d.innerHTML = `<p>${t('cookie_t')}</p><div><button class="btn" data-c="no">${t('reject')}</button><button class="btn" data-c="yes">${t('accept')}</button></div>`;
     document.body.appendChild(d);
     $$('[data-c]', d).forEach(b => { b.onclick = () => {
@@ -1390,12 +1348,6 @@
       d.remove(); }; });
   }
 
-  /* ---------- Analítica propia, anónima y SOLO con permiso (apagada por defecto) ----------
-     data/config.json → "analitica": {"activo": false, "url": ""}.
-     Con "activo": false no se carga nada ni se envía nada. Si está encendida, solo envía algo
-     quien pulsa «Aceptar» en el aviso de cookies. Sin cookies, sin terceros, sin IP guardada,
-     sin datos personales: solo el tipo de evento, el producto y un id de sesión al azar que
-     se borra al cerrar la pestaña. */
   const AN = { on: false, url: '', sid: '', ult: '' };
   function anActiva() {
     const c = (S.cfg && S.cfg.analitica) || {};
@@ -1404,22 +1356,21 @@
   function anArrancar() {
     if (AN.on || !anActiva()) return;
     AN.url = String(S.cfg.analitica.url).replace(/\/+$/, '');
-    try {  // id al azar de la sesión: vive en sessionStorage y se borra al cerrar
+    try {
       AN.sid = sessionStorage.getItem('dz_an_sid') || '';
       if (!AN.sid) { AN.sid = Math.random().toString(36).slice(2, 12) + Date.now().toString(36); sessionStorage.setItem('dz_an_sid', AN.sid); }
     } catch (e) { AN.sid = Math.random().toString(36).slice(2, 12); }
     AN.on = true;
     document.addEventListener('dz:chat', () => anEvento('chat', 'x', ''));
-    anVista(location.hash.replace(/^#\/?/, '').split('#')[0].split('/').filter(Boolean));  // la página que ya está abierta
+    anVista(location.hash.replace(/^#\/?/, '').split('#')[0].split('/').filter(Boolean));
   }
-  // Envía un evento mínimo. e: view|buy|cart|chat|pay|nosize · t: home|cat|p|x · id: producto o categoría
   function anEvento(e, t2, id) {
     if (!AN.on) return;
     try {
       const body = JSON.stringify({ e: e, t: t2, id: String(id || '').slice(0, 120), s: AN.sid });
       if (navigator.sendBeacon) { if (navigator.sendBeacon(AN.url + '/e', new Blob([body], { type: 'text/plain' }))) return; }
       fetch(AN.url + '/e', { method: 'POST', body: body, keepalive: true, mode: 'cors', credentials: 'omit', headers: { 'Content-Type': 'text/plain' } }).catch(() => {});
-    } catch (err) { /* nunca rompe la tienda */ }
+    } catch (err) {}
   }
   function anVista(parts) {
     if (!AN.on) return;
@@ -1427,9 +1378,9 @@
     if ((!parts.length && window.DZ_PRODUCT) || parts[0] === 'p') { t2 = 'p'; id = (window.DZ_PRODUCT && !parts.length) ? window.DZ_PRODUCT.id || window.DZ_PRODUCT : parts[1]; }
     else if (!parts.length) t2 = 'home';
     else if (parts[0] === 'c') { t2 = 'cat'; id = [parts[1], parts[2]].filter(Boolean).join('/'); }
-    else return;  // legales, cuenta, panel…: no se miden
+    else return;
     const k = t2 + ':' + id;
-    if (k === AN.ult) return;  // el mismo recorrido no se cuenta dos veces seguidas
+    if (k === AN.ult) return;
     AN.ult = k;
     anEvento('view', t2, id);
   }
@@ -1437,7 +1388,5 @@
   init();
 })();
 
-/* Mejora diaria de la web (motor aparte): data/web_tuning.json */
 (function () { try { var s = document.createElement("script"); s.src = "/assets/mejora-web.js"; s.defer = true; document.head.appendChild(s); } catch (e) {} })();
-
 (function(){var s=document.createElement('script');s.src='/assets/marca-dpf.js?v=1';s.defer=true;document.head.appendChild(s);})();
