@@ -1,25 +1,52 @@
 {
-  "date": "2026-12-20",
-  "complete_look": true,
-  "why": "rotación automática (la IA no respondió)",
-  "spotlight": [
-    {
-      "cat": "hombre/camiseta",
-      "eyebrow_es": "Selección del día",
-      "eyebrow_en": "Today's edit",
-      "title_es": "Camisetas y tirantes",
-      "title_en": "T-Shirts & Tanks"
-    },
-    {
-      "cat": "calzado-mujer/zapatillas",
-      "eyebrow_es": "Selección del día",
-      "eyebrow_en": "Today's edit",
-      "title_es": "Zapatillas de entreno",
-      "title_en": "Training Sneakers"
-    }
-  ],
+  "date": "2026-12-21",
   "topbar": {
     "text_es": "Envío gratis sin mínimo, sin letra pequeña · otras marcas lo piden desde $120",
     "text_en": "Free shipping, no minimum · other brands ask for $120+"
-  }
+  },
+  "hero": {
+    "eyebrow_es": "Nueva Colección de Invierno",
+    "eyebrow_en": "New Winter Collection",
+    "text_es": "Rendimiento superior y diseño técnico para tus entrenamientos más exigentes.",
+    "text_en": "Superior performance and technical design for your most demanding workouts.",
+    "cta_es": "Explorar Hombre",
+    "cta_en": "Explore Men",
+    "cat": "hombre"
+  },
+  "feature": {
+    "cat": "mujer",
+    "eyebrow_es": "Diseño Exclusivo",
+    "eyebrow_en": "Exclusive Design",
+    "title_es": "Equipamiento para Mujer",
+    "title_en": "Women's Equipment",
+    "text_es": "Prendas diseñadas para ofrecer máxima libertad de movimiento y un ajuste impecable.",
+    "text_en": "Garments designed to offer maximum freedom of movement and an impeccable fit.",
+    "cta_es": "Descubrir Mujer",
+    "cta_en": "Discover Women"
+  },
+  "spotlight": [
+    {
+      "cat": "hombre/chandal-sudaderas",
+      "eyebrow_es": "Confort Térmico",
+      "eyebrow_en": "Thermal Comfort",
+      "title_es": "Sudaderas y Chándales",
+      "title_en": "Hoodies & Tracksuits"
+    },
+    {
+      "cat": "hombre/camiseta",
+      "eyebrow_es": "Transpirabilidad",
+      "eyebrow_en": "Breathability",
+      "title_es": "Camisetas Técnicas",
+      "title_en": "Technical T-Shirts"
+    },
+    {
+      "cat": "suplementos",
+      "eyebrow_es": "Nutrición Avanzada",
+      "eyebrow_en": "Advanced Nutrition",
+      "title_es": "Suplementos Premium",
+      "title_en": "Premium Supplements"
+    }
+  ],
+  "complete_look": true,
+  "why": "Se priorizan las categorías de invierno para hombre y mujer junto con la línea de suplementación para alinear la web con la temporada actual."
 }

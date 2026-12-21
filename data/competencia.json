@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-21",
   "fuentes_respondieron": [
     "gymshark",
     "youngla",
@@ -431,6 +431,22 @@
       "reversible": "se restaura el valor anterior de topbar en data/web_tuning.json",
       "antes": null,
       "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "barra_superior_envio_gratis",
+      "texto_es": "Envío gratis sin mínimo, sin letra pequeña · otras marcas lo piden desde $120",
+      "prueba": {
+        "competidor": "Alphalete",
+        "umbral_envio_gratis_usd": 120,
+        "dpf_envio_gratis_minimo_usd": 0,
+        "fuente": "portada pública de Alphalete"
+      },
+      "reversible": "se restaura el valor anterior de topbar en data/web_tuning.json",
+      "antes": {
+        "text_es": "Envío exprés en pedidos superiores a 80€",
+        "text_en": "Express shipping on orders over 80€"
+      },
+      "fecha": "2026-12-21"
     }
   ],
   "para_el_dueno": [
@@ -919,6 +935,46 @@
     },
     {
       "fecha": "2026-12-20",
+      "fuentes_ok": [
+        "gymshark",
+        "youngla",
+        "alphalete"
+      ],
+      "envio_gratis_usd": {
+        "gymshark": null,
+        "youngla": null,
+        "alphalete": 120
+      },
+      "nuevos": {
+        "gymshark": 41,
+        "youngla": null,
+        "alphalete": 5
+      },
+      "mediana_por_tipo": {
+        "camisetas": {
+          "dpf": 35.99,
+          "competencia": 41.0
+        },
+        "leggings": {
+          "dpf": 37.99,
+          "competencia": 61.0
+        },
+        "sudaderas": {
+          "dpf": 46.49,
+          "competencia": 66.0
+        },
+        "shorts": {
+          "dpf": 28.99,
+          "competencia": null
+        },
+        "sujetadores": {
+          "dpf": null,
+          "competencia": null
+        }
+      }
+    },
+    {
+      "fecha": "2026-12-21",
       "fuentes_ok": [
         "gymshark",
         "youngla",
