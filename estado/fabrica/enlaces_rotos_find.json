@@ -1,10 +1,23 @@
 {
- "estado": "ok",
- "resumen": "Sin enlaces internos rotos en find",
- "n": 0,
+ "estado": "aviso",
+ "resumen": "19 enlaces internos rotos en find",
+ "acciones": [
+  "Corregir o quitar los enlaces que apuntan a páginas que no existen"
+ ],
+ "muestra": [
+  "find/gifts-for-her-under-50/es/index.html -> /p/printify-6b0e450d52de3f08940e2f84/?lang=es&cur=USD",
+  "find/gifts-for-her-under-50/es/index.html -> /p/printify-6b0df185bf4144e0b407b6cd/?lang=es&cur=USD",
+  "find/gifts-for-her-under-50/index.html -> /p/printify-6b0e450d52de3f08940e2f84/",
+  "find/gifts-for-her-under-50/index.html -> /p/printify-6b0df185bf4144e0b407b6cd/",
+  "find/gifts-for-him-under-50/es/index.html -> /p/printify-6b08923b75d150be770301a3/?lang=es&cur=USD",
+  "find/gifts-for-him-under-50/es/index.html -> /p/printify-6b14afe9cc995ef4ff062392/?lang=es&cur=USD",
+  "find/gifts-for-him-under-50/index.html -> /p/printify-6b08923b75d150be770301a3/",
+  "find/gifts-for-him-under-50/index.html -> /p/printify-6b14afe9cc995ef4ff062392/"
+ ],
+ "n": 19,
  "segundos": 0.0,
  "rol": "Ingeniería Web",
  "motor": "enlaces_rotos_find",
- "fecha": "2026-12-20",
+ "fecha": "2026-12-21",
  "firma": "— Equipo de Motores · DAZ Premium Fit, Ingeniería Web"
 }

@@ -1,0 +1,21 @@
+{
+ "estado": "aviso",
+ "resumen": "6 páginas sin Open Graph completo en policies",
+ "acciones": [
+  "Añadir og:title y og:image para que se vean bien al compartir"
+ ],
+ "muestra": [
+  "policies/cookies/index.html",
+  "policies/index.html",
+  "policies/privacy/index.html",
+  "policies/returns/index.html",
+  "policies/shipping/index.html",
+  "policies/terms/index.html"
+ ],
+ "n": 6,
+ "segundos": 0.0,
+ "rol": "Jefa de SEO",
+ "motor": "open_graph_policies",
+ "fecha": "2026-12-21",
+ "firma": "— Equipo de Motores · DAZ Premium Fit, Jefa de SEO"
+}
