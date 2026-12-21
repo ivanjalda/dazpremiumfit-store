@@ -494,15 +494,16 @@
     },
     "2026-12-21": {
       "apartados": {
-        "foto principal cambiada": 13,
-        "foto no pasa la revisión": 640,
-        "repetido": 34,
-        "en espera": 23,
-        "filtro de producto": 11,
+        "foto no pasa la revisión": 682,
+        "foto principal cambiada": 2,
+        "repetido": 36,
+        "en espera": 21,
+        "filtro de producto": 6,
         "esperando tu sí": 0
       },
-      "a_la_vista": 31,
+      "a_la_vista": 32,
       "ejemplos": [
+        "Skort Deportivo Negro · True Navy → foto no pasa la revisión: es un diseño vectorial plano y cutre con parches repetidos, no una prenda real de calidad",
         "Botella Immortal Warrior → foto no pasa la revisión: El producto es un accesorio (botella) y no una prenda textil, y el diseño ocupa una zona central delimitada en lugar de ",
         "Botella Immortal Warrior Lift Heavy → foto no pasa la revisión: Es un mockup básico de botella y la imagen está cortada en los laterales del diseño.",
         "Botella Immortal Warrior Lift Heavy → foto no pasa la revisión: Es un mockup digital genérico, no una prenda textil estampada entera.",
@@ -513,8 +514,7 @@
         "Botella Immortal Warrior Lift Heavy → foto no pasa la revisión: Es un render genérico de una botella con una etiqueta rectangular pegada en lugar de una prenda textil estampada entera.",
         "Botella Immortal Warrior → foto no pasa la revisión: Es un mockup básico y el diseño ocupa una pequeña zona central en lugar de cubrir toda la botella.",
         "Botella Immortal Warrior → foto no pasa la revisión: el producto no es una prenda textil y el diseño está limitado a una etiqueta central",
-        "Botella Immortal Warrior → foto no pasa la revisión: El producto es una botella y no una prenda, y el diseño ocupa una zona limitada en lugar de cubrir toda la superficie.",
-        "Botella de Agua Immortal Warrior → foto no pasa la revisión: es un mockup básico y la botella no está completamente cubierta de diseño"
+        "Botella Immortal Warrior → foto no pasa la revisión: El producto es una botella y no una prenda, y el diseño ocupa una zona limitada en lugar de cubrir toda la superficie."
       ]
     }
   },
@@ -523,11 +523,11 @@
     "version": 3,
     "fecha": "2026-12-21",
     "nota_minima": 4.5,
-    "revisados": 744,
-    "de": 744,
+    "revisados": 773,
+    "de": 773,
     "pendientes": 0,
     "vueltas_que_faltan": 0,
-    "nota_media": 5.96,
+    "nota_media": 5.97,
     "ocultos_por_atractivo": 0,
     "frenados": 0,
     "sin_poder_mirar": 0
