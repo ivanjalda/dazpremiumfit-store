@@ -3929,6 +3929,18 @@
       "fecha": "2026-12-24",
       "precio_fuera_de_banda": true,
       "precio_bloquea": true
+    },
+    "printful-359097921": {
+      "v": 1,
+      "estado": "sin_verificar",
+      "motivos": [
+        "la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
+      ],
+      "avisos": [],
+      "foto": "https://files.cdn.printful.com/files/976/976358f4c98f63bad592309fbdb86eed_preview.png",
+      "fecha": "2026-12-24",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": true
     }
   },
   "fotos": {
@@ -7779,11 +7791,10 @@
       "Gorra Trucker Luxury DAZ · Negro",
       "Sudadera Pantalón Daz Chándal · Blanco"
     ],
-    "rechazados": [
-      "Sudadera Pantalón Daz Chándal · Blanco → precio 76.99 $ por encima de la banda de EE. UU. para sudadera (40–70 $); repetido: mismo modelo y diseño que «Sudadera Pantalón Daz Chándal",
-      "Sudadera Chándal Daz · Blanco → precio 105.99 $ por encima de la banda de EE. UU. para chaqueta (48–85 $); repetido: mismo modelo y diseño que «Sudadera Pantalón Daz Chánda"
+    "rechazados": [],
+    "sin_verificar": [
+      "Sudadera Pantalón Daz Chándal · Negro → la foto no se pudo verificar (sin juez de IA disponible o sin cuota)"
     ],
-    "sin_verificar": [],
     "aprobados_a_las_24h": [],
     "bloqueados_a_las_24h": []
   }

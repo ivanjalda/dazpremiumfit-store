@@ -519,16 +519,18 @@
     },
     "2026-12-24": {
       "apartados": {
-        "foto no pasa la revisión": 687,
-        "foto principal cambiada": 13,
-        "repetido": 36,
-        "en espera": 23,
-        "filtro de producto": 18,
+        "foto no pasa la revisión": 732,
+        "foto principal cambiada": 2,
+        "repetido": 38,
+        "en espera": 21,
+        "filtro de producto": 9,
         "esperando tu sí": 2
       },
-      "a_la_vista": 32,
+      "a_la_vista": 33,
       "ejemplos": [
+        "Sudadera Pantalones Chándal Daz · Blanco → foto no pasa la revisión: El logo DAZ es pequeño y se pierde en el estampado, y las figuras humanas quedan cortadas por los bordes de la prenda.",
         "Gorra Trucker Luxury DAZ · Navy/ White → foto no pasa la revisión: es un render 3D plano estándar y el diseño del logo parece algo amateur",
+        "Gorra Trucker Luxury DAZ · Navy/ White/ Navy → foto no pasa la revisión: Es un mockup digital plano sin modelo y el diseño se ve algo pequeño y simple para una marca de lujo.",
         "Gorra Trucker Luxury DAZ · Kelly/ White/ Kelly → foto no pasa la revisión: Es un render digital plano sin modelo y aspecto de mockup básico.",
         "Gorra Trucker Luxury DAZ · Blanco → foto no pasa la revisión: Es un mockup digital plano de baja calidad y aspecto genérico sin nivel de marca de lujo",
         "Vestido Daz Tirantes Ajustables · Negro → foto no pasa la revisión: El logo es demasiado pequeño y carece de impacto visual profesional.",
@@ -537,9 +539,7 @@
         "Camiseta DAZ Premium Fit · Blanco → foto no pasa la revisión: El logo es demasiado pequeño y está mal posicionado, carece de impacto visual de marca de lujo.",
         "Vestido Daz Tirantes Ajustables · Negro → foto no pasa la revisión: El diseño se corta abruptamente en los bordes y costuras, perdiendo coherencia visual.",
         "Chándal Deportivo Blanco DAZ Premium Fit® → foto no pasa la revisión: Mockup básico de estudio sin modelo ni contexto de marca de lujo",
-        "Chaqueta Técnica All-Over → foto no pasa la revisión: Es un mockup genérico donde el logo es diminuto y se pierde en el estampado.",
-        "Sudadera Pantalón Daz Chándal · Negro → foto no pasa la revisión: El logo pequeño y mal integrado parece un parche añadido digitalmente de baja calidad.",
-        "Camiseta de tirantes Luxury · Vintage Black → foto no pasa la revisión: el diseño es demasiado pequeño en la prenda y la cabeza de la modelo está cortada"
+        "Chaqueta Técnica All-Over → foto no pasa la revisión: Es un mockup genérico donde el logo es diminuto y se pierde en el estampado."
       ]
     }
   },
@@ -548,13 +548,13 @@
     "version": 3,
     "fecha": "2026-12-24",
     "nota_minima": 4.5,
-    "revisados": 802,
-    "de": 805,
+    "revisados": 829,
+    "de": 832,
     "pendientes": 3,
     "vueltas_que_faltan": 1,
     "nota_media": 5.99,
     "ocultos_por_atractivo": 0,
     "frenados": 0,
-    "sin_poder_mirar": 5
+    "sin_poder_mirar": 3
   }
 }
