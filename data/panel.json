@@ -1,48 +1,45 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-21 16:50 UTC",
+  "updated": "2026-12-24 08:45 UTC",
   "totals": {
-    "catalogo": 1445,
-    "a_la_vista": 1305,
-    "disenos_a_la_vista": 1040,
-    "ocultos": 140,
-    "ia_revisados": 1431,
-    "ia_pendientes": 0,
-    "con_boton_de_pago": 1305,
-    "sin_boton_de_pago": 0,
+    "catalogo": 1922,
+    "a_la_vista": 1763,
+    "disenos_a_la_vista": 1298,
+    "ocultos": 159,
+    "ia_revisados": 1556,
+    "ia_pendientes": 352,
+    "con_boton_de_pago": 1567,
+    "sin_boton_de_pago": 196,
     "seccion_dudosa": 53,
     "ventas_30_dias": 0,
     "visitas_30_dias": 0,
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Ya no está en el proveedor": 140
+    "Vigilante": 7,
+    "Oculto": 31,
+    "Ya no está en el proveedor": 121
   },
   "suppliers": {
-    "Printify": {
-      "visibles": 1002,
-      "ocultos": 89
+    "Printful": {
+      "visibles": 463,
+      "ocultos": 82
     },
     "Productifi": {
-      "visibles": 207,
+      "visibles": 208,
       "ocultos": 0
+    },
+    "Printify": {
+      "visibles": 1014,
+      "ocultos": 77
     },
     "InterestPrint": {
       "visibles": 78,
       "ocultos": 0
-    },
-    "Printful": {
-      "visibles": 18,
-      "ocultos": 51
     }
   },
   "guard": [
-    {
-      "date": "2026-12-15",
-      "n": 0,
-      "fixes": []
-    },
     {
       "date": "2026-12-16",
       "n": 0,
@@ -104,6 +101,14 @@
         "Compresión Immortal Warrior No Excuses 2 · Blanco: inspección IA: era t-shirt (unisex) → hombre/camiseta, mujer/camisetas-blusas-tops",
         "Skort Deportivo Negro · Negro: inspección IA: era shorts (women) → mujer/pantalones-cortos",
         "Botella de Agua Immortal Warrior: inspección IA: era water bottle (unisex) → decor"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "n": 2,
+      "fixes": [
+        "Camiseta Manga Larga Luxury: inspección IA: era long sleeve t-shirt (men) → hombre/camiseta",
+        "Camiseta Manga Larga Luxury DAZ: inspección IA: era long sleeve t-shirt (men) → hombre/camiseta"
       ]
     }
   ],
@@ -537,6 +542,348 @@
   ],
   "hidden": [
     {
+      "id": "printify-6b1600003c97228102058e2e-dark-grey-black",
+      "n": "Mochila de Entrenamiento DPF Emblem · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1600003c97228102058e2e/242257/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Vigilante: repetido de printify-6b1600003c97228102058e2e"
+    },
+    {
+      "id": "printify-6b160347cde078f568107976-dark-grey-black",
+      "n": "Mochila de Entrenamiento DPF Lift Heavy · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b160347cde078f568107976/242257/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Vigilante: repetido de printify-6b160347cde078f568107976"
+    },
+    {
+      "id": "printify-6b1754790b3945659f0eb4b2-dark-grey-black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1754790b3945659f0eb4b2/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Vigilante: repetido de printify-6b1754790b3945659f0eb4b2"
+    },
+    {
+      "id": "printify-6b17639970ceb635a100df9d-dark-grey-black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b17639970ceb635a100df9d/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Vigilante: repetido de printify-6b17639970ceb635a100df9d"
+    },
+    {
+      "id": "printify-6b17717b3de8e0524c0c0b9a-dark-grey-black",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b17717b3de8e0524c0c0b9a/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Vigilante: repetido de printify-6b17717b3de8e0524c0c0b9a"
+    },
+    {
+      "id": "printify-6b18a4409d8513157710fee1-dark-grey-black",
+      "n": "Mochila Immortal Warrior Stay Hungry · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b18a4409d8513157710fee1/242257/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Vigilante: repetido de printify-6b18a4409d8513157710fee1"
+    },
+    {
+      "id": "printify-6b18b295f1d10165df060329-dark-grey-black",
+      "n": "Mochila Immortal Warrior Stay Hungry · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b18b295f1d10165df060329/242257/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Vigilante: repetido de printify-6b18b295f1d10165df060329"
+    },
+    {
+      "id": "printful-353949263-black",
+      "n": "Camiseta corta DAZ Essence · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/1ec/1ecbe5de2c136096a7239fb041d551a6_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 37.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-353949263-midnight-navy",
+      "n": "Camiseta corta DAZ Essence · Midnight Navy",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/253/2533b6175df488191bfba0399589183d_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 37.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-353949263-red",
+      "n": "Camiseta corta DAZ Essence · Rojo",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/9e4/9e49cd391bbba67540fec4987d95eee2_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 37.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-353949263-royal-blue",
+      "n": "Camiseta corta DAZ Essence · Royal Blue",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/faf/faf368068f25a83f1db44890dc89fc6a_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 37.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-353949263-white",
+      "n": "Camiseta corta DAZ Essence · Blanco",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/935/9358e4bd1c1069c88b12dfa61d6587dd_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 37.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355239822-black",
+      "n": "Sudadera con cremallera Meridian · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/4e0/4e0775ed95821db49d6deba7cc334e19_preview.png",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 45.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355239822-navy",
+      "n": "Sudadera con cremallera Meridian · Azul Marino",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/81b/81bdae1fc9da35e4fcfcccbcc298c932_preview.png",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 45.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355239822-white",
+      "n": "Sudadera con cremallera Meridian · Blanco",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/dfe/dfe2922c3070330e4afead782db818c9_preview.png",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 45.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355648860-black",
+      "n": "Camiseta The Dazmond Indigo 160 · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/89b/89b9167acdc9b036399fecb4c4ea4849_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 36.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355648860-dark-army-green",
+      "n": "Camiseta The Dazmond Indigo 160 · Dark Army Green",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/fef/fefb45fd345b890a8ead7b7cc25400c5_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 36.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355648860-denim-blue",
+      "n": "Camiseta The Dazmond Indigo 160 · Denim Blue",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/5e0/5e07b43757325f3f4aefeb55d7694f9d_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 36.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355648860-garnet-red",
+      "n": "Camiseta The Dazmond Indigo 160 · Garnet Red",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/431/431332a0ae877414f8d7fdc24ed25bb1_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 36.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355648669-aqua-white-zipper",
+      "n": "Cortavientos Aero-Shield Dazmond · Aqua/White Zipper",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/6f8/6f85b77f7aa60dcb0f48652abf4dc7a2_preview.png",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 78.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355648669-black",
+      "n": "Cortavientos Aero-Shield Dazmond · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/d65/d655bb045c62e1bf94fc2ac236a9ab06_preview.png",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 78.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355648669-blush-white-zipper",
+      "n": "Cortavientos Aero-Shield Dazmond · Blush/White Zipper",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/a05/a05396442210a513e693a76ea7242cb0_preview.png",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 78.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355648669-maroon",
+      "n": "Cortavientos Aero-Shield Dazmond · Maroon",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/3d9/3d97efd3dfe5eb921f54fc53f2d91e5b_preview.png",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 78.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355648669-red",
+      "n": "Cortavientos Aero-Shield Dazmond · Rojo",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/70f/70fb6570990d0fa20e6742fc6e065213_preview.png",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 78.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355648669-white-camo",
+      "n": "Cortavientos Aero-Shield Dazmond · White Camo",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/4df/4df9bd34c9777167dc1402cda024fc03_preview.png",
+      "c": "hombre/abrigo-chaqueta-sueter",
+      "pr": 78.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-353939181-black",
+      "n": "Camiseta The Dazmond Heritage 28 · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/b31/b3130d3defd18f8ae2363696175426d4_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 36.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-353939181-charcoal",
+      "n": "Camiseta The Dazmond Heritage 28 · Charcoal",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/682/682a5e3a4e4ae7c8aa7c5b39f5715025_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 36.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-353939181-natural",
+      "n": "Camiseta The Dazmond Heritage 28 · Natural",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/532/5329683080cf353df42e71441e453d85_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 36.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-353939181-white",
+      "n": "Camiseta The Dazmond Heritage 28 · Blanco",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/789/78938949eca1314c973e0d0f7f7d6be8_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 36.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355216133-black",
+      "n": "Polo Heritage Dazmond · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/c48/c4855d2487863c9990782cbcb8b448a2_preview.png",
+      "c": "hombre/polos",
+      "pr": 40.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355216133-navy",
+      "n": "Polo Heritage Dazmond · Azul Marino",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/2b3/2b39e28e780628f3749242b6bfa8b32a_preview.png",
+      "c": "hombre/polos",
+      "pr": 40.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355216133-sport-grey",
+      "n": "Polo Heritage Dazmond · Sport Grey",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/742/7421c5fa888452910ffbc3b6023df291_preview.png",
+      "c": "hombre/polos",
+      "pr": 40.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355216133-white",
+      "n": "Polo Heritage Dazmond · Blanco",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/b0e/b0ed059ddafdc7901d8799a629d21634_preview.png",
+      "c": "hombre/polos",
+      "pr": 40.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355247274-black",
+      "n": "Sudadera Dazmond Meridian 270 · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/c22/c2287d28519e5ba1504c5d32700a90fe_preview.png",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 47.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355247274-dark-heather",
+      "n": "Sudadera Dazmond Meridian 270 · Dark Heather",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/941/9412286e8c5c27ae4ff7441361fc3c27_preview.png",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 47.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355247274-navy",
+      "n": "Sudadera Dazmond Meridian 270 · Azul Marino",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/527/527a66dd7bcd0b87500d6d5fb2535617_preview.png",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 47.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355247274-sport-grey",
+      "n": "Sudadera Dazmond Meridian 270 · Sport Grey",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/8e0/8e0fcbd8224bb03f272b17dca9ff07fa_preview.png",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 47.99,
+      "why": "Oculto"
+    },
+    {
+      "id": "printful-355247274-white",
+      "n": "Sudadera Dazmond Meridian 270 · Blanco",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/504/5045ecf5191037a7dab14d16262934eb_preview.png",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 47.99,
+      "why": "Oculto"
+    },
+    {
       "id": "printify-6b0db8c465d44e4fdb0b4e7c",
       "n": "Bolsa de Gimnasio Immortal Tiger Gear · Azul Marino",
       "s": "Printify",
@@ -561,24 +908,6 @@
       "img": "https://images-api.printify.com/mockup/6b10be3f12c8b0f54f1070e8/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front",
       "c": "decor",
       "pr": 47.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0da3ab8423b620e0065202",
-      "n": "Camiseta de Manga Larga Immortal Warrior",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0da3ab8423b620e0065202/24996/103304/dpf-emblem-immortal-warrior-long-sleeve-tee.jpg?camera_label=front",
-      "c": "hombre/camiseta",
-      "pr": 40.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0e3732b3dbee13170923ba",
-      "n": "Camiseta de manga larga Immortal Warrior",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e3732b3dbee13170923ba/24996/103304/immortal-warrior-no-excuses-2-long-sleeve-tee.jpg?camera_label=front",
-      "c": "hombre/camiseta",
-      "pr": 40.99,
       "why": "Ya no está en el proveedor"
     },
     {
@@ -699,24 +1028,6 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b0e1b3b187006c1f3072f01",
-      "n": "Camiseta Manga Larga Immortal Warrior",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e1b3b187006c1f3072f01/24996/103304/immortal-warrior-no-excuses-2-long-sleeve-tee.jpg?camera_label=front",
-      "c": "hombre/camiseta",
-      "pr": 40.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0e44e25271e393210e6d3f",
-      "n": "Camiseta Manga Larga Immortal Warrior",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e44e25271e393210e6d3f/24996/103304/immortal-warrior-no-excuses-2-long-sleeve-tee.jpg?camera_label=front",
-      "c": "hombre/camiseta",
-      "pr": 40.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
       "id": "printify-6b0e371f52de3f08940e1879",
       "n": "Botella Immortal Warrior · Negro",
       "s": "Printify",
@@ -759,15 +1070,6 @@
       "img": "https://images.printify.com/mockup/6b0a4313cefbb1b2e907a6fb/72716/16566/tough-bitch-sweat-slay-repeat-cropped-hoodie.jpg?camera_label=front",
       "c": "mujer/chaqueta-sudadera-sueter",
       "pr": 61.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b0e2980509affb3c9003cd5",
-      "n": "Camiseta Manga Larga Immortal Warrior",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b0e2980509affb3c9003cd5/24996/103304/immortal-warrior-no-excuses-2-long-sleeve-tee.jpg?camera_label=front",
-      "c": "hombre/camiseta",
-      "pr": 40.99,
       "why": "Ya no está en el proveedor"
     },
     {
@@ -1005,42 +1307,6 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b18a4409d8513157710fee1-black",
-      "n": "Mochila Immortal Warrior Stay Hungry · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b18a4409d8513157710fee1/242256/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b18a4409d8513157710fee1-dark-grey-black",
-      "n": "Mochila Immortal Warrior Stay Hungry · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b18a4409d8513157710fee1/242257/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b18b295f1d10165df060329-black",
-      "n": "Mochila Immortal Warrior Stay Hungry · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b18b295f1d10165df060329/242256/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b18b295f1d10165df060329-dark-grey-black",
-      "n": "Mochila Immortal Warrior Stay Hungry · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b18b295f1d10165df060329/242257/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
       "id": "printify-botella-de-agua-de-acero-inoxidable-daz-premium-fit-con-pajita-20oz",
       "n": "Botella de Acero Inoxidable Premium",
       "s": "Printify",
@@ -1176,60 +1442,6 @@
       "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b1754790b3945659f0eb4b2-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b1754790b3945659f0eb4b2/242256/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b1754790b3945659f0eb4b2-dark-grey-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b1754790b3945659f0eb4b2/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b17639970ceb635a100df9d-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b17639970ceb635a100df9d/242256/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b17639970ceb635a100df9d-dark-grey-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b17639970ceb635a100df9d/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b17717b3de8e0524c0c0b9a-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b17717b3de8e0524c0c0b9a/242256/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b17717b3de8e0524c0c0b9a-dark-grey-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b17717b3de8e0524c0c0b9a/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
       "id": "printify-6b089b42c9d405a5820236ee",
       "n": "Camiseta de tirantes Queen of Iron",
       "s": "Printify",
@@ -1290,42 +1502,6 @@
       "img": "https://images-api.printify.com/mockup/6b0d51260ac83d31eb0a3e40/72716/16566/bunny-pink-joggers-cropped-hoodie.jpg?camera_label=front",
       "c": "mujer/chaqueta-sudadera-sueter",
       "pr": 61.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b1600003c97228102058e2e-black",
-      "n": "Mochila de Entrenamiento DPF Emblem · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b1600003c97228102058e2e/242256/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b1600003c97228102058e2e-dark-grey-black",
-      "n": "Mochila de Entrenamiento DPF Emblem · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b1600003c97228102058e2e/242257/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b160347cde078f568107976-black",
-      "n": "Mochila de Entrenamiento DPF Lift Heavy · Negro",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b160347cde078f568107976/242256/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Ya no está en el proveedor"
-    },
-    {
-      "id": "printify-6b160347cde078f568107976-dark-grey-black",
-      "n": "Mochila de Entrenamiento DPF Lift Heavy · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b160347cde078f568107976/242257/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
       "why": "Ya no está en el proveedor"
     },
     {
@@ -1798,26 +1974,65 @@
     }
   ],
   "log": [
-    "Dirección de la tienda: https://dazpremiumfit.com",
-    "CSV leído: interestprint_dpf.csv",
-    "CSV leído: shopify_productos.csv",
-    "CSV leído: telegram.csv",
-    "CSV leído: wish4.csv",
-    "Printify: 1002 piezas leídas",
-    "Printful: 18 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 72 s",
-    "Productos en catálogo: 1445 · a la vista: 1305 · archivados: 140",
-    "⏱ catálogo, precios y limpieza: 0 s",
-    "Stripe: ventas leídas de 0 productos",
-    "⏱ ventas, visitas y cupones: 0 s",
-    "Campaña activa: gala-invierno · 213 ofertas · 24 regalos",
-    "⏱ revisión con IA: 0 s",
-    "Vigilante: 1 correcciones en esta hora",
-    "⏱ vigilante: 69 s",
-    "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
-    "Cambio actualizado: 1 USD = 0.934 EUR",
-    "Campaña activa: gala-invierno · 119 ofertas · 24 regalos",
+    "Stripe: enlace normal listo para printful-382723198-french-navy",
+    "Stripe: enlace normal listo para printful-382723198-white",
+    "Stripe: enlace normal listo para printful-383274677",
+    "Stripe: enlace normal listo para printful-383274831",
+    "Stripe: enlace normal listo para printful-383275082",
+    "Stripe: enlace normal listo para printful-383320103",
+    "Stripe: enlace normal listo para printful-383480440",
+    "Stripe: enlace normal listo para printful-383480559",
+    "Stripe: enlace normal listo para printful-355650241",
+    "Stripe: enlace normal listo para printful-358054481",
+    "Stripe: enlace normal listo para printful-358054769",
+    "Stripe: enlace normal listo para printful-358054864",
+    "Stripe: enlace normal listo para printful-358055021",
+    "Stripe: enlace normal listo para printful-358055382",
+    "Stripe: enlace normal listo para printful-358056492",
+    "Stripe: enlace normal listo para printful-358056692",
+    "Stripe: enlace normal listo para printful-358056799",
+    "Stripe: enlace normal listo para printful-358058041",
+    "Stripe: enlace normal listo para printful-358792886",
+    "Stripe: enlace normal listo para printful-358793153",
+    "Stripe: enlace normal listo para printful-358793215",
+    "Stripe: enlace normal listo para printful-358793289",
+    "Stripe: enlace normal listo para printful-358793469",
+    "Stripe: enlace normal listo para printful-358793621",
+    "Stripe: enlace normal listo para printful-358793701",
+    "Stripe: enlace normal listo para printful-358793792",
+    "Stripe: enlace normal listo para printful-368696860-black",
+    "Stripe: enlace normal listo para printful-368696860-carbon-grey",
+    "Stripe: enlace normal listo para printful-368696860-forest-green",
+    "Stripe: enlace normal listo para printful-368696860-navy-blazer",
+    "Stripe: enlace normal listo para printful-368696860-team-red",
+    "Stripe: enlace normal listo para printful-368696860-team-royal",
+    "Stripe: enlace normal listo para printful-368696860-white",
+    "Stripe: enlace normal listo para printful-383435466",
+    "Stripe: enlace normal listo para printful-388759613-black",
+    "Stripe: enlace normal listo para printful-388759613-kelly-white-kelly",
+    "Stripe: enlace normal listo para printful-388759613-navy-white",
+    "Stripe: enlace normal listo para printful-388759613-navy-white-navy",
+    "Stripe: enlace normal listo para printful-388759613-red-white-red",
+    "Stripe: enlace normal listo para printful-388759613-white",
+    "Stripe: enlace normal listo para printful-397239673-asphalt",
+    "Stripe: enlace normal listo para printful-397239673-black",
+    "Stripe: enlace normal listo para printful-397239673-maroon",
+    "Stripe: enlace normal listo para printful-397239673-white",
+    "Stripe: enlace normal listo para printful-353253137",
+    "Stripe: enlace normal listo para printful-353253745",
+    "Stripe: enlace normal listo para printful-353254680",
+    "Stripe: enlace normal listo para printful-353255556",
+    "Stripe: enlace normal listo para printful-353255832",
+    "Stripe: enlace normal listo para printful-353256711",
+    "Stripe: enlace normal listo para printful-353257640",
+    "Stripe: enlace normal listo para printful-353258492",
+    "Stripe: enlace normal listo para printful-353259083",
+    "Stripe: enlace normal listo para printful-355272517",
+    "Stripe: enlace normal listo para printful-355273549",
+    "Stripe: 250 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 170 s",
+    "Cambio actualizado: 1 USD = 0.9365 EUR",
+    "Campaña activa: gala-invierno · 120 ofertas · 24 regalos",
     "Listo."
   ]
 }

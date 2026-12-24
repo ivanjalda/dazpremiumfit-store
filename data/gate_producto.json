@@ -2205,7 +2205,7 @@
       "motivos": [],
       "avisos": [],
       "foto": "https://images-api.printify.com/mockup/6b21e1a2b4badc5d670b6f9d/149563/120820/immortal-warrior-born-to-fight-14-training-sneakers.jpg?camera_label=left-and-right-top",
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-24",
       "precio_fuera_de_banda": false,
       "precio_bloquea": false
     },
@@ -3460,7 +3460,7 @@
       "motivos": [],
       "avisos": [],
       "foto": "https://images-api.printify.com/mockup/6b215ccbdb36b107b6079426/80915/64454/immortal-warrior-tiger-white-mesh-training-sneakers.jpg?camera_label=left-and-right-top",
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-24",
       "precio_fuera_de_banda": false,
       "precio_bloquea": false
     },
@@ -3745,6 +3745,85 @@
       "foto": "https://images-api.printify.com/mockup/6b0e44d1a0fe8901c6061bf5/248812/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
       "fecha": "2026-12-19",
       "precio_fuera_de_banda": true,
+      "precio_bloquea": true
+    },
+    "printful-389620058-vintage-black": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 41.99 $ por encima de la banda de EE. UU. para camiseta (18–40 $)",
+        "la foto es un dibujo/render plano, no una foto real"
+      ],
+      "avisos": [],
+      "foto": "https://files.cdn.printful.com/files/8c8/8c853139833e8b83e73e744c917c59f5_preview.png",
+      "fecha": "2026-12-24",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
+    },
+    "printful-379325480": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "logo o diseño diminuto o prenda lisa"
+      ],
+      "avisos": [],
+      "foto": "https://files.cdn.printful.com/files/174/174b2071a06dda34bb93b71e396d36e4_preview.png",
+      "fecha": "2026-12-24",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": true
+    },
+    "printful-358792886": {
+      "v": 1,
+      "estado": "ok",
+      "motivos": [],
+      "avisos": [],
+      "foto": "https://files.cdn.printful.com/files/b55/b55c6ed8067907beb203e4f628b376e0_preview.png",
+      "fecha": "2026-12-24",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": true
+    },
+    "printful-388759613-black": {
+      "v": 1,
+      "estado": "ok",
+      "motivos": [],
+      "avisos": [],
+      "foto": "https://files.cdn.printful.com/files/0a0/0a0c51ed09cce915c78b6f2089e658c3_preview.png",
+      "fecha": "2026-12-24",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": true
+    },
+    "printful-359095524": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "logo o diseño diminuto o prenda lisa"
+      ],
+      "avisos": [],
+      "foto": "https://files.cdn.printful.com/files/0a0/0a0ce7cd1f984dc51091443e650d9070_preview.png",
+      "fecha": "2026-12-24",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": true
+    },
+    "printful-366928432": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 44.99 $ por encima de la banda de EE. UU. para camiseta (18–40 $)"
+      ],
+      "avisos": [],
+      "foto": "https://files.cdn.printful.com/files/5fe/5fedf5dbbe25989113bd0edd598e3ffa_preview.png",
+      "fecha": "2026-12-24",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
+    },
+    "printful-388757073-black-denim": {
+      "v": 1,
+      "estado": "ok",
+      "motivos": [],
+      "avisos": [],
+      "foto": "https://files.cdn.printful.com/files/743/7439c640c3b4b654705b21b59e968149_preview.png",
+      "fecha": "2026-12-24",
+      "precio_fuera_de_banda": false,
       "precio_bloquea": true
     }
   },
@@ -6310,6 +6389,104 @@
         "logo": "pequeno",
         "marca_ajena": false
       }
+    },
+    "https://files.cdn.printful.com/files/8c8/8c853139833e8b83e73e744c917c59f5_preview.png": {
+      "v": 1,
+      "ok": false,
+      "motivo": "la foto es un dibujo/render plano, no una foto real",
+      "juez": "gemini",
+      "fecha": "2026-12-24",
+      "raw": {
+        "realista": false,
+        "plano": true,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://files.cdn.printful.com/files/174/174b2071a06dda34bb93b71e396d36e4_preview.png": {
+      "v": 1,
+      "ok": false,
+      "motivo": "logo o diseño diminuto o prenda lisa",
+      "juez": "gemini",
+      "fecha": "2026-12-24",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "pequeno",
+        "marca_ajena": false
+      }
+    },
+    "https://files.cdn.printful.com/files/b55/b55c6ed8067907beb203e4f628b376e0_preview.png": {
+      "v": 1,
+      "ok": true,
+      "motivo": "",
+      "juez": "gemini",
+      "fecha": "2026-12-24",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://files.cdn.printful.com/files/0a0/0a0c51ed09cce915c78b6f2089e658c3_preview.png": {
+      "v": 1,
+      "ok": true,
+      "motivo": "",
+      "juez": "gemini",
+      "fecha": "2026-12-24",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://files.cdn.printful.com/files/0a0/0a0ce7cd1f984dc51091443e650d9070_preview.png": {
+      "v": 1,
+      "ok": false,
+      "motivo": "logo o diseño diminuto o prenda lisa",
+      "juez": "gemini",
+      "fecha": "2026-12-24",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "pequeno",
+        "marca_ajena": false
+      }
+    },
+    "https://files.cdn.printful.com/files/5fe/5fedf5dbbe25989113bd0edd598e3ffa_preview.png": {
+      "v": 1,
+      "ok": true,
+      "motivo": "",
+      "juez": "gemini",
+      "fecha": "2026-12-24",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
+    },
+    "https://files.cdn.printful.com/files/743/7439c640c3b4b654705b21b59e968149_preview.png": {
+      "v": 1,
+      "ok": true,
+      "motivo": "",
+      "juez": "gemini",
+      "fecha": "2026-12-24",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
     }
   },
   "fuera_de_banda": {
@@ -7362,6 +7539,20 @@
       "margen": 21.1,
       "motivo": "precio 47.99 $ por encima de la banda de EE. UU. para termo/botella (18–35 $)",
       "fecha": "2026-12-19"
+    },
+    "printful-389620058-vintage-black": {
+      "nombre": "Camiseta Boxy Luxury DAZ · Vintage Black",
+      "precio": 41.99,
+      "margen": 21.4,
+      "motivo": "precio 41.99 $ por encima de la banda de EE. UU. para camiseta (18–40 $)",
+      "fecha": "2026-12-24"
+    },
+    "printful-366928432": {
+      "nombre": "Camiseta Oso Peluche Daz · Blanco",
+      "precio": 44.99,
+      "margen": 20.3,
+      "motivo": "precio 44.99 $ por encima de la banda de EE. UU. para camiseta (18–40 $)",
+      "fecha": "2026-12-24"
     }
   },
   "ultimo_informe": {
@@ -7401,10 +7592,19 @@
     "diagnostico": {}
   },
   "ultimo_apply": {
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-24",
     "seco": false,
-    "propuestos": [],
-    "rechazados": [],
+    "propuestos": [
+      "Sudadera Pantalón Daz Chándal · Blanco",
+      "Gorro Gorra Tipo Trucker · Negro",
+      "Gorro Pescador Vaquero · Black Denim"
+    ],
+    "rechazados": [
+      "Camiseta Boxy Luxury DAZ · Vintage Black → precio 41.99 $ por encima de la banda de EE. UU. para camiseta (18–40 $); la foto es un dibujo/render plano, no una foto real",
+      "Leggings Daz · Blanco → logo o diseño diminuto o prenda lisa",
+      "Sudadera Pantalón Daz Chándal · Negro → logo o diseño diminuto o prenda lisa",
+      "Camiseta Oso Peluche Daz · Blanco → precio 44.99 $ por encima de la banda de EE. UU. para camiseta (18–40 $)"
+    ],
     "sin_verificar": [],
     "aprobados_a_las_24h": [],
     "bloqueados_a_las_24h": []
