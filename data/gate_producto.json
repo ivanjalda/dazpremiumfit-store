@@ -3825,6 +3825,18 @@
       "fecha": "2026-12-24",
       "precio_fuera_de_banda": false,
       "precio_bloquea": true
+    },
+    "printful-390189490": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "precio 244.99 $ por encima de la banda de EE. UU. para otros (12–80 $)"
+      ],
+      "avisos": [],
+      "foto": "https://files.cdn.printful.com/files/f88/f883f9f1fb47ee18403ac2fffcd252e5_preview.png",
+      "fecha": "2026-12-24",
+      "precio_fuera_de_banda": true,
+      "precio_bloquea": true
     }
   },
   "fotos": {
@@ -6487,6 +6499,20 @@
         "logo": "correcto",
         "marca_ajena": false
       }
+    },
+    "https://files.cdn.printful.com/files/f88/f883f9f1fb47ee18403ac2fffcd252e5_preview.png": {
+      "v": 1,
+      "ok": true,
+      "motivo": "",
+      "juez": "gemini",
+      "fecha": "2026-12-24",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "correcto",
+        "marca_ajena": false
+      }
     }
   },
   "fuera_de_banda": {
@@ -7553,6 +7579,13 @@
       "margen": 20.3,
       "motivo": "precio 44.99 $ por encima de la banda de EE. UU. para camiseta (18–40 $)",
       "fecha": "2026-12-24"
+    },
+    "printful-390189490": {
+      "nombre": "Maleta Rígida DAZ Premium Fit® · Negro",
+      "precio": 244.99,
+      "margen": 20.7,
+      "motivo": "precio 244.99 $ por encima de la banda de EE. UU. para otros (12–80 $)",
+      "fecha": "2026-12-24"
     }
   },
   "ultimo_informe": {
@@ -7595,11 +7628,12 @@
     "fecha": "2026-12-24",
     "seco": false,
     "propuestos": [
-      "Sudadera Pantalón Daz Chándal · Blanco",
-      "Gorro Gorra Tipo Trucker · Negro",
-      "Gorro Pescador Vaquero · Black Denim"
+      "Gorra Trucker Luxury DAZ · Negro",
+      "Sudadera Pantalón Daz Chándal · Blanco"
     ],
-    "rechazados": [],
+    "rechazados": [
+      "Maleta Rígida DAZ Premium Fit® · Negro → precio 244.99 $ por encima de la banda de EE. UU. para otros (12–80 $)"
+    ],
     "sin_verificar": [],
     "aprobados_a_las_24h": [],
     "bloqueados_a_las_24h": []
