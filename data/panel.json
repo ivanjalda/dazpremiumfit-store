@@ -1,14 +1,14 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-25 07:55 UTC",
+  "updated": "2026-12-25 08:56 UTC",
   "totals": {
     "catalogo": 2217,
     "a_la_vista": 2083,
     "disenos_a_la_vista": 1505,
     "ocultos": 134,
-    "ia_revisados": 1808,
-    "ia_pendientes": 395,
+    "ia_revisados": 1886,
+    "ia_pendientes": 317,
     "con_boton_de_pago": 2083,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 54,
@@ -18,7 +18,7 @@
   },
   "reasons": {
     "Vigilante": 7,
-    "Esperando la IA": 6,
+    "Oculto": 6,
     "Ya no está en el proveedor": 121
   },
   "suppliers": {
@@ -618,57 +618,57 @@
     },
     {
       "id": "printful-351492575-black",
-      "n": "Pieza Dazmond Adidas Crest · Negro",
+      "n": "Polo Gold Crest · Negro",
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/da8/da89bed1d1e149fe99788cc0c4d9d7b2_preview.png",
-      "c": "hombre/camiseta",
+      "c": "hombre/polos",
       "pr": 25.0,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+      "why": "Oculto"
     },
     {
       "id": "printful-351492575-collegiate-navy",
-      "n": "Pieza Dazmond Adidas Crest · Collegiate Navy",
+      "n": "Polo Gold Crest · Collegiate Navy",
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/51f/51ffc1a5a5ca56c87aba156a6dd92678_preview.png",
-      "c": "hombre/camiseta",
+      "c": "hombre/polos",
       "pr": 25.0,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+      "why": "Oculto"
     },
     {
       "id": "printful-351492575-collegiate-royal",
-      "n": "Pieza Dazmond Adidas Crest · Collegiate Royal",
+      "n": "Polo Gold Crest · Collegiate Royal",
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/69c/69cde56bd526681458d9760dd94bcb79_preview.png",
-      "c": "hombre/camiseta",
+      "c": "hombre/polos",
       "pr": 25.0,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+      "why": "Oculto"
     },
     {
       "id": "printful-351492575-grey-three",
-      "n": "Pieza Dazmond Adidas Crest · Grey Three",
+      "n": "Polo Gold Crest · Grey Three",
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/891/891bd13df88b8954a43aef36a6eae586_preview.png",
-      "c": "hombre/camiseta",
+      "c": "hombre/polos",
       "pr": 25.0,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+      "why": "Oculto"
     },
     {
       "id": "printful-351492575-white",
-      "n": "Pieza Dazmond Adidas Crest · Blanco",
+      "n": "Polo Gold Crest · Blanco",
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/ad6/ad6d6956a2e4ae7fef79541c99555ad7_preview.png",
-      "c": "hombre/camiseta",
+      "c": "hombre/polos",
       "pr": 25.0,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+      "why": "Oculto"
     },
     {
       "id": "printful-346233020",
-      "n": "Pieza Dazmond Shield Elite · Blanco",
+      "n": "Camiseta Rash Guard Shield Elite",
       "s": "Printful",
       "img": "https://files.cdn.printful.com/files/aa1/aa10004d5afebc29543db6414680d1db_preview.png",
       "c": "hombre/camiseta",
       "pr": 61.99,
-      "why": "Esperando la IA: sección dudosa (no se enseña hasta saber dónde va)"
+      "why": "Oculto"
     },
     {
       "id": "printify-6b0db8c465d44e4fdb0b4e7c",
@@ -1768,16 +1768,16 @@
     "CSV leído: wish4.csv",
     "Printify: 999 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 72 s",
+    "⏱ lectura de proveedores: 81 s",
     "Productos en catálogo: 2217 · a la vista: 2090 · archivados: 121",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
     "Campaña activa: gala-invierno · 219 ofertas · 24 regalos",
     "IA: tiempo de esta hora agotado; sigo en la próxima.",
-    "IA: 50 productos revisados (fotos, guía de tallas y textos) · quedan 395",
-    "⏱ revisión con IA: 1299 s",
-    "⏱ vigilante: 423 s",
+    "IA: 78 productos revisados (fotos, guía de tallas y textos) · quedan 317",
+    "⏱ revisión con IA: 1205 s",
+    "⏱ vigilante: 111 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.935 EUR",
