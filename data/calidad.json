@@ -544,18 +544,17 @@
     },
     "2026-12-25": {
       "apartados": {
-        "foto no pasa la revisión": 748,
-        "foto principal cambiada": 2,
-        "repetido": 38,
-        "en espera": 22,
-        "filtro de producto": 7,
+        "foto no pasa la revisión": 705,
+        "foto principal cambiada": 13,
+        "repetido": 35,
+        "en espera": 24,
+        "filtro de producto": 16,
         "esperando tu sí": 1
       },
-      "a_la_vista": 33,
+      "a_la_vista": 32,
       "ejemplos": [
         "Pantalón de chándal holgado Art → foto no pasa la revisión: El estampado de queso parece un producto novelesco de mercadillo, no una prenda deportiva de lujo.",
         "Gorra Trucker Luxury DAZ · Navy/ White → foto no pasa la revisión: es un render 3D plano estándar y el diseño del logo parece algo amateur",
-        "Gorra Trucker Luxury DAZ · Navy/ White/ Navy → foto no pasa la revisión: Es un mockup digital plano sin modelo y el diseño se ve algo pequeño y simple para una marca de lujo.",
         "Gorra Trucker Luxury DAZ · Kelly/ White/ Kelly → foto no pasa la revisión: Es un render digital plano sin modelo y aspecto de mockup básico.",
         "Chaqueta Técnica All-Over Print → foto no pasa la revisión: El logo es demasiado pequeño y carece de impacto visual para una marca de lujo.",
         "Pantalón de chándal All-Over Print → foto no pasa la revisión: El logo principal está desplazado hacia un lado en lugar de estar centrado.",
@@ -564,17 +563,18 @@
         "Pantalón Chándal Holgado All-Over Print → foto no pasa la revisión: Es un render plano y genérico que carece de impacto visual y calidad de marca de lujo.",
         "Sudadera All-Over Print Recycled → foto no pasa la revisión: El logo es demasiado pequeño y está mal posicionado, restando profesionalidad a la prenda.",
         "Pantalón de chándal All-Over Print → foto no pasa la revisión: Los pantalones tienen fondo blanco visible y el estampado es pequeño y disperso",
-        "Camiseta DAZ Premium Fit · Blanco → foto no pasa la revisión: El logo es demasiado pequeño y está mal posicionado, carece de impacto visual de marca de lujo."
+        "Camiseta DAZ Premium Fit · Blanco → foto no pasa la revisión: El logo es demasiado pequeño y está mal posicionado, carece de impacto visual de marca de lujo.",
+        "Chaqueta Técnica All-Over Print → foto no pasa la revisión: El logo es demasiado pequeño y está desplazado hacia un lado en una vista de perfil."
       ]
     }
   },
-  "last_report": "2026-12-24",
+  "last_report": "2026-12-25",
   "atractivo": {
     "version": 3,
     "fecha": "2026-12-25",
     "nota_minima": 4.5,
-    "revisados": 845,
-    "de": 845,
+    "revisados": 818,
+    "de": 818,
     "pendientes": 0,
     "vueltas_que_faltan": 0,
     "nota_media": 6.01,
