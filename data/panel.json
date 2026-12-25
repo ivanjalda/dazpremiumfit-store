@@ -1,14 +1,14 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-25 11:55 UTC",
+  "updated": "2026-12-25 12:55 UTC",
   "totals": {
     "catalogo": 2217,
     "a_la_vista": 2089,
     "disenos_a_la_vista": 1507,
     "ocultos": 128,
-    "ia_revisados": 2134,
-    "ia_pendientes": 69,
+    "ia_revisados": 2194,
+    "ia_pendientes": 9,
     "con_boton_de_pago": 2089,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 55,
@@ -111,12 +111,15 @@
     },
     {
       "date": "2026-12-25",
-      "n": 4,
+      "n": 7,
       "fixes": [
         "Pantalón de chándal Art All-Over: inspección IA: era sweatpants (unisex) → hombre/pantalones, mujer/pantalones",
         "Sudadera y Pantalón Daz Art Blanco | DAZ Premium Fit: inspección IA: era sweatpants (unisex) → hombre/pantalones, mujer/pantalones",
         "Pantalón Chándal Amplio Art: inspección IA: era sweatpants (unisex) → hombre/pantalones, mujer/pantalones",
-        "Pantalón de Chándal Wide-Leg DAZ Art: inspección IA: era sweatpants (women) → mujer/pantalones"
+        "Pantalón de Chándal Wide-Leg DAZ Art: inspección IA: era sweatpants (women) → mujer/pantalones",
+        "Pantalón de chándal holgado Art: inspección IA: era pants (unisex) → hombre/pantalones, mujer/pantalones",
+        "Top Bikini Estampado Elite Glow: inspección IA: era bikini top (women) → mujer/trajes-bano",
+        "Mallas Capri Bohemian Tapestry: inspección IA: era leggings (women) → mujer/leggings"
       ]
     }
   ],
@@ -1726,17 +1729,17 @@
     "CSV leído: wish4.csv",
     "Printify: 999 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 64 s",
+    "⏱ lectura de proveedores: 73 s",
     "Productos en catálogo: 2217 · a la vista: 2096 · archivados: 121",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
     "Campaña activa: gala-invierno · 219 ofertas · 24 regalos",
     "IA: tiempo de esta hora agotado; sigo en la próxima.",
-    "IA: 62 productos revisados (fotos, guía de tallas y textos) · quedan 69",
-    "⏱ revisión con IA: 1333 s",
-    "Vigilante: 1 correcciones en esta hora",
-    "⏱ vigilante: 72 s",
+    "IA: 60 productos revisados (fotos, guía de tallas y textos) · quedan 9",
+    "⏱ revisión con IA: 1233 s",
+    "Vigilante: 3 correcciones en esta hora",
+    "⏱ vigilante: 115 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.935 EUR",
