@@ -1,14 +1,14 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-25 09:55 UTC",
+  "updated": "2026-12-25 10:55 UTC",
   "totals": {
     "catalogo": 2217,
     "a_la_vista": 2089,
     "disenos_a_la_vista": 1507,
     "ocultos": 128,
-    "ia_revisados": 1981,
-    "ia_pendientes": 222,
+    "ia_revisados": 2072,
+    "ia_pendientes": 131,
     "con_boton_de_pago": 2089,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 55,
@@ -111,10 +111,11 @@
     },
     {
       "date": "2026-12-25",
-      "n": 2,
+      "n": 3,
       "fixes": [
         "Pantalón de chándal Art All-Over: inspección IA: era sweatpants (unisex) → hombre/pantalones, mujer/pantalones",
-        "Sudadera y Pantalón Daz Art Blanco | DAZ Premium Fit: inspección IA: era sweatpants (unisex) → hombre/pantalones, mujer/pantalones"
+        "Sudadera y Pantalón Daz Art Blanco | DAZ Premium Fit: inspección IA: era sweatpants (unisex) → hombre/pantalones, mujer/pantalones",
+        "Pantalón Chándal Amplio Art: inspección IA: era sweatpants (unisex) → hombre/pantalones, mujer/pantalones"
       ]
     }
   ],
@@ -1724,17 +1725,17 @@
     "CSV leído: wish4.csv",
     "Printify: 999 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 83 s",
+    "⏱ lectura de proveedores: 71 s",
     "Productos en catálogo: 2217 · a la vista: 2096 · archivados: 121",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
     "Campaña activa: gala-invierno · 219 ofertas · 24 regalos",
     "IA: tiempo de esta hora agotado; sigo en la próxima.",
-    "IA: 95 productos revisados (fotos, guía de tallas y textos) · quedan 222",
-    "⏱ revisión con IA: 1204 s",
-    "Vigilante: 2 correcciones en esta hora",
-    "⏱ vigilante: 91 s",
+    "IA: 91 productos revisados (fotos, guía de tallas y textos) · quedan 131",
+    "⏱ revisión con IA: 1205 s",
+    "Vigilante: 1 correcciones en esta hora",
+    "⏱ vigilante: 265 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.935 EUR",
