@@ -1,6 +1,25 @@
 {
   "products": [
     {
+      "id": "printful-358776018",
+      "name_es": "Sudadera Pantalón Daz Art · Blanco",
+      "name_en": "Daz Art Sweatshirt · White",
+      "price_usd": 76.99,
+      "badge": "new",
+      "categories": [
+        "mujer/chaqueta-sudadera-sueter"
+      ],
+      "available": true,
+      "rank": 608,
+      "created": "2026-12-24",
+      "page": true,
+      "supplier_id": "358776018",
+      "fam": "pantalon-art-chandal",
+      "cg": "printful-358776018",
+      "color": "White",
+      "img": "https://files.cdn.printful.com/files/c01/c010732537a60437af3306dd9c7cbdec_preview.png"
+    },
+    {
       "id": "printify-6b215cc5c9110a163a00ef34-black-sole",
       "name_es": "Zapatillas de Entrenamiento Immortal Warrior · Black Sole",
       "name_en": "Immortal Warrior Training Sneakers · Black Sole",
@@ -10,7 +29,7 @@
         "calzado-hombre/zapatillas-hombre"
       ],
       "available": true,
-      "rank": 35,
+      "rank": 5,
       "created": "2026-12-15",
       "page": true,
       "supplier_id": "6b215cc5c9110a163a00ef34-black-sole",
@@ -22,27 +41,6 @@
       "img": "https://images-api.printify.com/mockup/6b215cc5c9110a163a00ef34/80914/59688/immortal-warrior-tiger-red-mesh-training-sneakers.jpg?camera_label=left-and-right-angle"
     },
     {
-      "id": "printify-6b21e1a2b4badc5d670b6f9d-black",
-      "name_es": "Zapatillas de Entrenamiento Immortal Warrior · Negro",
-      "name_en": "Immortal Warrior Training Sneakers · Black",
-      "price_usd": 51.99,
-      "badge": "new",
-      "categories": [
-        "calzado-hombre/zapatillas-hombre"
-      ],
-      "available": true,
-      "rank": 148,
-      "created": "2026-12-16",
-      "page": true,
-      "supplier_id": "6b21e1a2b4badc5d670b6f9d-black",
-      "fam": "immortal-warrior-born",
-      "cg": "printify-6b21e1a2b4badc5d670b6f9d",
-      "color": "Black",
-      "blueprint_id": 2768,
-      "art_score": 6,
-      "img": "https://images-api.printify.com/mockup/6b21e1a2b4badc5d670b6f9d/149563/120833/immortal-warrior-born-to-fight-14-training-sneakers.jpg?camera_label=left-shoe-outside"
-    },
-    {
       "id": "printify-6b215cdcf39a2e616f0bff8d-black-sole",
       "name_es": "Zapatillas Violet · Black Sole",
       "name_en": "Violet Sneakers · Black Sole",
@@ -52,7 +50,7 @@
         "calzado-mujer/zapatillas"
       ],
       "available": true,
-      "rank": 63,
+      "rank": 11,
       "created": "2026-12-15",
       "page": true,
       "supplier_id": "6b215cdcf39a2e616f0bff8d-black-sole",
@@ -72,7 +70,7 @@
         "mujer/leggings"
       ],
       "available": true,
-      "rank": 37,
+      "rank": 6,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "descarga-83-womens-wide-waist-yoga-cropped-leggings",
@@ -91,7 +89,7 @@
         "mujer/leggings"
       ],
       "available": true,
-      "rank": 191,
+      "rank": 46,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "descarga-all-over-leggings-model-l01",
@@ -110,7 +108,7 @@
         "mujer/leggings"
       ],
       "available": true,
-      "rank": 12,
+      "rank": 3,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "descarga-43-all-over-print-high-waist-leggings-with-pockets-modell56",
@@ -130,7 +128,7 @@
         "mujer/camisetas-deportivas"
       ],
       "available": true,
-      "rank": 41,
+      "rank": 7,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "descarga-135-mens-all-over-print-tank-top-model-t46",
@@ -149,7 +147,7 @@
         "mujer/falda"
       ],
       "available": true,
-      "rank": 66,
+      "rank": 12,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "design-womens-high-waist-layered-sport-skirt",
@@ -168,7 +166,7 @@
         "mujer/camisetas-blusas-tops"
       ],
       "available": true,
-      "rank": 150,
+      "rank": 32,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "descarga-83-sleeveless-yoga-crop-active-tank-tops",
@@ -187,7 +185,7 @@
         "mujer/camisetas-blusas-tops"
       ],
       "available": true,
-      "rank": 72,
+      "rank": 13,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "descarga-81-deep-v-neck-racerback-cutout-active-crop-tops",
@@ -206,7 +204,7 @@
         "hombre/pantalones-cortos"
       ],
       "available": true,
-      "rank": 178,
+      "rank": 43,
       "created": "2026-11-25",
       "page": true,
       "supplier_id": "immortal-warrior-short-2-mens-all-over-print-baggy-shorts-model-l37",
@@ -225,7 +223,7 @@
         "hombre/camiseta"
       ],
       "available": true,
-      "rank": 112,
+      "rank": 21,
       "created": "2026-11-29",
       "page": true,
       "supplier_id": "6b0c8315981a4f08b00f09ee",
@@ -237,6 +235,47 @@
       "img": "https://images-api.printify.com/mockup/6b0c8315981a4f08b00f09ee/24639/101889/immortal-warrior-gold-tiger-tank-top.jpg?camera_label=front"
     },
     {
+      "id": "printify-6b1ca7127771576db50983d7",
+      "name_es": "Botella de Agua Iron Never Lies",
+      "name_en": "Iron Never Lies Water Bottle",
+      "price_usd": 50.99,
+      "badge": "new",
+      "categories": [
+        "decor"
+      ],
+      "available": true,
+      "rank": 876,
+      "created": "2026-12-12",
+      "page": true,
+      "supplier_id": "6b1ca7127771576db50983d7",
+      "fam": "emblem-iron-never",
+      "cg": "printify-6b1ca7127771576db50983d7",
+      "color": "White",
+      "blueprint_id": 887,
+      "art_score": 6,
+      "img": "https://images-api.printify.com/mockup/6b1ca7127771576db50983d7/77044/100772/dpf-emblem-iron-never-lies-12-water-bottle.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0b79dd725699232002ce02",
+      "name_es": "Camiseta sin mangas Immortal Warrior",
+      "name_en": "Immortal Warrior Tank Top",
+      "price_usd": 33.99,
+      "categories": [
+        "hombre/camiseta"
+      ],
+      "available": true,
+      "rank": 879,
+      "created": "2026-11-29",
+      "page": true,
+      "supplier_id": "6b0b79dd725699232002ce02",
+      "fam": "immortal-warrior-built",
+      "cg": "printify-6b0b79dd725699232002ce02",
+      "color": "Black",
+      "blueprint_id": 39,
+      "art_score": 5,
+      "img": "https://images.printify.com/mockup/6b0b79dd725699232002ce02/24639/101889/immortal-warrior-built-not-born-tank-top.jpg?camera_label=front"
+    },
+    {
       "id": "printify-6b13672ce4aa8b799703fe9f",
       "name_es": "Camiseta de Manga Larga Discipline",
       "name_en": "Discipline Long Sleeve Tee",
@@ -245,7 +284,7 @@
         "hombre/camiseta"
       ],
       "available": true,
-      "rank": 113,
+      "rank": 22,
       "created": "2026-12-05",
       "page": true,
       "supplier_id": "6b13672ce4aa8b799703fe9f",
@@ -265,7 +304,7 @@
         "hombre/camiseta"
       ],
       "available": true,
-      "rank": 87,
+      "rank": 16,
       "created": "2026-11-29",
       "page": true,
       "supplier_id": "6b0c832778a4245a520de9d7",
@@ -285,7 +324,7 @@
         "hombre/camiseta"
       ],
       "available": true,
-      "rank": 227,
+      "rank": 55,
       "created": "2026-11-26",
       "page": true,
       "supplier_id": "6b0894ffedc552ae350870fd",
@@ -306,7 +345,7 @@
         "mujer/camisetas-blusas-tops"
       ],
       "available": true,
-      "rank": 140,
+      "rank": 28,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0da3ab8423b620e0065202",
@@ -326,7 +365,7 @@
         "calzado-mujer/zapatillas"
       ],
       "available": true,
-      "rank": 45,
+      "rank": 8,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0da404bf4144e0b40742a9-white-sole",
@@ -354,7 +393,7 @@
         "hombre/chandal-sudaderas"
       ],
       "available": true,
-      "rank": 94,
+      "rank": 18,
       "created": "2026-11-28",
       "page": true,
       "supplier_id": "6b0a430acc80e1f59c06855c",
@@ -382,7 +421,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 95,
+      "rank": 19,
       "created": "2026-12-03",
       "page": true,
       "supplier_id": "6b10be3f12c8b0f54f1070e8-black",
@@ -392,6 +431,34 @@
       "blueprint_id": 5483,
       "art_score": 6,
       "img": "https://images-api.printify.com/mockup/6b10be3f12c8b0f54f1070e8/248813/128124/dpf-emblem-pr-or-die-5-water-bottle.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0e450d52de3f08940e2f84",
+      "name_es": "Camiseta Strong Girls Club",
+      "name_en": "Strong Girls Club Tee",
+      "price_usd": 35.99,
+      "offer": {
+        "price_usd": 34.0,
+        "ref_price_usd": 35.99,
+        "pct": 6,
+        "campaign": "gala-invierno",
+        "ends": "2026-12-31",
+        "payment_link": "https://buy.stripe.com/dRm3cw2MQ5isbmK7mu1hg3c"
+      },
+      "categories": [
+        "mujer/camisetas-deportivas"
+      ],
+      "available": true,
+      "rank": 916,
+      "created": "2026-12-01",
+      "page": true,
+      "supplier_id": "6b0e450d52de3f08940e2f84",
+      "fam": "tough-bitch-strong",
+      "cg": "printify-6b0e450d52de3f08940e2f84",
+      "color": "Navy",
+      "blueprint_id": 3828,
+      "art_score": 2,
+      "img": "https://images-api.printify.com/mockup/6b0e450d52de3f08940e2f84/209566/148180/tough-bitch-strong-girls-club-2-womens-tee.jpg?camera_label=front"
     },
     {
       "id": "printify-6b0f6b74ab3469c58701ef7d-black",
@@ -410,7 +477,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 102,
+      "rank": 20,
       "created": "2026-12-02",
       "page": true,
       "supplier_id": "6b0f6b74ab3469c58701ef7d-black",
@@ -420,6 +487,54 @@
       "blueprint_id": 5483,
       "art_score": 6,
       "img": "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b14afe9cc995ef4ff062392",
+      "name_es": "Camiseta Manga Larga Immortal Warrior",
+      "name_en": "Immortal Warrior Long Sleeve Tee",
+      "price_usd": 45.99,
+      "categories": [
+        "hombre/camiseta"
+      ],
+      "available": true,
+      "rank": 924,
+      "created": "2026-12-06",
+      "page": true,
+      "supplier_id": "6b14afe9cc995ef4ff062392",
+      "fam": "immortal-warrior-standard",
+      "cg": "printify-6b14afe9cc995ef4ff062392",
+      "color": "Black",
+      "blueprint_id": 5952,
+      "art_score": 5,
+      "img": "https://images-api.printify.com/mockup/6b14afe9cc995ef4ff062392/261677/160248/immortal-warrior-daz-gold-standard-4-long-sleeve-tee.jpg?camera_label=front"
+    },
+    {
+      "id": "printify-6b0df185bf4144e0b407b6cd",
+      "name_es": "Camiseta Tough Bunny Roja",
+      "name_en": "Tough Bunny Red Tee",
+      "price_usd": 35.99,
+      "offer": {
+        "price_usd": 34.0,
+        "ref_price_usd": 35.99,
+        "pct": 6,
+        "campaign": "gala-invierno",
+        "ends": "2026-12-31",
+        "payment_link": "https://buy.stripe.com/aFa6oI9befX62QefT01hf1D"
+      },
+      "categories": [
+        "mujer/camisetas-deportivas"
+      ],
+      "available": true,
+      "rank": 264,
+      "created": "2026-11-30",
+      "page": true,
+      "supplier_id": "6b0df185bf4144e0b407b6cd",
+      "fam": "tough-bitch-bunny",
+      "cg": "printify-6b0df185bf4144e0b407b6cd",
+      "color": "Red",
+      "blueprint_id": 3828,
+      "art_score": 2,
+      "img": "https://images-api.printify.com/mockup/6b0df185bf4144e0b407b6cd/209570/148180/tough-bitch-bunny-purple-womens-tee.jpg?camera_label=front"
     },
     {
       "id": "printify-6b0f6b6bd44f481a6a0d18d4",
@@ -438,7 +553,7 @@
         "mujer/camisetas-deportivas"
       ],
       "available": true,
-      "rank": 265,
+      "rank": 60,
       "created": "2026-12-02",
       "page": true,
       "supplier_id": "6b0f6b6bd44f481a6a0d18d4",
@@ -450,6 +565,35 @@
       "img": "https://images-api.printify.com/mockup/6b0f6b6bd44f481a6a0d18d4/209570/148180/dpf-emblem-strength-meets-beauty-2-womens-tee.jpg?camera_label=front"
     },
     {
+      "id": "printify-6b08923b75d150be770301a3",
+      "name_es": "Sudadera Dpf Gold Emblem",
+      "name_en": "Dpf Gold Emblem Hoodie",
+      "price_usd": 46.99,
+      "offer": {
+        "price_usd": 44.0,
+        "ref_price_usd": 46.99,
+        "pct": 6,
+        "campaign": "gala-invierno",
+        "ends": "2026-12-31",
+        "payment_link": "https://buy.stripe.com/9B68wQ87a9yI2QecGO1hd0e"
+      },
+      "categories": [
+        "hombre/chandal-sudaderas",
+        "mujer/chaqueta-sudadera-sueter"
+      ],
+      "available": true,
+      "rank": 106,
+      "created": "2026-11-26",
+      "page": true,
+      "supplier_id": "6b08923b75d150be770301a3",
+      "fam": "emblem-hoodie",
+      "cg": "printify-6b08923b75d150be770301a3",
+      "color": "Black",
+      "blueprint_id": 77,
+      "art_score": 6,
+      "img": "https://images.printify.com/mockup/6b08923b75d150be770301a3/32920/98424/dpf-gold-emblem-hoodie.jpg?camera_label=front"
+    },
+    {
       "id": "printify-6b08923855d595d88e09f999",
       "name_es": "Camiseta Gold Emblem Dpf Negra",
       "name_en": "Dpf Gold Emblem Black Tee",
@@ -459,7 +603,7 @@
         "mujer/camisetas-deportivas"
       ],
       "available": true,
-      "rank": 126,
+      "rank": 25,
       "created": "2026-11-26",
       "page": true,
       "supplier_id": "6b08923855d595d88e09f999",
@@ -487,7 +631,7 @@
         "hombre/chandal-sudaderas"
       ],
       "available": true,
-      "rank": 58,
+      "rank": 10,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0db8d8dbdcca7fb1074001",
@@ -507,7 +651,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 121,
+      "rank": 23,
       "created": "2026-12-06",
       "page": true,
       "supplier_id": "6b14aff2d1aef8d80203668c",
@@ -535,7 +679,7 @@
         "hombre/chandal-sudaderas"
       ],
       "available": true,
-      "rank": 145,
+      "rank": 29,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0da3f2affc1ce584012c91",
@@ -556,7 +700,7 @@
         "mujer/chaqueta-sudadera-sueter"
       ],
       "available": true,
-      "rank": 32,
+      "rank": 4,
       "created": "2026-11-30",
       "page": true,
       "supplier_id": "6b0daf35d3674341e90dc515",
@@ -576,7 +720,7 @@
         "hombre/camiseta"
       ],
       "available": true,
-      "rank": 163,
+      "rank": 36,
       "created": "2026-11-26",
       "page": true,
       "supplier_id": "6b0894fcba427acd12096c87",
@@ -596,7 +740,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 459,
+      "rank": 82,
       "created": "2026-11-26",
       "page": true,
       "supplier_id": "wish4-2562",
@@ -615,7 +759,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 471,
+      "rank": 87,
       "created": "2026-11-26",
       "page": true,
       "supplier_id": "wish4-2564",
@@ -634,7 +778,7 @@
         "decor"
       ],
       "available": true,
-      "rank": 460,
+      "rank": 83,
       "created": "2026-11-26",
       "page": true,
       "supplier_id": "wish4-2563",
@@ -643,6 +787,34 @@
       "color": "red",
       "art_score": 6,
       "img": "assets/verified/wish4/whey-vanilla.jpg"
+    },
+    {
+      "id": "printify-6b0f6b74ab3469c58701ef7d-white",
+      "name_es": "Botella DPF Train Insane · Blanco",
+      "name_en": "DPF Train Insane Bottle · White",
+      "price_usd": 47.99,
+      "offer": {
+        "price_usd": 45.0,
+        "ref_price_usd": 47.99,
+        "pct": 6,
+        "campaign": "gala-invierno",
+        "ends": "2026-12-31",
+        "payment_link": "https://buy.stripe.com/dRm4gA9be6mwbmK9uC1hi0Z"
+      },
+      "categories": [
+        "decor"
+      ],
+      "available": true,
+      "rank": 1994,
+      "created": "2026-12-02",
+      "page": true,
+      "supplier_id": "6b0f6b74ab3469c58701ef7d-white",
+      "fam": "emblem-train-insane",
+      "cg": "printify-6b0f6b74ab3469c58701ef7d",
+      "color": "White",
+      "blueprint_id": 5483,
+      "art_score": 5,
+      "img": "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248812/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front"
     }
   ]
 }
