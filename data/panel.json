@@ -1,30 +1,29 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-25 08:56 UTC",
+  "updated": "2026-12-25 09:55 UTC",
   "totals": {
     "catalogo": 2217,
-    "a_la_vista": 2083,
-    "disenos_a_la_vista": 1505,
-    "ocultos": 134,
-    "ia_revisados": 1886,
-    "ia_pendientes": 317,
-    "con_boton_de_pago": 2083,
+    "a_la_vista": 2089,
+    "disenos_a_la_vista": 1507,
+    "ocultos": 128,
+    "ia_revisados": 1981,
+    "ia_pendientes": 222,
+    "con_boton_de_pago": 2089,
     "sin_boton_de_pago": 0,
-    "seccion_dudosa": 54,
+    "seccion_dudosa": 55,
     "ventas_30_dias": 0,
     "visitas_30_dias": 0,
     "fotos_de_campana": 0
   },
   "reasons": {
     "Vigilante": 7,
-    "Oculto": 6,
     "Ya no está en el proveedor": 121
   },
   "suppliers": {
     "Printful": {
-      "visibles": 781,
-      "ocultos": 57
+      "visibles": 787,
+      "ocultos": 51
     },
     "Productifi": {
       "visibles": 210,
@@ -112,8 +111,11 @@
     },
     {
       "date": "2026-12-25",
-      "n": 0,
-      "fixes": []
+      "n": 2,
+      "fixes": [
+        "Pantalón de chándal Art All-Over: inspección IA: era sweatpants (unisex) → hombre/pantalones, mujer/pantalones",
+        "Sudadera y Pantalón Daz Art Blanco | DAZ Premium Fit: inspección IA: era sweatpants (unisex) → hombre/pantalones, mujer/pantalones"
+      ]
     }
   ],
   "top_sales": [],
@@ -126,6 +128,14 @@
       "img": "https://files.cdn.printful.com/files/253/2533b6175df488191bfba0399589183d_preview.png",
       "c": "hombre/camiseta",
       "pr": 37.99
+    },
+    {
+      "id": "printful-346233020",
+      "n": "Camiseta Rash Guard Shield Elite",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/aa1/aa10004d5afebc29543db6414680d1db_preview.png",
+      "c": "hombre/camiseta",
+      "pr": 61.99
     },
     {
       "id": "productifi-hyaluronic-acid-serum",
@@ -615,60 +625,6 @@
       "c": "hombre/bolsos-carteras",
       "pr": 93.99,
       "why": "Vigilante: repetido de printify-6b18b295f1d10165df060329"
-    },
-    {
-      "id": "printful-351492575-black",
-      "n": "Polo Gold Crest · Negro",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/da8/da89bed1d1e149fe99788cc0c4d9d7b2_preview.png",
-      "c": "hombre/polos",
-      "pr": 25.0,
-      "why": "Oculto"
-    },
-    {
-      "id": "printful-351492575-collegiate-navy",
-      "n": "Polo Gold Crest · Collegiate Navy",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/51f/51ffc1a5a5ca56c87aba156a6dd92678_preview.png",
-      "c": "hombre/polos",
-      "pr": 25.0,
-      "why": "Oculto"
-    },
-    {
-      "id": "printful-351492575-collegiate-royal",
-      "n": "Polo Gold Crest · Collegiate Royal",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/69c/69cde56bd526681458d9760dd94bcb79_preview.png",
-      "c": "hombre/polos",
-      "pr": 25.0,
-      "why": "Oculto"
-    },
-    {
-      "id": "printful-351492575-grey-three",
-      "n": "Polo Gold Crest · Grey Three",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/891/891bd13df88b8954a43aef36a6eae586_preview.png",
-      "c": "hombre/polos",
-      "pr": 25.0,
-      "why": "Oculto"
-    },
-    {
-      "id": "printful-351492575-white",
-      "n": "Polo Gold Crest · Blanco",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/ad6/ad6d6956a2e4ae7fef79541c99555ad7_preview.png",
-      "c": "hombre/polos",
-      "pr": 25.0,
-      "why": "Oculto"
-    },
-    {
-      "id": "printful-346233020",
-      "n": "Camiseta Rash Guard Shield Elite",
-      "s": "Printful",
-      "img": "https://files.cdn.printful.com/files/aa1/aa10004d5afebc29543db6414680d1db_preview.png",
-      "c": "hombre/camiseta",
-      "pr": 61.99,
-      "why": "Oculto"
     },
     {
       "id": "printify-6b0db8c465d44e4fdb0b4e7c",
@@ -1768,16 +1724,17 @@
     "CSV leído: wish4.csv",
     "Printify: 999 piezas leídas",
     "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 81 s",
-    "Productos en catálogo: 2217 · a la vista: 2090 · archivados: 121",
+    "⏱ lectura de proveedores: 83 s",
+    "Productos en catálogo: 2217 · a la vista: 2096 · archivados: 121",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
     "Campaña activa: gala-invierno · 219 ofertas · 24 regalos",
     "IA: tiempo de esta hora agotado; sigo en la próxima.",
-    "IA: 78 productos revisados (fotos, guía de tallas y textos) · quedan 317",
-    "⏱ revisión con IA: 1205 s",
-    "⏱ vigilante: 111 s",
+    "IA: 95 productos revisados (fotos, guía de tallas y textos) · quedan 222",
+    "⏱ revisión con IA: 1204 s",
+    "Vigilante: 2 correcciones en esta hora",
+    "⏱ vigilante: 91 s",
     "⏱ estudio de fotos: 0 s",
     "⏱ enlaces de pago: 0 s",
     "Cambio actualizado: 1 USD = 0.935 EUR",
