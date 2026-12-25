@@ -4019,6 +4019,18 @@
       "fecha": "2026-12-24",
       "precio_fuera_de_banda": false,
       "precio_bloquea": true
+    },
+    "printful-379325836": {
+      "v": 1,
+      "estado": "rechazado",
+      "motivos": [
+        "logo o diseño diminuto o prenda lisa"
+      ],
+      "avisos": [],
+      "foto": "https://files.cdn.printful.com/files/e73/e73d0abf9de6e8072170eb6fb5d6b244_preview.png",
+      "fecha": "2026-12-25",
+      "precio_fuera_de_banda": false,
+      "precio_bloquea": true
     }
   },
   "fotos": {
@@ -6709,6 +6721,20 @@
         "logo": "correcto",
         "marca_ajena": false
       }
+    },
+    "https://files.cdn.printful.com/files/e73/e73d0abf9de6e8072170eb6fb5d6b244_preview.png": {
+      "v": 1,
+      "ok": false,
+      "motivo": "logo o diseño diminuto o prenda lisa",
+      "juez": "gemini",
+      "fecha": "2026-12-25",
+      "raw": {
+        "realista": true,
+        "plano": false,
+        "caja": false,
+        "logo": "pequeno",
+        "marca_ajena": false
+      }
     }
   },
   "fuera_de_banda": {
@@ -7890,7 +7916,9 @@
       "Gorra Trucker Luxury DAZ · Negro",
       "Sudadera Pantalón Daz Chándal · Blanco"
     ],
-    "rechazados": [],
+    "rechazados": [
+      "Leggings Daz · Blanco | DAZ Premium Fit® → logo o diseño diminuto o prenda lisa"
+    ],
     "sin_verificar": [],
     "aprobados_a_las_24h": [],
     "bloqueados_a_las_24h": []

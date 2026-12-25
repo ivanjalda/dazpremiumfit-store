@@ -1,8 +1,14 @@
 {
-  "fecha": "2026-12-25T00:21+00:00",
-  "articulos": 346,
-  "excluir": [],
+  "fecha": "2026-12-25T01:28+00:00",
+  "articulos": 348,
+  "excluir": [
+    "productifi-wish4-3009"
+  ],
   "motivos": {
+    "productifi-wish4-3009": [
+      "la foto principal no carga",
+      "pieza oculta en la tienda"
+    ],
     "printify-6b21e1a2b4badc5d670b6f9d-black": [
       "pieza oculta en la tienda"
     ]
@@ -251,7 +257,7 @@
   ],
   "fuera": {
     "robots_google": true,
-    "catalogo_publicado": 173
+    "catalogo_publicado": 174
   },
   "fotos_ok": {
     "https://images-api.printify.com/mockup/6b0f6b74ab3469c58701ef7d/248813/128124/dpf-emblem-train-insane-5-water-bottle.jpg?camera_label=front": "2026-12-24",
