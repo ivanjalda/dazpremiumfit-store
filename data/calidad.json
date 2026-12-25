@@ -544,27 +544,27 @@
     },
     "2026-12-25": {
       "apartados": {
-        "foto no pasa la revisión": 693,
-        "foto principal cambiada": 14,
-        "repetido": 35,
-        "en espera": 23,
-        "filtro de producto": 17,
+        "foto no pasa la revisión": 737,
+        "foto principal cambiada": 2,
+        "repetido": 38,
+        "en espera": 21,
+        "filtro de producto": 7,
         "esperando tu sí": 2
       },
-      "a_la_vista": 32,
+      "a_la_vista": 33,
       "ejemplos": [
-        "Gorra Trucker Luxury DAZ · Navy/ White → foto no pasa la revisión: es un render 3D plano estándar y el diseño del logo parece algo amateur",
-        "Gorra Trucker Luxury DAZ · Kelly/ White/ Kelly → foto no pasa la revisión: Es un render digital plano sin modelo y aspecto de mockup básico.",
-        "Sudadera Pantalón Daz Chándal · Negro → foto no pasa la revisión: El logo es demasiado pequeño y carece de impacto visual profesional.",
-        "Gorra Trucker Luxury DAZ · Blanco → foto no pasa la revisión: Es un mockup digital plano de baja calidad y aspecto genérico sin nivel de marca de lujo",
-        "Vestido Daz Tirantes Ajustables · Negro → foto no pasa la revisión: El logo es demasiado pequeño y carece de impacto visual profesional.",
-        "Sudadera All-Over Print Recycled → foto no pasa la revisión: El logo es demasiado pequeño y está mal posicionado, restando profesionalidad a la prenda.",
-        "Sudadera Pantalón Daz Chándal · Negro → foto no pasa la revisión: El diseño es un patrón repetitivo sin un punto focal claro y el logo es demasiado pequeño e ilegible.",
-        "Camiseta DAZ Premium Fit · Blanco → foto no pasa la revisión: El logo es demasiado pequeño y está mal posicionado, carece de impacto visual de marca de lujo.",
-        "Sudadera Pantalón Daz Chándal · Negro → foto no pasa la revisión: El logo es demasiado pequeño, está mal posicionado y carece de impacto visual para una marca de lujo.",
-        "Vestido Daz Tirantes Ajustables · Negro → foto no pasa la revisión: El diseño se corta abruptamente en los bordes y costuras, perdiendo coherencia visual.",
-        "Chándal Deportivo Blanco DAZ Premium Fit® → foto no pasa la revisión: Mockup básico de estudio sin modelo ni contexto de marca de lujo",
-        "Sudadera Pantalón Daz Chándal · Negro → foto no pasa la revisión: El logo es demasiado pequeño, está mal posicionado y el diseño parece un render genérico de impresión bajo demanda."
+        "Gorra Trucker Luxury DAZ · Navy/ White/ Navy → foto no pasa la revisión: Es un mockup digital plano sin modelo y el diseño se ve algo pequeño y simple para una marca de lujo.",
+        "Camiseta de tirantes Luxury · Purple Rush → foto no pasa la revisión: fondo blanco aburrido de mockup y encuadre cortado por la cabeza",
+        "Gorra Snapback Strong Is Sexy → foto no pasa la revisión: es un render digital plano con un logo excesivamente pequeño que no cumple con los estándares de una marca de lujo",
+        "Compresión Immortal Warrior Beast Mode · True Roya → foto no pasa la revisión: Diseño flotante con efecto parche poco profesional que no cubre toda la prenda",
+        "Shorts de Entrenamiento Immortal Warrior · Blanco → foto no pasa la revisión: El texto está completamente cortado y duplicado de forma incorrecta en la costura central.",
+        "Mallas de compresión Lift Heavy → foto no pasa la revisión: Diseño demasiado pequeño situado en una esquina y renderizado plano poco profesional.",
+        "Top de Compresión Gold Standard · True Red → foto no pasa la revisión: diseño superpuesto en formato cuadrado que parece un mockup amateur en lugar de una prenda estampada profesional",
+        "Shorts de Entrenamiento Golden Energy · Negro → foto no pasa la revisión: El diseño está duplicado de forma extraña, se corta en los bordes y parece un mockup plano de baja calidad.",
+        "Camiseta de Compresión Discipline Over Motivation  → foto no pasa la revisión: El diseño se ve claramente como un parche cuadrado superpuesto en lugar de un estampado profesional en la camiseta.",
+        "Top de Compresion Immortal Warrior · Negro → foto no pasa la revisión: Mockup básico con un recuadro impreso artificial sobre la camiseta en lugar de un diseño integrado de marca de lujo.",
+        "Shorts de Entrenamiento Queen Iron · Negro → foto no pasa la revisión: mockup plano de baja calidad con diseño repetido y aspecto de impresión barata",
+        "Mallas de compresión Immortal Warrior · Ink Blue → foto no pasa la revisión: es un boceto plano técnico en lugar de una foto de producto real o campaña"
       ]
     }
   },
@@ -573,13 +573,13 @@
     "version": 3,
     "fecha": "2026-12-25",
     "nota_minima": 4.5,
-    "revisados": 807,
-    "de": 807,
+    "revisados": 834,
+    "de": 834,
     "pendientes": 0,
     "vueltas_que_faltan": 0,
     "nota_media": 5.99,
     "ocultos_por_atractivo": 0,
     "frenados": 0,
-    "sin_poder_mirar": 1
+    "sin_poder_mirar": 0
   }
 }

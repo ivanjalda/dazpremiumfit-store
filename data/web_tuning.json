@@ -1,52 +1,25 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
+  "complete_look": true,
+  "why": "rotación automática (la IA no respondió)",
+  "spotlight": [
+    {
+      "cat": "hombre/camiseta",
+      "eyebrow_es": "Selección del día",
+      "eyebrow_en": "Today's edit",
+      "title_es": "Camisetas y tirantes",
+      "title_en": "T-Shirts & Tanks"
+    },
+    {
+      "cat": "mujer/leggings",
+      "eyebrow_es": "Selección del día",
+      "eyebrow_en": "Today's edit",
+      "title_es": "Leggings",
+      "title_en": "Leggings"
+    }
+  ],
   "topbar": {
     "text_es": "Envío gratis sin mínimo, sin letra pequeña · otras marcas lo piden desde $100",
     "text_en": "Free shipping, no minimum · other brands ask for $100+"
-  },
-  "hero": {
-    "eyebrow_es": "Colección Performance",
-    "eyebrow_en": "Performance Collection",
-    "text_es": "Máxima resistencia, diseño impecable",
-    "text_en": "Maximum resistance, flawless design",
-    "cta_es": "Explorar Hombre",
-    "cta_en": "Shop Men",
-    "cat": "hombre"
-  },
-  "feature": {
-    "cat": "mujer",
-    "eyebrow_es": "Línea femenina",
-    "eyebrow_en": "Women's line",
-    "title_es": "Estética deportiva de élite",
-    "title_en": "Elite sports aesthetics",
-    "text_es": "Diseños exclusivos que fusionan funcionalidad técnica y elegancia en cada movimiento.",
-    "text_en": "Exclusive designs merging technical functionality and elegance in every move.",
-    "cta_es": "Descubrir Mujer",
-    "cta_en": "Discover Women"
-  },
-  "spotlight": [
-    {
-      "cat": "mujer/leggings",
-      "eyebrow_es": "Elasticidad superior",
-      "eyebrow_en": "Superior stretch",
-      "title_es": "Leggings de alta precisión",
-      "title_en": "Precision performance leggings"
-    },
-    {
-      "cat": "hombre/camiseta",
-      "eyebrow_es": "Corte técnico",
-      "eyebrow_en": "Technical fit",
-      "title_es": "Camisetas de entrenamiento",
-      "title_en": "Training t-shirts"
-    },
-    {
-      "cat": "suplementos",
-      "eyebrow_es": "Nutrición avanzada",
-      "eyebrow_en": "Advanced nutrition",
-      "title_es": "Suplementación premium",
-      "title_en": "Premium supplementation"
-    }
-  ],
-  "complete_look": true,
-  "why": "Optimizamos la visibilidad de las prendas técnicas y suplementos para alinearnos con las metas de entrenamiento de nuestros clientes."
+  }
 }
