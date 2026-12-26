@@ -1,25 +1,52 @@
 {
-  "date": "2026-12-25",
-  "complete_look": true,
-  "why": "rotación automática (la IA no respondió)",
-  "spotlight": [
-    {
-      "cat": "hombre/camiseta",
-      "eyebrow_es": "Selección del día",
-      "eyebrow_en": "Today's edit",
-      "title_es": "Camisetas y tirantes",
-      "title_en": "T-Shirts & Tanks"
-    },
-    {
-      "cat": "mujer/leggings",
-      "eyebrow_es": "Selección del día",
-      "eyebrow_en": "Today's edit",
-      "title_es": "Leggings",
-      "title_en": "Leggings"
-    }
-  ],
+  "date": "2026-12-26",
   "topbar": {
     "text_es": "Envío gratis sin mínimo, sin letra pequeña · otras marcas lo piden desde $100",
     "text_en": "Free shipping, no minimum · other brands ask for $100+"
-  }
+  },
+  "hero": {
+    "eyebrow_es": "Rendimiento Superior",
+    "eyebrow_en": "Superior Performance",
+    "text_es": "Diseñado para exigencia extrema y máxima comodidad en cada entrenamiento.",
+    "text_en": "Engineered for extreme demands and maximum comfort in every workout.",
+    "cta_es": "Explorar Hombre",
+    "cta_en": "Explore Men",
+    "cat": "hombre"
+  },
+  "feature": {
+    "cat": "mujer",
+    "eyebrow_es": "Inspiración Alo & Lululemon",
+    "eyebrow_en": "Alo & Lululemon Inspired",
+    "title_es": "Estilo impecable dentro y fuera del gimnasio",
+    "title_en": "Impeccable style inside and outside the gym",
+    "text_es": "Prendas diseñadas para ofrecer elasticidad superior y una silueta esculpida.",
+    "text_en": "Garments designed to offer superior stretch and a sculpted silhouette.",
+    "cta_es": "Ver Colección Mujer",
+    "cta_en": "View Women Collection"
+  },
+  "spotlight": [
+    {
+      "cat": "mujer",
+      "eyebrow_es": "Colección Técnica",
+      "eyebrow_en": "Technical Collection",
+      "title_es": "Leggings y conjuntos de alta sujeción",
+      "title_en": "High-support leggings and sets"
+    },
+    {
+      "cat": "hombre/camiseta",
+      "eyebrow_es": "Esenciales",
+      "eyebrow_en": "Essentials",
+      "title_es": "Camisetas técnicas de alto rendimiento",
+      "title_en": "High-performance technical tees"
+    },
+    {
+      "cat": "suplementos",
+      "eyebrow_es": "Nutrición Avanzada",
+      "eyebrow_en": "Advanced Nutrition",
+      "title_es": "Suplementos formulados para atletas",
+      "title_en": "Supplements formulated for athletes"
+    }
+  ],
+  "complete_look": true,
+  "why": "Actualizamos la portada para destacar la línea de mujer y reforzar los esenciales de entrenamiento de hombre y suplementos."
 }
