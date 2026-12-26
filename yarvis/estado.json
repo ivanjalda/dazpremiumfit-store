@@ -3,7 +3,7 @@
  "repo": "dazpremiumfit-store",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-25T20:03:14+00:00",
+ "actualizado": "2026-12-26T01:42:28+00:00",
  "dominio": "dazpremiumfit.com",
  "web": {
   "responde": true,
@@ -79,22 +79,12 @@
  "ejecuciones": {
   "bot-telegram.yml": {
    "resultado": "success",
-   "fecha": "2026-12-25T20:02:53Z",
+   "fecha": "2026-12-26T01:42:06Z",
    "fallos_recientes": 0
   },
   "publicar-redes.yml": {
    "resultado": "success",
-   "fecha": "2026-12-25T20:02:59Z",
-   "fallos_recientes": 0
-  },
-  "tienda-cada-hora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-25T20:03:03Z",
-   "fallos_recientes": 0
-  },
-  "medico-y-mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-25T19:55:04Z",
+   "fecha": "2026-12-26T01:42:17Z",
    "fallos_recientes": 0
   }
  },
