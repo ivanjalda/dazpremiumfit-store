@@ -1,15 +1,15 @@
 {
   "key": "",
   "owner": "",
-  "updated": "2026-12-25 23:56 UTC",
+  "updated": "2026-12-26 00:58 UTC",
   "totals": {
     "catalogo": 2217,
-    "a_la_vista": 2089,
-    "disenos_a_la_vista": 1507,
-    "ocultos": 128,
+    "a_la_vista": 2056,
+    "disenos_a_la_vista": 1482,
+    "ocultos": 161,
     "ia_revisados": 2203,
     "ia_pendientes": 0,
-    "con_boton_de_pago": 2089,
+    "con_boton_de_pago": 2056,
     "sin_boton_de_pago": 0,
     "seccion_dudosa": 55,
     "ventas_30_dias": 0,
@@ -17,21 +17,20 @@
     "fotos_de_campana": 0
   },
   "reasons": {
-    "Vigilante": 7,
-    "Ya no está en el proveedor": 121
+    "Ya no está en el proveedor": 161
   },
   "suppliers": {
     "Printful": {
-      "visibles": 787,
-      "ocultos": 51
+      "visibles": 769,
+      "ocultos": 69
     },
     "Productifi": {
       "visibles": 210,
       "ocultos": 0
     },
     "Printify": {
-      "visibles": 1014,
-      "ocultos": 77
+      "visibles": 999,
+      "ocultos": 92
     },
     "InterestPrint": {
       "visibles": 78,
@@ -39,11 +38,6 @@
     }
   },
   "guard": [
-    {
-      "date": "2026-12-17",
-      "n": 0,
-      "fixes": []
-    },
     {
       "date": "2026-12-18",
       "n": 0,
@@ -124,6 +118,20 @@
         "Zapatilla Grace Glide: inspección IA: era sneakers (unisex) → calzado-hombre/zapatillas-hombre, calzado-mujer/zapatillas",
         "Zapatilla Grace Glide: sección corregida a decor",
         "Sudadera Core Elite Heritage · Navy Blazer: inspección IA: era sweatshirt (unisex) → hombre/chandal-sudaderas, mujer/chaqueta-sudadera-sueter"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "n": 8,
+      "fixes": [
+        "Mochila de Entrenamiento DPF Emblem · Dark Grey/ Black: vuelve a la web",
+        "Mochila de Entrenamiento DPF Lift Heavy · Dark Grey/ Black: vuelve a la web",
+        "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black: vuelve a la web",
+        "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black: vuelve a la web",
+        "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black: vuelve a la web",
+        "Mochila Immortal Warrior Stay Hungry · Dark Grey/ Black: vuelve a la web",
+        "Mochila Immortal Warrior Stay Hungry · Dark Grey/ Black: vuelve a la web",
+        "Sudadera Deportiva Negra DAZ Premium Fit® · Navy Blazer: inspección IA: era sweatshirt (unisex) → hombre/chandal-sudaderas, mujer/chaqueta-sudadera-sueter"
       ]
     }
   ],
@@ -573,67 +581,130 @@
   ],
   "hidden": [
     {
-      "id": "printify-6b1600003c97228102058e2e-dark-grey-black",
-      "n": "Mochila de Entrenamiento DPF Emblem · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b1600003c97228102058e2e/242257/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Vigilante: repetido de printify-6b1600003c97228102058e2e"
+      "id": "printful-484188638-black-camo",
+      "n": "Sudadera con Capucha Immortal Warrior · Black Camo",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/0fa/0fa1b5b4835bc40ec9f0fb44e10755e5_preview.png",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 54.99,
+      "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b160347cde078f568107976-dark-grey-black",
-      "n": "Mochila de Entrenamiento DPF Lift Heavy · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b160347cde078f568107976/242257/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Vigilante: repetido de printify-6b160347cde078f568107976"
+      "id": "printful-484199287-black",
+      "n": "Sudadera corta DPF Tough · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/92d/92de38c429ea6a2559c4242a9f0be43c_preview.png",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 57.99,
+      "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b1754790b3945659f0eb4b2-dark-grey-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b1754790b3945659f0eb4b2/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Vigilante: repetido de printify-6b1754790b3945659f0eb4b2"
+      "id": "printful-484201718-black",
+      "n": "Sudadera Cortavientos con Cremallera · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/712/712b28c28e7d99a299181fdc8cd39c95_preview.png",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 50.99,
+      "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b17639970ceb635a100df9d-dark-grey-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b17639970ceb635a100df9d/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Vigilante: repetido de printify-6b17639970ceb635a100df9d"
+      "id": "printful-484200714-black",
+      "n": "Sudadera Corta con Cremallera DPF · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/8ac/8acbaffae3e14c80e5a6f003ada507f7_preview.png",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 86.99,
+      "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b17717b3de8e0524c0c0b9a-dark-grey-black",
-      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b17717b3de8e0524c0c0b9a/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Vigilante: repetido de printify-6b17717b3de8e0524c0c0b9a"
+      "id": "printful-484200714-stone",
+      "n": "Sudadera Corta con Cremallera DPF · Stone",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/677/6774ca2b8462578e557461d5cb10bbe0_preview.png",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 86.99,
+      "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b18a4409d8513157710fee1-dark-grey-black",
-      "n": "Mochila Immortal Warrior Stay Hungry · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b18a4409d8513157710fee1/242257/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Vigilante: repetido de printify-6b18a4409d8513157710fee1"
+      "id": "printful-484206291-grey",
+      "n": "Sudadera con Capucha DPF Tough · Gris",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/bc8/bc8b6de1fd173109b81bf68255ccf287_preview.png",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 90.99,
+      "why": "Ya no está en el proveedor"
     },
     {
-      "id": "printify-6b18b295f1d10165df060329-dark-grey-black",
-      "n": "Mochila Immortal Warrior Stay Hungry · Dark Grey/ Black",
-      "s": "Printify",
-      "img": "https://images-api.printify.com/mockup/6b18b295f1d10165df060329/242257/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
-      "c": "hombre/bolsos-carteras",
-      "pr": 93.99,
-      "why": "Vigilante: repetido de printify-6b18b295f1d10165df060329"
+      "id": "printful-480569608-black",
+      "n": "Shorts de vellón Immortal · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/04c/04c592593a829a55dac3b3598e77dbea_preview.png",
+      "c": "hombre/pantalones-cortos",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printful-484192500",
+      "n": "Sudadera con Capucha Immortal Warrior",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/868/8685a77884f4f5813b4defe8c9652453_preview.png",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 88.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printful-480569608-heather-grey",
+      "n": "Shorts de vellón Immortal · Heather Grey",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/776/7767181928b91a02b936c484f9fc3cf0_preview.png",
+      "c": "hombre/pantalones-cortos",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printful-484188638-forest-camo",
+      "n": "Sudadera con Capucha Immortal Warrior · Forest Camo",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/8a0/8a0b1f8e69df7dbd2bcc44992545f66e_preview.png",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 54.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printful-484195395-white",
+      "n": "Sudadera Immortal Warrior · Blanco",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/3df/3dfddd64f8e2ae2208393d4af4aa2a55_preview.png",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 37.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printful-484199287-military-green",
+      "n": "Sudadera corta DPF Tough · Military Green",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/776/7760cd4621b14db869124ab5f2fd11a3_preview.png",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 57.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printful-484195395-black",
+      "n": "Sudadera Immortal Warrior · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/07d/07d163d408bb758ef986b34cfcc9f3a5_preview.png",
+      "c": "hombre/chandal-sudaderas",
+      "pr": 37.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printful-484206291-black",
+      "n": "Sudadera con Capucha DPF Tough · Negro",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/daa/daae308633f15b4847cb974f8fbf5ac4_preview.png",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 90.99,
+      "why": "Ya no está en el proveedor"
     },
     {
       "id": "printify-6b0db8c465d44e4fdb0b4e7c",
@@ -825,6 +896,15 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b0dda427d7e816e1102eb78",
+      "n": "Camiseta Deportiva Tough Bitch Bunny",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0dda427d7e816e1102eb78/171930/121539/tough-bitch-bunny-pink-racerback-tank.jpg?camera_label=front",
+      "c": "mujer/camisetas-deportivas",
+      "pr": 37.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
       "id": "printify-6b0e1b1fdbdcca7fb107d1ea",
       "n": "Botella Immortal Warrior · Negro",
       "s": "Printify",
@@ -897,6 +977,15 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b0dffa752de3f08940dc461",
+      "n": "Camiseta Tirantes Tough Bitch Bunny",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0dffa752de3f08940dc461/171930/121539/tough-bitch-bunny-pink-racerback-tank.jpg?camera_label=front",
+      "c": "mujer/camisetas-deportivas",
+      "pr": 37.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
       "id": "printify-6b0c86e25593bee60b0bb47e",
       "n": "Sudadera corta Beast Mode Red",
       "s": "Printify",
@@ -921,6 +1010,15 @@
       "img": "https://images-api.printify.com/mockup/6b0cc73db322007ecc01fcd3/72716/16566/tough-bitch-elegance-in-motion-cropped-hoodie.jpg?camera_label=front",
       "c": "mujer/chaqueta-sudadera-sueter",
       "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0df1817d7e816e110309c8",
+      "n": "Camiseta Deportiva Tough Bitch Bunny",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0df1817d7e816e110309c8/171930/121539/tough-bitch-bunny-pink-racerback-tank.jpg?camera_label=front",
+      "c": "mujer/camisetas-deportivas",
+      "pr": 37.99,
       "why": "Ya no está en el proveedor"
     },
     {
@@ -951,6 +1049,24 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b0de39cec79e9c1cb0d702f",
+      "n": "Camiseta Racerback Tough Bitch",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0de39cec79e9c1cb0d702f/171930/121539/tough-bitch-bunny-pink-racerback-tank.jpg?camera_label=front",
+      "c": "mujer/camisetas-deportivas",
+      "pr": 37.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10f68a7793df7c0a0e6514",
+      "n": "Camiseta sin mangas Emblem Slay",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10f68a7793df7c0a0e6514/171930/121539/dpf-emblem-sweat-slay-repeat-3-racerback-tank.jpg?camera_label=front",
+      "c": "mujer/camisetas-deportivas",
+      "pr": 37.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
       "id": "printify-6b0e44d1a0fe8901c6061bf5",
       "n": "Botella Immortal Warrior · Negro",
       "s": "Printify",
@@ -960,12 +1076,111 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printify-6b10da594c73e0ae9304e195",
+      "n": "Camiseta de tirantes Sweat Slay Repeat",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10da594c73e0ae9304e195/171930/121539/dpf-emblem-sweat-slay-repeat-3-racerback-tank.jpg?camera_label=front",
+      "c": "mujer/camisetas-deportivas",
+      "pr": 37.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10e880b39962257a101498",
+      "n": "Camiseta sin mangas emblemática Sweat",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10e880b39962257a101498/171930/121539/dpf-emblem-sweat-slay-repeat-3-racerback-tank.jpg?camera_label=front",
+      "c": "mujer/camisetas-deportivas",
+      "pr": 37.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
       "id": "printify-6b0e296b3e54c7dbe705b62b",
       "n": "Botella Immortal Warrior · Negro",
       "s": "Printify",
       "img": "https://images-api.printify.com/mockup/6b0e296b3e54c7dbe705b62b/248813/128124/immortal-warrior-discipline-over-motivation-3-water-bottle.jpg?camera_label=front",
       "c": "decor",
       "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e0a37d3674341e90e4bce",
+      "n": "Camiseta Deportiva Tough Bitch Bunny",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e0a37d3674341e90e4bce/171930/121539/tough-bitch-bunny-pink-racerback-tank.jpg?camera_label=front",
+      "c": "mujer/camisetas-deportivas",
+      "pr": 37.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10be4424970dfabc07180c",
+      "n": "Camiseta sin mangas Emblem",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10be4424970dfabc07180c/171930/121539/dpf-emblem-sweat-slay-repeat-3-racerback-tank.jpg?camera_label=front",
+      "c": "mujer/camisetas-deportivas",
+      "pr": 37.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0f6b6f7432ec888f0448e9",
+      "n": "Camiseta sin mangas Emblem Strength",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0f6b6f7432ec888f0448e9/171932/121539/dpf-emblem-strength-meets-beauty-2-racerback-tank.jpg?camera_label=front",
+      "c": "mujer/camisetas-deportivas",
+      "pr": 37.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0dd57c52de3f08940d8c42",
+      "n": "Camiseta Tirantes Tough Bitch Bunny",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0dd57c52de3f08940d8c42/171930/121539/tough-bitch-bunny-pink-racerback-tank.jpg?camera_label=front",
+      "c": "mujer/camisetas-deportivas",
+      "pr": 37.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0e0dc2ec79e9c1cb0da83a",
+      "n": "Camiseta Deportiva Tough Bitch Bunny",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0e0dc2ec79e9c1cb0da83a/171930/121539/tough-bitch-bunny-pink-racerback-tank.jpg?camera_label=front",
+      "c": "mujer/camisetas-deportivas",
+      "pr": 37.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b0f7d16fb460b59d902c87d",
+      "n": "Camiseta sin mangas Emblem Strength",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b0f7d16fb460b59d902c87d/171932/121539/dpf-emblem-strength-meets-beauty-2-racerback-tank.jpg?camera_label=front",
+      "c": "mujer/camisetas-deportivas",
+      "pr": 37.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b10cc47683ba99dde0d6e4d",
+      "n": "Camiseta de tirantes Emblem Slay",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b10cc47683ba99dde0d6e4d/171930/121539/dpf-emblem-sweat-slay-repeat-3-racerback-tank.jpg?camera_label=front",
+      "c": "mujer/camisetas-deportivas",
+      "pr": 37.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b110434b39962257a10478b",
+      "n": "Camiseta sin mangas emblemática Sweat Slay Repeat",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b110434b39962257a10478b/171930/121539/dpf-emblem-sweat-slay-repeat-3-racerback-tank.jpg?camera_label=front",
+      "c": "mujer/camisetas-deportivas",
+      "pr": 37.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printful-359535579",
+      "n": "Esterilla de Yoga White",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/8ce/8ced79023d30496c30e2e80d171ba19b_preview.png",
+      "c": "decor",
+      "pr": 84.99,
       "why": "Ya no está en el proveedor"
     },
     {
@@ -1014,6 +1229,24 @@
       "why": "Ya no está en el proveedor"
     },
     {
+      "id": "printful-484201718-white",
+      "n": "Sudadera Cortavientos con Cremallera · Blanco",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/f60/f60c858b2b3b517cb224d5081294de6a_preview.png",
+      "c": "mujer/chaqueta-sudadera-sueter",
+      "pr": 50.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printful-480569608-white",
+      "n": "Shorts de vellón Immortal · Blanco",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/712/712b686bcbf054995aef28c38401e983_preview.png",
+      "c": "hombre/pantalones-cortos",
+      "pr": 47.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
       "id": "printify-vaso-con-diseno-de-diamante-de-40-oz-el-regalo-perfecto-para-cualquier-ocasion",
       "n": "Vaso Térmico Diamante 40 oz",
       "s": "Printify",
@@ -1047,6 +1280,15 @@
       "img": "assets/products/shop/fceed4d68c7ef932fbf2.jpg",
       "c": "decor",
       "pr": 30.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printful-480571842",
+      "n": "Pantalón de Chándal DPF Élan",
+      "s": "Printful",
+      "img": "https://files.cdn.printful.com/files/469/46935f5cd8fb0ab2a376f0aad57c1280_preview.png",
+      "c": "hombre/pantalones",
+      "pr": 55.99,
       "why": "Ya no está en el proveedor"
     },
     {
@@ -1254,6 +1496,69 @@
       "img": "https://images-api.printify.com/mockup/6b0d51260ac83d31eb0a3e40/72716/16566/bunny-pink-joggers-cropped-hoodie.jpg?camera_label=front",
       "c": "mujer/chaqueta-sudadera-sueter",
       "pr": 61.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b1600003c97228102058e2e",
+      "n": "Mochila de Entrenamiento DPF Emblem · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1600003c97228102058e2e/242257/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b160347cde078f568107976",
+      "n": "Mochila de Entrenamiento DPF Lift Heavy · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b160347cde078f568107976/242257/165650/dpf-emblem-lift-heavy-7-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b1754790b3945659f0eb4b2",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b1754790b3945659f0eb4b2/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b17639970ceb635a100df9d",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b17639970ceb635a100df9d/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b17717b3de8e0524c0c0b9a",
+      "n": "Mochila de Entrenamiento Immortal Warrior · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b17717b3de8e0524c0c0b9a/242257/165650/immortal-warrior-born-to-fight-6-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b18a4409d8513157710fee1",
+      "n": "Mochila Immortal Warrior Stay Hungry · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b18a4409d8513157710fee1/242257/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
+      "why": "Ya no está en el proveedor"
+    },
+    {
+      "id": "printify-6b18b295f1d10165df060329",
+      "n": "Mochila Immortal Warrior Stay Hungry · Dark Grey/ Black",
+      "s": "Printify",
+      "img": "https://images-api.printify.com/mockup/6b18b295f1d10165df060329/242257/165650/immortal-warrior-stay-hungry-10-training-backpack.jpg?camera_label=front",
+      "c": "hombre/bolsos-carteras",
+      "pr": 93.99,
       "why": "Ya no está en el proveedor"
     },
     {
@@ -1732,20 +2037,27 @@
     "CSV leído: telegram.csv",
     "CSV leído: wish4.csv",
     "Printify: 999 piezas leídas",
-    "Printful: 769 piezas (0 actualizadas ahora)",
-    "⏱ lectura de proveedores: 71 s",
-    "Productos en catálogo: 2217 · a la vista: 2096 · archivados: 121",
+    "Printful: 769 piezas (459 actualizadas ahora)",
+    "⏱ lectura de proveedores: 440 s",
+    "Productos en catálogo: 2217 · a la vista: 2056 · archivados: 161",
     "⏱ catálogo, precios y limpieza: 0 s",
     "Stripe: ventas leídas de 0 productos",
     "⏱ ventas, visitas y cupones: 0 s",
-    "Campaña activa: gala-invierno · 219 ofertas · 24 regalos",
+    "Campaña activa: gala-invierno · 207 ofertas · 24 regalos",
     "⏱ revisión con IA: 0 s",
-    "Vigilante: 1 correcciones en esta hora",
-    "⏱ vigilante: 452 s",
+    "Vigilante: 8 correcciones en esta hora",
+    "⏱ vigilante: 1969 s",
+    "Estudio de fotos: Google no permite crear imágenes con esta clave gratuita hoy. Se reintenta mañana.",
+    "Estudio de fotos: 0 fotos de campaña nuevas (de 1 intentos)",
     "⏱ estudio de fotos: 0 s",
-    "⏱ enlaces de pago: 0 s",
+    "Stripe: enlace de oferta listo para printify-6b1b4a26a0877283a80ead0a",
+    "Stripe: enlace de oferta listo para printify-6b1b586153a560b56e0da3e5",
+    "Stripe: enlace de oferta listo para printify-6b1b4a1e9297a323bf0adc5a",
+    "Stripe: enlace de oferta listo para printify-6b1b585b3b55352f950707a3",
+    "Stripe: 20 productos con enlace de pago nuevo en esta hora",
+    "⏱ enlaces de pago: 5 s",
     "Cambio actualizado: 1 USD = 0.935 EUR",
-    "Campaña activa: gala-invierno · 122 ofertas · 24 regalos",
+    "Campaña activa: gala-invierno · 109 ofertas · 24 regalos",
     "Listo."
   ]
 }
